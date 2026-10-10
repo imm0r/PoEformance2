@@ -160,6 +160,45 @@ public sealed class TilesetIndex
         return slash > 0 ? path[..slash] : path;
     }
 
+    /// <summary>
+    /// Every tile a tile list names, its includes' tiles among them, as the files spell them - memoised per list where a cache is handed in.
+    /// </summary>
+    /// <remarks>
+    /// AS SPELLED AND NOT AS KEYS, for the readers that go on to open the files: the install is asked
+    /// by the path the list wrote. A list that comes back round to itself finds itself empty.
+    /// </remarks>
+    /// <param name="read">How to get a file out of the install, by path.</param>
+    /// <param name="tst">The tile list's path.</param>
+    /// <param name="lists">Lists already read, by path, or null to read afresh - one cache across the masters of an area reads each shared list once.</param>
+    public static IReadOnlyList<string> TilesOf(Func<string, byte[]?> read, string tst, Dictionary<string, List<string>>? lists = null)
+    {
+        ArgumentNullException.ThrowIfNull(read);
+        ArgumentNullException.ThrowIfNull(tst);
+        return Spelled(read, tst, lists ?? new Dictionary<string, List<string>>(StringComparer.OrdinalIgnoreCase), 0);
+    }
+
+    private static List<string> Spelled(Func<string, byte[]?> read, string tst, Dictionary<string, List<string>> lists, int depth)
+    {
+        if (lists.TryGetValue(tst, out List<string>? known))
+        {
+            return known;
+        }
+
+        var tiles = new List<string>();
+        lists[tst] = tiles;
+        TileList list = TileList.Read(read(Slashed(tst)));
+        tiles.AddRange(list.Tiles);
+        if (depth < MostIncludes)
+        {
+            foreach (string include in list.Includes)
+            {
+                tiles.AddRange(Spelled(read, TilesetFile.Beside(tst, include), lists, depth + 1));
+            }
+        }
+
+        return tiles;
+    }
+
     /// <summary>Every tile a list names, its includes' tiles among them, as keys - memoised per list.</summary>
     private static List<string> Tiles(Func<string, byte[]?> read, string tst, Dictionary<string, List<string>> lists, int depth)
     {

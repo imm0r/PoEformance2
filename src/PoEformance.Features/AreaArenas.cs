@@ -28,9 +28,6 @@ namespace PoEformance.Features;
 /// </remarks>
 public static class AreaArenas
 {
-    /// <summary>How deep a tile list's includes are followed - the guard TilesetIndex has.</summary>
-    private const int MostIncludes = 8;
-
     /// <summary>
     /// What a search found, and what it searched - so an empty answer says which step was empty.
     /// </summary>
@@ -129,7 +126,7 @@ public static class AreaArenas
                 }
 
                 mastersRead++;
-                foreach (string tile in Listed(read, TilesetFile.Beside(master, set), lists, 0))
+                foreach (string tile in TilesetIndex.TilesOf(read, TilesetFile.Beside(master, set), lists))
                 {
                     listed++;
                     if (IsArenaTile(tile) && seen.Add(tile))
@@ -146,30 +143,6 @@ public static class AreaArenas
     /// <summary>Whether a path is a tile (<c>.tdt</c>) named for an arena - a room is left out, see the remarks.</summary>
     private static bool IsArenaTile(string path)
         => path.EndsWith(".tdt", StringComparison.OrdinalIgnoreCase) && TerrainLandmarks.LooksLikeArena(path);
-
-    /// <summary>Every tile a list names, its includes' tiles among them, as the files spell them - memoised per list.</summary>
-    private static List<string> Listed(Func<string, byte[]?> read, string tst, Dictionary<string, List<string>> lists, int depth)
-    {
-        if (lists.TryGetValue(tst, out List<string>? known))
-        {
-            return known;
-        }
-
-        // SEEN BEFORE IT IS READ, so a list that comes back round to itself finds itself empty.
-        var tiles = new List<string>();
-        lists[tst] = tiles;
-        TileList list = TileList.Read(read(Slashed(tst)));
-        tiles.AddRange(list.Tiles);
-        if (depth < MostIncludes)
-        {
-            foreach (string include in list.Includes)
-            {
-                tiles.AddRange(Listed(read, TilesetFile.Beside(tst, include), lists, depth + 1));
-            }
-        }
-
-        return tiles;
-    }
 
     private static string? Text(Func<string, byte[]?> read, string path)
         => read(Slashed(path)) is { Length: > 0 } bytes ? StatDescriptionFiles.Decode(bytes) : null;

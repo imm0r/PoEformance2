@@ -104,6 +104,9 @@ public static class CaptureParts
     /// <summary>Every tile file the area laid, as a room's slot asks about it.</summary>
     public const string TileIdentities = "tile-identities";
 
+    /// <summary>Every room of the area's set, each kind of its slots against the tiles the area's tilesets offer.</summary>
+    public const string SlotCandidates = "slot-candidates";
+
     /// <summary>The survey of the area's entity maps for the rooms' doodads, every sighting listed.</summary>
     public const string Doodads = "doodads";
 
@@ -177,6 +180,10 @@ public static class CaptureParts
         new(TileIdentities, "Rooms by ground and tiles", "the laid tiles' definitions", CaptureReport.TileIdentitiesFile,
             "Every distinct tile file the area laid, with what a room's slot is checked against - size, tag, edge and corner ground "
             + "types. With the recording's terrain and room-files.txt it is what the ground-and-tile search runs again from without the game."),
+        new(SlotCandidates, "Rooms by ground and tiles", "the rooms' slots against the tilesets", CaptureReport.SlotCandidatesFile,
+            "Every room of the area's set, each kind of its slots with the tiles the area's tilesets OFFER that answer it, by the search's rule - "
+            + "one tile settles the kind by the files alone, several is the generator's choice - with a summary over the rooms and the arena rooms, "
+            + "and every offered tile's definition after it. The measure of whether a boss room could be built without standing in its area."),
 
         new(Doodads, "Rooms by doodads", "the doodads found", CaptureReport.DoodadsFile,
             "The survey of the area's entity maps for the rooms' doodads: each room's share, each path found and how many stand, "
