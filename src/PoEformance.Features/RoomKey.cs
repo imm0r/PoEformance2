@@ -1,4 +1,6 @@
 using System.Globalization;
+using System.Runtime.CompilerServices;
+using PoEformance.Game.World;
 
 namespace PoEformance.Features;
 
@@ -115,6 +117,21 @@ public readonly record struct RoomKey(
     /// <summary>A place written the way <see cref="Laid"/> holds it.</summary>
     public static string LaidAt(int x, int y, int turn, int area)
         => string.Create(CultureInfo.InvariantCulture, $"{x},{y},{turn},{area}");
+
+    /// <summary>
+    /// The number a key names an area's grid by - the <c>area</c> of <see cref="LaidAt"/>.
+    /// </summary>
+    /// <remarks>
+    /// THE GRID'S OWN IDENTITY and not its hash: a place is a tile of one reading of one area's grid,
+    /// and a grid read anew is a new grid to the key, so a room is never laid over somebody else's
+    /// tiles. The tile book and the monster book stamp the same way, so a key either writes loads
+    /// in both.
+    /// </remarks>
+    public static int Stamp(TerrainGrid grid)
+    {
+        ArgumentNullException.ThrowIfNull(grid);
+        return RuntimeHelpers.GetHashCode(grid);
+    }
 
     /// <summary>A key read back. A cap outside the slider's ends, or a word this does not know, leaves the usual.</summary>
     public static RoomKey Read(string key)

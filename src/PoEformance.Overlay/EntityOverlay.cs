@@ -863,6 +863,46 @@ public sealed class EntityOverlay : ClickableTransparentOverlay.Overlay
         // in, and the list is the more deliberate of the two statements.
         pane.AreaNow = () => _bossPlan.Picked.Length > 0 ? _bossPlan.Picked : _snapshot.Area.Id;
         pane.ArenasIn = ArenaTiles;
+
+        // THE FRAME'S GRID, asked on the load's task: a stage that is a room is laid from the area's own
+        // tiles - see StagedModels.LaidRoom.
+        pane.Terrain = () => _snapshot.Terrain as TerrainGrid;
+    }
+
+    /// <summary>
+    /// The arena rooms standing in an area as the game laid it, for the monster book's stage - the area on screen alone. See MonsterBookWindow.RoomsLaidIn.
+    /// </summary>
+    /// <remarks>
+    /// ASKING STARTS THE PLACING, as the map's and the capture's asks do (see AreaRooms.Arranged), and the
+    /// answer is whatever has landed: the book works the list out again each time its combo opens, so a
+    /// placing that lands later is a reopen away. An arena room is one named for an arena or a boss, the
+    /// rule the map's markers use (TerrainLandmarks.LooksLikeArena).
+    /// </remarks>
+    private MonsterBookWindow.RoomsLaid RoomsLaidIn(string area)
+    {
+        if (_areaRooms is null || _snapshot.Terrain is not TerrainGrid grid
+            || !string.Equals(area, _snapshot.Area.Id, StringComparison.OrdinalIgnoreCase))
+        {
+            return MonsterBookWindow.RoomsLaid.None;
+        }
+
+        _areaRooms.Arranged(grid, AreaRoomFiles(), _tileBook?.RoomsOverlap ?? RoomOverlap.Rims);
+        if (_areaRooms.Standing is not { } standing)
+        {
+            return new MonsterBookWindow.RoomsLaid([], "the area's rooms are still being placed - open the combo again in a moment");
+        }
+
+        int stamp = RoomKey.Stamp(grid);
+        var rooms = new List<(string Room, string Key)>();
+        foreach ((string room, _, RoomCandidate where) in standing)
+        {
+            if (TerrainLandmarks.LooksLikeArena(room))
+            {
+                rooms.Add((room, new RoomKey(room, Laid: RoomKey.LaidAt(where.X, where.Y, where.Turn, stamp)).ToString()));
+            }
+        }
+
+        return new MonsterBookWindow.RoomsLaid(rooms, rooms.Count == 0 ? "no room of the area on screen is named for an arena" : string.Empty);
     }
 
     /// <summary>
@@ -3387,6 +3427,9 @@ public sealed class EntityOverlay : ClickableTransparentOverlay.Overlay
             // THE INSTALL'S OWN ANSWER for a boss's arena, by the area's terrain folder - see AreaArenas.
             // The lists arrive from the install's walk and the graphs from the file, both read when asked.
             ArenasOf = area => AreaArenas.Find(readFile, AreaGraphs.FoldersOf(area), TileFiles, TileSets),
+
+            // THE AREA ON SCREEN'S OWN ROOMS, laid where the game laid them - see RoomsLaidIn.
+            RoomsLaidIn = RoomsLaidIn,
         };
 
         window.Show(columns, rail, model, columnWidths, panes);

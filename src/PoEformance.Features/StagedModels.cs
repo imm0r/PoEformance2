@@ -2,13 +2,20 @@ using System.Globalization;
 using System.Numerics;
 using PoEformance.Game.Entities;
 using PoEformance.Game.Files;
+using PoEformance.Game.World;
 
 namespace PoEformance.Features;
 
 /// <summary>
-/// A monster standing in the middle of a terrain tile - its arena, or any tile the book is pointed at - as one model.
+/// A monster standing in the middle of a terrain tile - its arena, or any tile the book is pointed at - or of a room as the area laid it, as one model.
 /// </summary>
 /// <remarks>
+/// A ROOM IS A STAGE ONLY AS THE AREA LAID IT. Its file names slot types, not tiles - the tiles are
+/// chosen when the area is generated (RoomLayout) - so the file alone is doodads over nothing, and a
+/// monster set on that stood on nothing. The area the player stands in knows every tile it laid, and
+/// LaidRoomModels builds the room from them, floor and all; the key names the place and the grid it
+/// was found in (RoomKey.Laid), and a grid that is gone is a stage that is gone, said under the picture.
+///
 /// ONE MESH, SO THE RENDERER NEED NOT KNOW. The picture draws a mesh and, for an animation, an
 /// array of where each vertex is now; a room is already a mesh joined out of many. So the stage
 /// and the monster are joined the way a room's doodads are - the tile first, the monster after it
@@ -45,17 +52,19 @@ public static class StagedModels
     /// </summary>
     /// <param name="read">How to get a file out of the install, by path.</param>
     /// <param name="one">The monster.</param>
-    /// <param name="stage">The stage's tile as a <see cref="TileKey"/> string, or empty for the monster alone.</param>
+    /// <param name="stage">The stage as a <see cref="TileKey"/> string, or a room's <see cref="RoomKey"/> string laid in an area, or empty for the monster alone.</param>
     /// <param name="wearing">Whether the monster's attachments are joined on - see MonsterModels.Of.</param>
     /// <param name="shaded">Whether the monster's material graphs are read; the stage's always are.</param>
     /// <param name="progress">Where the build says how far it has got, or null.</param>
+    /// <param name="terrain">The current area's grid, asked when a room is to be laid from it, or null - see <see cref="LaidRoom"/>.</param>
     public static MonsterModel Of(
         Func<string, byte[]?>? read,
         MonsterVariety? one,
         string stage,
         bool wearing = true,
         bool shaded = false,
-        ModelProgress? progress = null)
+        ModelProgress? progress = null,
+        Func<TerrainGrid?>? terrain = null)
     {
         MonsterModel actor = MonsterModels.Of(read, one, wearing, shaded, progress);
         if (string.IsNullOrWhiteSpace(stage) || read is null || !actor.Ready)
@@ -63,22 +72,73 @@ public static class StagedModels
             return actor;
         }
 
-        TileKey key = TileKey.Read(stage);
-        MonsterModel tile = TileModels.Of(
-            read,
-            key.Path,
-            ground: key.Ground,
-            walls: key.Walls,
-            shaded: true,
-            swaps: key.Tileset.Length > 0 ? TilesetIndex.Overrides(read, key.Tileset) : null,
-            tileset: key.Tileset.Length > 0 ? TilesetIndex.Short(key.Tileset) : string.Empty,
-            progress: progress);
-        if (!tile.Ready)
+        string path = PathOf(stage);
+        MonsterModel tile;
+        if (TileBook.IsRoom(path))
         {
-            return actor with { Stage = key.Path, StageSaid = "no stage: " + tile.Why };
+            tile = LaidRoom(read, stage, terrain, progress);
+        }
+        else
+        {
+            TileKey key = TileKey.Read(stage);
+            tile = TileModels.Of(
+                read,
+                key.Path,
+                ground: key.Ground,
+                walls: key.Walls,
+                shaded: true,
+                swaps: key.Tileset.Length > 0 ? TilesetIndex.Overrides(read, key.Tileset) : null,
+                tileset: key.Tileset.Length > 0 ? TilesetIndex.Short(key.Tileset) : string.Empty,
+                progress: progress);
         }
 
-        return Staged(actor, tile, one?.ModelSize ?? 0, key.Path);
+        if (!tile.Ready)
+        {
+            return actor with { Stage = path, StageSaid = "no stage: " + tile.Why };
+        }
+
+        return Staged(actor, tile, one?.ModelSize ?? 0, path);
+    }
+
+    /// <summary>The path a stage key names, before its words.</summary>
+    public static string PathOf(string stage)
+    {
+        ArgumentNullException.ThrowIfNull(stage);
+        int mark = stage.IndexOf(TileKey.Mark, StringComparison.Ordinal);
+        return mark >= 0 ? stage[..mark] : stage;
+    }
+
+    /// <summary>
+    /// A room as the area laid it, for a stage - or why there is none. Never throws.
+    /// </summary>
+    /// <remarks>
+    /// WHOLE, WHATEVER THE CAMERA SEES: the tile book may leave out what the game's camera cannot see from
+    /// anywhere the player stands, which is right for holding a room against the game and wrong for a
+    /// stage, where the monster is looked at from every side. The doodad heights line against the area's
+    /// entities is left out for the same reason - this is a stage, not a survey.
+    /// </remarks>
+    /// <param name="read">How to get a file out of the install, by path.</param>
+    /// <param name="key">The room's <see cref="RoomKey"/> string; one that names no place is no stage.</param>
+    /// <param name="terrain">The current area's grid, or null.</param>
+    /// <param name="progress">Where the build says how far it has got, or null.</param>
+    public static MonsterModel LaidRoom(Func<string, byte[]?>? read, string key, Func<TerrainGrid?>? terrain, ModelProgress? progress = null)
+    {
+        ArgumentNullException.ThrowIfNull(key);
+        RoomKey room = RoomKey.Read(key);
+        if (!room.TryLaid(out int x, out int y, out int turn, out int area))
+        {
+            return MonsterModel.None with { Why = "a room is a stage only as the area laid it - its file alone is doodads over nothing" };
+        }
+
+        TerrainGrid? grid = terrain?.Invoke();
+        if (grid is null || RoomKey.Stamp(grid) != area)
+        {
+            return MonsterModel.None with { Why = "the area this room was laid in is gone - it is a stage while the player stands in that area" };
+        }
+
+        return LaidRoomModels.Of(
+            read, room.Path, grid, x, y, turn, shaded: true, doodads: room.Doodads, tools: room.Tools, atLevel: room.AtLevel,
+            progress: progress, heights: room.Heights, cut: room.Cut);
     }
 
     /// <summary>
@@ -115,7 +175,7 @@ public static class StagedModels
 
         string said = string.Create(
             CultureInfo.InvariantCulture,
-            $"stage: {Tail(stage)} · the monster stands at its middle at {scale:0.##} of its file's size, {(found ? $"on the floor there ({floor:0} on the tile's z)" : "at the tile's lowest point - nothing faces up under the middle")}");
+            $"stage: {Tail(stage)}{(TileBook.IsRoom(stage) ? " as the area laid it" : string.Empty)} · the monster stands at its middle at {scale:0.##} of its file's size, {(found ? $"on the floor there ({floor:0} on the tile's z)" : "at the tile's lowest point - nothing faces up under the middle")}");
 
         return RoomModels.Piled(joined, pile, actor.Mesh_, [tile, actor]) with
         {
