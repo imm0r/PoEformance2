@@ -844,14 +844,250 @@ public class CaptureReplayTests
                         Vector2 b = Vector2.Transform(new Vector2(piece.MaxX - at.X + 0.5f, piece.MaxY - at.Y + 0.5f), back);
                         int u0 = (int)MathF.Floor(MathF.Min(a.X, b.X)), u1 = (int)MathF.Floor(MathF.Max(a.X, b.X));
                         int v0 = (int)MathF.Floor(MathF.Min(a.Y, b.Y)), v1 = (int)MathF.Floor(MathF.Max(a.Y, b.Y));
+
+                        // A PIECE NOT THE SLOT'S SIZE READS NOTHING: Steppe fills three by three slots with one by
+                        // one Blank tiles, and a one by one piece always reads as the record's first column and line.
+                        bool sized = u1 - u0 + 1 == slot.Width && v1 - v0 + 1 == slot.Height;
+                        string reading = sized
+                            ? $"record is {(column == u0 ? "left" : column == u1 ? "right" : "inside")}-{(line == v0 ? "first" : line == v1 ? "last" : "inside")}"
+                            : "the piece is not the slot's size - no reading";
                         said.AppendLine(CultureInfo.InvariantCulture,
-                            $"  record {column}, {line}  {slot.Width}x{slot.Height}  origin {origin}: piece columns {u0}..{u1}, lines {v0}..{v1} ({u1 - u0 + 1}x{v1 - v0 + 1}{(piece.Whole ? string.Empty : ", not whole")}) {Short(laid.Paths[piece.Id])} placement {piece.Placement}; record is {(column == u0 ? "left" : column == u1 ? "right" : "inside")}-{(line == v0 ? "first" : line == v1 ? "last" : "inside")}");
+                            $"  record {column}, {line}  {slot.Width}x{slot.Height}  origin {origin}: piece columns {u0}..{u1}, lines {v0}..{v1} ({u1 - u0 + 1}x{v1 - v0 + 1}{(piece.Whole ? string.Empty : ", not whole")}) {Short(laid.Paths[piece.Id])} placement {piece.Placement}; {reading}");
                     }
                 }
             }
         }
 
         return said.ToString();
+    }
+
+    /// <summary>Estimates the weight a tile list gives a tile it writes no weight for, from what the game laid in one capture or several; writes the table beside the first capture's files.</summary>
+    [Fact]
+    public void THEWEIGHTOfAnUnweightedTileIsMeasuredFromCaptures()
+    {
+        string[] folders = Folders();
+        if (folders.Length == 0)
+        {
+            return;
+        }
+
+        string replay = WeightReplay(folders);
+        File.WriteAllText(Path.Combine(folders[0], "weight-replay.txt"), replay);
+        Assert.Contains("samples", replay, StringComparison.Ordinal);
+    }
+
+    /// <summary>The captures to read together: POEF_CAPTURES, several folders split by the platform's path separator - else POEF_CAPTURE alone, else none.</summary>
+    private static string[] Folders()
+    {
+        string? several = Environment.GetEnvironmentVariable("POEF_CAPTURES");
+        if (!string.IsNullOrWhiteSpace(several))
+        {
+            return [.. several.Split(Path.PathSeparator, StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)];
+        }
+
+        return Folder is { Length: > 0 } one ? [one] : [];
+    }
+
+    /// <summary>
+    /// weight-replay.txt: the weight a tile list gives a tile it writes none for, estimated from the game's own choices - every slot of every placed room whose candidates mix written weights with unwritten ones, the tile the game laid there, and the likelihood of those choices across the unwritten weight.
+    /// </summary>
+    /// <remarks>
+    /// WHY IT HAS TO BE MEASURED. A tile list's weight is optional (poe_data_tools reads Option&lt;u32&gt;
+    /// and says no more; poeformats does not read the lists at all), and what the generator takes for a
+    /// missing one is in the game's code, not in a file - one value for every map. Oasis writes two
+    /// weights in 124 lines, Steppe writes 1, 20 and 300 on most of its 72 and leaves the cliffs and
+    /// ledges bare, so the build's "the heaviest wins" ranks a written weight against a guess.
+    ///
+    /// THE MODEL IS AN ASSUMPTION, stated so the reading can be judged: the generator draws a slot's tile
+    /// from the tiles that answer it, each in proportion to its weight. The candidates are SlotWants' rule
+    /// (an unnamed type as any), which may be wider than the generator's, so the set-equal rule is
+    /// printed beside it - two candidate sets, two estimates; where they part, the rule matters more than
+    /// the data. A tagged tile stands only for a slot asking its tag: forced_blank is laid by a rule, in
+    /// slots it could not be drawn for. A slot only informs where both kinds answer; one whose laid tile
+    /// is not among its candidates is counted out (a wrong place, a forced tile, Steppe's Blank fills of
+    /// big slots) and said so. Each laid cell counts once, however many places claim it.
+    /// </remarks>
+    public static string WeightReplay(IReadOnlyList<string> folders)
+    {
+        var said = new StringBuilder();
+        var loose = new List<(IReadOnlyList<int> Written, int Unwritten, int Laid)>();
+        var strict = new List<(IReadOnlyList<int> Written, int Unwritten, int Laid)>();
+        var lines = new StringBuilder();
+        int outOfCandidates = 0, oneKind = 0, notFirstPiece = 0;
+        foreach (string folder in folders)
+        {
+            TerrainGrid? grid = Terrain(folder, out string how);
+            said.AppendLine(CultureInfo.InvariantCulture, $"{folder}: {how}");
+            List<RoomBuildTile>? pool = Pool(folder, out string poolHow);
+            said.AppendLine(CultureInfo.InvariantCulture, $"  {poolHow}");
+            Dictionary<string, int> written = Written(folder);
+            if (grid?.Tiles is not { } laid || pool is null || written.Count == 0)
+            {
+                said.AppendLine("  nothing to read: no tiles, no pool or no written weight");
+                continue;
+            }
+
+            var counted = new HashSet<(int X, int Y)>();
+            Placing placing = Place(folder);
+            for (var one = 0; one < placing.Rooms.Count; one++)
+            {
+                (string room, RoomLayout layout) = placing.Rooms[one];
+                foreach (RoomDoodadPlace place in placing.Placed[one].Places.Places)
+                {
+                    RoomCandidate at = place.Where;
+                    for (var line = 0; line < layout.Height; line++)
+                    {
+                        for (var column = 0; column < layout.Width; column++)
+                        {
+                            RoomSlot slot = layout.SlotAt(column, line);
+                            if (!slot.IsTile)
+                            {
+                                continue;
+                            }
+
+                            (int left, int top) = slot.Corner(column, line);
+                            (int cellX, int cellY) = RoomFinder.CornerOf(left, top, slot.Width, slot.Height, layout.Width, layout.Height, at.Turn);
+                            int x = at.X + cellX, y = at.Y + cellY;
+                            if (laid.SubAt(x, y) is not (0, 0))
+                            {
+                                notFirstPiece++;
+                                continue;
+                            }
+
+                            if (!counted.Add((x, y)))
+                            {
+                                continue;
+                            }
+
+                            string laidPath = laid.PathAt(x, y);
+                            // A TAGGED TILE IS NOT DRAWN FOR A SLOT THAT DOES NOT ASK ITS TAG: Steppe lays the one by one
+                            // forced_blank (tag forcedblank) in three by three slots, where no draw by size could put it,
+                            // so it is laid by a rule and would only stand in the draw as an unwritten weight it never had.
+                            Ask ask = AskOf(layout, slot);
+                            bool Drawn(int at2) => pool[at2].Identity.Tag.Length == 0 || ask.Tag.Length > 0;
+                            Sample(loose, at2 => Drawn(at2) && Alike(ask, pool[at2].Identity), "alike");
+                            Sample(strict, at2 => Drawn(at2) && Strictly(ask, pool[at2].Identity), "sets equal");
+
+                            void Sample(List<(IReadOnlyList<int> Written, int Unwritten, int Laid)> samples, Func<int, bool> answers, string rule)
+                            {
+                                var weights = new List<int>();
+                                int unwritten = 0, chosen = int.MinValue;
+                                for (var at2 = 0; at2 < pool.Count; at2++)
+                                {
+                                    if (!answers(at2))
+                                    {
+                                        continue;
+                                    }
+
+                                    bool isLaid = string.Equals(pool[at2].Path, laidPath, StringComparison.OrdinalIgnoreCase);
+                                    if (written.TryGetValue(pool[at2].Path, out int weight))
+                                    {
+                                        chosen = isLaid ? weights.Count : chosen;
+                                        weights.Add(weight);
+                                    }
+                                    else
+                                    {
+                                        chosen = isLaid ? -1 : chosen;
+                                        unwritten++;
+                                    }
+                                }
+
+                                if (chosen == int.MinValue)
+                                {
+                                    outOfCandidates += rule == "alike" ? 1 : 0;
+                                    return;
+                                }
+
+                                if (weights.Count == 0 || unwritten == 0)
+                                {
+                                    oneKind += rule == "alike" ? 1 : 0;
+                                    return;
+                                }
+
+                                samples.Add((weights, unwritten, chosen));
+                                lines.AppendLine(CultureInfo.InvariantCulture,
+                                    $"  {Path.GetFileName(folder.TrimEnd('/', '\\'))} {Short(room)} slot {column}, {line} ({rule}): laid {Short(laidPath)} {(chosen >= 0 ? $"weight {weights[chosen]}" : "UNWRITTEN")} - candidates written [{string.Join(", ", weights)}] and {unwritten} unwritten");
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        said.AppendLine();
+        said.AppendLine(CultureInfo.InvariantCulture,
+            $"samples: {loose.Count} slots by SlotWants' rule, {strict.Count} by the sets equal; counted out: {outOfCandidates} whose laid tile is no candidate, {oneKind} whose candidates are all written or all unwritten, {notFirstPiece} with no first piece on the slot's corner");
+        said.AppendLine("model: a slot's tile drawn in proportion to its weight, an unwritten one weighing d - the log-likelihood of the game's choices across d, its best d, and the range within 1.92 of the best (about 95%)");
+        Estimate(said, "SlotWants' rule", loose);
+        Estimate(said, "the sets equal", strict);
+        said.AppendLine();
+        said.AppendLine("each sample, both halves - the laid tile and what it was drawn from:");
+        said.Append(lines);
+        return said.ToString();
+    }
+
+    /// <summary>The weights a capture's tile lists write, by tile - the heaviest where a tile is listed twice.</summary>
+    private static Dictionary<string, int> Written(string folder)
+    {
+        var weights = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
+        string lists = Path.Combine(folder, CaptureReport.TilesetListsFile);
+        if (!File.Exists(lists))
+        {
+            return weights;
+        }
+
+        foreach (TileListEntry entry in TileList.Parse(File.ReadAllText(lists)).Entries)
+        {
+            string tile = entry.Tile.Replace('\\', '/').Trim();
+            if (entry.Weight is { } weight && (!weights.TryGetValue(tile, out int known) || weight > known))
+            {
+                weights[tile] = weight;
+            }
+        }
+
+        return weights;
+    }
+
+    /// <summary>The log-likelihood of the samples across the unwritten weight, on a log grid, with its best and its 95% range.</summary>
+    private static void Estimate(StringBuilder said, string rule, List<(IReadOnlyList<int> Written, int Unwritten, int Laid)> samples)
+    {
+        said.AppendLine();
+        if (samples.Count == 0)
+        {
+            said.AppendLine(CultureInfo.InvariantCulture, $"{rule}: no sample");
+            return;
+        }
+
+        int laidUnwritten = samples.Count(one => one.Laid < 0);
+        said.AppendLine(CultureInfo.InvariantCulture, $"{rule}: {samples.Count} samples, the game laid an unwritten tile in {laidUnwritten} and a written one in {samples.Count - laidUnwritten}");
+        double Likelihood(double d)
+        {
+            double sum = 0;
+            foreach ((IReadOnlyList<int> weights, int unwritten, int laid) in samples)
+            {
+                double total = weights.Sum() + (unwritten * d);
+                sum += Math.Log(laid >= 0 ? weights[laid] : d) - Math.Log(total);
+            }
+
+            return sum;
+        }
+
+        // FROM 0.01 TO 100000, forty steps a decade: fine enough for a range read in powers of ten.
+        var grid = new List<(double D, double L)>();
+        for (var step = -80; step <= 200; step++)
+        {
+            double d = Math.Pow(10, step / 40.0);
+            grid.Add((d, Likelihood(d)));
+        }
+
+        (double bestD, double bestL) = grid.MaxBy(one => one.L);
+        double low = grid.Where(one => one.L >= bestL - 1.92).Min(one => one.D);
+        double high = grid.Where(one => one.L >= bestL - 1.92).Max(one => one.D);
+        said.AppendLine(CultureInfo.InvariantCulture, $"  best d = {bestD:0.###}, 95% range {low:0.###} to {high:0.###}{(high >= grid[^1].D ? " (open above)" : string.Empty)}{(low <= grid[0].D ? " (open below)" : string.Empty)}");
+        foreach (double d in (double[])[0.1, 1, 10, 20, 50, 100, 300, 1000])
+        {
+            said.AppendLine(CultureInfo.InvariantCulture, $"  d = {d,6}: log-likelihood {Likelihood(d):0.00} ({Likelihood(d) - bestL:0.00} from the best)");
+        }
     }
 
     /// <summary>Counts, for one slot under one pair of conventions, the named slot sides (or corners) that agree and disagree with the tile's on the same way.</summary>

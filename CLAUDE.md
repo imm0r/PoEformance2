@@ -198,7 +198,12 @@ the build and the replays now go through `RoomSlot.Corner`. `build-replay.txt` b
 room from the tileset alone (`RoomBuilder`, the Monster Book's "built from the tileset") and holds
 it slot by slot against the tiles the game laid: a settled slot must come out the game's file, a
 slot with the game's file its way or another way the slot's sides allow. `tileset-lists.txt`
-carries the tile lists whole, weights and the words after each tile included. Two captures of one area forty
+carries the tile lists whole, weights and the words after each tile included. A list's weight is
+optional and what the generator takes for a missing one is in its code, not a file;
+`weight-replay.txt` estimates it from the game's own choices wherever written and unwritten weights
+answer one slot, over any number of captures at once (`POEF_CAPTURES=<folder>:<folder>`, the
+platform's path separator between). A tagged tile such as `forced_blank` is laid by a rule, in big
+slots it could never be drawn for, and is left out of the draw. Two captures of one area forty
 minutes apart are how it was learned that the power-line pieces and checkpoints come and go
 with play while the plain props never move; hold a finder change against a capture before
 asking for a screenshot. The reason they come and go is the network bubble: a scripted
