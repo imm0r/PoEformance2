@@ -552,6 +552,30 @@ public sealed class MonsterBookWindow : BookWindow<MonsterBook>
     /// </remarks>
     public Func<string, AreaArenas.Search>? ArenasOf { get; set; }
 
+    /// <summary>
+    /// The arena rooms standing in an area as the game laid it, by area id - each with the key it loads under - or null where there is no install.
+    /// </summary>
+    /// <remarks>
+    /// THE ONE ROAD TO A ROOM WITH A FLOOR: a room's tiles are chosen when the area is generated, so only
+    /// the area the player stands in knows them, and only while they stand in it. Answers for the current
+    /// area alone, and says so while the area's rooms are still being placed - see <see cref="RoomsLaid"/>.
+    /// </remarks>
+    public Func<string, RoomsLaid>? RoomsLaidIn { get; set; }
+
+    /// <summary>
+    /// What <see cref="RoomsLaidIn"/> answers: the arena rooms standing in the area, and a line where there are none yet.
+    /// </summary>
+    /// <param name="Rooms">Each room's file and the key the pane loads it under, laid where it stands.</param>
+    /// <param name="Said">Why the list is what it is, or empty.</param>
+    public sealed record RoomsLaid(IReadOnlyList<(string Room, string Key)> Rooms, string Said)
+    {
+        /// <summary>Nothing, for an area that is not the one on screen.</summary>
+        public static RoomsLaid None { get; } = new([], string.Empty);
+    }
+
+    /// <summary>The arena rooms laid in play last worked out with <see cref="_arenas"/>, each with its key.</summary>
+    private IReadOnlyList<(string Room, string Key)> _laid = [];
+
     /// <summary>The arenas last worked out, what they were worked out for, and the line saying how - a few file reads, kept while the combo is open.</summary>
     /// <remarks>
     /// WORKED OUT AGAIN EACH TIME THE COMBO OPENS, not once per choice: the install's tile index arrives
@@ -588,9 +612,11 @@ public sealed class MonsterBookWindow : BookWindow<MonsterBook>
     /// ArenasIn - the terrain under the player, and logs/boss-arenas.tsv). Worked out while the combo is
     /// open and not per frame: three walks over small tables, for a list that is read while it is open.
     ///
-    /// ONLY TILES, never a room from its file: a room's floor is chosen when the area is generated, so
+    /// TILES, AND A ROOM ONLY AS THE AREA LAID IT: a room's floor is chosen when the area is generated, so
     /// an .arm alone is doodads over nothing, and a monster standing on nothing is what the bare picture
-    /// already shows. Every boss arena is a tile. The stage is drawn without its black walls, which from
+    /// already shows. A campaign boss's arena is such a room as often as a tile, and while the player
+    /// stands in his area the area knows every tile it laid - <see cref="RoomsLaidIn"/> offers those rooms,
+    /// and LaidRoomModels builds them floor and all. The stage is drawn without its black walls, which from
     /// any angle but the game's are a slab in front of the arena - see TileModels.BlackWall.
     /// </remarks>
     private void Stage(string chosen)
@@ -609,7 +635,8 @@ public sealed class MonsterBookWindow : BookWindow<MonsterBook>
         try
         {
             string current = model.Stage;
-            string shown = current.Length == 0 ? "none" : Tail(TileKey.Read(current).Path);
+            string currentPath = StagedModels.PathOf(current);
+            string shown = current.Length == 0 ? "none" : Tail(currentPath) + (TileBook.IsRoom(currentPath) ? " (laid in play)" : string.Empty);
             ImGui.SetNextItemWidth(MathF.Max(120f, ImGui.GetContentRegionAvail().X * 0.6f));
             if (ImGui.BeginCombo("stands on##monster-stage", ImGuiText.Escape(shown)))
             {
@@ -620,13 +647,19 @@ public sealed class MonsterBookWindow : BookWindow<MonsterBook>
 
                 foreach (string tile in Arenas(model, chosen, ImGui.IsWindowAppearing()))
                 {
-                    Offer(model, "arena: " + Tail(tile), tile);
+                    Offer(model, "arena: " + Tail(tile), Key(tile), tile);
+                }
+
+                // THE ROOMS THE AREA ON SCREEN LAID, after the tiles: exact, and gone with the area.
+                foreach ((string room, string key) in _laid)
+                {
+                    Offer(model, "laid in play: " + Tail(room), key, room + " - as the area you stand in laid it");
                 }
 
                 string pick = TileChoice?.Invoke() ?? string.Empty;
                 if (pick.Length > 0)
                 {
-                    Offer(model, "the Tile Book's: " + Tail(pick), pick);
+                    Offer(model, "the Tile Book's: " + Tail(pick), Key(pick), pick);
                 }
 
                 ImGui.EndCombo();
@@ -635,6 +668,7 @@ public sealed class MonsterBookWindow : BookWindow<MonsterBook>
             OverlayLayout.Hint("The monster drawn standing in the middle of a terrain tile, at the size the game draws it,"
                 + " on the tile's floor. The arenas listed are the ones written down for this boss, the ones"
                 + " seen in the areas the game lists it as the boss of, and the arena-named tiles the install keeps for those areas;"
+                + " while you stand in one of those areas, its arena rooms as the game laid them, floor and all;"
                 + " the Tile Book's tile is whatever that book is open at."
                 + " The picture frames the whole tile - the wheel zooms in on the monster.");
 
@@ -669,17 +703,20 @@ public sealed class MonsterBookWindow : BookWindow<MonsterBook>
     }
 
     /// <summary>One stage in the combo, chosen where it is the one the pane stands on.</summary>
-    private static void Offer(MonsterPortrait model, string label, string tile)
+    /// <param name="model">The pane.</param>
+    /// <param name="label">What the row says.</param>
+    /// <param name="key">What the pane loads when the row is picked - a tile's or a room's key.</param>
+    /// <param name="tip">What the row says when pointed at.</param>
+    private static void Offer(MonsterPortrait model, string label, string key, string tip)
     {
-        string key = Key(tile);
-        if (ImGui.Selectable(ImGuiText.Escape(label) + "##monster-stage-" + tile, string.Equals(model.Stage, key, StringComparison.Ordinal)))
+        if (ImGui.Selectable(ImGuiText.Escape(label) + "##monster-stage-" + key, string.Equals(model.Stage, key, StringComparison.Ordinal)))
         {
             model.Stage = key;
         }
 
         if (ImGui.IsItemHovered())
         {
-            ImGui.SetTooltip(ImGuiText.Escape(tile));
+            ImGui.SetTooltip(ImGuiText.Escape(tip));
         }
     }
 
@@ -730,8 +767,34 @@ public sealed class MonsterBookWindow : BookWindow<MonsterBook>
             }
         }
 
+        // THE ROOMS THE AREA ON SCREEN LAID, where it is one of his: the overlay answers for the current
+        // area alone, and says so while its rooms are still being placed.
+        var laid = new List<(string Room, string Key)>();
+        var laidSaid = string.Empty;
+        foreach (string area in areas)
+        {
+            if (RoomsLaidIn?.Invoke(area) is not { } rooms)
+            {
+                continue;
+            }
+
+            laid.AddRange(rooms.Rooms);
+            if (rooms.Said.Length > 0)
+            {
+                laidSaid = rooms.Said;
+            }
+        }
+
+        _laid = laid;
+
         var said = new System.Text.StringBuilder();
-        said.Append(CultureInfo.InvariantCulture, $"written down: {written} · seen in play: {live} · areas: ");
+        said.Append(CultureInfo.InvariantCulture, $"written down: {written} · seen in play: {live} · laid in play: {laid.Count}");
+        if (laidSaid.Length > 0)
+        {
+            said.Append(" (").Append(laidSaid).Append(')');
+        }
+
+        said.Append(" · areas: ");
         said.Append(areas.Count == 0 ? "none list this monster as their boss" : string.Join(", ", areas));
         foreach (string area in areas)
         {

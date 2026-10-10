@@ -1,6 +1,5 @@
 using System.Collections.Concurrent;
 using System.Globalization;
-using System.Runtime.CompilerServices;
 using System.Numerics;
 using System.Runtime.Versioning;
 using ImGuiNET;
@@ -649,7 +648,7 @@ public sealed class TileBookWindow : BookWindow<TileBook>
     public string ChosenTile => Chosen.Length > 0 && !TileBook.IsRoom(Chosen) ? Chosen : string.Empty;
 
     /// <summary>The mark a key carries for the area a room's place was found in - the grid's own, for this session.</summary>
-    public static int Stamp(TerrainGrid grid) => RuntimeHelpers.GetHashCode(grid);
+    public static int Stamp(TerrainGrid grid) => RoomKey.Stamp(grid);
 
     /// <summary>
     /// What the tile or room is, then its switches in folds - the model itself has a window of its own.

@@ -1,6 +1,7 @@
 using System.Numerics;
 using PoEformance.Features;
 using PoEformance.Game.Files;
+using PoEformance.Game.World;
 
 namespace PoEformance.Core.Tests;
 
@@ -131,5 +132,26 @@ public class StagedModelsTests
 
         Assert.Contains("nothing faces up under the middle", staged.StageSaid, StringComparison.Ordinal);
         Assert.Equal(new Vector3(50f, 50f, 10f), staged.Mesh.Positions[staged.ActorFirst] + new Vector3(5f, 5f, 0f));
+    }
+
+    [Fact]
+    public void ARoomIsAStageOnlyAsTheAreaLaidItAndOnlyWhileThatAreaStands()
+    {
+        const string Room = "Metadata/Terrain/Rooms/arena.arm";
+        static byte[]? Read(string path) => null;
+
+        // The file alone names no place, so there is nothing to stand on.
+        Assert.Contains("only as the area laid it", StagedModels.LaidRoom(Read, Room, () => null).Why, StringComparison.Ordinal);
+
+        // A place is one grid's: without it, or with another reading of the area, the stage is gone.
+        var grid = new TerrainGrid([0], 1, 1, 0, 0, null, string.Empty, []);
+        string key = new RoomKey(Room, Laid: RoomKey.LaidAt(3, 4, 0, RoomKey.Stamp(grid))).ToString();
+        Assert.Equal(Room, StagedModels.PathOf(key));
+        Assert.Contains("is gone", StagedModels.LaidRoom(Read, key, () => null).Why, StringComparison.Ordinal);
+        var other = new TerrainGrid([0], 1, 1, 0, 0, null, string.Empty, []);
+        Assert.Contains("is gone", StagedModels.LaidRoom(Read, key, () => other).Why, StringComparison.Ordinal);
+
+        // With its own grid the room goes on to be laid - and this grid has no tiles to lay it from.
+        Assert.Contains("tiles are not read", StagedModels.LaidRoom(Read, key, () => grid).Why, StringComparison.Ordinal);
     }
 }

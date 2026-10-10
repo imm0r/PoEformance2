@@ -5,6 +5,7 @@ using ImGuiNET;
 using PoEformance.Features;
 using PoEformance.Game.Entities;
 using PoEformance.Game.Files;
+using PoEformance.Game.World;
 using PoEformance.Gpu;
 using SixLabors.ImageSharp;
 using SixLabors.ImageSharp.Formats;
@@ -904,6 +905,12 @@ public sealed class MonsterPortrait
     /// depends on what somebody typed in the area field, so it is asked rather than handed over.
     /// </remarks>
     public Func<string, IReadOnlyList<string>>? ArenasIn { get; set; }
+
+    /// <summary>
+    /// The current area's grid, for a stage that is a room laid in it - see StagedModels.LaidRoom. Null, or answering null, leaves such a stage out with its reason.
+    /// </summary>
+    /// <remarks>Asked on the load's task when the stage is a room, which is why it is a function and not the grid: the grid is the frame's, and the load starts from one frame and lands in another.</remarks>
+    public Func<TerrainGrid?>? Terrain { get; set; }
 
     /// <summary>
     /// Whether the model is drawn greyed, the way the game's own Inactive map icons are.
@@ -2814,11 +2821,12 @@ public sealed class MonsterPortrait
         _dressed = wearing;
         bool shaded = Shaded;
         string stage = Stage;
+        Func<TerrainGrid?>? terrain = Terrain;
         Func<Func<string, byte[]?>, MonsterVariety, string, bool, ModelProgress, MonsterModel>? load = Load;
         var progress = new ModelProgress();
         _progress = progress;
         _loading = load is null
-            ? Task.Run(() => StagedModels.Of(read, one, stage, wearing, shaded, progress))
+            ? Task.Run(() => StagedModels.Of(read, one, stage, wearing, shaded, progress, terrain))
             : Task.Run(() => load(read, one, path, wearing, progress));
     }
 
