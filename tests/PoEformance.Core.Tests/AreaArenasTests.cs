@@ -23,10 +23,12 @@ public class AreaArenasTests
 
     private static byte[]? Read(string path) => Files.TryGetValue(path, out string? text) ? Encoding.UTF8.GetBytes(text) : null;
 
+    /// <summary>The index as the install's walk fills it: rooms beside the tiles, and an arena room among them.</summary>
     private static readonly string[] Tiles =
     [
         Folder + "Tiles/BossArena_01.tdt",
         Folder + "Tiles/floor_01.tdt",
+        Folder + "Rooms/arena.arm",
         "Metadata/Terrain/Maps/Other/BossArena_01.tdt",
     ];
 
@@ -47,6 +49,16 @@ public class AreaArenasTests
     }
 
     [Fact]
+    public void ARoomNamedForAnArenaIsNotOffered()
+    {
+        // A room's tiles are chosen when the area is generated, so the install holds no floor for it -
+        // offered, it loaded nothing to stand on. The index still counts it.
+        AreaArenas.Search search = AreaArenas.Find(Read, [Folder], Tiles, Masters);
+        Assert.DoesNotContain(search.Tiles, one => one.EndsWith(".arm", StringComparison.OrdinalIgnoreCase));
+        Assert.Equal(4, search.TilesIndexed);
+    }
+
+    [Fact]
     public void WithoutAnInstallOnlyTheIndexAnswers()
     {
         Assert.Equal([Folder + "Tiles/BossArena_01.tdt"], AreaArenas.Of(null, [Folder], Tiles, Masters));
@@ -58,7 +70,7 @@ public class AreaArenasTests
     {
         AreaArenas.Search search = AreaArenas.Find(Read, [Folder], Tiles, Masters);
         Assert.Equal(3, search.Tiles.Count);
-        Assert.Equal(3, search.TilesIndexed);
+        Assert.Equal(4, search.TilesIndexed);
         Assert.Equal(3, search.MastersIndexed);
         Assert.Equal(1, search.MastersRead);
         Assert.Equal(4, search.Listed);

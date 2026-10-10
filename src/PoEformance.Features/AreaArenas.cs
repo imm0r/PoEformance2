@@ -14,6 +14,13 @@ namespace PoEformance.Features;
 /// under a shared folder among them. A tile is an arena by the same rule the map's markers use
 /// (TerrainLandmarks.LooksLikeArena): its file is named for an arena or a boss.
 ///
+/// TILES ONLY, NEVER ROOMS. The install's index carries the rooms (<c>.arm</c>) beside the tiles,
+/// and a campaign boss's arena is as often a room named for it - Gallows/Act1/1_7/arena.arm,
+/// boss_entrance_01.arm - as a tile. A room is not a stage: its grid names slot TYPES and the tiles
+/// that fill them are chosen when the area is generated (RoomLayout), so what the install holds of it
+/// is its doodads alone, and a monster set on those stood on nothing. Offered anyway, the list filled
+/// with rooms that loaded no floor, and the live client read them as tiles that failed.
+///
 /// WHAT IT DOES NOT KNOW is which of several arena-looking tiles is THE arena, where a map's
 /// tileset names a few; it offers all of them, distinct, the folder's own first. The live area, where
 /// the game is running in it, says exactly - see the pane's ArenasIn - and the two lists are joined
@@ -89,7 +96,7 @@ public static class AreaArenas
         {
             foreach (string tile in tiles)
             {
-                if (tile.StartsWith(folder, StringComparison.OrdinalIgnoreCase) && TerrainLandmarks.LooksLikeArena(tile) && seen.Add(tile))
+                if (tile.StartsWith(folder, StringComparison.OrdinalIgnoreCase) && IsArenaTile(tile) && seen.Add(tile))
                 {
                     found.Add(tile);
                 }
@@ -125,7 +132,7 @@ public static class AreaArenas
                 foreach (string tile in Listed(read, TilesetFile.Beside(master, set), lists, 0))
                 {
                     listed++;
-                    if (TerrainLandmarks.LooksLikeArena(tile) && seen.Add(tile))
+                    if (IsArenaTile(tile) && seen.Add(tile))
                     {
                         found.Add(tile);
                     }
@@ -135,6 +142,10 @@ public static class AreaArenas
 
         return new Search(folders, found, tiles.Count, masters.Count, mastersRead, listed);
     }
+
+    /// <summary>Whether a path is a tile (<c>.tdt</c>) named for an arena - a room is left out, see the remarks.</summary>
+    private static bool IsArenaTile(string path)
+        => path.EndsWith(".tdt", StringComparison.OrdinalIgnoreCase) && TerrainLandmarks.LooksLikeArena(path);
 
     /// <summary>Every tile a list names, its includes' tiles among them, as the files spell them - memoised per list.</summary>
     private static List<string> Listed(Func<string, byte[]?> read, string tst, Dictionary<string, List<string>> lists, int depth)
