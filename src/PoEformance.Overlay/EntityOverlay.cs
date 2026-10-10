@@ -906,6 +906,63 @@ public sealed class EntityOverlay : ClickableTransparentOverlay.Overlay
     }
 
     /// <summary>
+    /// The arena rooms of an area built from its tileset, for the monster book's stage - from the install alone. See MonsterBookWindow.RoomsBuiltIn.
+    /// </summary>
+    /// <remarks>
+    /// THE AREA'S FOLDER FROM ITS GRAPH (AreaGraphs), its masters from the install's index in that folder
+    /// (AreaRoomSet.MastersIn), its rooms from their sets, and the first master naming a tileset is what
+    /// each arena room is built from - a map has one tileset as a rule, and where it has several the first
+    /// is a choice this says in the key. The index arrives from a background walk, so an empty answer
+    /// before it says so; the book works the list out again each time its combo opens.
+    /// </remarks>
+    private MonsterBookWindow.RoomsLaid RoomsBuiltIn(Func<string, byte[]?>? readFile, string area)
+    {
+        if (readFile is null)
+        {
+            return MonsterBookWindow.RoomsLaid.None;
+        }
+
+        IReadOnlyList<string> folders = AreaGraphs.FoldersOf(area);
+        if (folders.Count == 0)
+        {
+            return new MonsterBookWindow.RoomsLaid([], "no terrain folder is known for " + area);
+        }
+
+        if (TileSets.Count == 0)
+        {
+            return new MonsterBookWindow.RoomsLaid([], "the install's tile index is not walked yet - open the combo again in a moment");
+        }
+
+        List<string> masters = AreaRoomSet.MastersIn(folders, TileSets);
+        string? tileset = null;
+        foreach (string master in masters)
+        {
+            byte[]? bytes = readFile(master);
+            if (TilesetFile.Value(bytes is { Length: > 0 } ? StatDescriptionFiles.Decode(bytes) : null, "TileSet") is { Length: > 0 } set)
+            {
+                tileset = TilesetFile.Beside(master, set);
+                break;
+            }
+        }
+
+        if (tileset is null)
+        {
+            return new MonsterBookWindow.RoomsLaid([], $"no master in {string.Join(", ", folders)} names a tileset");
+        }
+
+        var rooms = new List<(string Room, string Key)>();
+        foreach (string room in AreaRoomSet.FilesOf(masters, readFile))
+        {
+            if (TerrainLandmarks.LooksLikeArena(room))
+            {
+                rooms.Add((room, new RoomKey(room, Built: tileset).ToString()));
+            }
+        }
+
+        return new MonsterBookWindow.RoomsLaid(rooms, rooms.Count == 0 ? $"no room of {string.Join(", ", folders)} is named for an arena" : string.Empty);
+    }
+
+    /// <summary>
     /// What the game calls a monster, by its metadata path, or empty where nothing does.
     /// </summary>
     /// <remarks>
@@ -3430,6 +3487,9 @@ public sealed class EntityOverlay : ClickableTransparentOverlay.Overlay
 
             // THE AREA ON SCREEN'S OWN ROOMS, laid where the game laid them - see RoomsLaidIn.
             RoomsLaidIn = RoomsLaidIn,
+
+            // AND ANY AREA'S ARENA ROOMS BUILT FROM ITS TILESET, from the install alone - see RoomsBuiltIn.
+            RoomsBuiltIn = area => RoomsBuiltIn(readFile, area),
         };
 
         window.Show(columns, rail, model, columnWidths, panes);

@@ -20,6 +20,7 @@ namespace PoEformance.Features;
 /// <param name="Heights">How high a doodad that carries a height in its line is set - see <see cref="DoodadHeight"/>.</param>
 /// <param name="Hidden">Whether a laid room keeps what the game's camera cannot see too - see LaidRoomModels.Hiding. Off, the usual, leaves it out.</param>
 /// <param name="Cut">How far under the area's ground a laid room leaves everything out, in world units; nought, the usual, leaves nothing out.</param>
+/// <param name="Built">The tileset the room is built from without the area - a tile list or the master naming it - or empty; see BuiltRoomModels. A key names a place or a tileset, not both: the place wins where both are written.</param>
 public readonly record struct RoomKey(
     string Path,
     int Doodads = RoomModels.UsualDoodads,
@@ -28,8 +29,12 @@ public readonly record struct RoomKey(
     bool AtLevel = false,
     DoodadHeight Heights = DoodadHeight.File,
     bool Hidden = false,
-    int Cut = 0)
+    int Cut = 0,
+    string Built = "")
 {
+    /// <summary>What starts the word naming the tileset a room is built from.</summary>
+    public const string BuiltWord = "built=";
+
     /// <summary>The deepest cut the slider offers, in world units.</summary>
     public const int MostCut = 2000;
 
@@ -57,12 +62,12 @@ public readonly record struct RoomKey(
     /// <summary>The key as a string - the bare path at the usual choices.</summary>
     public override string ToString()
     {
-        if (Doodads == RoomModels.UsualDoodads && !Tools && Laid.Length == 0 && !AtLevel && Heights == DoodadHeight.File && !Hidden && Cut <= 0)
+        if (Doodads == RoomModels.UsualDoodads && !Tools && Laid.Length == 0 && !AtLevel && Heights == DoodadHeight.File && !Hidden && Cut <= 0 && Built.Length == 0)
         {
             return Path;
         }
 
-        var words = new List<string>(7);
+        var words = new List<string>(8);
         if (Doodads != RoomModels.UsualDoodads)
         {
             words.Add(string.Create(CultureInfo.InvariantCulture, $"{DoodadsWord}{Doodads}"));
@@ -96,6 +101,11 @@ public readonly record struct RoomKey(
         if (Cut > 0)
         {
             words.Add(string.Create(CultureInfo.InvariantCulture, $"{CutWord}{Cut}"));
+        }
+
+        if (Built.Length > 0)
+        {
+            words.Add(BuiltWord + Built);
         }
 
         return string.Concat(Path, TileKey.Mark.ToString(), string.Join(TileKey.WordMark, words));
@@ -150,6 +160,7 @@ public readonly record struct RoomKey(
         var hidden = false;
         var cut = 0;
         string laid = string.Empty;
+        string built = string.Empty;
         ReadOnlySpan<char> words = key.AsSpan(mark + 1);
         foreach (Range one in words.Split(TileKey.WordMark))
         {
@@ -187,9 +198,13 @@ public readonly record struct RoomKey(
             {
                 cut = deep;
             }
+            else if (word.StartsWith(BuiltWord, StringComparison.Ordinal))
+            {
+                built = word[BuiltWord.Length..].ToString();
+            }
         }
 
-        RoomKey read = new(key[..mark], doodads, tools, laid, level, heights, hidden, cut);
+        RoomKey read = new(key[..mark], doodads, tools, laid, level, heights, hidden, cut, built);
         return read.Laid.Length == 0 || read.TryLaid(out _, out _, out _, out _) ? read : read with { Laid = string.Empty };
     }
 }

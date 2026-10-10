@@ -438,14 +438,21 @@ public static class TilesetFile
     }
 }
 
+/// <summary>One line of a tile list: the tile, the weight the generator draws it by, and the words after it.</summary>
+/// <param name="Tile">The <c>.tdt</c> as the line spells it.</param>
+/// <param name="Weight">The number before the path, or null where the line carries none.</param>
+/// <param name="Words">The unquoted words after the path, as written - poe_data_tools calls them rotations and reads no further; what they say is not settled here, and a capture's tileset-lists.txt is where to look.</param>
+public sealed record TileListEntry(string Tile, int? Weight, IReadOnlyList<string> Words);
+
 /// <summary>
 /// A tileset's tile list (<c>.tst</c>): the tiles it may place, and the other lists it takes in whole.
 /// </summary>
 /// <remarks>
-/// poe_data_tools' <c>tst</c> grammar: lines, <c>//</c> ones skipped; first any number of
-/// <c>include "other.tst"</c>, then a line per tile - an optional weight, the quoted <c>.tdt</c>, and
-/// words naming its rotations. AN INCLUDED LIST IS PART OF THIS ONE, so a tileset can place a tile
-/// its own file never names; reading the lists by searching their text missed exactly those.
+/// poe_data_tools' <c>tst</c> grammar (<c>file_parsers/tst/parser.rs</c>): lines, <c>//</c> ones skipped;
+/// first any number of <c>include "other.tst"</c>, then a line per tile - an optional weight (a space
+/// after it optional too), the quoted <c>.tdt</c>, and any number of unquoted words. AN INCLUDED LIST
+/// IS PART OF THIS ONE, so a tileset can place a tile its own file never names; reading the lists by
+/// searching their text missed exactly those.
 /// </remarks>
 public sealed record TileList(IReadOnlyList<string> Includes, IReadOnlyList<string> Tiles)
 {
@@ -454,6 +461,9 @@ public sealed record TileList(IReadOnlyList<string> Includes, IReadOnlyList<stri
 
     /// <summary>Nothing read.</summary>
     public static TileList None { get; } = new([], []);
+
+    /// <summary>Each tile line whole - the weight and the words beside the path. Parallel to <see cref="Tiles"/>.</summary>
+    public IReadOnlyList<TileListEntry> Entries { get; init; } = [];
 
     /// <summary>Reads a file's bytes, through the game's shared text decode. Never throws.</summary>
     public static TileList Read(byte[]? content)
@@ -469,6 +479,7 @@ public sealed record TileList(IReadOnlyList<string> Includes, IReadOnlyList<stri
 
         var includes = new List<string>();
         var tiles = new List<string>();
+        var entries = new List<TileListEntry>();
         foreach (string line in text.Split('\n'))
         {
             ReadOnlySpan<char> rest = line.AsSpan().Trim();
@@ -495,9 +506,17 @@ public sealed record TileList(IReadOnlyList<string> Includes, IReadOnlyList<stri
             else if (quoted.EndsWith(".tdt", StringComparison.OrdinalIgnoreCase))
             {
                 tiles.Add(quoted);
+
+                // THE WEIGHT IS WHATEVER DIGITS COME BEFORE THE QUOTE, space or none between - the
+                // grammar's own edge case - and the words are what follows the closing quote.
+                ReadOnlySpan<char> before = rest[..open].Trim();
+                int? weight = before.Length > 0 && int.TryParse(before, System.Globalization.NumberStyles.None, System.Globalization.CultureInfo.InvariantCulture, out int number) ? number : null;
+                string after = rest[(open + close + 2)..].ToString();
+                string[] words = after.Split((char[])[' ', '\t'], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+                entries.Add(new TileListEntry(quoted, weight, words));
             }
         }
 
-        return new TileList(includes, tiles);
+        return new TileList(includes, tiles) { Entries = entries };
     }
 }

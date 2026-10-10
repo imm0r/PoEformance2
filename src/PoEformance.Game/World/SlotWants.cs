@@ -42,14 +42,17 @@ internal sealed record SlotWant(int Width, int Height, string Tag, string[] Edge
 /// THE PART OF A SLOT NO PLACEMENT CHANGES: the size as an unordered pair, the tag where the slot
 /// names one, and the edge and corner ground types as SETS of four - written when which side of a
 /// turned tile meets which side of a turned room was not settled. IT IS SETTLED NOW, by measurement
-/// and not by assumption (CaptureReplayTests.OrientationReplay, over Oasis: 125 slots of ten rooms the
-/// doodads placed, five room turns, all eight tile placements): a slot's side in the room's own axes
+/// and not by assumption (CaptureReplayTests.OrientationReplay, over Oasis: 180 slots of ten rooms the
+/// doodads placed, five room turns, all eight tile placements - 125 until the record's origin was read,
+/// the rest being slots recorded at another corner of their footprint, RoomSlot.Origin): a slot's side in the room's own axes
 /// (down minus v, right plus u) laid as the room was (RoomFinder.Laying) meets the tile's side in the
 /// template's own axes (down minus y, right plus x) placed as the tile was (TileOrientation.Turn) -
 /// both files read as written, no flip between them. Every other reading of the two misses forty or
 /// more named sides; this one misses none that is an orientation: what stays are tile sides left
 /// unnamed where the slot names a type, and type families the generator takes as alike - mudpool
-/// against mudpooltrim at a corner, mudpool_edge against mudborder on a side. The sets stay here
+/// against mudpooltrim at a corner, mudpool_edge against mudborder on a side - and one corner of the boss
+/// room's rim, a column past its grid where the next room's ground meets it, that names mudpool where the
+/// slot asks unwalkableborder. The sets stay here
 /// because they ask less and the search is tuned on them; a room built from the tileset (not the
 /// area) turns each tile by the settled rule.
 ///

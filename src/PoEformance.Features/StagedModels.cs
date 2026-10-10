@@ -109,16 +109,20 @@ public static class StagedModels
     }
 
     /// <summary>
-    /// A room as the area laid it, for a stage - or why there is none. Never throws.
+    /// A room as the area laid it, or built from its tileset, for a stage - or why there is none. Never throws.
     /// </summary>
     /// <remarks>
     /// WHOLE, WHATEVER THE CAMERA SEES: the tile book may leave out what the game's camera cannot see from
     /// anywhere the player stands, which is right for holding a room against the game and wrong for a
     /// stage, where the monster is looked at from every side. The doodad heights line against the area's
     /// entities is left out for the same reason - this is a stage, not a survey.
+    ///
+    /// TWO ROADS TO A FLOOR: the area the player stands in (the key names the place and the grid), or the
+    /// map's own tileset, the room built from it without the area (the key names the tileset; see
+    /// BuiltRoomModels) - the second is what a map boss's arena is stood on from anywhere.
     /// </remarks>
     /// <param name="read">How to get a file out of the install, by path.</param>
-    /// <param name="key">The room's <see cref="RoomKey"/> string; one that names no place is no stage.</param>
+    /// <param name="key">The room's <see cref="RoomKey"/> string; one that names neither a place nor a tileset is no stage.</param>
     /// <param name="terrain">The current area's grid, or null.</param>
     /// <param name="progress">Where the build says how far it has got, or null.</param>
     public static MonsterModel LaidRoom(Func<string, byte[]?>? read, string key, Func<TerrainGrid?>? terrain, ModelProgress? progress = null)
@@ -127,7 +131,12 @@ public static class StagedModels
         RoomKey room = RoomKey.Read(key);
         if (!room.TryLaid(out int x, out int y, out int turn, out int area))
         {
-            return MonsterModel.None with { Why = "a room is a stage only as the area laid it - its file alone is doodads over nothing" };
+            if (room.Built.Length > 0)
+            {
+                return BuiltRoomModels.Of(read, room.Path, room.Built, shaded: true, doodads: room.Doodads, tools: room.Tools, progress: progress, heights: room.Heights);
+            }
+
+            return MonsterModel.None with { Why = "a room is a stage only as the area laid it or built from its tileset - its file alone is doodads over nothing" };
         }
 
         TerrainGrid? grid = terrain?.Invoke();

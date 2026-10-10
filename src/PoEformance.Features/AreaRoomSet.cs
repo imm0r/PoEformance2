@@ -63,25 +63,10 @@ public static class AreaRoomSet
             }
         }
 
-        foreach (string master in Masters(loaded, masters))
+        // THE SETS ALREADY READ ARE PASSED ON, so a set both roads reach is read once.
+        foreach (string room in FilesOf(Masters(loaded, masters), read, seen))
         {
-            // AS WRITTEN, THEN BESIDE THE MASTER, as RePoE resolves it - the first that reads is the set.
-            foreach (string candidate in MasterFile.Candidates(master, MasterFile.Read(read(master)).RoomSet))
-            {
-                if (!seen.Add(candidate))
-                {
-                    break;
-                }
-
-                byte[]? bytes = read(candidate);
-                if (bytes is { Length: > 0 })
-                {
-                    Add(files, RoomSetFile.Read(bytes));
-                    break;
-                }
-
-                seen.Remove(candidate);
-            }
+            files.Add(room);
         }
 
         return [.. files];
@@ -131,9 +116,29 @@ public static class AreaRoomSet
             }
         }
 
+        foreach (string master in MastersIn(folders, masters))
+        {
+            if (seen.Add(master))
+            {
+                named.Add(master);
+            }
+        }
+
+        return named;
+    }
+
+    /// <summary>The install's masters sitting directly in the folders given - an area's, from its graph's folder (AreaGraphs.FoldersOf) when nothing of it is loaded.</summary>
+    /// <param name="folders">The folders, each with its trailing slash.</param>
+    /// <param name="masters">Every master the install has, as its index lists them - or none.</param>
+    public static List<string> MastersIn(IEnumerable<string> folders, IReadOnlyList<string>? masters)
+    {
+        ArgumentNullException.ThrowIfNull(folders);
+        var named = new List<string>();
+        var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        string[] wanted = [.. folders];
         foreach (string master in masters ?? [])
         {
-            foreach (string folder in folders)
+            foreach (string folder in wanted)
             {
                 if (master.StartsWith(folder, StringComparison.OrdinalIgnoreCase) && master.IndexOf('/', folder.Length) < 0)
                 {
@@ -148,6 +153,42 @@ public static class AreaRoomSet
         }
 
         return named;
+    }
+
+    /// <summary>The rooms the masters' sets name, without duplicates and in path order - an area's rooms from its masters alone, nothing loaded.</summary>
+    /// <param name="masters">The masters to read.</param>
+    /// <param name="read">How to get a file out of the install.</param>
+    public static List<string> FilesOf(IEnumerable<string> masters, Func<string, byte[]?> read)
+        => FilesOf(masters, read, new HashSet<string>(StringComparer.OrdinalIgnoreCase));
+
+    /// <summary>The rooms the masters' sets name, skipping the sets already read - see <see cref="Files"/>.</summary>
+    private static List<string> FilesOf(IEnumerable<string> masters, Func<string, byte[]?> read, HashSet<string> seen)
+    {
+        ArgumentNullException.ThrowIfNull(masters);
+        ArgumentNullException.ThrowIfNull(read);
+        var files = new SortedSet<string>(StringComparer.OrdinalIgnoreCase);
+        foreach (string master in masters)
+        {
+            // AS WRITTEN, THEN BESIDE THE MASTER, as RePoE resolves it - the first that reads is the set.
+            foreach (string candidate in MasterFile.Candidates(master, MasterFile.Read(read(master)).RoomSet))
+            {
+                if (!seen.Add(candidate))
+                {
+                    break;
+                }
+
+                byte[]? bytes = read(candidate);
+                if (bytes is { Length: > 0 })
+                {
+                    Add(files, RoomSetFile.Read(bytes));
+                    break;
+                }
+
+                seen.Remove(candidate);
+            }
+        }
+
+        return [.. files];
     }
 
     /// <summary>The folder a path sits in, with its trailing slash - empty for a bare name.</summary>

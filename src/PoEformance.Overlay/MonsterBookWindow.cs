@@ -576,6 +576,20 @@ public sealed class MonsterBookWindow : BookWindow<MonsterBook>
     /// <summary>The arena rooms laid in play last worked out with <see cref="_arenas"/>, each with its key.</summary>
     private IReadOnlyList<(string Room, string Key)> _laid = [];
 
+    /// <summary>
+    /// The arena rooms of an area built from its tileset, by area id - each with the key it loads under - or null where there is no install. Answers from the install alone, anywhere.
+    /// </summary>
+    /// <remarks>
+    /// THE ROAD FOR A MAP BOSS FROM ANYWHERE: the map's master names its tileset, the tileset lists every
+    /// tile the generator may lay, and RoomBuilder lays a tile alike to each slot - the arena slot settled
+    /// by its one tagged tile, the ring round it chosen among valid ones. Not the room of any one
+    /// instance, a room of only correct tiles; see BuiltRoomModels.
+    /// </remarks>
+    public Func<string, RoomsLaid>? RoomsBuiltIn { get; set; }
+
+    /// <summary>The arena rooms built from the tileset last worked out with <see cref="_arenas"/>, each with its key.</summary>
+    private IReadOnlyList<(string Room, string Key)> _built = [];
+
     /// <summary>The arenas last worked out, what they were worked out for, and the line saying how - a few file reads, kept while the combo is open.</summary>
     /// <remarks>
     /// WORKED OUT AGAIN EACH TIME THE COMBO OPENS, not once per choice: the install's tile index arrives
@@ -636,7 +650,9 @@ public sealed class MonsterBookWindow : BookWindow<MonsterBook>
         {
             string current = model.Stage;
             string currentPath = StagedModels.PathOf(current);
-            string shown = current.Length == 0 ? "none" : Tail(currentPath) + (TileBook.IsRoom(currentPath) ? " (laid in play)" : string.Empty);
+            string shown = current.Length == 0
+                ? "none"
+                : Tail(currentPath) + (!TileBook.IsRoom(currentPath) ? string.Empty : RoomKey.Read(current).Built.Length > 0 ? " (built from the tileset)" : " (laid in play)");
             ImGui.SetNextItemWidth(MathF.Max(120f, ImGui.GetContentRegionAvail().X * 0.6f));
             if (ImGui.BeginCombo("stands on##monster-stage", ImGuiText.Escape(shown)))
             {
@@ -656,6 +672,12 @@ public sealed class MonsterBookWindow : BookWindow<MonsterBook>
                     Offer(model, "laid in play: " + Tail(room), key, room + " - as the area you stand in laid it");
                 }
 
+                // AND THE ROOMS BUILT FROM THE MAP'S TILESET, from anywhere: valid tiles, not any one instance's.
+                foreach ((string room, string key) in _built)
+                {
+                    Offer(model, "built from the tileset: " + Tail(room), key, room + " - a tile alike to each slot, laid the measured way round; the arena slot is settled, the ring chosen");
+                }
+
                 string pick = TileChoice?.Invoke() ?? string.Empty;
                 if (pick.Length > 0)
                 {
@@ -669,6 +691,7 @@ public sealed class MonsterBookWindow : BookWindow<MonsterBook>
                 + " on the tile's floor. The arenas listed are the ones written down for this boss, the ones"
                 + " seen in the areas the game lists it as the boss of, and the arena-named tiles the install keeps for those areas;"
                 + " while you stand in one of those areas, its arena rooms as the game laid them, floor and all;"
+                + " from anywhere, those areas' arena rooms built from their tilesets - every tile valid, the arena settled, the ring chosen by weight;"
                 + " the Tile Book's tile is whatever that book is open at."
                 + " The picture frames the whole tile - the wheel zooms in on the monster.");
 
@@ -787,11 +810,43 @@ public sealed class MonsterBookWindow : BookWindow<MonsterBook>
 
         _laid = laid;
 
+        // THE ROOMS BUILT FROM THE TILESET, from the install alone - every area the game lists him the boss of.
+        var built = new List<(string Room, string Key)>();
+        var builtSaid = string.Empty;
+        foreach (string area in areas)
+        {
+            if (RoomsBuiltIn?.Invoke(area) is not { } rooms)
+            {
+                continue;
+            }
+
+            foreach ((string room, string key) in rooms.Rooms)
+            {
+                if (seen.Add("built:" + key))
+                {
+                    built.Add((room, key));
+                }
+            }
+
+            if (rooms.Said.Length > 0)
+            {
+                builtSaid = rooms.Said;
+            }
+        }
+
+        _built = built;
+
         var said = new System.Text.StringBuilder();
         said.Append(CultureInfo.InvariantCulture, $"written down: {written} · seen in play: {live} · laid in play: {laid.Count}");
         if (laidSaid.Length > 0)
         {
             said.Append(" (").Append(laidSaid).Append(')');
+        }
+
+        said.Append(CultureInfo.InvariantCulture, $" · built from the tileset: {built.Count}");
+        if (builtSaid.Length > 0)
+        {
+            said.Append(" (").Append(builtSaid).Append(')');
         }
 
         said.Append(" · areas: ");
