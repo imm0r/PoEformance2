@@ -462,6 +462,23 @@ internal sealed class CaptureKey
             }
         }
 
+        if (On(CaptureParts.SlotCandidates))
+        {
+            if (read is null)
+            {
+                parts.Add($"{CaptureReport.SlotCandidatesFile}  not written: no install to read the rooms and tilesets from");
+            }
+            else
+            {
+                Part(CaptureReport.SlotCandidatesFile, () =>
+                {
+                    string candidates = CaptureReport.SlotCandidates(read, run.Loaded, run.Masters);
+                    File.WriteAllText(At(CaptureReport.SlotCandidatesFile), candidates);
+                    return candidates[..candidates.IndexOf('\n')];
+                });
+            }
+        }
+
         if (On(CaptureParts.RoomsNear))
         {
             if (read is null)

@@ -75,6 +75,9 @@ public static class CaptureReport
     /// <summary>Every tile file the area laid, as a room's slot asks about it.</summary>
     public const string TileIdentitiesFile = "tile-identities.txt";
 
+    /// <summary>Every room of the area's set, each kind of its slots against the tiles the area's tilesets list - and those tiles' identities.</summary>
+    public const string SlotCandidatesFile = "slot-candidates.txt";
+
     /// <summary>The survey of the entity maps for the rooms' doodads, and every sighting.</summary>
     public const string DoodadsFile = "doodads.txt";
 
@@ -671,12 +674,23 @@ public static class CaptureReport
         var said = new StringBuilder();
         said.Append(Say(tiles.Paths.Count)).AppendLine(" tile files laid in the area, each as a room's slot asks about it - tab-separated, or why it did not read");
         said.AppendLine();
+        Identities(said, read, tiles.Paths.Order(StringComparer.OrdinalIgnoreCase));
+        return said.ToString();
+    }
+
+    /// <summary>The identity table's heading and one line per path - what <see cref="TileIdentities"/> and <see cref="SlotCandidates"/> both write.</summary>
+    /// <returns>Each path with its identity, or null where it did not read, in the order given.</returns>
+    private static List<(string Path, TileIdentity? Identity)> Identities(StringBuilder said, Func<string, byte[]?> read, IEnumerable<string> paths)
+    {
+        var found = new List<(string, TileIdentity?)>();
         said.AppendLine("path\twidth\theight\ttag\tedge down\tedge right\tedge up\tedge left\tground down-left\tground down-right\tground up-right\tground up-left");
-        foreach (string path in tiles.Paths.Order(StringComparer.OrdinalIgnoreCase))
+        foreach (string path in paths)
         {
             (TileDefinition definition, string why) = TileModels.Defined(read, path);
             said.Append(path).Append('\t');
-            if (TileIdentity.Of(definition) is not { } identity)
+            TileIdentity? identity = TileIdentity.Of(definition);
+            found.Add((path, identity));
+            if (identity is null)
             {
                 said.Append("(not read: ").Append(why.Length > 0 ? why : definition.Why).AppendLine(")");
                 continue;
@@ -696,8 +710,131 @@ public static class CaptureReport
             said.AppendLine();
         }
 
+        return found;
+    }
+
+    /// <summary>
+    /// Every room of the area's set, each kind of its slots with the tiles of the area's tilesets that answer it - the measure of what a room could be built from without the area - and those tiles' identities after it.
+    /// </summary>
+    /// <remarks>
+    /// WHAT tile-identities.txt CANNOT SAY. That file holds the tiles the area LAID, which is what the
+    /// search needs; building a room without the area asks the other question - of every tile the
+    /// tileset OFFERS, how many answer each slot. A boss room whose every kind of slot one tile answers
+    /// is settled by the files alone; one with a kind several answer is the generator's choice, and a
+    /// build without the area would guess there. The tilesets are the area's masters' (AreaRoomSet.Masters,
+    /// the TileSet line of each), their lists read with their includes, and the table at the end is the
+    /// same shape as tile-identities.txt so a changed rule can be run over it on any machine
+    /// (SlotCandidates, in the test project's reach).
+    /// </remarks>
+    /// <param name="read">How to get a file out of the install, by path.</param>
+    /// <param name="loaded">The files the area loaded - for its rooms, sets and masters.</param>
+    /// <param name="masters">Every master the install has, as its index lists them - see AreaRoomSet.</param>
+    public static string SlotCandidates(Func<string, byte[]?> read, IReadOnlyList<string> loaded, IReadOnlyList<string>? masters = null)
+    {
+        ArgumentNullException.ThrowIfNull(read);
+        ArgumentNullException.ThrowIfNull(loaded);
+        var said = new StringBuilder();
+
+        // THE TILES THE AREA'S TILESETS OFFER, each once in the order the lists name them.
+        List<string> named = AreaRoomSet.Masters(loaded, masters);
+        var tiles = new List<string>();
+        var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        var lists = new Dictionary<string, List<string>>(StringComparer.OrdinalIgnoreCase);
+        var sets = new List<string>();
+        foreach (string master in named)
+        {
+            byte[]? bytes = read(master.Replace('\\', '/').Trim());
+            string? set = TilesetFile.Value(bytes is { Length: > 0 } ? StatDescriptionFiles.Decode(bytes) : null, "TileSet");
+            if (set is not { Length: > 0 })
+            {
+                continue;
+            }
+
+            string tst = TilesetFile.Beside(master, set);
+            sets.Add(tst);
+            foreach (string tile in TilesetIndex.TilesOf(read, tst, lists))
+            {
+                string path = tile.Replace('\\', '/').Trim();
+                if (seen.Add(path))
+                {
+                    tiles.Add(path);
+                }
+            }
+        }
+
+        List<string> rooms = AreaRoomSet.Files(loaded, read, masters);
+        said.Append(Say(rooms.Count)).Append(" rooms of the area's set against ").Append(Say(tiles.Count)).Append(" tiles its tilesets list - ")
+            .Append(Say(named.Count)).Append(named.Count == 1 ? " master" : " masters").Append(sets.Count > 0 ? ", lists " + string.Join(", ", sets) : ", none naming a tileset").AppendLine();
+        said.AppendLine("Each kind of slot once with the tiles alike to it by the search's rule (SlotWants): the size either way round, the tag where the slot names one,"
+            + " every edge and ground type the slot names among the tile's. One tile alike settles the kind by the files; several is the generator's choice.");
+        said.AppendLine();
+
+        if (tiles.Count == 0)
+        {
+            said.AppendLine("no tiles: no master of the area names a tileset, so nothing can answer a slot");
+            return said.ToString();
+        }
+
+        // THE IDENTITIES FIRST INTO A SIDE TABLE, written at the end: the rooms read better before it.
+        var table = new StringBuilder();
+        List<(string Path, TileIdentity? Identity)> identities = Identities(table, read, tiles);
+        int unread = identities.Count(one => one.Identity is null);
+
+        var settled = 0;
+        var arenas = 0;
+        var arenasSettled = 0;
+        var slots = 0;
+        var slotsSettled = 0;
+        var body = new StringBuilder();
+        foreach (string room in rooms)
+        {
+            RoomSlotCandidates found = Game.World.SlotCandidates.Of(room, RoomLayout.Read(read(room)), identities);
+            bool arena = TerrainLandmarks.LooksLikeArena(room);
+            body.Append("##### ").Append(room).Append(arena ? "  (arena)" : string.Empty).Append("  -  ").AppendLine(Game.World.SlotCandidates.Said(found));
+            slots += found.Slots;
+            slotsSettled += found.SlotsSettled;
+            if (found.Settled)
+            {
+                settled++;
+            }
+
+            if (arena)
+            {
+                arenas++;
+                if (found.Settled)
+                {
+                    arenasSettled++;
+                }
+            }
+
+            foreach (SlotKindAlike kind in found.Kinds)
+            {
+                body.Append("  ").Append(kind.Kind.Slots == 1 ? "1 slot" : Say(kind.Kind.Slots) + " slots").Append(kind.Kind.Big ? " (big) " : " ")
+                    .Append(kind.Kind.Said).Append(" -> ").Append(Say(kind.Tiles.Count)).Append(kind.Tiles.Count == 1 ? " tile" : " tiles");
+                if (kind.Tiles.Count is > 0 and <= 6)
+                {
+                    body.Append(": ").Append(string.Join(", ", kind.Tiles.Select(TileName)));
+                }
+
+                body.AppendLine();
+            }
+
+            body.AppendLine();
+        }
+
+        said.Append("summary: ").Append(Say(settled)).Append(" of ").Append(Say(rooms.Count)).Append(" rooms settled by the files alone (every kind of slot one tile)")
+            .Append(" · arena rooms ").Append(Say(arenasSettled)).Append(" of ").Append(Say(arenas))
+            .Append(" · slots settled ").Append(Say(slotsSettled)).Append(" of ").Append(Say(slots))
+            .Append(" · tiles that did not read ").Append(Say(unread)).AppendLine();
+        said.AppendLine();
+        said.Append(body);
+        said.Append("##### the tilesets' tiles, each as a room's slot asks about it - tab-separated, or why it did not read (").Append(Say(tiles.Count)).AppendLine(")");
+        said.Append(table);
         return said.ToString();
     }
+
+    /// <summary>A tile's file name without folder or extension, for the candidate lists - the table at the end has the whole path.</summary>
+    private static string TileName(string path) => Path.GetFileNameWithoutExtension(path.Replace('\\', '/'));
 
     /// <summary>
     /// The entities each place hit, by id - so a place in rooms-placed.txt can be held against the sightings in doodads.txt entity by entity.

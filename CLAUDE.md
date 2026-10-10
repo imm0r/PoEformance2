@@ -152,14 +152,42 @@ are the reason offsets can be diagnosed from Linux, and committed ones under `te
 are regression tests against real memory. A recording can only contain reads the running
 build actually performed, so a new diagnostic needs a fresh recording.
 
-A capture (F9) is the same idea for a whole question: its zip holds the pictures, every
+**The capture (F9, "Capture for Diagnosis") is the hub for every diagnosis - probes, fixtures,
+recordings, dumps, measurements - and it is grown, not worked around.** One key writes one zip
+from one spot at one moment: the pictures, the recording, the area's files, every window's
+diagnosis that is ticked on the Keys page (`CaptureParts.All`). That is the rule for new work:
+
+- **Before asking for anything from the game, ask the capture.** A screenshot, a copied line, a
+  dump pasted into chat is the slow road and the one that loses context. Ask for a capture from
+  the right spot; if the question is one of "what does the game hold / draw / name here", a
+  capture answers it or shows which part is missing.
+- **A question the capture cannot answer is a new part, built BEFORE the question is asked.**
+  Add the part to `CaptureParts.All` (key, group, label, file, hint - and what it must read of
+  memory, `CaptureReads`), its writer in `CaptureReport`, its hook in `CaptureKey.Write`, on by
+  default - the settings keep only the keys that are off, so an older settings file gains the new
+  part unasked. Nothing goes on a window as a copy button or a new pane; the catalogue is the one
+  place. Do this on your own initiative whenever a diagnosis needs data: the person at the game
+  then presses one key, and the measurement is in the zip.
+- **Every part has an offline reader.** A capture is also a fixture: the replay test
+  (`CaptureReplayTests`, `POEF_CAPTURE=<folder>`) runs the tool's own arithmetic over the capture's
+  files and writes its answers beside them, so a change to a finder, a rule or a parser is held
+  against a real area here, without the game, before a build goes out. A new part that carries data
+  worth re-running gets its reading there too, and a capture worth keeping goes under
+  `tests/fixtures/`.
+- **Print both halves.** A part that measures writes what the tool computed AND what it computed it
+  from (the raw identities, the lines, the entities), so a disagreement can be settled from the file.
+
+Its zip holds the pictures, every
 room file of the area's room set and every doodad entity with its model and position, so the
 room placing runs again here without the game -
 `POEF_CAPTURE=<unpacked folder> dotnet test tests/PoEformance.Core.Tests --filter CaptureReplay`
 writes `placing-replay.txt` beside the capture's files, and `search-replay.txt`: the
 ground-and-tile search over the recording's terrain, each laid tile read from the capture's
 `tile-identities.txt`, with every place the doodads found scored by the same yardstick and
-ranked against the search's list - the measure of what the tiles alone can place. Two captures of one area forty
+ranked against the search's list - the measure of what the tiles alone can place. `slot-candidates.txt`
+answers the other question, which tiles the area's tilesets OFFER for each kind of slot in every room
+of the set: a room whose every kind one tile answers could be built without standing in its area,
+and a kind several answer is where the generator chose. Two captures of one area forty
 minutes apart are how it was learned that the power-line pieces and checkpoints come and go
 with play while the plain props never move; hold a finder change against a capture before
 asking for a screenshot. The reason they come and go is the network bubble: a scripted

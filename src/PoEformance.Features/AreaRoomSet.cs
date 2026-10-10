@@ -42,46 +42,15 @@ public static class AreaRoomSet
         ArgumentNullException.ThrowIfNull(read);
         var files = new SortedSet<string>(StringComparer.OrdinalIgnoreCase);
         var sets = new List<string>();
-        var named = new List<string>();
-        var folders = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         foreach (string path in loaded)
         {
             if (path.EndsWith(".arm", StringComparison.OrdinalIgnoreCase))
             {
-                string room = path.Replace('\\', '/');
-                files.Add(room);
-                int rooms = room.IndexOf(RoomsFolder, StringComparison.OrdinalIgnoreCase);
-                if (rooms > 0)
-                {
-                    folders.Add(room[..(rooms + 1)]);
-                }
+                files.Add(path.Replace('\\', '/'));
             }
-            else if (path.StartsWith("Metadata/Terrain/", StringComparison.OrdinalIgnoreCase))
+            else if (path.StartsWith("Metadata/Terrain/", StringComparison.OrdinalIgnoreCase) && path.EndsWith(".rs", StringComparison.OrdinalIgnoreCase))
             {
-                if (path.EndsWith(".rs", StringComparison.OrdinalIgnoreCase))
-                {
-                    sets.Add(path);
-                    folders.Add(Folder(path));
-                }
-                else if (path.EndsWith(".tsi", StringComparison.OrdinalIgnoreCase))
-                {
-                    named.Add(path);
-                    folders.Add(Folder(path));
-                }
-            }
-        }
-
-        // THE INDEX'S MASTERS IN THE AREA'S FOLDERS, directly in them and not deeper: a map's graphs
-        // sit a folder down, and nothing there names a set.
-        foreach (string master in masters ?? [])
-        {
-            foreach (string folder in folders)
-            {
-                if (master.StartsWith(folder, StringComparison.OrdinalIgnoreCase) && master.IndexOf('/', folder.Length) < 0)
-                {
-                    named.Add(master);
-                    break;
-                }
+                sets.Add(path);
             }
         }
 
@@ -94,14 +63,8 @@ public static class AreaRoomSet
             }
         }
 
-        var read_ = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-        foreach (string master in named)
+        foreach (string master in Masters(loaded, masters))
         {
-            if (!read_.Add(master))
-            {
-                continue;
-            }
-
             // AS WRITTEN, THEN BESIDE THE MASTER, as RePoE resolves it - the first that reads is the set.
             foreach (string candidate in MasterFile.Candidates(master, MasterFile.Read(read(master)).RoomSet))
             {
@@ -122,6 +85,69 @@ public static class AreaRoomSet
         }
 
         return [.. files];
+    }
+
+    /// <summary>
+    /// The area's masters (<c>.tsi</c>), each once in the order found: the loaded list's, then the install's in the area's folders - the two roads of the three that go through a master.
+    /// </summary>
+    /// <remarks>
+    /// THE AREA'S FOLDERS are where its loaded rooms, sets and masters sit - a room's folder being the
+    /// one above its <c>Rooms/</c>. A master of the index counts where it sits directly in one of them,
+    /// not deeper: a map's graphs sit a folder down, and nothing there names a set or a tileset.
+    /// </remarks>
+    /// <param name="loaded">The files the area loaded.</param>
+    /// <param name="masters">Every master the install has, as its index lists them - or none, before the index was walked.</param>
+    public static List<string> Masters(IEnumerable<string> loaded, IReadOnlyList<string>? masters)
+    {
+        ArgumentNullException.ThrowIfNull(loaded);
+        var named = new List<string>();
+        var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        var folders = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        foreach (string path in loaded)
+        {
+            if (path.EndsWith(".arm", StringComparison.OrdinalIgnoreCase))
+            {
+                string room = path.Replace('\\', '/');
+                int rooms = room.IndexOf(RoomsFolder, StringComparison.OrdinalIgnoreCase);
+                if (rooms > 0)
+                {
+                    folders.Add(room[..(rooms + 1)]);
+                }
+            }
+            else if (path.StartsWith("Metadata/Terrain/", StringComparison.OrdinalIgnoreCase))
+            {
+                if (path.EndsWith(".rs", StringComparison.OrdinalIgnoreCase))
+                {
+                    folders.Add(Folder(path));
+                }
+                else if (path.EndsWith(".tsi", StringComparison.OrdinalIgnoreCase))
+                {
+                    folders.Add(Folder(path));
+                    if (seen.Add(path))
+                    {
+                        named.Add(path);
+                    }
+                }
+            }
+        }
+
+        foreach (string master in masters ?? [])
+        {
+            foreach (string folder in folders)
+            {
+                if (master.StartsWith(folder, StringComparison.OrdinalIgnoreCase) && master.IndexOf('/', folder.Length) < 0)
+                {
+                    if (seen.Add(master))
+                    {
+                        named.Add(master);
+                    }
+
+                    break;
+                }
+            }
+        }
+
+        return named;
     }
 
     /// <summary>The folder a path sits in, with its trailing slash - empty for a bare name.</summary>
