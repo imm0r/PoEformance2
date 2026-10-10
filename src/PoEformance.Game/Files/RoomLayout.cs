@@ -75,7 +75,7 @@ public readonly record struct RoomDoodad(int X, int Y, float Turn, float Scale, 
 ///
 ///     w h   edge types down right up left   exit pairs down right up left (eight)
 ///     corner ground types down-left down-right up-right up-left   corner heights (four)
-///     tag   [origin]
+///     tag   [origin - which corner of its footprint the record sits at, see Origin]
 ///
 /// A type is an index into the room's string table counted from ONE, nought for none. WHICH WAY
 /// "DOWN" IS was settled by the files themselves, not by either reference: neighbouring slots share
@@ -106,6 +106,39 @@ public readonly record struct RoomSlot(char Kind, int[] Numbers)
 
     /// <summary>A k slot's tag, as a string index from one, nought for none.</summary>
     public int Tag => IsTile ? Numbers[22] : 0;
+
+    /// <summary>
+    /// Which corner of its footprint a k slot's record sits at - the 24th number, nought where the line has 23 or the number is not one of the four.
+    /// </summary>
+    /// <remarks>
+    /// MEASURED, not read from a reference: neither parser names the number (poe_data_tools reads it as an
+    /// optional trailing value). origin-replay.txt over Oasis holds every big slot of the ten rooms the
+    /// doodads placed against the laid tile under its record's cell, mapped back into the room: 180 of 181
+    /// records sit where this number says - 0 the footprint's first column and first line, 1 its last
+    /// column and first line, 2 its last column and last line, 3 its first column and last line. The one
+    /// that does not is the boss room's 17, 20, measured at columns 16 to 18 while its neighbour of the same
+    /// file laid the same way measured 14 to 16 - two footprints cannot share a column, so it is the
+    /// measurement's grouping of pieces that is off there, not the record. Before
+    /// it was read, Oasis's boss room put its 21 by 15 arena running right and down from column 22 of a 25
+    /// wide grid; it runs LEFT and UP from there.
+    /// </remarks>
+    public int Origin => IsTile && Numbers.Length > 23 && Numbers[23] is >= 0 and <= 3 ? Numbers[23] : 0;
+
+    /// <summary>
+    /// The first column and line of a k slot's footprint in the room, for a record at this column and line - see <see cref="Origin"/>.
+    /// </summary>
+    /// <remarks>
+    /// IT MAY LIE OUTSIDE THE GRID. Oasis's rooms lay their rim tiles one tile past the grid on every side -
+    /// a 13 by 13 room's three by three tiles cover columns -1 to 13, a 25 by 25 boss room's -1 to 25 - so a
+    /// record at column 1 whose origin is 1 or 2 starts its footprint at column -1.
+    /// </remarks>
+    public (int Column, int Line) Corner(int column, int line) => Origin switch
+    {
+        1 => (column - Width + 1, line),
+        2 => (column - Width + 1, line - Height + 1),
+        3 => (column, line - Height + 1),
+        _ => (column, line),
+    };
 }
 
 /// <summary>

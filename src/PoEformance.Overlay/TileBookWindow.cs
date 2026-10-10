@@ -630,7 +630,10 @@ public sealed class TileBookWindow : BookWindow<TileBook>
         RoomKey room = RoomKey.Read(key);
         if (!room.TryLaid(out int x, out int y, out int turn, out int area))
         {
-            return RoomModels.Of(read, room.Path, shaded: true, doodads: room.Doodads, tools: room.Tools, progress: progress, heights: room.Heights);
+            // BUILT FROM ITS TILESET where the key names one, else the file alone - see BuiltRoomModels.
+            return room.Built.Length > 0
+                ? BuiltRoomModels.Of(read, room.Path, room.Built, shaded: true, doodads: room.Doodads, tools: room.Tools, progress: progress, heights: room.Heights)
+                : RoomModels.Of(read, room.Path, shaded: true, doodads: room.Doodads, tools: room.Tools, progress: progress, heights: room.Heights);
         }
 
         // ONLY IN THE AREA THE PLACE WAS FOUND IN: a place is a tile of one area's grid, and the key

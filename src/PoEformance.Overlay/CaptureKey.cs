@@ -479,6 +479,23 @@ internal sealed class CaptureKey
             }
         }
 
+        if (On(CaptureParts.TilesetLists))
+        {
+            if (read is null)
+            {
+                parts.Add($"{CaptureReport.TilesetListsFile}  not written: no install to read the lists from");
+            }
+            else
+            {
+                Part(CaptureReport.TilesetListsFile, () =>
+                {
+                    string lists = CaptureReport.TilesetLists(read, run.Loaded, run.Masters);
+                    File.WriteAllText(At(CaptureReport.TilesetListsFile), lists);
+                    return lists[..lists.IndexOf('\n')];
+                });
+            }
+        }
+
         if (On(CaptureParts.RoomsNear))
         {
             if (read is null)

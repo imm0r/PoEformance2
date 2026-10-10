@@ -231,7 +231,8 @@ public class CaptureReplayTests
                         }
 
                         Ask ask = AskOf(layout, slot);
-                        (int cellX, int cellY) = RoomFinder.CornerOf(column, line, slot.Width, slot.Height, layout.Width, layout.Height, at.Turn);
+                        (int left, int top) = slot.Corner(column, line);
+                        (int cellX, int cellY) = RoomFinder.CornerOf(left, top, slot.Width, slot.Height, layout.Width, layout.Height, at.Turn);
                         int x = at.X + cellX, y = at.Y + cellY;
                         string path = laidTiles.PathAt(x, y);
                         TileIdentity? laid = identities.GetValueOrDefault(path);
@@ -393,6 +394,549 @@ public class CaptureReplayTests
 
         return said.ToString();
     }
+
+    /// <summary>Measures which side of a laid tile meets which side of its slot, over every room the doodads placed, and writes the table beside the capture's files.</summary>
+    [Fact]
+    public void THEORIENTATIONOfATileOnItsSlotIsMeasuredFromACapture()
+    {
+        if (Folder is not { Length: > 0 } folder)
+        {
+            return;
+        }
+
+        string replay = OrientationReplay(folder);
+        File.WriteAllText(Path.Combine(folder, "orientation-replay.txt"), replay);
+        Assert.StartsWith("terrain ", replay, StringComparison.Ordinal);
+    }
+
+    /// <summary>The four sides in the files' order - down, right, up, left - as directions in a square's own axes, down being minus y.</summary>
+    private static readonly (int X, int Y)[] SideDirections = [(0, -1), (1, 0), (0, 1), (-1, 0)];
+
+    /// <summary>The four corners in the files' order - down-left, down-right, up-right, up-left - likewise.</summary>
+    private static readonly (int X, int Y)[] CornerDirections = [(-1, -1), (1, -1), (1, 1), (-1, 1)];
+
+    /// <summary>The eight ways a square's own axes may be read: four quarter turns, each as it is and with x flipped first - a convention is one of these.</summary>
+    private static readonly (int Xx, int Xy, int Yx, int Yy)[] Dihedral =
+    [
+        (1, 0, 0, 1), (0, -1, 1, 0), (-1, 0, 0, -1), (0, 1, -1, 0),
+        (-1, 0, 0, 1), (0, -1, -1, 0), (1, 0, 0, -1), (0, 1, 1, 0),
+    ];
+
+    /// <summary>
+    /// orientation-replay.txt: for every slot of every room the doodads placed, the slot's named edge and ground types side by side with the laid tile's, under each of the 64 conventions a slot's sides and a tile's sides could be read by - and which convention the area agrees with.
+    /// </summary>
+    /// <remarks>
+    /// WHY IT IS MEASURED AND NOT ASSUMED. The room search compares a slot's types with a tile's as SETS,
+    /// because which side of a turned tile meets which side of a turned room was never settled - and a
+    /// room built from the tileset without the area has to turn each tile it picks the right way, or a
+    /// border runs the wrong way round the arena. A capture holds both halves at once: the room's place
+    /// and turn (its doodads found it), the slot grid with each side's type, and under every slot the tile
+    /// the game laid with the placement it laid it at. So every reading of the two conventions is tried
+    /// and counted: a room side is one of the four directions in the room's own axes turned one of eight
+    /// ways and then laid as the room was (RoomFinder.Laying); a tile side is one of the four directions in
+    /// the template's axes turned one of eight ways and then placed as the tile was (TileOrientation.Turn).
+    /// Where the two directions agree the two types must, if the slot names one. The convention is the
+    /// pair under which they always do.
+    /// </remarks>
+    public static string OrientationReplay(string folder)
+    {
+        var said = new StringBuilder();
+        TerrainGrid? grid = Terrain(folder, out string how);
+        said.AppendLine(how);
+        if (grid?.Tiles is not { } laid)
+        {
+            said.AppendLine("nothing to measure without the terrain's tiles");
+            return said.ToString();
+        }
+
+        Dictionary<string, TileIdentity>? identities = Identities(folder);
+        if (identities is null)
+        {
+            said.AppendLine($"nothing to measure without {CaptureReport.TileIdentitiesFile}");
+            return said.ToString();
+        }
+
+        Placing placing = Place(folder);
+
+        // EVERY SLOT WITH A WHOLE TILE ON IT: the slot's corner carrying the tile's first piece, the tile
+        // the slot's size either way round, and its placement decoded.
+        var samples = new List<(string Room, int Column, int Line, int Turn, string[] SlotEdges, string[] SlotGrounds, string Tile, int Placement, TileIdentity Laid)>();
+        for (var one = 0; one < placing.Rooms.Count; one++)
+        {
+            (string room, RoomLayout layout) = placing.Rooms[one];
+            foreach (RoomDoodadPlace place in placing.Placed[one].Places.Places)
+            {
+                RoomCandidate at = place.Where;
+                for (var line = 0; line < layout.Height; line++)
+                {
+                    for (var column = 0; column < layout.Width; column++)
+                    {
+                        RoomSlot slot = layout.SlotAt(column, line);
+                        if (!slot.IsTile)
+                        {
+                            continue;
+                        }
+
+                        (int left, int top) = slot.Corner(column, line);
+                        (int cellX, int cellY) = RoomFinder.CornerOf(left, top, slot.Width, slot.Height, layout.Width, layout.Height, at.Turn);
+                        int x = at.X + cellX, y = at.Y + cellY;
+                        if (laid.SubAt(x, y) is not (0, 0) || laid.PlacementAt(x, y) < 0
+                            || !identities.TryGetValue(laid.PathAt(x, y), out TileIdentity? tile)
+                            || !((tile.Width == slot.Width && tile.Height == slot.Height) || (tile.Width == slot.Height && tile.Height == slot.Width)))
+                        {
+                            continue;
+                        }
+
+                        string[] edges = [layout.Named(slot.Edge(0)), layout.Named(slot.Edge(1)), layout.Named(slot.Edge(2)), layout.Named(slot.Edge(3))];
+                        string[] grounds = [layout.Named(slot.Ground(0)), layout.Named(slot.Ground(1)), layout.Named(slot.Ground(2)), layout.Named(slot.Ground(3))];
+                        samples.Add((Short(room), column, line, at.Turn, edges, grounds, laid.PathAt(x, y), laid.PlacementAt(x, y), tile));
+                    }
+                }
+            }
+        }
+
+        said.AppendLine(CultureInfo.InvariantCulture, $"{samples.Count} slots with a whole tile on them, over {samples.Select(one => one.Room).Distinct().Count()} rooms the doodads placed; room turns {string.Join(", ", samples.Select(one => one.Turn).Distinct().Order())}, tile placements {string.Join(", ", samples.Select(one => one.Placement).Distinct().Order())}");
+        if (samples.Count == 0)
+        {
+            return said.ToString();
+        }
+
+        // EVERY PAIR OF CONVENTIONS, counted: named slot sides agreeing and disagreeing with the tile side
+        // that lies the same way, and the corners likewise.
+        var scores = new List<(int RoomWay, int TileWay, int EdgesAgree, int EdgesDisagree, int CornersAgree, int CornersDisagree)>();
+        for (var roomWay = 0; roomWay < 8; roomWay++)
+        {
+            for (var tileWay = 0; tileWay < 8; tileWay++)
+            {
+                int ea = 0, ed = 0, ca = 0, cd = 0;
+                foreach (var sample in samples)
+                {
+                    Count(sample, roomWay, tileWay, SideDirections, sample.SlotEdges, sample.Laid.Edges, ref ea, ref ed);
+                    Count(sample, roomWay, tileWay, CornerDirections, sample.SlotGrounds, sample.Laid.Grounds, ref ca, ref cd);
+                }
+
+                scores.Add((roomWay, tileWay, ea, ed, ca, cd));
+            }
+        }
+
+        said.AppendLine();
+        said.AppendLine("=== the 64 pairs of conventions, best first: room sides read one of eight ways (0 as the files have them: down is minus v, right plus u; 1-3 quarter turns; 4-7 the same with u flipped first), tile sides likewise in the template's axes");
+        foreach (var score in scores.OrderByDescending(one => one.EdgesAgree + one.CornersAgree - (3 * (one.EdgesDisagree + one.CornersDisagree))).Take(12))
+        {
+            said.AppendLine(CultureInfo.InvariantCulture, $"  room way {score.RoomWay}, tile way {score.TileWay}: edges {score.EdgesAgree} agree, {score.EdgesDisagree} disagree · corners {score.CornersAgree} agree, {score.CornersDisagree} disagree");
+        }
+
+        // THE BEST PAIR'S DISAGREEMENTS, each one printed whole, so a rule that nearly holds shows where it does not.
+        var best = scores.OrderByDescending(one => one.EdgesAgree + one.CornersAgree - (3 * (one.EdgesDisagree + one.CornersDisagree))).First();
+        said.AppendLine();
+        said.AppendLine(CultureInfo.InvariantCulture, $"=== under room way {best.RoomWay}, tile way {best.TileWay}: every slot, the slot's types beside the tile's on the side that lies the same way");
+        foreach (var sample in samples)
+        {
+            said.Append(CultureInfo.InvariantCulture, $"  {sample.Room} slot {sample.Column}, {sample.Line} ({RoomFinder.Said(sample.Turn)}) on {Short(sample.Tile)} placement {sample.Placement} ({TileOrientation.OfPlacement(sample.Placement)}):");
+            Beside(said, sample, best.RoomWay, best.TileWay, SideDirections, sample.SlotEdges, sample.Laid.Edges, ["down", "right", "up", "left"]);
+            Beside(said, sample, best.RoomWay, best.TileWay, CornerDirections, sample.SlotGrounds, sample.Laid.Grounds, ["down-left", "down-right", "up-right", "up-left"]);
+            said.AppendLine();
+        }
+
+        return said.ToString();
+    }
+
+    /// <summary>Builds every room the doodads placed from the capture's tileset and holds it, cell by cell, against the room the game laid there; writes the table beside the capture's files.</summary>
+    [Fact]
+    public void THEBUILDIsHeldAgainstTheLaidRoomFromACapture()
+    {
+        if (Folder is not { Length: > 0 } folder)
+        {
+            return;
+        }
+
+        string replay = BuildReplay(folder);
+        File.WriteAllText(Path.Combine(folder, "build-replay.txt"), replay);
+        Assert.StartsWith("terrain ", replay, StringComparison.Ordinal);
+    }
+
+    /// <summary>
+    /// build-replay.txt: each room the doodads placed, built from the tileset's tiles as slot-candidates.txt lists them (every tile with its identity; weights from tileset-lists.txt where the capture has it, else none), beside the tiles the game laid under the room's place - per slot whether the same file was chosen and whether it lies the same way.
+    /// </summary>
+    /// <remarks>
+    /// WHAT AGREEMENT MEANS HERE. A slot several tiles answer is the generator's choice, and the build
+    /// chooses by weight; a different file there is not a fault, and the count says how many such slots
+    /// there are. A slot ONE tile answers must come out the game's file, and every slot whose file agrees
+    /// must come out laid the game's way once the room's own turn is taken off - that is the orientation
+    /// rule (RoomBuilder.Placement) held against the area a second time, through the build itself.
+    /// </remarks>
+    public static string BuildReplay(string folder)
+    {
+        var said = new StringBuilder();
+        TerrainGrid? grid = Terrain(folder, out string how);
+        said.AppendLine(how);
+        if (grid?.Tiles is not { } laid)
+        {
+            said.AppendLine("nothing to hold the build against without the terrain's tiles");
+            return said.ToString();
+        }
+
+        List<RoomBuildTile>? pool = Pool(folder, out string poolHow);
+        said.AppendLine(poolHow);
+        if (pool is null)
+        {
+            return said.ToString();
+        }
+
+        Placing placing = Place(folder);
+        int rooms = 0, slots = 0, sameFile = 0, sameWay = 0, otherWay = 0, settledSame = 0, settled = 0, chosen = 0, unfilled = 0;
+        var byPath = pool.ToDictionary(tile => tile.Path, StringComparer.OrdinalIgnoreCase);
+        var body = new StringBuilder();
+        for (var one = 0; one < placing.Rooms.Count; one++)
+        {
+            (string room, RoomLayout layout) = placing.Rooms[one];
+            if (placing.Placed[one].Places.Places.Count == 0)
+            {
+                continue;
+            }
+
+            RoomBuild build = RoomBuilder.Build(layout, pool);
+            rooms++;
+            body.AppendLine();
+            body.Append("=== ").Append(Short(room)).Append(": ").AppendLine(build.Said);
+            if (build.Tiles is null)
+            {
+                continue;
+            }
+
+            foreach (RoomDoodadPlace place in placing.Placed[one].Places.Places)
+            {
+                RoomCandidate at = place.Where;
+                body.AppendLine(CultureInfo.InvariantCulture, $"  against the room laid at tile {at.X}, {at.Y}, {RoomFinder.Said(at.Turn)}:");
+                foreach (RoomBuildSlot slot in build.Slots)
+                {
+                    slots++;
+                    (int cellX, int cellY) = RoomFinder.CornerOf(slot.Left, slot.Top, slot.Width, slot.Height, layout.Width, layout.Height, at.Turn);
+                    int x = at.X + cellX, y = at.Y + cellY;
+                    string laidPath = laid.PathAt(x, y);
+                    int laidPlacement = laid.PlacementAt(x, y);
+                    if (slot.Tile.Length == 0)
+                    {
+                        unfilled++;
+                        body.AppendLine(CultureInfo.InvariantCulture, $"    slot {slot.Column}, {slot.Line} {slot.Said}: NO TILE ALIKE - the game laid {Short(laidPath)}");
+                        continue;
+                    }
+
+                    if (slot.Candidates == 1)
+                    {
+                        settled++;
+                    }
+                    else
+                    {
+                        chosen++;
+                    }
+
+                    bool file = string.Equals(slot.Tile, laidPath, StringComparison.OrdinalIgnoreCase);
+                    int expected = Composed(at.Turn, slot.Placement);
+                    bool way = file && expected == laidPlacement;
+
+                    // THE GAME'S WAY, taken back into the room, held against the slot's sides: a slot whose named
+                    // sides several ways meet is the generator's choice of way as much as a slot several tiles
+                    // answer is its choice of file - only a way meeting fewer sides than the build's is a fault.
+                    int gameWay = -1;
+                    for (var candidate = 0; candidate < 8 && laidPlacement >= 0; candidate++)
+                    {
+                        if (Composed(at.Turn, candidate) == laidPlacement)
+                        {
+                            gameWay = candidate;
+                            break;
+                        }
+                    }
+
+                    int gameFits = file && gameWay >= 0 ? RoomBuilder.FitsAt(layout, layout.SlotAt(slot.Column, slot.Line), byPath[slot.Tile].Identity, gameWay) : -1;
+                    bool allowed = file && !way && gameFits >= slot.Fits;
+                    sameFile += file ? 1 : 0;
+                    sameWay += way ? 1 : 0;
+                    otherWay += allowed ? 1 : 0;
+                    settledSame += slot.Candidates == 1 && file ? 1 : 0;
+                    string verdict = !file
+                        ? (slot.Candidates == 1 ? "SETTLED BUT DIFFERENT" : $"another of {slot.Candidates} valid")
+                        : way ? "same file, same way"
+                        : allowed ? $"same file, another way the sides allow (laid {laidPlacement}, {gameWay} in the room, meeting {gameFits}/{slot.Named})"
+                        : $"same file, LAID placement {laidPlacement} ({gameWay} in the room, meeting {gameFits}/{slot.Named}) where the build's {slot.Placement} under the room's turn gives {expected}";
+                    body.AppendLine(CultureInfo.InvariantCulture, $"    slot {slot.Column}, {slot.Line} ({slot.Width}x{slot.Height}, {slot.Candidates} alike, fits {slot.Fits}/{slot.Named}): built {Short(slot.Tile)} placement {slot.Placement} - laid {Short(laidPath)} placement {laidPlacement}: {verdict}");
+                }
+            }
+        }
+
+        said.AppendLine();
+        said.AppendLine(CultureInfo.InvariantCulture,
+            $"{rooms} rooms built and held against their places: {slots} slots, {settled} settled by one tile ({settledSame} the game's file), {chosen} chosen among several ({sameFile - settledSame} the game's file), {unfilled} with no tile alike; of the {sameFile} slots with the game's file, {sameWay} lie the game's way and {otherWay} another way the slot's sides allow as well");
+        said.Append(body);
+        return said.ToString();
+    }
+
+    /// <summary>
+    /// The placement a tile built as written comes out at once the room is laid turned: the room's turn after the tile's placement, as one of the eight - or -1 where the two do not compose to one.
+    /// </summary>
+    private static int Composed(int roomTurn, int placement)
+    {
+        if (placement < 0)
+        {
+            return -1;
+        }
+
+        Matrix3x2 laying = RoomFinder.Laying(1, 1, roomTurn);
+        int l11 = (int)MathF.Round(laying.M11), l21 = (int)MathF.Round(laying.M21), l12 = (int)MathF.Round(laying.M12), l22 = (int)MathF.Round(laying.M22);
+        (int xx, int xy, int yx, int yy) = TileOrientation.OfPlacement(placement).Turn;
+
+        // A direction goes through the tile's placement first (template to room) and the room's laying after
+        // (room to area): world = L * T, with L read off Laying's linear part as it acts on a direction.
+        int cxx = (l11 * xx) + (l21 * yx), cxy = (l11 * xy) + (l21 * yy);
+        int cyx = (l12 * xx) + (l22 * yx), cyy = (l12 * xy) + (l22 * yy);
+        for (var candidate = 0; candidate < 8; candidate++)
+        {
+            if (TileOrientation.OfPlacement(candidate).Turn == (cxx, cxy, cyx, cyy))
+            {
+                return candidate;
+            }
+        }
+
+        return -1;
+    }
+
+    /// <summary>The tileset's tiles with their identities out of slot-candidates.txt's table, weighted from tileset-lists.txt where the capture has it - or null and why.</summary>
+    private static List<RoomBuildTile>? Pool(string folder, out string how)
+    {
+        string candidates = Path.Combine(folder, CaptureReport.SlotCandidatesFile);
+        if (!File.Exists(candidates))
+        {
+            how = $"no {CaptureReport.SlotCandidatesFile} in the capture - a capture from 0.1.176 on carries the tileset's tiles";
+            return null;
+        }
+
+        var weights = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
+        var words = new Dictionary<string, IReadOnlyList<string>>(StringComparer.OrdinalIgnoreCase);
+        string lists = Path.Combine(folder, CaptureReport.TilesetListsFile);
+        if (File.Exists(lists))
+        {
+            foreach (TileListEntry entry in TileList.Parse(File.ReadAllText(lists)).Entries)
+            {
+                string tile = entry.Tile.Replace('\\', '/').Trim();
+                if (entry.Weight is { } weight && weight > weights.GetValueOrDefault(tile))
+                {
+                    weights[tile] = weight;
+                    words[tile] = entry.Words;
+                }
+            }
+        }
+
+        var pool = new List<RoomBuildTile>();
+        var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        var table = false;
+        var unread = 0;
+        foreach (string raw in File.ReadLines(candidates))
+        {
+            if (raw.StartsWith("##### the tilesets' tiles", StringComparison.Ordinal))
+            {
+                table = true;
+                continue;
+            }
+
+            if (!table)
+            {
+                continue;
+            }
+
+            string[] cells = raw.TrimEnd('\r').Split('\t');
+            if (cells.Length < 12
+                || !int.TryParse(cells[1], NumberStyles.Integer, CultureInfo.InvariantCulture, out int width)
+                || !int.TryParse(cells[2], NumberStyles.Integer, CultureInfo.InvariantCulture, out int height))
+            {
+                unread += cells.Length >= 2 && cells[1].StartsWith("(not read", StringComparison.Ordinal) ? 1 : 0;
+                continue;
+            }
+
+            string path = cells[0];
+            if (seen.Add(path))
+            {
+                pool.Add(new RoomBuildTile(path, new TileIdentity(width, height, cells[3], cells[4..8], cells[8..12]), weights.GetValueOrDefault(path), words.GetValueOrDefault(path) ?? []));
+            }
+        }
+
+        how = string.Create(CultureInfo.InvariantCulture, $"{pool.Count} tiles in the pool from {CaptureReport.SlotCandidatesFile}{(unread > 0 ? $", {unread} did not read" : string.Empty)}, {weights.Count} weighted from {CaptureReport.TilesetListsFile}{(File.Exists(lists) ? string.Empty : " (not in the capture - the first of equals is taken)")}");
+        return pool.Count > 0 ? pool : null;
+    }
+
+    /// <summary>Measures where a big slot's record sits in the footprint its tile actually covers, by the slot's trailing number; writes the table beside the capture's files.</summary>
+    [Fact]
+    public void THEORIGINOfABigSlotIsMeasuredFromACapture()
+    {
+        if (Folder is not { Length: > 0 } folder)
+        {
+            return;
+        }
+
+        string replay = OriginReplay(folder);
+        File.WriteAllText(Path.Combine(folder, "origin-replay.txt"), replay);
+        Assert.StartsWith("terrain ", replay, StringComparison.Ordinal);
+    }
+
+    /// <summary>
+    /// origin-replay.txt: for every slot bigger than one tile in every room the doodads placed, the record's column and line, its size and its trailing number, beside the rectangle in the room's own coordinates that the laid piece under the record's cell covers - so which corner of its footprint a record sits at can be read off against that number.
+    /// </summary>
+    /// <remarks>
+    /// WHY. Oasis's boss room records its 21 by 15 arena slot at column 22, line 13 of a 25 by 25 grid,
+    /// where a footprint running right and down from the record cannot lie - and its k lines carry a
+    /// 24th number the reader has always stepped over (the remark's "[origin]"). The laid tile under
+    /// the record, mapped back through the room's own laying, says what the record is a corner OF.
+    /// </remarks>
+    public static string OriginReplay(string folder)
+    {
+        var said = new StringBuilder();
+        TerrainGrid? grid = Terrain(folder, out string how);
+        said.AppendLine(how);
+        if (grid?.Tiles is not { } laid)
+        {
+            said.AppendLine("nothing to measure without the terrain's tiles");
+            return said.ToString();
+        }
+
+        Dictionary<string, TileIdentity>? identities = Identities(folder);
+        Placing placing = Place(folder);
+        (int Width, int Height) Size(int id)
+            => identities is not null && id >= 0 && id < laid.Paths.Count && identities.TryGetValue(laid.Paths[id], out TileIdentity? tile) ? (tile.Width, tile.Height) : (1, 1);
+
+        said.AppendLine("record column, line; size w x h; the 24th number ('-' where the line has 23); then the laid piece under the record's own cell as the room's coordinates hold it: columns u0..u1, lines v0..v1, its file and placement");
+        for (var one = 0; one < placing.Rooms.Count; one++)
+        {
+            (string room, RoomLayout layout) = placing.Rooms[one];
+            foreach (RoomDoodadPlace place in placing.Placed[one].Places.Places)
+            {
+                RoomCandidate at = place.Where;
+                said.AppendLine();
+                said.AppendLine(CultureInfo.InvariantCulture, $"=== {Short(room)}, {layout.Width} x {layout.Height}, laid at tile {at.X}, {at.Y}, {RoomFinder.Said(at.Turn)}");
+                Matrix3x2 laying = RoomFinder.Laying(layout.Width, layout.Height, at.Turn);
+                if (!Matrix3x2.Invert(laying, out Matrix3x2 back))
+                {
+                    continue;
+                }
+
+                for (var line = 0; line < layout.Height; line++)
+                {
+                    for (var column = 0; column < layout.Width; column++)
+                    {
+                        RoomSlot slot = layout.SlotAt(column, line);
+                        if (!slot.IsTile || (slot.Width == 1 && slot.Height == 1))
+                        {
+                            continue;
+                        }
+
+                        (int cellX, int cellY) = RoomFinder.CellOf(column, line, layout.Width, layout.Height, at.Turn);
+                        int x = at.X + cellX, y = at.Y + cellY;
+                        List<TilePiece> pieces = laid.Pieces(x, y, 1, 1, Size);
+                        string origin = slot.Numbers.Length > 23 ? slot.Numbers[23].ToString(CultureInfo.InvariantCulture) : "-";
+                        if (pieces.Count == 0)
+                        {
+                            said.AppendLine(CultureInfo.InvariantCulture, $"  record {column}, {line}  {slot.Width}x{slot.Height}  origin {origin}: no tile under its cell {x}, {y}");
+                            continue;
+                        }
+
+                        TilePiece piece = pieces[0];
+
+                        // THE PIECE'S CORNERS BACK IN THE ROOM: cell centres through the inverse laying, in tiles from the footprint's corner.
+                        Vector2 a = Vector2.Transform(new Vector2(piece.MinX - at.X + 0.5f, piece.MinY - at.Y + 0.5f), back);
+                        Vector2 b = Vector2.Transform(new Vector2(piece.MaxX - at.X + 0.5f, piece.MaxY - at.Y + 0.5f), back);
+                        int u0 = (int)MathF.Floor(MathF.Min(a.X, b.X)), u1 = (int)MathF.Floor(MathF.Max(a.X, b.X));
+                        int v0 = (int)MathF.Floor(MathF.Min(a.Y, b.Y)), v1 = (int)MathF.Floor(MathF.Max(a.Y, b.Y));
+                        said.AppendLine(CultureInfo.InvariantCulture,
+                            $"  record {column}, {line}  {slot.Width}x{slot.Height}  origin {origin}: piece columns {u0}..{u1}, lines {v0}..{v1} ({u1 - u0 + 1}x{v1 - v0 + 1}{(piece.Whole ? string.Empty : ", not whole")}) {Short(laid.Paths[piece.Id])} placement {piece.Placement}; record is {(column == u0 ? "left" : column == u1 ? "right" : "inside")}-{(line == v0 ? "first" : line == v1 ? "last" : "inside")}");
+                    }
+                }
+            }
+        }
+
+        return said.ToString();
+    }
+
+    /// <summary>Counts, for one slot under one pair of conventions, the named slot sides (or corners) that agree and disagree with the tile's on the same way.</summary>
+    private static void Count(
+        (string Room, int Column, int Line, int Turn, string[] SlotEdges, string[] SlotGrounds, string Tile, int Placement, TileIdentity Laid) sample,
+        int roomWay, int tileWay, (int X, int Y)[] directions, string[] slotTypes, IReadOnlyList<string> tileTypes, ref int agree, ref int disagree)
+    {
+        for (var side = 0; side < 4; side++)
+        {
+            if (slotTypes[side].Length == 0)
+            {
+                continue;
+            }
+
+            int met = Meets(sample.Turn, sample.Placement, roomWay, tileWay, directions, side);
+            if (met < 0 || met >= tileTypes.Count)
+            {
+                continue;
+            }
+
+            if (string.Equals(Clean(slotTypes[side]), Clean(tileTypes[met]), StringComparison.OrdinalIgnoreCase))
+            {
+                agree++;
+            }
+            else
+            {
+                disagree++;
+            }
+        }
+    }
+
+    /// <summary>Prints one slot's named types beside the tile's on the side that lies the same way.</summary>
+    private static void Beside(
+        StringBuilder said,
+        (string Room, int Column, int Line, int Turn, string[] SlotEdges, string[] SlotGrounds, string Tile, int Placement, TileIdentity Laid) sample,
+        int roomWay, int tileWay, (int X, int Y)[] directions, string[] slotTypes, IReadOnlyList<string> tileTypes, string[] names)
+    {
+        for (var side = 0; side < 4; side++)
+        {
+            if (slotTypes[side].Length == 0)
+            {
+                continue;
+            }
+
+            int met = Meets(sample.Turn, sample.Placement, roomWay, tileWay, directions, side);
+            string tileType = met >= 0 && met < tileTypes.Count ? Short(tileTypes[met]) : "?";
+            bool same = met >= 0 && met < tileTypes.Count && string.Equals(Clean(slotTypes[side]), Clean(tileTypes[met]), StringComparison.OrdinalIgnoreCase);
+            said.Append(CultureInfo.InvariantCulture, $" {names[side]} {Short(slotTypes[side])} ~ tile {(met >= 0 ? names[met] : "?")} {tileType}{(same ? string.Empty : " MISS")};");
+        }
+    }
+
+    /// <summary>
+    /// Which side (or corner) of the tile lies the way the slot's side does, under a pair of conventions - or -1 for none.
+    /// </summary>
+    /// <remarks>
+    /// THE SLOT'S SIDE goes through the room's reading, then the room's laying (RoomFinder.Laying, its linear
+    /// part on a direction); THE TILE'S SIDE through the tile's reading, then the tile's placement
+    /// (TileOrientation.Turn, template to world). The two land in the area's own axes, and are compared there.
+    /// </remarks>
+    private static int Meets(int roomTurn, int placement, int roomWay, int tileWay, (int X, int Y)[] directions, int side)
+    {
+        (int dx, int dy) = Read(Dihedral[roomWay], directions[side]);
+        Matrix3x2 laying = RoomFinder.Laying(1, 1, roomTurn);
+        int ax = (int)MathF.Round((dx * laying.M11) + (dy * laying.M21));
+        int ay = (int)MathF.Round((dx * laying.M12) + (dy * laying.M22));
+
+        (int xx, int xy, int yx, int yy) = TileOrientation.OfPlacement(placement).Turn;
+        for (var k = 0; k < 4; k++)
+        {
+            (int ex, int ey) = Read(Dihedral[tileWay], directions[k]);
+            int wx = (xx * ex) + (xy * ey);
+            int wy = (yx * ex) + (yy * ey);
+            if (wx == ax && wy == ay)
+            {
+                return k;
+            }
+        }
+
+        return -1;
+    }
+
+    private static (int X, int Y) Read((int Xx, int Xy, int Yx, int Yy) way, (int X, int Y) direction)
+        => ((way.Xx * direction.X) + (way.Xy * direction.Y), (way.Yx * direction.X) + (way.Yy * direction.Y));
+
+    private static string Clean(string type) => type.Replace('\\', '/').Trim();
 
     /// <summary>One place in a line: where, how it was laid, and both halves of what agrees there.</summary>
     private static string Said(int rank, RoomCandidate where, RoomMisses misses)

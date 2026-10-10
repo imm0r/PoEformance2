@@ -199,6 +199,44 @@ public sealed class TilesetIndex
         return tiles;
     }
 
+    /// <summary>
+    /// Every line of a tile list, its includes' lines among them - the weight and the words with each tile - and the lists read, in the order read.
+    /// </summary>
+    /// <param name="read">How to get a file out of the install, by path.</param>
+    /// <param name="tst">The tile list's path.</param>
+    /// <returns>The entries, and each list's path with its text as the file has it - the whole of what a build draws from, for a capture to write.</returns>
+    public static (IReadOnlyList<TileListEntry> Entries, IReadOnlyList<(string Path, string Text)> Lists) EntriesOf(Func<string, byte[]?> read, string tst)
+    {
+        ArgumentNullException.ThrowIfNull(read);
+        ArgumentNullException.ThrowIfNull(tst);
+        var entries = new List<TileListEntry>();
+        var texts = new List<(string, string)>();
+        var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        void Walk(string path, int depth)
+        {
+            if (!seen.Add(path))
+            {
+                return;
+            }
+
+            byte[]? bytes = read(Slashed(path));
+            string text = bytes is { Length: > 0 } ? StatDescriptionFiles.Decode(bytes) : string.Empty;
+            texts.Add((Slashed(path), text));
+            TileList list = TileList.Parse(text);
+            entries.AddRange(list.Entries);
+            if (depth < MostIncludes)
+            {
+                foreach (string include in list.Includes)
+                {
+                    Walk(TilesetFile.Beside(path, include), depth + 1);
+                }
+            }
+        }
+
+        Walk(tst, 0);
+        return (entries, texts);
+    }
+
     /// <summary>Every tile a list names, its includes' tiles among them, as keys - memoised per list.</summary>
     private static List<string> Tiles(Func<string, byte[]?> read, string tst, Dictionary<string, List<string>> lists, int depth)
     {

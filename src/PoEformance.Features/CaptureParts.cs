@@ -107,6 +107,9 @@ public static class CaptureParts
     /// <summary>Every room of the area's set, each kind of its slots against the tiles the area's tilesets offer.</summary>
     public const string SlotCandidates = "slot-candidates";
 
+    /// <summary>The area's tile lists whole.</summary>
+    public const string TilesetLists = "tileset-lists";
+
     /// <summary>The survey of the area's entity maps for the rooms' doodads, every sighting listed.</summary>
     public const string Doodads = "doodads";
 
@@ -184,6 +187,9 @@ public static class CaptureParts
             "Every room of the area's set, each kind of its slots with the tiles the area's tilesets OFFER that answer it, by the search's rule - "
             + "one tile settles the kind by the files alone, several is the generator's choice - with a summary over the rooms and the arena rooms, "
             + "and every offered tile's definition after it. The measure of whether a boss room could be built without standing in its area."),
+        new(TilesetLists, "Area files", "the tile lists", CaptureReport.TilesetListsFile,
+            "The area's tile lists (.tst) whole, each master's and every list it includes: the weight the generator draws each tile by and the "
+            + "words after it. What a room is built from without the area, and where the words' meaning is to be read rather than guessed."),
 
         new(Doodads, "Rooms by doodads", "the doodads found", CaptureReport.DoodadsFile,
             "The survey of the area's entity maps for the rooms' doodads: each room's share, each path found and how many stand, "

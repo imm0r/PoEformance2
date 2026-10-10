@@ -78,6 +78,9 @@ public static class CaptureReport
     /// <summary>Every room of the area's set, each kind of its slots against the tiles the area's tilesets list - and those tiles' identities.</summary>
     public const string SlotCandidatesFile = "slot-candidates.txt";
 
+    /// <summary>The area's tile lists whole, includes followed - the weights and the words beside each tile.</summary>
+    public const string TilesetListsFile = "tileset-lists.txt";
+
     /// <summary>The survey of the entity maps for the rooms' doodads, and every sighting.</summary>
     public const string DoodadsFile = "doodads.txt";
 
@@ -835,6 +838,67 @@ public static class CaptureReport
 
     /// <summary>A tile's file name without folder or extension, for the candidate lists - the table at the end has the whole path.</summary>
     private static string TileName(string path) => Path.GetFileNameWithoutExtension(path.Replace('\\', '/'));
+
+    /// <summary>
+    /// The area's tile lists whole, each master's and every list it includes, under their paths - the weights the generator draws by and the words after each tile, which poe_data_tools reads as rotations and no further.
+    /// </summary>
+    /// <remarks>
+    /// WHAT A ROOM IS BUILT FROM WITHOUT THE AREA (RoomBuilder): the pool, its weights, and whatever the
+    /// words say about how a tile may be laid - a vocabulary nothing here has read yet, so the lists are
+    /// written as they are, for the words to be looked up in rather than guessed at.
+    /// </remarks>
+    public static string TilesetLists(Func<string, byte[]?> read, IReadOnlyList<string> loaded, IReadOnlyList<string>? masters = null)
+    {
+        ArgumentNullException.ThrowIfNull(read);
+        ArgumentNullException.ThrowIfNull(loaded);
+        var said = new StringBuilder();
+        var written = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        var body = new StringBuilder();
+        var lists = 0;
+        var entries = 0;
+        var words = new SortedDictionary<string, int>(StringComparer.OrdinalIgnoreCase);
+        List<string> named = AreaRoomSet.Masters(loaded, masters);
+        foreach (string master in named)
+        {
+            byte[]? bytes = read(master.Replace('\\', '/').Trim());
+            string? set = TilesetFile.Value(bytes is { Length: > 0 } ? StatDescriptionFiles.Decode(bytes) : null, "TileSet");
+            if (set is not { Length: > 0 })
+            {
+                body.Append("##### ").Append(master).AppendLine("  names no tileset");
+                continue;
+            }
+
+            (IReadOnlyList<TileListEntry> listed, IReadOnlyList<(string Path, string Text)> texts) = TilesetIndex.EntriesOf(read, TilesetFile.Beside(master, set));
+            foreach ((string path, string text) in texts)
+            {
+                if (!written.Add(path))
+                {
+                    continue;
+                }
+
+                lists++;
+                body.Append("##### ").Append(path).Append("  (").Append(master).AppendLine(")");
+                body.AppendLine(text.Length > 0 ? text.TrimEnd() : "(not in the install)");
+                body.AppendLine();
+            }
+
+            foreach (TileListEntry entry in listed)
+            {
+                entries++;
+                foreach (string word in entry.Words)
+                {
+                    words[word] = words.GetValueOrDefault(word) + 1;
+                }
+            }
+        }
+
+        said.Append(Say(lists)).Append(lists == 1 ? " tile list" : " tile lists").Append(" of ").Append(Say(named.Count)).Append(named.Count == 1 ? " master" : " masters")
+            .Append(", ").Append(Say(entries)).AppendLine(" tile lines - each list whole: an optional weight, the tile, then the words after it");
+        said.Append("words after the tiles, how often: ").AppendLine(words.Count == 0 ? "none" : string.Join(", ", words.Select(one => $"{one.Key} x{one.Value}")));
+        said.AppendLine();
+        said.Append(body);
+        return said.ToString();
+    }
 
     /// <summary>
     /// The entities each place hit, by id - so a place in rooms-placed.txt can be held against the sightings in doodads.txt entity by entity.

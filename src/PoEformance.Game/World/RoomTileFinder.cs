@@ -132,7 +132,10 @@ public static class RoomTileFinder
                     kindOf[want] = kind;
                 }
 
-                slots.Add(new Slot(column, line, kind, slot.Width > 1 || slot.Height > 1, slot.Width, slot.Height));
+                // THE FOOTPRINT'S FIRST CELL, not the record's: a record may sit at any corner of its footprint
+                // (RoomSlot.Origin) - Oasis's boss arena is recorded at its last column and line.
+                (int left, int top) = slot.Corner(column, line);
+                slots.Add(new Slot(left, top, kind, slot.Width > 1 || slot.Height > 1, slot.Width, slot.Height));
             }
         }
 
@@ -686,6 +689,6 @@ public static class RoomTileFinder
     private static RoomDoodadPlace Place(RoomTilePlace place)
         => new(place.Where, 0, 0, 0f, []) { Anchor = place.Anchor, AnchorLaid = place.AnchorLaid, TilesAgree = place.Where.TilesAgree };
 
-    /// <summary>One slot of the room: where it is, which kind it is, and whether it is bigger than one tile.</summary>
+    /// <summary>One slot of the room: the first cell of its footprint, which kind it is, and whether it is bigger than one tile.</summary>
     private readonly record struct Slot(int Column, int Line, int Kind, bool Big, int Width, int Height);
 }

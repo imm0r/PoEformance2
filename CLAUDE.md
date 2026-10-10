@@ -187,7 +187,18 @@ ground-and-tile search over the recording's terrain, each laid tile read from th
 ranked against the search's list - the measure of what the tiles alone can place. `slot-candidates.txt`
 answers the other question, which tiles the area's tilesets OFFER for each kind of slot in every room
 of the set: a room whose every kind one tile answers could be built without standing in its area,
-and a kind several answer is where the generator chose. Two captures of one area forty
+and a kind several answer is where the generator chose. `orientation-replay.txt` is how it was
+settled which side of a turned tile meets which side of a turned slot - 180 slots of Oasis's
+placed rooms, all 64 readings tried, one of them missing nothing that is an orientation (see
+`SlotWants`). `origin-replay.txt` settled what a big slot's 24th number is: which corner of its
+footprint the record sits at (`RoomSlot.Origin`) - Oasis's boss arena is recorded at its LAST column
+and line, and a rim tile's footprint reaches one tile past the room's grid. Every reader that took
+the record for the footprint's first cell was wrong for three corners of four; the tile placing,
+the build and the replays now go through `RoomSlot.Corner`. `build-replay.txt` builds each placed
+room from the tileset alone (`RoomBuilder`, the Monster Book's "built from the tileset") and holds
+it slot by slot against the tiles the game laid: a settled slot must come out the game's file, a
+slot with the game's file its way or another way the slot's sides allow. `tileset-lists.txt`
+carries the tile lists whole, weights and the words after each tile included. Two captures of one area forty
 minutes apart are how it was learned that the power-line pieces and checkpoints come and go
 with play while the plain props never move; hold a finder change against a capture before
 asking for a screenshot. The reason they come and go is the network bubble: a scripted
