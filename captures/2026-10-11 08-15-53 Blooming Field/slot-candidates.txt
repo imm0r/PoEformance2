@@ -1,0 +1,564 @@
+53 rooms of the area's set against 245 tiles its tilesets list - 1 master, lists Metadata/Terrain/Maps/BloomingField/tiles.tst
+Each kind of slot once with the tiles alike to it by the search's rule (SlotWants): the size either way round, the tag where the slot names one, every edge and ground type the slot names among the tile's. One tile alike settles the kind by the files; several is the generator's choice.
+
+summary: 0 of 53 rooms settled by the files alone (every kind of slot one tile) · arena rooms 0 of 0 · slots settled 13 of 747 · tiles that did not read 0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/BrambleThinwall/Cliff_Cv_Bramble_01.arm  -  10 slots of 6 kinds · one tile answers 0 kinds (0 slots), several 5, none 1
+  4 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 edges [-, woods_cliff, woods_cliff, bramble_thinwall] grounds [-, -, -, woods_cliff] -> 4 tiles: thinwall_CvMM_01, thinwall_StMM_01, thinwall_CvMM_01, thinwall_StMM_01
+  1 slot 1x1 edges [-, -, bramble_thinwall, bramble_thinwall] grounds [-, -, -, -] -> 14 tiles
+  1 slot 1x1 edges [-, -, -, bramble_thinwall] grounds [-, -, -, -] -> 16 tiles
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/BrambleThinwall/Ledge_Cc_Bramble_01.arm  -  14 slots of 6 kinds · one tile answers 0 kinds (0 slots), several 6, none 0
+  5 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+  1 slot (big) 3x3 edges [-, bramble_thinwall, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 15 tiles
+  4 slots 1x1 edges [-, -, -, -] grounds [-, -, -, -] -> 23 tiles
+  1 slot 1x1 edges [-, -, bramble_thinwall, bramble_thinwall] grounds [-, -, -, -] -> 14 tiles
+  1 slot 1x1 edges [-, -, -, bramble_thinwall] grounds [-, -, -, -] -> 16 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_Cc_01.arm  -  9 slots of 4 kinds · one tile answers 0 kinds (0 slots), several 2, none 2
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  5 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+  1 slot (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_Cc_02.arm  -  9 slots of 4 kinds · one tile answers 0 kinds (0 slots), several 2, none 2
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  5 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+  1 slot (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_Cv_01.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 1, none 2
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_Cv_02.arm  -  9 slots of 4 kinds · one tile answers 0 kinds (0 slots), several 2, none 2
+  5 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_Cv_Ledge_01.arm  -  9 slots of 6 kinds · one tile answers 0 kinds (0 slots), several 5, none 1
+  2 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  1 slot (big) 3x3 edges [-, bramble_thinwall, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 15 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 edges [-, woods_cliff, woods_cliff, bramble_thinwall] grounds [-, -, -, woods_cliff] -> 4 tiles: thinwall_CvMM_01, thinwall_StMM_01, thinwall_CvMM_01, thinwall_StMM_01
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_Cv_Ledge_02.arm  -  9 slots of 6 kinds · one tile answers 0 kinds (0 slots), several 5, none 1
+  2 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 edges [-, woods_cliff, woods_cliff, bramble_thinwall] grounds [-, -, -, woods_cliff] -> 4 tiles: thinwall_CvMM_01, thinwall_StMM_01, thinwall_CvMM_01, thinwall_StMM_01
+  1 slot (big) 3x3 edges [-, bramble_thinwall, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 15 tiles
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_St_01.arm  -  10 slots of 6 kinds · one tile answers 0 kinds (0 slots), several 5, none 1
+  1 slot 1x1 edges [-, -, -, bramble_thinwall] grounds [-, -, -, -] -> 16 tiles
+  2 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  1 slot 1x1 edges [-, -, bramble_thinwall, bramble_thinwall] grounds [-, -, -, -] -> 14 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 edges [-, woods_cliff, woods_cliff, bramble_thinwall] grounds [-, -, woods_cliff, woods_cliff] -> 2 tiles: thinwall_StMM_01, thinwall_StMM_01
+  3 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_St_02.arm  -  9 slots of 5 kinds · one tile answers 0 kinds (0 slots), several 2, none 3
+  3 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_St_03.arm  -  9 slots of 7 kinds · one tile answers 0 kinds (0 slots), several 5, none 2
+  1 slot 1x1 edges [-, -, -, bramble_thinwall] grounds [-, -, -, -] -> 16 tiles
+  1 slot (big) 2x2 edges [-, -, bramble_thinwall, bramble_thinwall] grounds [-, -, -, -] -> 6 tiles: curves_Cv_01, curves_St_01, BrambleBroadleafGrass_A1, curves_Cv_01, curves_St_01, BrambleBroadleafGrass_A1
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 0 tiles
+  1 slot (big) 1x2 door edges [-, -, bramble_thinwall, bramble_thinwall] grounds [-, -, -, -] -> 2 tiles: WideDoor_01, WideDoor_01
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 edges [-, woods_cliff, woods_cliff, bramble_thinwall] grounds [-, -, woods_cliff, woods_cliff] -> 2 tiles: thinwall_StMM_01, thinwall_StMM_01
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_Cc_01.arm  -  9 slots of 4 kinds · one tile answers 0 kinds (0 slots), several 2, none 2
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  5 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+  1 slot (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_Cc_02.arm  -  9 slots of 4 kinds · one tile answers 0 kinds (0 slots), several 2, none 2
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  5 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+  1 slot (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_Cv_01.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 1, none 2
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_Cv_02.arm  -  9 slots of 4 kinds · one tile answers 0 kinds (0 slots), several 2, none 2
+  5 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_Cv_Ledge_01.arm  -  9 slots of 5 kinds · one tile answers 0 kinds (0 slots), several 3, none 2
+  2 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  3 slots (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_Cv_Ledge_02.arm  -  9 slots of 6 kinds · one tile answers 0 kinds (0 slots), several 4, none 2
+  2 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_St_01.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 2, none 1
+  3 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  3 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  3 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_St_02.arm  -  9 slots of 5 kinds · one tile answers 0 kinds (0 slots), several 2, none 3
+  3 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_St_03.arm  -  9 slots of 4 kinds · one tile answers 0 kinds (0 slots), several 1, none 3
+  4 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 0 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_St_Ledge_01.arm  -  9 slots of 6 kinds · one tile answers 0 kinds (0 slots), several 4, none 2
+  2 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  1 slot (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 edges [woodscliff_height, woods_cliff, woods_cliff, woods_ledge] grounds [-, -, woods_cliff, woods_cliff] -> 2 tiles: StSS_01, StMS_01
+  2 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+  1 slot (big) 3x3 edges [-, -, woodscliff_height, woodscliff_height] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Crowbell_Full_1.arm  -  94 slots of 11 kinds · one tile answers 3 kinds (4 slots), several 4, none 4
+  32 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+  14 slots (big) 3x3 edges [-, -, woodscliff_height, woodscliff_height] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+  7 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+  19 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 CairnBrecon edges [-, -, -, -] grounds [-, -, -, -] -> 1 tile: CairnBrecon
+  2 slots (big) 3x3 edges [woodscliff_height, woods_cliff, woods_cliff, woods_ledge] grounds [-, -, woods_cliff, woods_cliff] -> 2 tiles: StSS_01, StMS_01
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+  5 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 0 tiles
+  9 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 GrassHole edges [-, -, -, -] grounds [-, -, -, -] -> 1 tile: GrassHole_01
+  1 slot (big) 9x12 arena edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 1 tile: DolmenDeAzutan_03
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Crowbell_Full_3.arm  -  94 slots of 11 kinds · one tile answers 3 kinds (5 slots), several 4, none 4
+  23 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+  12 slots (big) 3x3 edges [-, -, woodscliff_height, woodscliff_height] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+  8 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+  18 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 CairnBrecon edges [-, -, -, -] grounds [-, -, -, -] -> 1 tile: CairnBrecon
+  2 slots (big) 3x3 edges [woodscliff_height, woods_cliff, woods_cliff, woods_ledge] grounds [-, -, woods_cliff, woods_cliff] -> 2 tiles: StSS_01, StMS_01
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+  7 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 0 tiles
+  17 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  3 slots (big) 3x3 GrassHole edges [-, -, -, -] grounds [-, -, -, -] -> 1 tile: GrassHole_01
+  1 slot (big) 9x12 arena edges [-, -, -, wildcard] grounds [-, -, -, -] -> 1 tile: DolmenDeAzutan_01
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Entrance_Graveyard_1.arm  -  25 slots of 6 kinds · one tile answers 1 kinds (2 slots), several 2, none 3
+  9 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+  4 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  3 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  4 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+  3 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 0 tiles
+  2 slots (big) 3x3 GrassHole edges [-, -, -, -] grounds [-, -, -, -] -> 1 tile: GrassHole_01
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Entrance_Graveyard_2.arm  -  25 slots of 6 kinds · one tile answers 1 kinds (1 slots), several 2, none 3
+  5 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  3 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  3 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 0 tiles
+  1 slot (big) 3x3 GrassHole edges [-, -, -, -] grounds [-, -, -, -] -> 1 tile: GrassHole_01
+  10 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+  3 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/bramble_03.arm  -  8 slots of 3 kinds · one tile answers 1 kinds (1 slots), several 2, none 0
+  6 slots 1x1 edges [-, -, -, bramble_thinwall] grounds [-, -, -, -] -> 16 tiles
+  1 slot (big) 2x2 StonesB edges [-, -, -, -] grounds [-, -, -, -] -> 1 tile: GroundStonesB_01
+  1 slot 1x1 edges [-, -, bramble_thinwall, bramble_thinwall] grounds [-, -, -, -] -> 14 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/bramble_trees_01.arm  -  3 slots of 2 kinds · one tile answers 0 kinds (0 slots), several 2, none 0
+  2 slots 1x1 edges [-, -, -, bramble_thinwall] grounds [-, -, -, -] -> 16 tiles
+  1 slot (big) 2x2 edges [-, -, bramble_thinwall, bramble_thinwall] grounds [-, -, -, -] -> 6 tiles: curves_Cv_01, curves_St_01, BrambleBroadleafGrass_A1, curves_Cv_01, curves_St_01, BrambleBroadleafGrass_A1
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/Fill_01.arm  -  9 slots of 1 kinds · one tile answers 0 kinds (0 slots), several 1, none 0
+  9 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/Fill_OuterLedge_Cc_01.arm  -  9 slots of 2 kinds · one tile answers 0 kinds (0 slots), several 1, none 1
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+  3 slots (big) 3x3 edges [-, -, woodscliff_height, woodscliff_height] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/Fill_OuterLedge_Cv_01.arm  -  9 slots of 2 kinds · one tile answers 0 kinds (0 slots), several 1, none 1
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+  3 slots (big) 3x3 edges [-, -, woodscliff_height, woodscliff_height] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/Fill_OuterLedge_End_01.arm  -  9 slots of 2 kinds · one tile answers 0 kinds (0 slots), several 1, none 1
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+  3 slots (big) 3x3 edges [-, -, woodscliff_height, woodscliff_height] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/Fill_OuterLedge_St_01.arm  -  9 slots of 2 kinds · one tile answers 0 kinds (0 slots), several 1, none 1
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+  3 slots (big) 3x3 edges [-, -, woodscliff_height, woodscliff_height] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/Fill_Outer_01.arm  -  9 slots of 1 kinds · one tile answers 0 kinds (0 slots), several 1, none 0
+  9 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/stones_4.arm  -  4 slots of 1 kinds · one tile answers 0 kinds (0 slots), several 1, none 0
+  4 slots (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/ForcedRare_1.arm  -  104 slots of 5 kinds · one tile answers 0 kinds (0 slots), several 2, none 3
+  85 slots (big) 3x3 edges [-, -, -, -] grounds [woods_cliff, woods_cliff, woods_cliff, woods_cliff] -> 7 tiles
+  6 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, woods_cliff, woods_cliff] -> 0 tiles
+  3 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, woods_cliff, woods_cliff, woods_cliff] -> 0 tiles
+  8 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 bramble edges [-, -, woods_cliff, woods_cliff] grounds [-, -, -, woods_cliff] -> 0 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/door_Ledge_Cc_01.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  1 slot (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/door_Ledge_Cv_01.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+  1 slot (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/door_Ledge_St_01.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+  1 slot (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_Cc_01.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  1 slot (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_Cc_02.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+  1 slot (big) 3x3 edges [-, -, woods_slope, woods_slope] grounds [-, -, -, -] -> 5 tiles: Cc_01, Cv_01, CvM_CvM_02, St_01, Road_LedgeLedge_01
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_Cc_03.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+  1 slot (big) 3x3 edges [-, -, woods_slope, woods_slope] grounds [-, -, -, -] -> 5 tiles: Cc_01, Cv_01, CvM_CvM_02, St_01, Road_LedgeLedge_01
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_Cv_01.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+  1 slot (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_Cv_02.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+  1 slot (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_Cv_03.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  1 slot (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_Cv_04.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+  1 slot (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_St_01.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+  1 slot (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_St_02.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+  1 slot (big) 3x3 edges [-, -, woods_slope, woods_slope] grounds [-, -, -, -] -> 5 tiles: Cc_01, Cv_01, CvM_CvM_02, St_01, Road_LedgeLedge_01
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_St_03.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  2 slots (big) 3x3 edges [-, -, woods_ledge, woods_slope] grounds [-, -, -, -] -> 5 tiles: CcM_CcM_01, CvM_CvM_01, CvM_CvM_02, StM_StM_01, Road_LedgeSlope_01
+  1 slot (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Mission_1.arm  -  9 slots of 2 kinds · one tile answers 0 kinds (0 slots), several 1, none 1
+  8 slots (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+  1 slot (big) 3x3 missiontile edges [-, -, -, -] grounds [-, -, -, -] -> 0 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/OverlayBramble/thinwall_overlay_1.arm  -  4 slots of 2 kinds · one tile answers 0 kinds (0 slots), several 2, none 0
+  3 slots 1x1 edges [-, -, -, bramble_thinwall] grounds [-, -, -, -] -> 16 tiles
+  1 slot (big) 3x3 edges [bramble_thinwall, bramble_thinwall, bramble_thinwall, bramble_thinwall] grounds [-, -, -, -] -> 2 tiles: curves_Quad_01, curves_Quad_01
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/OverlayBramble/thinwall_overlay_2.arm  -  2 slots of 2 kinds · one tile answers 0 kinds (0 slots), several 2, none 0
+  1 slot (big) 4x4 edges [-, -, bramble_thinwall, bramble_thinwall] grounds [-, -, -, -] -> 4 tiles: BrambleBroadleafGrass_DAE1, BrambleBroadleafGrass_DC1, BrambleBroadleafGrass_DAE1, BrambleBroadleafGrass_DC1
+  1 slot 1x1 edges [-, -, -, bramble_thinwall] grounds [-, -, -, -] -> 16 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/OverlayBramble/thinwall_overlay_6.arm  -  4 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  1 slot (big) 1x2 door edges [-, -, bramble_thinwall, bramble_thinwall] grounds [-, -, -, -] -> 2 tiles: WideDoor_01, WideDoor_01
+  1 slot (big) 3x3 edges [-, bramble_thinwall, bramble_thinwall, bramble_thinwall] grounds [-, -, -, -] -> 4 tiles: curves_Quad_01, curves_Tri_01, curves_Quad_01, curves_Tri_01
+  2 slots 1x1 edges [-, -, -, bramble_thinwall] grounds [-, -, -, -] -> 16 tiles
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/OverlayLedge/tile_overlay_02.arm  -  4 slots of 2 kinds · one tile answers 0 kinds (0 slots), several 2, none 0
+  3 slots (big) 3x3 edges [-, -, woods_ledge, woods_ledge] grounds [-, -, -, -] -> 49 tiles
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [-, -, -, -] -> 163 tiles
+
+##### the tilesets' tiles, each as a room's slot asks about it - tab-separated, or why it did not read (245)
+path	width	height	tag	edge down	edge right	edge up	edge left	ground down-left	ground down-right	ground up-right	ground up-left
+Metadata/Terrain/Blank.tdt	1	1									
+Metadata/Terrain/Woods/HuntingGrounds/forced_BlankGrass1.tdt	1	1									
+Metadata/Terrain/Woods/HuntingGrounds/forced_BlankGrass2.tdt	1	1									
+Metadata/Terrain/Woods/HuntingGrounds/forced_BlankGrass3.tdt	1	1									
+Metadata/Terrain/Woods/AreaTransitions/Bramble_Cnr_transition_01.tdt	6	9	transition2	Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/AreaTransitions/CliffRoad_Cnr_transition_01.tdt	6	9	transition1	Metadata/Terrain/wildcard.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Features_Cairns/DolmenDeAzutan_01.tdt	9	12	arena	Metadata/Terrain/wildcard.et							
+Metadata/Terrain/Woods/Features_Cairns/DolmenDeAzutan_03.tdt	9	12	arena			Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Features_Cairns/CairnBrecon.tdt	3	3	CairnBrecon								
+Metadata/Terrain/Woods/Features_Cairns/siljan_01.tdt	3	3	siljan								
+Metadata/Terrain/Woods/Features_Cairns/GrassHole_01.tdt	3	3	GrassHole								
+Metadata/Terrain/Woods/Features_Cairns/CliffBell_01.tdt	6	3	bell		Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Feature_Misc/GroundStonesA_01.tdt	4	3	StonesA								
+Metadata/Terrain/Woods/Feature_Misc/GroundStonesB_01.tdt	2	2	StonesB								
+Metadata/Terrain/Woods/Cliff/Brambles/Fill_01.tdt	3	3	bramble					Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Fill_01.tdt	3	3						Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/HuntingGrounds/RoadCnrForced.tdt	1	1	RoadCnrForced	Metadata/Terrain/wildcard.et	Metadata/Terrain/wildcard.et				Metadata/Terrain/Woods/Road/roadside.gt		
+Metadata/Terrain/Woods/HuntingGrounds/RoadStrForced.tdt	1	1	RoadStrForced	Metadata/Terrain/wildcard.et	Metadata/Terrain/wildcard.et		Metadata/Terrain/wildcard.et	Metadata/Terrain/Woods/Road/roadside.gt	Metadata/Terrain/Woods/Road/roadside.gt		
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/Stairs/BrambleStair_CcSM_02_Cnr.tdt	3	3	Cnr	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/wildcard.et	Metadata/Terrain/wildcard.et				Metadata/Terrain/Woods/Road/roadside.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_CcWM_01_Cnr.tdt	3	3	Cnr	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/wildcard.et	Metadata/Terrain/wildcard.et				Metadata/Terrain/Woods/Road/roadside.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_CcWW_01_Cnr.tdt	3	3	Cnr	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/wildcard.et	Metadata/Terrain/wildcard.et				Metadata/Terrain/Woods/Road/roadside.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/Stairs/BrambleStair_CcSS_02_Cnr.tdt	3	3	Cnr	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/wildcard.et	Metadata/Terrain/wildcard.et				Metadata/Terrain/Woods/Road/roadside.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/curves_Cv_01.tdt	2	2			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/curves_Cv_02.tdt	2	3			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/curves_Cv_03.tdt	3	3			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/curves_Cv_04.tdt	3	2			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et				Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/curves_Quad_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/curves_St_01.tdt	2	2		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/curves_St_02.tdt	2	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/curves_St_03.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/curves_St_04.tdt	1	2		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/curves_Tri_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/curves_Tri_02.tdt	3	2			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Door_01.tdt	1	1		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/End_01.tdt	1	1		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et				Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Quad_01.tdt	1	1		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/St_01.tdt	1	1		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/St_02.tdt	1	1		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/St_03.tdt	1	1		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Cv_1.tdt	1	1				Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/thinwall_CvMM_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/thinwall_ledge_CvMM_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/thinwall_ledge_CvMM_02.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/thinwall_ledge_StMM_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et		Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/thinwall_ledge_StMM_02.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/thinwall_ledge_StMM_03.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/thinwall_StMM_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Tri_01.tdt	1	1			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/WideDoor_01.tdt	1	2	door	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/thinwall_CcMM_01.tdt	3	3		Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/BrambleBroadleafGrass_A1.tdt	2	2				Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/BrambleBroadleafGrass_B1.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/BrambleBroadleafGrass_C1.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/BrambleBroadleafGrass_D1.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/BrambleBroadleafGrass_DAE1.tdt	4	4		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/BrambleBroadleafGrass_DC1.tdt	4	4			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/BrambleBroadleafGrass_E1.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et					
+Metadata/Terrain/Woods/Cliff/CcMM_01.tdt	3	3		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt		Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/CcMS_01.tdt	3	3		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt		Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/CcMW_01.tdt	3	3		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/CcSS_01.tdt	3	3		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt		Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/CcSW_01.tdt	3	3		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/CcWW_01.tdt	3	3		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/CvMM_01.tdt	3	3				Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/CvMS_01.tdt	3	3				Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/CvMW_01.tdt	3	3				Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/CvSS_01.tdt	3	3				Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/CvSW_01.tdt	3	3				Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/CvWW_01.tdt	3	3				Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/StMM_01.tdt	3	3			Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/StMS_01.tdt	3	3			Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/StMW_01.tdt	3	3			Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/cliff_trim.gt		Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/StSS_01.tdt	3	3			Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/StSW_01.tdt	3	3			Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/StWW_01.tdt	3	3			Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/CcMM_01.tdt	3	3		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt		Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/CcMS_01.tdt	3	3		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt		Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/CcMW_01.tdt	3	3		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/CcSS_01.tdt	3	3		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt		Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/CcSW_01.tdt	3	3		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/CcWW_01.tdt	3	3		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/CvMM_01.tdt	3	3				Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/CvMS_01.tdt	3	3				Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/CvMW_01.tdt	3	3				Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/CvSS_01.tdt	3	3				Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/CvSW_01.tdt	3	3				Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/CvWW_01.tdt	3	3				Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/StMM_01.tdt	3	3			Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/StMS_01.tdt	3	3			Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/StMW_01.tdt	3	3			Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/cliff_trim.gt		Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/StSS_01.tdt	3	3			Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/StSW_01.tdt	3	3			Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/StWW_01.tdt	3	3			Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff_Ledge/CvMM_01.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff_Ledge/CvMM_02.tdt	3	3		Metadata/Terrain/Woods/Ledge/woods_ledge.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff_Ledge/StSS_01.tdt	3	3		Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woodscliff_height.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff_Ledge/StMS_01.tdt	3	3		Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woodscliff_height.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_CcMM_01.tdt	3	3		Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et						
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_CcSM_01.tdt	3	3		Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et						
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_CcSS_01.tdt	3	3		Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et						
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_CcSW_01.tdt	3	3		Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et						
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_CcWM_01.tdt	3	3		Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et						
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_CcWW_01.tdt	3	3		Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et						
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_CvMM_01.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_CvMW_01.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_CvSM_01.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_CvSS_01.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_CvSW_01.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_CvWW_01.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_StMM_01.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et		Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_StMW_01.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et		Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_StSM_01.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et		Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_StSS_01.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et		Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_StSW_01.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et		Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/BrambleLedge_StWW_01.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et		Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/Stairs/BrambleStair_CcSM_02.tdt	3	3		Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et						
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/Stairs/BrambleStair_CcSS_02.tdt	3	3		Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et						
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/Stairs/BrambleStair_CcSW_02.tdt	3	3		Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et						
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/Stairs/BrambleStair_CvMM_02.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/Stairs/BrambleStair_CvMW_02.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/Stairs/BrambleStair_CvSW_02.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/Stairs/BrambleStair_CvWW_02.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/Stairs/BrambleStair_StMM_02.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et		Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/Stairs/BrambleStair_StSW_02.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et		Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/BloomingFields/Ledge/Stairs/BrambleStair_StMW_02.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et		Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/Ledge/BrambleThinwall/CvMM_thinwallCV_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt			
+Metadata/Terrain/Woods/Ledge/BrambleThinwall/CvSS_thinwallCV_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt			
+Metadata/Terrain/Woods/Ledge/BrambleThinwall/CvWW_thinwallCV_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt			
+Metadata/Terrain/Maps/BloomingField/Tiles/Slope/Cc_01.tdt	3	3		Metadata/Terrain/Woods/Slope/woods_slope.et	Metadata/Terrain/Woods/Slope/woods_slope.et						
+Metadata/Terrain/Maps/BloomingField/Tiles/Slope/CcM_CcM_01.tdt	3	3		Metadata/Terrain/Woods/Slope/woods_slope.et			Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Maps/BloomingField/Tiles/Slope/Cv_01.tdt	3	3				Metadata/Terrain/Woods/Slope/woods_slope.et	Metadata/Terrain/Woods/Slope/woods_slope.et				
+Metadata/Terrain/Maps/BloomingField/Tiles/Slope/CvM_CvM_01.tdt	3	3				Metadata/Terrain/Woods/Slope/woods_slope.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Maps/BloomingField/Tiles/Slope/CvM_CvM_02.tdt	3	3		Metadata/Terrain/Woods/Slope/woods_slope.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Slope/woods_slope.et				
+Metadata/Terrain/Maps/BloomingField/Tiles/Slope/St_01.tdt	3	3			Metadata/Terrain/Woods/Slope/woods_slope.et		Metadata/Terrain/Woods/Slope/woods_slope.et				
+Metadata/Terrain/Maps/BloomingField/Tiles/Slope/StM_StM_01.tdt	3	3		Metadata/Terrain/Woods/Slope/woods_slope.et		Metadata/Terrain/Woods/Ledge/woods_ledge.et					
+Metadata/Terrain/Woods/Cliff/Height_Cc_01.tdt	3	3						Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Height_Cv_01.tdt	3	3						Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Height_St_01.tdt	3	3						Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Height_Cv_Cv_01.tdt	3	3						Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/HuntingGrounds/TreesStumps_rgsx6_01_HGgrass.tdt	2	2	rgsx6_01								
+Metadata/Terrain/Woods/HuntingGrounds/TreesStumps_rgsx6_02_HGgrass.tdt	2	2	rgsx6_02								
+Metadata/Terrain/Woods/HuntingGrounds/Ezomyte_FillA_04.tdt	3	3	ezomyte_feature								
+Metadata/Terrain/Woods/HuntingGrounds/Ezomyte_FillA_06.tdt	6	6	ezomyte_special_feature		Metadata/Terrain/wildcard.et						
+Metadata/Terrain/Woods/HuntingGrounds/Remains_05.tdt	3	3	ezomyte_feature								
+Metadata/Terrain/Woods/HuntingGrounds/RitualClearing01.tdt	9	9	ritual_site								
+Metadata/Terrain/Woods/AreaTransitions/CanopyRoadTransition_01.tdt	9	9	Canopy	Metadata/Terrain/Woods/Cliff/woods_cliff_facingvirtual.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/curves_Cv_01.tdt	2	2			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/curves_Cv_02.tdt	2	3			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/curves_Cv_03.tdt	3	3			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/curves_Cv_04.tdt	3	2			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et				Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/curves_Quad_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/curves_St_01.tdt	2	2		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/curves_St_02.tdt	2	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/curves_St_03.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/curves_St_04.tdt	1	2		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/curves_Tri_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/curves_Tri_02.tdt	3	2			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/Cv_1.tdt	1	1				Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/Door_01.tdt	1	1		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/End_01.tdt	1	1		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et				Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/Quad_01.tdt	1	1		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/St_01.tdt	1	1		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/St_02.tdt	1	1		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/St_03.tdt	1	1		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_CcMM_01.tdt	3	3		Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_CliffRoadBramble_Cv_01_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_CliffRoadBramble_Cv_02.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_CliffRoadBramble_St_01_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_CvMM_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_ledge_CvMM_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_ledge_CvMM_02.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_ledge_StMM_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et		Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_ledge_StMM_02.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_ledge_StMM_03.tdt	3	3			Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_Road_Cc_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Road/road_fields.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_Road_Cc_02.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Road/road_fields.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_Road_St_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Road/road_fields.et		Metadata/Terrain/Woods/Road/road_fields.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_Road_St_02.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Road/road_fields.et				
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_RoadJoinCliffBramble_Cv_02.tdt	3	3		Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwall_StMM_01.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/Tri_01.tdt	1	1			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/WideDoor_01.tdt	1	2	door	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/Broadleaf/BrambleBroadleafGrass_A1.tdt	2	2				Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt	
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/Broadleaf/BrambleBroadleafGrass_B1.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/Broadleaf/BrambleBroadleafGrass_C1.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/Broadleaf/BrambleBroadleafGrass_D1.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/Broadleaf/BrambleBroadleafGrass_DAE1.tdt	4	4		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et					
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/Broadleaf/BrambleBroadleafGrass_DC1.tdt	4	4			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et	Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et			Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/thinwalltrim.gt
+Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/Broadleaf/BrambleBroadleafGrass_E1.tdt	3	3		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et		Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et					
+Metadata/Terrain/Woods/Cliff/X_01.tdt	3	3		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.gt		Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Cliff/Brambles/Fill_02.tdt	3	3	bramble					Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/CliffRoad_Cc_01_01.tdt	3	3		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt		Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/CliffRoad_Cv_01_01.tdt	3	3				Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/CliffRoad_St_01_01.tdt	3	3			Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/RoadJoinCliff_Cv_01.tdt	3	3			Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/RoadJoinCliff_Cv_02.tdt	3	3		Metadata/Terrain/Woods/Road/road_fields.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/RoadJoinCliff_St_01.tdt	3	3		Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/CliffRoad_StSS_Ledge_01.tdt	3	3		Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/Cliff/woodscliff_height.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/CliffRoad_StSS_Slope_01.tdt	3	3		Metadata/Terrain/Woods/Slope/woods_slope.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/Cliff/woodscliff_height.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/Bramble/CliffRoadBramble_Cc_01_01.tdt	3	3		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt		Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/Bramble/CliffRoadBramble_Cv_01_01.tdt	3	3				Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/Bramble/CliffRoadBramble_St_01_01.tdt	3	3			Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/Bramble/RoadJoinCliffBramble_Cv_01.tdt	3	3			Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/Bramble/RoadJoinCliffBramble_Cv_02.tdt	3	3		Metadata/Terrain/Woods/Road/road_fields.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/Bramble/RoadJoinCliffBramble_St_01.tdt	3	3		Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/Road/Road_Cc_01_01.tdt	3	3				Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Road/road_fields.et				
+Metadata/Terrain/Woods/Road/Road_LedgeLedge_01.tdt	3	3		Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Slope/woods_slope.et	Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Slope/woods_slope.et				
+Metadata/Terrain/Woods/Road/Road_LedgeSlope_01.tdt	3	3		Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Slope/woods_slope.et	Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/Road/Road_SlopeSlope_01.tdt	3	3		Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et	Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Ledge/woods_ledge.et				
+Metadata/Terrain/Woods/Road/Road_St_01_01.tdt	3	3			Metadata/Terrain/Woods/Road/road_fields.et		Metadata/Terrain/Woods/Road/road_fields.et				
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_01.tdt	6	3		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/Cliff/woods_cliff.gt			Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_02.tdt	3	6		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt		Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_03.tdt	3	3	rc_03	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt		Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_04.tdt	6	3		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/Cliff/woods_cliff.gt			Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_05.tdt	3	3		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt		Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_06.tdt	6	3		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/Cliff/woods_cliff.gt			Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_07.tdt	2	3			Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_08.tdt	6	3				Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_09.tdt	6	3		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/Road/road_fields.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.gt			
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_10.tdt	3	3			Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/Road/roadside.gt		Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_11.tdt	3	6		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/Cliff/woods_cliff.gt			Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_12.tdt	3	3			Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_13a.tdt	3	6	13a	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/wildcard.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/Cliff/woods_cliff.gt			Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_13b.tdt	1	3	13b				Metadata/Terrain/wildcard.et				
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_14.tdt	6	3		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/Cliff/woods_cliff.gt			
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_15.tdt	6	3		Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_16.tdt	6	3		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/Cliff/woods_cliff.gt			Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_17.tdt	6	3		Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_18.tdt	6	3		Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Road/roadside.gt	Metadata/Terrain/Woods/Road/roadside.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_19.tdt	6	3		Metadata/Terrain/Woods/Road/road_fields.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_20.tdt	6	3		Metadata/Terrain/Woods/Road/road_fields.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_21.tdt	6	3		Metadata/Terrain/Woods/Road/road_fields.et		Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/Cliff/cliff_trim.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_22.tdt	3	6		Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et			Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et		Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt	Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_23.tdt	6	6			Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Cliff/woods_cliff.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_Cc_01.tdt	2	2	cliffCc		Metadata/Terrain/wildcard.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/CliffRoad_RC_Cv_01.tdt	2	2	cliffCv		Metadata/Terrain/wildcard.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et	Metadata/Terrain/Woods/CliffRoad/woods_cliffroad.et				Metadata/Terrain/Woods/Cliff/woods_cliff.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/Road_RC_01.tdt	3	3			Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Road/road_fields.et					Metadata/Terrain/Woods/Road/roadside.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/Road_RC_02.tdt	3	3	RC_02	Metadata/Terrain/Woods/Road/road_fields.et		Metadata/Terrain/Woods/Road/road_fields.et					Metadata/Terrain/Woods/Road/roadside.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/Road_RC_04.tdt	3	3		Metadata/Terrain/Woods/Road/road_fields.et		Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Road/road_fields.et				Metadata/Terrain/Woods/Road/roadside.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/Road_RC_05.tdt	3	3	RC_05		Metadata/Terrain/Woods/Road/road_fields.et		Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Road/roadside.gt			
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/Road_RC_06.tdt	3	3			Metadata/Terrain/Woods/Road/road_fields.et		Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Road/roadside.gt	Metadata/Terrain/Woods/Road/roadside.gt		
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/Road_RC_08.tdt	3	6		Metadata/Terrain/Woods/Road/road_fields.et			Metadata/Terrain/Woods/Road/road_fields.et				
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/Road_RC_Cc_01.tdt	2	2	Cc		Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/wildcard.et			Metadata/Terrain/Woods/Road/roadside.gt	
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/Road_RC_Cv_01.tdt	1	1	Cv	Metadata/Terrain/Woods/Road/road_fields.et		Metadata/Terrain/wildcard.et	Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Road/roadside.gt	Metadata/Terrain/Woods/Road/roadside.gt		Metadata/Terrain/Woods/Road/roadside.gt
+Metadata/Terrain/Woods/CliffRoad/ReplaceCurves/Road_RC_Cv_02.tdt	2	2	Cv	Metadata/Terrain/Woods/Road/road_fields.et		Metadata/Terrain/wildcard.et	Metadata/Terrain/Woods/Road/road_fields.et	Metadata/Terrain/Woods/Road/roadside.gt			

@@ -1,0 +1,13 @@
+11 entities, 0 of them remembered rather than listed this read; distance and position in world units
+distance	kind	id	address	x	y	z	terrain	bounds z	remembered	path	name
+0	Player	473	0x55E332C4C00	8045.164	5631.497	-337.825	-250	87.466	no	Metadata/Characters/Int/IntFourb	Sorceress
+631.984	Object	21	0x55E332C5880	8668.479	5527.174	-343.22	-250	93.22	no	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame	Checkpoint
+2112.065	Monster	320	0x55E332C1A00	6972.826	7451.087	-317.609	-156.25	161.359	no	Metadata/Monsters/SkeletalReaper/SkeletalReaper@70	Knight-Gaunt
+2112.065	Effect	474	0x55E63FCAC80	6972.826	7451.087	-156.25	-156.25	0	no	Metadata/Effects/Spells/ground_effects/VisibleServerGroundEffect	
+2112.795	Chest	114	0x55E332C6000	6820.652	7353.261	-172.342	-140.625	31.717	no	Metadata/Chests/EzomyteStatueGreen1	Figurine
+2122.422	Monster	338	0x55E3064B480	9081.521	7483.695	-362.148	-250	111.972	no	Metadata/Monsters/CrazedCannibalPicts/PictBigMale@70	Cultist Brute
+2138.287	Chest	113	0x55E332C1F00	6777.174	7353.261	-188.925	-140.625	48.3	no	Metadata/Chests/EzomyteStatueGreen5	Figurine
+2160.838	Chest	112	0x55E332CD300	6798.913	7396.739	-192.617	-132.813	59.804	no	Metadata/Chests/EzomyteStatueGreen7	Figurine
+2186.203	Chest	115	0x55E332C0100	6755.435	7396.739	-192.617	-132.813	59.804	no	Metadata/Chests/EzomyteStatueGreen7	Figurine
+2232.95	Chest	111	0x55E332CCE00	6766.304	7461.957	-184.804	-125	59.804	no	Metadata/Chests/EzomyteStatueGreen7	Figurine
+6809.876	Monster	137	0x55E332CE700	13972.83	8983.695	-528.055	-375	153.055	no	Metadata/Monsters/CrowBell/CrowBellBossMap_@70	The Black Crow
