@@ -1,0 +1,2830 @@
+50 room files the area may lay - the loaded list's and every room of the sets its files and the install's masters name
+
+##### Metadata/Terrain/Maps/Forge/Rooms/1x1/Cnr_01.arm
+version 36
+4
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+1 1
+""
+0 1
+k 7 7 4 4 0 0 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+4 0 0
+4 0 0
+0 0 0
+0 0 0
+-1
+88 71 0.785398 ""
+-1
+71 58 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 3 n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 3 3 3 1 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/1x1/Cnr_02.arm
+version 36
+4
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+1 1
+""
+0 1
+k 7 7 4 4 0 0 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+4 0 0
+4 0 0
+0 0 0
+0 0 0
+-1
+37 119 0.785398 ""
+-1
+75 121 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n s s s n n
+n n s s s n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/1x1/End_01.arm
+version 36
+3
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+1 1
+""
+0 1
+k 7 7 3 0 0 0 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+3 0 0
+0 0 0
+0 0 0
+0 0 0
+77 52 0 ""
+-1
+89 53 4.71239 ""
+-1
+71 53 1.56488 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 0 0 4 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/1x1/End_02.arm
+version 36
+3
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+1 1
+""
+0 1
+k 7 7 0 0 0 3 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+3 0 1
+56 79 4.91675 ""
+-1
+48 90 0 ""
+-1
+54 74 3.14751 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/1x1/Open_01.arm
+version 36
+3
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+1 1
+""
+0 1
+k 7 7 3 3 3 3 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+3 0 0
+3 0 0
+3 0 0
+3 0 0
+76 35 0 ""
+118 78 1.37522 ""
+78 108 3.31944 ""
+43 80 4.65174 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 0 0 4 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/1x1/St_01.arm
+version 36
+3
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+1 1
+""
+0 1
+k 7 7 0 3 0 3 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+0 0 0
+3 0 0
+0 0 0
+3 0 0
+43 78 4.64513 ""
+92 79 1.57965 ""
+-1
+107 90 0 ""
+-1
+74 72 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/1x1/Tri_01.arm
+version 36
+3
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+1 1
+""
+0 1
+k 7 7 3 3 0 3 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+3 0 0
+3 0 0
+0 0 0
+3 0 0
+38 80 5.02452 ""
+78 41 5.95719 ""
+131 80 1.36074 ""
+-1
+58 91 0 ""
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 2 4 9 4 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+53 91 0 -0 0 0 0 1 0 0 1 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+93 62 0 -0 0 0 0 1 0 0 1 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_01.arm
+version 36
+4
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"stair"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 4 0 0 4 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+4 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+4 0 0
+35 81 0 ""
+82 32 0 ""
+83 130 0 ""
+105 82 0 ""
+161 80 0 ""
+208 78 0 ""
+-1
+190 90 0 ""
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 -1 -1 0 3 0 n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 0 0 4 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+218 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_02.arm
+version 36
+4
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"stair"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 4 0 0 4 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+4 0 0
+0 0 0
+0 0 0
+0 -1 0
+0 0 0
+0 0 0
+4 0 0
+215 171 5.74357 ""
+219 108 0.106436 ""
+222 54 0.106436 ""
+147 153 4.89228 ""
+79 125 6.18846 ""
+48 79 5.50666 ""
+-1
+227 187 4.71239 ""
+85 159 0 ""
+-1
+209 185 1.56488 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 1 0 -1 -1 -1 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 1 1 1 0 0 -1 -1 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 3 3 2 0 2 2 4 9 9 9 4 9 4 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 6 6 2 0 0 0 13 18 18 18 18 18 18 18 1 1 1 1 0 -1 0 0 0 0 n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+80 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+218 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+218 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+218 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_03.arm
+version 36
+4
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Titanshoulder"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 0 4 0 4 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+4 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+4 0 0
+150 178 0 ""
+124 149 1.29557 ""
+77 130 5.84501 ""
+56 79 5.27726 ""
+179 114 0.933424 ""
+231 87 1.77284 ""
+-1
+157 187 4.71239 ""
+89 85 4.71239 ""
+-1
+139 184 1.56488 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 6 6 0 2 2 2 18 18 4 18 13 18 4 18 1 1 1 1 0 0 0 0 3 0 n n n n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 0 4 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+149 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+218 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+218 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_04.arm
+version 36
+3
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 0 3 0 3 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+3 0 0
+0 0 0
+0 0 0
+0 0 0
+3 0 0
+258 217 0 ""
+57 81 0 ""
+145 81 0 ""
+217 131 0 ""
+83 173 0 ""
+87 219 0 ""
+189 219 0 ""
+-1
+227 98 4.71239 ""
+-1
+190 100 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 9 9 0 2 0 2 27 27 22 27 27 27 22 27 1 1 1 1 0 0 0 -1 0 0 n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 n n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 n n n n n n n n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+80 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+218 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+218 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_05.arm
+version 36
+4
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"stair"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 4 4 0 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+4 0 0
+0 0 0
+0 0 0
+4 0 1
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+149 110 4.54184 ""
+88 97 4.54184 ""
+82 53 0.150727 ""
+80 148 2.24538 ""
+79 191 2.24538 ""
+79 234 0 ""
+128 217 1.79382 ""
+212 217 1.79382 ""
+-1
+179 158 0 ""
+-1
+183 139 3.13568 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 2 0 4 9 4 9 4 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 1 0 -1 -1 -1 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 1 1 1 0 0 -1 -1 3 0 n n k 3 3 2 2 2 0 4 9 4 9 4 9 9 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 3 3 2 2 0 2 4 9 4 9 9 9 4 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 -1 0 0 -1 3 0 n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+218 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+218 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_06.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/wildcard.et"
+"stair"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 5 0 0 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+5 0 0
+5 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+220 31 0 ""
+80 42 0 ""
+82 126 0 ""
+147 79 0 ""
+217 109 0 ""
+219 202 0 ""
+219 170 0 ""
+-1
+208 184 1.5708 ""
+-1
+73 115 1.56488 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 2 0 4 9 4 9 4 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 2 2 4 9 9 9 4 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n n n n n n n k 9 9 2 3 0 0 13 27 4 27 27 27 27 27 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 1 1 1 0 0 -1 -1 4 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n n n n n n n n k 3 3 2 0 0 0 4 9 9 9 9 9 9 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+218 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+218 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_07.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"stair"
+"Titanshoulder"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 0 5 0 5 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+5 0 0
+0 0 0
+0 0 0
+0 0 0
+5 0 0
+0 0 0
+77 118 2.79954 ""
+125 149 1.75266 ""
+170 130 1.20863 ""
+226 80 1.57361 ""
+149 200 4.1989 ""
+81 216 4.44995 ""
+-1
+70 113 1.53028 ""
+-1
+86 110 1.56488 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 6 6 0 2 2 2 18 18 4 18 13 18 4 18 1 1 1 1 0 0 0 0 4 0 n n n n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 1 1 1 -1 -1 0 -1 3 0 n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+80 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+218 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+218 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_08.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 0 5 5 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+5 0 0
+0 0 0
+0 0 0
+5 0 0
+0 0 0
+0 0 0
+251 52 0 ""
+45 252 0 ""
+44 197 0 ""
+74 159 0 ""
+157 150 0 ""
+220 117 0 ""
+-1
+221 153 5.49779 ""
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 4 0 4 9 4 9 4 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 1 k 3 3 0 4 2 2 9 9 4 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n k 3 3 0 4 0 4 9 9 4 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 4 0 0 4 4 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_09.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 5 0 5 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+5 0 0
+0 0 0
+0 0 0
+0 0 0
+5 0 0
+0 0 0
+0 0 0
+0 0 0
+113 56 0 ""
+114 107 0 ""
+183 81 0 ""
+253 118 0 ""
+215 180 0 ""
+245 251 0 ""
+-1
+115 125 0 ""
+-1
+209 147 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 0 n n k 3 3 2 4 2 0 4 9 4 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n n k 3 3 0 2 2 4 9 9 4 9 4 9 4 9 1 1 3 1 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 4 0 4 9 4 9 4 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 4 2 2 0 4 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_10.arm
+version 36
+4
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 4 0 4 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+4 0 0
+0 0 0
+0 0 0
+0 0 0
+4 0 0
+0 0 0
+0 0 0
+0 0 0
+83 49 0 ""
+83 126 0 ""
+162 79 0 ""
+217 123 0 ""
+83 206 0 ""
+144 252 0 ""
+253 254 0 ""
+186 218 0 ""
+248 187 0 ""
+-1
+176 181 2.35619 ""
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 9 9 2 2 2 2 13 27 13 27 22 27 22 27 3 1 0 1 0 0 0 0 0 0 n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 n n n n n n n n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 n n n n n n n n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_11.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 0 0 5 5 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+5 0 0
+0 0 0
+0 0 0
+5 0 0
+39 77 0 ""
+96 48 0 ""
+46 184 0 ""
+105 243 0 ""
+182 80 0 ""
+255 115 0 ""
+252 256 0 ""
+186 246 0 ""
+238 184 0 ""
+213 215 0 ""
+-1
+174 183 2.35619 ""
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 0 0 0 0 n n k 3 3 2 4 0 2 4 9 4 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 4 9 9 4 9 4 9 4 9 1 1 3 1 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 3 3 3 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 3 1 3 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 3 3 3 0 0 0 0 0 0 n n s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n s s s n n
+n n n n n n n n s s s n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_01.arm
+version 36
+4
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"TitanHandBridge"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 4 4 4 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+4 0 0
+0 0 0
+0 0 0
+4 0 0
+4 0 0
+0 0 0
+0 0 0
+0 0 0
+81 58 0 ""
+108 116 0 ""
+150 198 0 ""
+213 152 0 ""
+201 253 0 ""
+259 203 0 ""
+257 257 0 ""
+-1
+-1
+179 157 0.00592089 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 6 6 2 2 2 0 4 18 13 18 4 18 18 18 1 1 1 1 0 0 0 0 3 0 n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 n n n n n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 2 9 9 4 9 4 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 0 4 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+155 198 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+127 110 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+120 104 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+80 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_02.arm
+version 36
+4
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"stair"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 4 4 0 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+4 0 0
+4 0 0
+4 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+115 150 1.93051 ""
+129 149 1.24125 ""
+197 145 1.24125 ""
+215 193 2.83065 ""
+259 215 1.14354 ""
+259 80 1.55365 ""
+212 99 0.126524 ""
+215 41 0.126524 ""
+-1
+111 156 1.5708 ""
+-1
+114 140 2.29465 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 2 0 4 9 4 9 4 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 -1 0 0 -1 3 0 n n k 3 3 2 0 2 2 4 9 9 9 4 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+80 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_03.arm
+version 36
+4
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"stair"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 4 4 4 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+4 0 0
+4 0 0
+0 0 0
+4 0 0
+0 0 0
+0 0 0
+0 0 0
+78 172 0 ""
+102 146 5.05722 ""
+82 119 3.59685 ""
+115 80 1.52484 ""
+191 78 6.14463 ""
+235 79 6.14463 ""
+95 218 2.07868 ""
+152 215 2.07868 ""
+209 221 2.62051 ""
+219 255 2.88037 ""
+-1
+141 157 0 ""
+-1
+71 227 0.813042 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 -1 0 0 -1 3 0 n n k 3 3 2 2 0 2 4 9 4 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 2 0 4 9 4 9 4 9 9 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 -1 -1 -1 -1 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 1 -1 -1 0 -1 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 0 4 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+218 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_04.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 5 5 5 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+5 0 0
+0 0 0
+5 0 0
+0 0 0
+5 0 0
+0 0 0
+0 0 0
+221 51 0 ""
+163 82 0 ""
+115 136 0 ""
+237 187 0 ""
+125 238 0 ""
+172 212 0 ""
+135 187 0 ""
+-1
+191 170 3.14159 ""
+-1
+107 196 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 4 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 0 n n k 3 3 0 4 2 2 9 9 4 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n k 3 3 4 0 0 4 4 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 0 n n s s s k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n s s s n n n n n
+n n n n n s s s n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_05.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 5 0 5 5 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+5 0 0
+0 0 0
+0 0 0
+5 0 0
+0 0 0
+0 0 0
+5 0 0
+43 81 0 ""
+222 271 0 ""
+185 69 0 ""
+127 119 0 ""
+148 213 0 ""
+225 169 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 1 1 4 1 0 0 0 0 0 2 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 1 1 1 4 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 3 3 2 9 9 4 9 4 9 4 9 1 1 4 1 0 0 0 0 0 0 n n k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 1 4 4 4 0 0 0 0 0 0 n n k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 4 1 1 4 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 1 4 4 1 0 0 0 0 0 0 n n k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 4 4 1 4 0 0 0 0 0 0 n n k 3 3 3 0 2 3 4 9 9 9 4 9 4 9 4 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 3 3 0 0 4 9 4 9 9 9 9 9 1 4 1 1 0 0 0 0 0 0 n n k 3 3 3 2 0 3 4 9 4 9 9 9 4 9 4 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 2 2 4 9 9 9 4 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 0 4 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_06.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 0 5 5 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+5 0 0
+0 0 0
+5 0 0
+5 0 0
+0 0 0
+0 0 0
+260 81 0 ""
+181 255 0 ""
+111 250 0 ""
+58 193 0 ""
+117 153 0 ""
+165 108 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 6 6 0 4 4 4 18 18 4 18 13 18 4 18 1 1 1 1 0 0 0 0 0 0 n n n n n k 3 3 0 0 0 4 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 1 k 3 3 0 4 2 2 9 9 4 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 3 1 3 1 0 0 0 0 0 0 n n k 3 3 4 2 0 2 4 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_07.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 5 0 5 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+5 0 0
+0 0 0
+0 0 0
+5 0 0
+5 0 0
+0 0 0
+0 0 0
+172 57 0 ""
+181 254 0 ""
+121 253 0 ""
+113 191 0 ""
+150 127 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 4 0 4 9 4 9 4 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 0 n n k 3 3 4 0 2 2 4 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_08.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 5 0 0 5 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+5 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+5 0 0
+0 0 0
+113 45 0 ""
+179 49 0 ""
+35 215 0 ""
+84 263 0 ""
+52 146 0 ""
+151 150 0 ""
+144 218 0 ""
+75 87 0 ""
+-1
+194 158 -0.0592368 ""
+84 90 5.49779 ""
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 1 k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 1 3 1 3 0 0 0 0 0 0 n n k 3 3 0 2 4 2 9 9 4 9 4 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 2 4 2 0 4 9 4 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n n k 3 3 4 4 4 4 4 9 4 9 4 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 6 3 0 0 0 4 18 18 9 9 18 18 4 9 1 1 1 1 0 0 0 0 0 0 n n n n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 4 0 2 2 4 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_09.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 5 5 5 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+5 0 0
+0 0 0
+5 0 0
+5 0 0
+0 0 0
+0 0 0
+0 0 0
+213 41 0 ""
+260 84 0 ""
+218 269 0 ""
+264 218 0 ""
+163 215 0 ""
+220 163 0 ""
+119 170 0 ""
+117 122 0 ""
+157 74 0 ""
+-1
+-1
+102 164 1.56488 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 0 n n k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 1 3 1 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 3 3 3 1 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n n k 3 3 2 2 4 0 4 9 4 9 4 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 4 0 2 4 9 4 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 4 4 4 4 4 9 4 9 4 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 4 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 4 0 0 0 4 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_10.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 0 5 5 5 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+5 0 0
+0 0 0
+5 0 0
+0 0 0
+0 0 0
+5 0 0
+210 261 0 ""
+137 221 0 ""
+220 175 0 ""
+82 166 0 ""
+190 82 0 ""
+57 108 0 ""
+119 79 0 ""
+247 78 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 1 k 3 3 0 4 2 2 9 9 4 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n n n n n n n k 3 3 0 0 0 4 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 2 0 4 2 4 9 9 9 4 9 4 9 3 1 1 1 0 0 0 0 0 0 n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n k 6 9 0 4 4 4 18 18 13 27 4 18 13 27 1 1 1 1 0 0 0 0 0 2 n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 4 4 0 0 4 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 4 9 9 4 9 4 9 4 9 1 1 3 1 0 0 0 0 0 0 n n k 3 3 4 2 0 2 4 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+149 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+218 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+218 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_11.arm
+version 36
+6
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"StatueBack"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 0 6 0 6 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+6 0 0
+6 0 0
+0 0 0
+0 0 0
+6 0 0
+0 0 0
+43 215 0 ""
+117 218 0 ""
+208 220 0 ""
+259 227 0 ""
+215 45 0 ""
+264 78 0 ""
+186 108 0 ""
+249 133 0 ""
+-1
+186 124 1.86868 ""
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 4 4 0 9 9 4 9 4 9 9 9 1 1 5 1 0 0 0 0 0 0 n n k 3 3 0 4 0 4 9 9 4 9 9 9 4 9 1 1 5 5 0 0 0 0 0 0 n n k 3 3 0 0 4 4 9 9 9 9 4 9 4 9 1 1 1 5 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 4 4 0 0 4 9 4 9 9 9 9 9 1 5 1 1 0 0 0 0 0 0 n n k 3 3 0 0 4 4 9 9 9 9 4 9 4 9 5 5 5 1 0 0 0 0 0 0 n n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 5 1 1 5 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 6 3 0 2 0 2 18 18 4 9 18 18 4 9 1 1 1 1 0 0 0 0 3 0 n n n n n k 3 3 4 0 4 2 4 9 9 9 4 9 4 9 1 5 5 1 0 0 0 0 0 0 n n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 5 1 1 5 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 4 4 0 0 4 9 4 9 9 9 9 9 1 5 1 1 0 0 0 0 0 0 n n k 3 3 4 0 0 4 4 9 9 9 9 9 4 9 5 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+80 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_12.arm
+version 36
+4
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 4 0 4 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+4 0 0
+0 0 0
+0 0 0
+4 0 0
+4 0 0
+0 0 0
+0 0 0
+218 40 0 ""
+262 80 0 ""
+209 155 0 ""
+228 255 0 ""
+83 264 0 ""
+44 210 0 ""
+120 185 0 ""
+156 228 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 0 n n k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 1 3 1 3 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 0 n n s s s k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n s s s n n n n n
+n n n n n s s s n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_13.arm
+version 36
+6
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"TitanHandBridge"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 6 6 6 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+6 0 0
+0 0 0
+0 0 0
+6 0 0
+6 0 0
+0 0 0
+0 0 0
+0 0 0
+130 51 5.59362 ""
+168 48 0.681751 ""
+148 127 2.98719 ""
+175 172 2.42863 ""
+205 196 2.42863 ""
+218 254 2.42863 ""
+246 215 2.42863 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 4 2 9 9 4 9 4 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 6 6 4 4 4 0 4 18 13 18 4 18 18 18 1 1 1 1 0 0 0 0 5 0 n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n n n n n n n k 3 3 0 0 0 4 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 4 0 0 0 4 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+149 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+218 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+218 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_14.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 0 5 5 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+5 0 0
+0 0 0
+5 0 0
+5 0 0
+0 0 0
+0 0 0
+114 249 0 ""
+186 257 0 ""
+255 83 0 ""
+52 114 0 ""
+128 81 0 ""
+109 177 0 ""
+179 184 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 1 k 3 3 0 4 2 2 9 9 4 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n k 3 3 0 4 0 4 9 9 4 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 4 4 4 9 9 4 9 4 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 4 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 3 1 3 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 0 n n k 3 3 4 0 2 2 4 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 0 n n s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n s s s n n n n n
+n n n n n s s s n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/4open_01.arm
+version 36
+4
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 0 4 4 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+4 0 0
+4 0 0
+4 0 0
+4 0 0
+0 0 0
+0 0 0
+123 256 0 ""
+207 255 0 ""
+256 215 0 ""
+256 126 0 ""
+185 188 0 ""
+130 125 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n n n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n n n n n n n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n n n n n n n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 3 3 3 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n k 9 9 0 2 2 0 27 27 22 27 4 27 27 27 1 1 3 1 0 0 0 0 0 2 n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 3 3 3 0 0 0 0 0 0 n n s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n s s s n n
+n n n n n n n n s s s n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/8open_01.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 5 5 5 5 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+218 34 0 ""
+257 82 0 ""
+217 150 0 ""
+156 151 0 ""
+146 86 0 ""
+50 82 0 ""
+44 208 0 ""
+88 259 0 ""
+212 261 0 ""
+157 253 0 ""
+49 145 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 4 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 2 4 2 0 4 9 4 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n n k 6 6 4 4 4 4 13 18 4 18 4 18 13 18 1 1 1 1 0 0 0 0 0 0 n n n n n k 3 3 0 0 0 4 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 0 n n k 3 3 4 2 0 2 4 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+94 232 0 -2.19115 -0.121386 0.218987 0.846761 -0.469368 1 1 1 866 0.5 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanStatues/Titan_Pose_03.ao" "Metadata/MiscellaneousObjects/Doodad_Distant_Max" 0
+139 162 0 0.645773 0 0 0.317305 0.948324 0 0 1 20 0.75 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0102.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+147 169 0 -0 0 0 0 1 0 0 1 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0101.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+144 168 0 -2.23402 0 0 0.898794 -0.438371 0 0 1 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0105.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+166 120 0 -1.88496 0 -0 -0.809017 0.587785 0 0 1 169 0.9 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0104.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+168 119 0 -1.72788 0 -0 -0.760406 0.649448 0 0 1 61 0.9 "Metadata/Terrain/Doodads/Desert/TitanGrotto/GrottoElderShrine03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+168 119 0 -0.0698128 0 -0 -0.0348993 0.999391 0 0 1 0 1.25 "Metadata/Terrain/Doodads/Desert/TitanGrotto/GrottoSteleRound03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+151 171 0 2.9496 0 0 0.995396 0.0958475 1 0 1 9 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0105.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+168 119 0 0.643318 -0.0873711 -0.187368 0.314018 0.926635 1 0 1 31 0.7 "Metadata/Terrain/Doodads/Desert/TitanGrotto/SkeletonTitanGrottoSkull_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+248 223 0 2.96707 0 0 0.996195 0.087152 0 0 1 31 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+101 111 0 0.872664 0 0 0.422618 0.906308 0 0 1 370 1.25 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+185 206 0 1.01229 0 0 0.48481 0.87462 0 0 1 284 1.05 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+261 234 0 1.39626 0 0 0.642788 0.766044 0 0 1 47 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+95 227 0 -0 0 0 0 1 0 0 1 30 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+83 221 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+250 225 0 -2.63545 0 0 0.968148 -0.250379 0 0 1 137 1.85 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+110 223 0 0.855211 0 0 0.414693 0.909961 1 0 1 113 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0100.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+79 216 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0105.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+105 217 0 0.401426 0 0 0.199368 0.979925 1 0 1 275 0.65 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0103.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+81 218 0 -0.157079 0 -0 -0.078459 0.996917 0 0 1 23 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0101.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+95 215 0 0.680678 0 0 0.333807 0.942641 0 0 1 255 2.2 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0102.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+75 207 0 -0.802851 0 -0 -0.390731 0.920505 0 0 1 226 1.8 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0104.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+76 212 0 -0.157079 0 -0 -0.078459 0.996917 1 0 1 23 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0101.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+248 218 0 -0.209441 0 -0 -0.104529 0.994522 1 0 1 49 0.75 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+129 187 0 -0.203105 0 0 -0.101378 0.994848 0 0 1 -76 1 "Metadata/Terrain/Doodads/Tools/Blocker_Proj_Hex_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/8open_02.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 5 5 5 5 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+256 74 0 ""
+259 214 0 ""
+214 259 0 ""
+83 265 0 ""
+40 211 0 ""
+38 69 0 ""
+107 82 0 ""
+187 81 0 ""
+90 203 0 ""
+47 141 0 ""
+149 256 0 ""
+258 150 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 2 4 2 0 4 9 4 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n n k 3 3 0 4 0 4 9 9 4 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 2 4 4 9 9 9 4 9 4 9 1 3 3 1 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 s s s k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 3 3 3 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n s s s n n n n n n n n
+n n s s s n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+131 192 0 -1.5708 0 -0 -0.707107 0.707107 1 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanValley/ValleySteleSmall02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+117 168 0 -2.63545 0 0 0.968148 -0.250379 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/GrottoElderShrine02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+127 177 0 -1.97222 0 -0 -0.833886 0.551937 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/GrottoElderShrine02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+124 171 0 -2.33874 0 0 0.920505 -0.390731 0 0 1 3 1 "Metadata/Terrain/Doodads/Desert/TitanValley/ValleyWallRelief05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+109 168 0 -0.541051 0 -0 -0.267238 0.963631 0 0 1 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/SkeletonTitanGrottoBones_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+121 182 0 1.23843 -0.028413 -0.0202659 0.580349 0.81362 0 0 1 -8 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/SkeletonTitanGrottoBones_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+127 177 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0105.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+229 175 0 1.78024 0 0 0.777146 0.62932 0 0 1 20 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0100.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+231 164 0 0.436333 0 0 0.21644 0.976296 0 0 1 28 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0104.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+128 178 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0101.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+131 198 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0101.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+176 229 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0102.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+122 195 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/SkeletonTitanGrottoBones_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+126 188 0 2.07694 0 0 0.861629 0.507539 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/SkeletonTitanGrottoBones_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+120 158 0 0.767946 0 0 0.374607 0.927184 0 0 1 278 0.45 "Metadata/Terrain/Doodads/Desert/TitanGrotto/GrottoStalagmite02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+128 174 0 -0.698132 0 -0 -0.34202 0.939693 1 0 1 69 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+123 168 0 -2.618 0 0 0.965926 -0.258818 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+124 171 0 1.37881 0 0 0.636078 0.771625 0 0 1 17 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+116 176 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+125 203 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+189 236 0 -0.0523604 0 -0 -0.0261772 0.999657 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+201 234 0 1.55334 0 0 0.700909 0.713251 0 0 1 21 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+169 232 0 -0.174533 0 -0 -0.0871558 0.996195 1 0 1 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+193 231 0 -0.36652 0 -0 -0.182236 0.983255 0 0 1 21 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0102.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+180 236 0 3.00197 0 0 0.997564 0.0697567 0 0 1 32 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0102.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+165 233 0 -0 0 0 0 1 0 0 1 8 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+155 228 0 -1.51843 0 -0 -0.688354 0.725375 0 0 1 5 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+145 218 0 -1.37881 0 -0 -0.636078 0.771625 0 0 1 5 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+145 216 0 1.55334 0 0 0.700909 0.713251 0 0 1 21 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+155 229 0 0.349066 0 0 0.173648 0.984808 0 0 1 14 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+135 206 0 1.15192 0 0 0.544639 0.838671 0 0 1 8 1.05 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+131 185 0 -1.62315 0 -0 -0.725374 0.688355 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+132 203 0 -1.6057 0 -0 -0.71934 0.694658 0 0 1 19 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0102.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+131 192 0 -1.6057 0 -0 -0.71934 0.694658 1 0 1 19 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0102.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+127 194 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+160 270 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+202 236 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+178 236 0 2.21657 0 0 0.894934 0.446199 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+161 235 0 2.21657 0 0 0.894934 0.446199 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+170 236 0 2.21657 0 0 0.894934 0.446199 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+182 258 0 2.21657 0 0 0.894934 0.446199 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+180 268 0 0.593413 0 0 0.292372 0.956305 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+138 223 0 -0.174533 0 -0 -0.0871558 0.996195 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+133 211 0 2.21657 0 0 0.894934 0.446199 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+227 169 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0101.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+228 159 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0101.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+230 181 0 -2.54818 0 0 0.956305 -0.292371 0 0 1 38 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0104.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+127 180 0 -1.72788 0 -0 -0.760406 0.649448 0 0 1 20 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0100.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+122 186 0 3.08921 0 0 0.999657 0.0261903 0 0 1 -2 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+220 127 0 -0 0 0 0 1 0 0 1 170 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoBrickPile01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+119 141 0 -2.79253 0 0 0.984808 -0.173647 0 0 1 308 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoBrickPile03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+131 192 0 -1.39626 0 -0 -0.642788 0.766044 0 0 1 80 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0100.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+127 168 0 -2.21657 0 0 0.894934 -0.446199 0 0 1 32 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0102.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+122 165 0 -2.8798 0 0 0.991445 -0.130525 1 0 1 32 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0102.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+132 197 0 1.5708 0 0 0.707107 0.707107 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/GrottoSteleCarving01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+131 203 0 -1.5708 0 -0 -0.707107 0.707107 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanValley/ValleySteleSmall02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+132 191 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0101.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+133 206 0 -1.72788 0 -0 -0.760406 0.649448 0 0 1 20 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0100.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+136 201 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0101.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+186 225 0 -0 -0.0523361 -0 0 0.99863 0 0 1 1071 0.65 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanStatues/Titan_Pose_04.ao" "Metadata/MiscellaneousObjects/Doodad_Distant_Max" 0
+113 166 0 -2.40855 0 0 0.93358 -0.358369 0 0 1 5 0.7 "Metadata/Terrain/Doodads/Desert/TitanGrotto/Pots/Crumpled_Pot.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+124 182 0 -2.89725 0 0 0.992546 -0.12187 0 0 1 -39 0.65 "Metadata/Terrain/Doodads/Desert/TitanGrotto/Pots/Crumpled_Pot_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+123 176 0 -0 0 0 0 1 0 0 0 0.4 "Metadata/Terrain/Doodads/Desert/TitanGrotto/GrottoSteleTall01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+118 171 0 -2.82743 0 0 0.987688 -0.156437 0 0 0 0.4 "Metadata/Terrain/Doodads/Desert/TitanGrotto/GrottoSteleTall01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+218 107 0 0.994838 0 0 0.477159 0.878817 1 0 1 203 1.5 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanValleyWorshipper_0102.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+79 97 0 -0.0523604 0 -0 -0.0261772 0.999657 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+73 108 0 0.244345 0 0 0.121869 0.992546 1 0 1 110 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Fills/fill_abyss.arm
+version 36
+1
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+7 1
+1 1
+""
+0 0
+k 7 7 0 0 0 0 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+1 void
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Fills/fill_abyss_sink.arm
+version 36
+1
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+7 1
+1 1
+"sink"
+1 0
+k 7 7 0 0 0 0 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+80 80 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Water_01.ao" "Metadata/MiscellaneousObjects/Environment/NonDefaultFlows/FlowSink_4_4" 0
+-1
+-1
+-1
+0
+-1
+1 void
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Fills/fill_abyss_source.arm
+version 36
+1
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+7 1
+1 1
+"source"
+1 0
+k 7 7 0 0 0 0 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+80 80 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Water_01.ao" "Metadata/MiscellaneousObjects/Environment/NonDefaultFlows/FlowSource_4_4" 0
+-1
+-1
+-1
+0
+-1
+1 void
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Fills/fill_Deco_Stalagmites_03.arm
+version 36
+1
+"forcedblank"
+1 0
+3 3
+""
+0 1
+k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+33 25 0 ""
+-1
+-1
+-1
+-1
+-1
+""
+f 1 f 1 f 1
+f 1 f 1 f 1
+f 1 f 1 f 1
+37 32 0 -0.715584 0 -0 -0.350207 0.936672 0 0 0 0.65 "Metadata/Terrain/Doodads/Desert/TitanValley/ValleyPot03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+24 36 0 -0 0 0 0 1 0 0 0 0.7 "Metadata/Terrain/Doodads/Desert/TitanValley/ValleyPot02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+32 34 0 1.76278 0 0 0.771625 0.636078 0 0 1 -22 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoSkeletonBody_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+44 21 0 0.767946 0 0 0.374607 0.927184 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/SkeletonTitanGrottoBones_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+34 32 0 -2.02003 -0.20155 -0.101264 -0.837093 0.498396 0 0 1 -2 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/SkeletonTitanGrottoSkull_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+21 37 0 -2.11185 0 -0 -0.870356 0.492423 1 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+50 37 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_09.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+18 34 0 1.32645 0 0 0.615662 0.78801 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+36 44 0 -1.39626 0 -0 -0.642788 0.766044 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+53 30 0 0.785397 0 0 0.382683 0.92388 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_BrickPile04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+34 38 0 -0 0 0 0 1 0 0 0 0.7 "Metadata/Terrain/Doodads/Desert/TitanGrotto/GrottoSteleRound02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+39 38 0 -0 0 0 0 1 0 0 1 0 0.85 "Metadata/Terrain/Doodads/Desert/TitanGrotto/GrottoStele02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+34 38 0 -0 0 0 0 1 0 0 1 -67 0.55 "Metadata/Terrain/Doodads/Desert/TitanGrotto/GrottoSteleShrine01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+29 38 0 -0 0 0 0 1 0 0 1 0 0.85 "Metadata/Terrain/Doodads/Desert/TitanGrotto/GrottoStele02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+24 31 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+44 31 0 1.81514 0 0 0.788011 0.615661 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+13 23 0 1.81514 0 0 0.788011 0.615661 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+31 32 0 0.453785 0 0 0.224951 0.97437 0 0 0 1 "Metadata/Terrain/Doodads/Desert/MarakethRuin/PillarCap_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+1 void
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Fills/fill_Deco_Stalagmites_04.arm
+version 36
+1
+"forcedblank"
+1 0
+3 3
+""
+0 1
+k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+30 34 5.76107 ""
+-1
+-1
+-1
+-1
+-1
+""
+f 1 f 1 f 1
+f 1 f 1 f 1
+f 1 f 1 f 1
+45 46 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+32 47 0 1.62315 0 0 0.725374 0.688355 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+36 39 0 0.0523604 0 0 0.0261772 0.999657 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+49 32 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_09.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+18 46 0 2.99893 0 0 0.997457 0.0712707 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_BrickPile04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+30 54 0 -1.5708 0 -0 -0.707107 0.707107 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoSkeletonBody_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+45 27 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoSkeletonBody_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+40 45 0 -1.0472 0 -0 -0.5 0.866025 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+43 36 0 -1.8675 0 -0 -0.803857 0.594823 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+51 42 0 2.46091 0 0 0.942641 0.333808 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+49 50 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoStalagmites_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+17 20 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+59 36 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+56 18 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+44 28 0 -1.95477 0 -0 -0.829038 0.559192 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+35 31 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrottoSkeletonBody_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+1 void
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Overlays/overlay_walkwaymid_st_02.arm
+version 35
+3
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"StatueBack"
+1 0
+3 6
+"tile_overlay"
+1 0
+k 3 6 2 0 2 0 4 9 18 18 4 9 18 18 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 3 6 2 0 2 0 4 9 18 18 4 9 18 18 1 1 1 1 0 0 0 0 3 0 n n
+n n n
+n n n
+n n n
+n n n
+n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/boss_01.arm
+version 36
+7
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Blank"
+"Metadata/Terrain/wildcard.et"
+"titan_arena"
+"forcedblank"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+3 3
+"map_boss"
+1 0
+k 19 19 0 0 0 7 57 57 57 57 57 57 57 57 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+7 0 1
+0 0 0
+318 218 4.72091 "force:mapboss1"
+-1
+-1
+-1
+-1
+79 216 1.5708 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 12 9 4 0 0 2 1 36 27 27 36 36 13 27 1 1 1 1 0 0 0 0 5 0 n n n n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 0 0 0 3 0 n n n n n n n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 6 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n n n n n n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+239 217 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/marker5.ao" "Metadata/MiscellaneousObjects/CameraZoom/TreeOfSouls" 0
+276 331 0 -0 0 0 0 1 0 0 1 -45 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/effects/wisp_single_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+361 336 0 1.92688 0 0 0.82116 0.570698 0 0 1 518 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/effects/wisp_cluster_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+308 127 0 -0 0 0 0 1 0 0 1 392 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/effects/wisp_cluster_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+230 116 0 1.60283 0 0 0.71834 0.695692 0 0 1 370 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/effects/wisp_cluster_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+239 217 0 -1.57081 0 0 -0.70711 0.707104 0 0 1 198.12 1 "Metadata/Terrain/Doodads/Tools/marker3.ao" "Metadata/Monsters/TitanBoss/Objects/TitanArenaMiddle" 0
+296 280 0 -1.57081 0 0 -0.70711 0.707104 0 0 1 219 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/Monsters/TitanBoss/RightTarget" 0
+326 216 0 -1.56141 0 0 -0.70378 0.710418 0 0 1 219 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/Monsters/TitanBoss/MiddleTarget" 0
+295 150 0 -3.14159 0 0 1 0 0 0 1 219 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/Monsters/TitanBoss/LeftTarget" 0
+381 71 0 -1.56141 0 0 -0.70378 0.710418 0 0 1 219 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/Monsters/TitanBoss/Objects/VolatileSpawner" 0
+240 24 0 -1.56141 0 0 -0.70378 0.710418 0 0 1 219 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/Monsters/TitanBoss/Objects/VolatileSpawner" 0
+106 79 0 -1.56141 0 0 -0.70378 0.710418 0 0 1 219 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/Monsters/TitanBoss/Objects/VolatileSpawner" 0
+101 356 0 -1.56141 0 0 -0.70378 0.710418 0 0 1 219 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/Monsters/TitanBoss/Objects/VolatileSpawner" 0
+242 414 0 -1.56141 0 0 -0.70378 0.710418 0 0 1 219 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/Monsters/TitanBoss/Objects/VolatileSpawner" 0
+379 347 0 -1.56141 0 0 -0.70378 0.710418 0 0 1 219 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/Monsters/TitanBoss/Objects/VolatileSpawner" 0
+432 222 0 -1.56141 0 0 -0.70378 0.710418 0 0 1 219 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/Monsters/TitanBoss/Objects/VolatileSpawner" 0
+223 158 0 -1.56141 0 0 -0.70378 0.710418 0 0 1 219 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/Monsters/TitanBoss/shatter4" 0
+173 182 0 -1.56141 0 0 -0.70378 0.710418 0 0 1 219 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/Monsters/TitanBoss/shatter3" 0
+175 245 0 -1.56141 0 0 -0.70378 0.710418 0 0 1 219 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/Monsters/TitanBoss/shatter1" 0
+218 271 0 -1.56141 0 0 -0.70378 0.710418 0 0 1 219 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/Monsters/TitanBoss/shatter2" 0
+239 216 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/TitanBoss/Objects/BossLootProxy" 0
+80 199 1 875.47 2166.38 1.57081 0 0 0.70711 0.707104 0 0 1 -87.1875 1 "Metadata/Terrain/Doodads/Checkpoints/unique/MarakethCheckpoint01_nobase.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame_Boss" 0
+171 218 0 1.56515 0.0110809 -0.0134743 0.70498 0.709013 0 0 0 1 "Metadata/Effects/Environment/act1/tutorial/twilight_strand/force_wall/force_wall.ao" "Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals" 0
+169 221 1 1838.72 2407.58 3.14158 0 0 1 4.55177e-06 0 0 1 195 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+169 227 1 1838.72 2472.8 3.14158 0 0 1 4.55177e-06 0 0 1 195 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+169 215 1 1838.72 2342.36 3.14158 0 0 1 4.55177e-06 0 0 1 195 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+169 209 1 1838.72 2277.15 3.14158 0 0 1 4.55177e-06 0 0 1 195 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+169 203 1 1838.72 2211.93 3.14158 0 0 1 4.55177e-06 0 0 1 195 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+169 197 1 1838.72 2146.71 3.14158 0 0 1 4.55177e-06 0 0 1 195 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+169 191 1 1838.72 2081.49 3.14158 0 0 1 4.55177e-06 0 0 1 195 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+247 212 1 2685.46 2310.73 -1.57079 0 0 -0.707104 0.70711 0 0 0 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaController" 0
+169 233 1 1838.72 2538.02 3.14158 0 0 1 4.55177e-06 0 0 1 195 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+251 242 1 2730.63 2640.81 -0.837759 0 -0 -0.406737 0.913545 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarkerMain" 0
+278 190 1 3022.18 2067.11 -2.20801 0 0 0.893017 -0.450023 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+255 174 1 2776.82 1898.94 -2.66246 0 0 0.971441 -0.237282 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+264 248 1 2879.1 2698.36 -0.207842 0 0 -0.103734 0.994605 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+275 235 1 2991.54 2561.99 -0.820944 0 0 -0.399042 0.916933 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+264 217 1 2876.67 2361.51 0.0449178 0 0 0.022457 0.999748 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Construct_01.ao" "Metadata/MiscellaneousObjects/BossLeaguePrecursorBeacon" 0
+-1
+-1
+-1
+0
+"hide_teleports" 166 137 317 293 "Metadata/MiscellaneousObjects/SectorDisableInstantTeleports" "" 0
+"no_movement_skills" 170 137 173 293 "" "" 0
+"no_critters" 159 150 305 281 "" "" 0
+"boss_sector" 173 120 338 308 "" "" 0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/checkpoint_01.arm
+version 36
+4
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"FaceLift"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+"checkpoint"
+1 1
+k 13 13 4 4 4 4 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+4 0 0
+4 0 0
+0 0 0
+0 0 0
+4 0 0
+4 0 0
+0 0 0
+215 54 5.05722 ""
+247 81 5.05722 ""
+154 83 5.05722 ""
+150 128 5.05722 ""
+84 150 5.05722 ""
+131 222 5.05722 ""
+44 218 5.05722 ""
+79 261 5.05722 ""
+-1
+-1
+161 227 6.10233 ""
+-1
+-1
+78 189 3.14159 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 0 2 4 9 4 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 6 6 2 0 2 2 13 18 18 18 13 18 4 18 1 1 1 1 0 0 0 0 3 0 n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 0 0 4 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+98 189 1 1068.28 2064.35 1.57081 0 0 0.70711 0.707104 0 0 1 31.25 1 "Metadata/Terrain/Doodads/Checkpoints/MarakethCheckpoint01_nobase.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/checkpoint_02.arm
+version 36
+4
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"TitanHandBridge"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+"checkpoint"
+1 1
+k 13 13 4 4 4 4 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+4 0 0
+0 0 0
+0 0 0
+4 0 0
+4 0 0
+0 0 0
+0 0 0
+4 0 0
+82 49 5.05722 ""
+41 79 5.05722 ""
+104 107 5.05722 ""
+145 144 5.05722 ""
+219 270 5.05722 ""
+263 222 5.05722 ""
+140 221 5.05722 ""
+208 214 5.05722 ""
+-1
+-1
+-1
+-1
+103 217 1.5708 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 6 6 2 0 2 2 4 18 18 18 4 18 13 18 1 1 1 1 0 0 0 0 3 0 n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 0 2 4 9 4 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 2 9 9 4 9 4 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 0 4 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+155 198 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+102 119 0 -3.14159 0 0 1 0 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+109 125 0 -3.14159 0 0 1 0 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/TitanGrotto_pebbles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+149 149 0 -3.14159 0 0 1 0 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 149 0 -3.14159 0 0 1 0 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 80 0 -3.14159 0 0 1 0 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 80 0 -3.14159 0 0 1 0 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+127 205 1 1387.95 2229.03 0.785413 0 0 0.38269 0.923877 0 0 0 1 "Metadata/Terrain/Doodads/Checkpoints/MarakethCheckpoint01_nobase.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/checkpoint_03.arm
+version 36
+3
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+"checkpoint"
+1 1
+k 13 13 3 3 3 3 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+3 0 0
+3 0 0
+0 0 0
+3 0 0
+0 0 0
+0 0 0
+3 0 0
+44 80 5.05722 ""
+260 81 5.05722 ""
+217 28 5.05722 ""
+217 270 5.05722 ""
+108 79 5.05722 ""
+151 101 5.05722 ""
+161 144 5.05722 ""
+215 155 5.05722 ""
+-1
+-1
+-1
+-1
+146 115 3.1416 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 6 6 2 2 2 2 13 18 4 18 4 18 13 18 1 1 1 1 0 0 0 0 0 0 n n n n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 0 4 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+167 118 1 1818.2 1291.84 1.57081 0 0 0.70711 0.707104 0 0 0 1 "Metadata/Terrain/Doodads/Checkpoints/MarakethCheckpoint01_nobase.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/checkpoint_04.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+"checkpoint"
+1 1
+k 13 13 5 5 5 5 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+5 0 0
+5 0 0
+0 0 0
+5 0 0
+0 0 0
+5 0 0
+0 0 0
+44 217 5.05722 ""
+218 257 5.05722 ""
+259 81 5.05722 ""
+194 47 5.05722 ""
+156 216 5.05722 ""
+212 156 5.05722 ""
+115 174 5.05722 ""
+178 105 5.05722 ""
+130 116 5.05722 ""
+-1
+-1
+-1
+-1
+138 136 4.71239 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 1 1 4 1 0 0 0 0 0 2 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 1 1 1 4 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 1 1 4 1 0 0 0 0 0 0 n n k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 1 4 4 4 0 0 0 0 0 0 n n k 3 3 3 2 3 0 4 9 4 9 4 9 9 9 4 1 1 4 0 0 0 0 0 0 n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 1 4 4 1 0 0 0 0 0 0 n n k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 4 4 1 4 0 0 0 0 0 0 n n k 3 3 3 0 2 3 4 9 9 9 4 9 4 9 4 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 3 3 0 2 4 9 4 9 9 9 4 9 1 4 1 1 0 0 0 0 0 0 n n k 3 3 3 2 0 3 4 9 4 9 9 9 4 9 4 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 2 2 4 9 9 9 4 9 4 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 0 4 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+147 147 1 1604.56 1601.31 -0.785395 0 0 -0.382682 0.92388 0 0 0 1 "Metadata/Terrain/Doodads/Checkpoints/MarakethCheckpoint01_nobase.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/entrance_01.arm
+version 36
+3
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+"entrance"
+1 0
+k 13 13 0 3 0 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 1
+0 -4 0
+0 0 0
+3 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+79 112 3.14159 "default"
+195 218 1.5708 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n
+n n n n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n n n n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n n n n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n n n n n n n n n n n k 3 3 0 0 0 2 9 9 9 9 9 9 4 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n k 12 12 0 2 0 0 36 36 31 36 36 36 36 36 1 1 1 1 0 0 0 0 0 2 n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+79 87 0 -3.14159 0 0 1 0 0 0 0 1 "Metadata/Effects/Spells/portal/portal2.ao" "Metadata/MiscellaneousObjects/MapReturnPortal" 0
+80 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 149 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 80 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+80 11 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+149 218 0 -0 0 0 0 1 0 0 1 840 1 "Metadata/Terrain/Doodads/Islands/Volcano/Lava/VolcanoLava_3x3.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+193 204 0 1.5708 0 0 0.707107 0.707107 0 0 0 1 "Metadata/Terrain/Doodads/Checkpoints/MarakethCheckpoint01_nobase.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+213 219 0 -1.5708 0 0 -0.707109 0.707105 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+180 219 1 1967.1 2385.87 -1.5708 0 0 -0.707109 0.707105 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+246 219 1 2674.21 2385.87 -1.5708 0 0 -0.707109 0.707105 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/forced_rare_01.arm
+version 36
+4
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"TitanHandBridge"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+"rare"
+1 1
+k 13 13 4 0 0 4 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+4 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+4 0 0
+46 80 5.05722 ""
+82 51 5.05722 ""
+106 107 5.05722 ""
+149 201 5.05722 ""
+148 166 5.05722 ""
+-1
+-1
+-1
+-1
+71 69 2.35619 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 2 0 9 9 9 9 4 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 0 0 9 9 4 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 6 6 2 0 2 2 4 18 18 18 4 18 13 18 1 1 1 1 0 0 0 0 3 0 n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 0 4 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+61 61 1 668.046 665.881 2.3562 0 0 0.92388 0.382682 0 0 1 0 1 "Metadata/Terrain/Doodads/Checkpoints/MarakethCheckpoint01_nobase.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/mission_01.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"missiontile"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+1 1
+"mission"
+1 1
+k 7 7 5 5 5 5 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 4 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/noboss_01.arm
+version 36
+5
+"Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt"
+"Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et"
+"Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+3 3
+"no_boss"
+1 1
+k 19 19 0 0 0 5 57 57 57 57 57 57 57 57 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+5 0 1
+0 0 0
+173 220 4.72091 "rare"
+-1
+-1
+-1
+-1
+79 216 1.5708 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 1 1 4 1 0 0 0 0 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 1 1 4 4 0 0 0 0 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 1 1 1 4 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 0 0 0 0 1 k 3 3 3 0 3 2 4 9 9 9 4 9 4 9 1 4 4 1 0 0 0 0 0 0 n n s s s k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 4 1 1 4 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n s s s n n n n n n n n n n n
+n n n n n s s s n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 3 3 0 0 4 9 4 9 9 9 9 9 1 4 1 1 0 0 0 0 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 4 4 1 1 0 0 0 0 0 0 n n k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 4 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+276 331 0 -0 0 0 0 1 0 0 1 -45 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/effects/wisp_single_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+361 336 0 1.92688 0 0 0.82116 0.570698 0 0 1 518 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/effects/wisp_cluster_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+308 127 0 -0 0 0 0 1 0 0 1 392 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/effects/wisp_cluster_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+230 116 0 1.60283 0 0 0.71834 0.695692 0 0 1 370 1 "Metadata/Terrain/Doodads/Desert/TitanGrotto/effects/wisp_cluster_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+80 199 1 875.47 2166.38 1.57081 0 0 0.70711 0.707104 0 0 0 1 "Metadata/Terrain/Doodads/Checkpoints/MarakethCheckpoint01_nobase.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+

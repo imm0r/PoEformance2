@@ -1,0 +1,1877 @@
+34 room files the area may lay - the loaded list's and every room of the sets its files and the install's masters name
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/6corner_1.arm
+version 36
+4
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"tree"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 4 4 4 4 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+4 0 0
+4 0 0
+4 0 0
+0 0 0
+0 0 0
+4 0 0
+4 0 0
+4 0 0
+55 236 0 ""
+98 222 0 ""
+87 169 0 ""
+57 124 0 ""
+57 83 0 ""
+109 123 0 ""
+112 65 0 ""
+158 103 0 ""
+179 160 0 ""
+137 178 0 ""
+236 100 0 ""
+214 55 0 ""
+-1
+182 184 4.71239 ""
+-1
+118 220 4.71239 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s s s s s s s n n
+n n s s s s s s s s s n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n s s s s f 3 s n n n n n
+n n s s s s s s n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n s s s n n n n n n n n
+n n s s s n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/corner_1.arm
+version 36
+3
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 3 0 0 3 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+3 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+3 0 0
+64 105 0 ""
+66 158 0 ""
+160 166 0 ""
+116 138 0 ""
+109 68 0 ""
+138 104 0 ""
+169 65 0 ""
+-1
+85 185 0.0930582 ""
+-1
+187 79 4.71239 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n s s s s s s n n n n n
+n n s s s s s s n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n s s s s s s n n n n n
+n n s s s s s s n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/corner_2.arm
+version 36
+3
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 3 0 0 3 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+3 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+3 0 0
+3 0 0
+158 167 0 ""
+170 124 0 ""
+119 141 0 ""
+52 57 0 ""
+71 144 0 ""
+86 94 0 ""
+102 183 0 ""
+87 240 0 ""
+55 193 0 ""
+-1
+182 182 -0.888376 ""
+-1
+118 74 4.71239 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 0 1 0 0 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n s s s n n n n n n n n
+n n s s s n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n s s s s s s n n n n n
+n n s s s s s s n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n s s s n n n n n n n n
+n n s s s n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/corner_3.arm
+version 36
+3
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 3 3 0 0 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+3 0 0
+3 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+124 173 0 ""
+138 132 0 ""
+170 152 0 ""
+195 65 0 ""
+215 94 0 ""
+242 57 0 ""
+-1
+181 181 4.71239 ""
+-1
+110 141 1.10785 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 0 0 0 0 0 0 0 0 0 n n s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n n n n n n n s s s n n
+n n n n n n n n s s s n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 0 n n s s s k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n s s s n n n n n
+n n n n n s s s n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/end_1.arm
+version 36
+3
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 0 0 0 3 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+3 0 0
+110 60 0 ""
+125 98 0 ""
+75 104 0 ""
+52 56 0 ""
+167 67 0 ""
+-1
+150 117 -0.0041815 ""
+-1
+183 68 4.71239 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n s s s s s s n n n n n
+n n s s s s s s n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/end_2.arm
+version 36
+3
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 0 0 0 3 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+3 0 0
+147 156 0 ""
+163 107 0 ""
+65 57 0 ""
+98 170 0 ""
+64 134 0 ""
+108 89 0 ""
+165 61 0 ""
+-1
+113 184 4.71239 ""
+-1
+185 89 4.71239 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n s s s s s s n n n n n
+n n s s s s s s n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n s s s s s s n n n n n
+n n s s s s s s n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/end_3.arm
+version 36
+3
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 0 0 0 3 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+3 0 0
+236 102 0 ""
+207 64 0 ""
+166 98 0 ""
+129 61 0 ""
+89 101 0 ""
+56 78 0 ""
+-1
+229 115 -0.0527625 ""
+-1
+160 114 0.116996 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s s s s s s s n n
+n n s s s s s s s s s n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Fills/abyss_1.arm
+version 36
+1
+"Metadata/Terrain/Woods/Manor/OuterWall/courtyard_outerground.gt"
+7 1
+1 1
+""
+0 0
+k 7 7 0 0 0 0 21 21 21 21 21 21 21 21 1 1 1 1 -4 -4 -4 -4 0 0
+0 0 1
+0 0 1
+0 0 1
+0 0 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 -4 -4 -4 -4 0 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Fills/fill_garrison_01.arm
+version 36
+0
+3 0
+1 1
+""
+0 1
+k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+s s s
+s s s
+s s s
+16 15 0 -0.545031 0 0 -0.269155 0.963097 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinBench_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+30 52 0 -0.200206 0 0 -0.0999357 0.994994 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinBench_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+27 13 0 -0.56658 0 0 -0.279516 0.960141 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinStraight_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+18 26 0 0.259975 0 0 0.129622 0.991563 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinStraight_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+21 51 0 2.25181 0 0 0.902657 0.430361 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinSmall_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+40 43 0 -2.09769 0 0 -0.866847 0.498574 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Fills/fill_garrison_03.arm
+version 36
+0
+3 0
+1 1
+""
+0 1
+k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+s s s
+s s s
+s s s
+29 55 0 -0.992731 0 0 -0.476233 0.879319 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinCorner_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+48 54 0 0.110638 0 0 0.055291 0.99847 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonTorture/TortureSpikes_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+18 55 0 -0.0834574 0 0 -0.0417166 0.999129 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonTorture/TortureSpikes_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+45 43 0 2.10185 0 0 0.867884 0.496767 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonTorture/chain03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+22 16 0 1.22494 0 0 0.57489 0.818231 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinTable_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+32 11 0 0.664759 0 0 0.326293 0.945269 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinSmall_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+34 22 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinSmall_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+19 27 0 -1.51343 0 0 -0.686535 0.727097 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinCorner_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Fills/fill_garrison_04.arm
+version 36
+0
+3 0
+1 1
+""
+0 1
+k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+s s s
+s s s
+s s s
+40 45 0 -0.0674452 0 0 -0.0337162 0.999431 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonSingleProps/TortureProps11_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+33 38 1 362.432 422.446 2.6886 0 0 0.974459 0.224565 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonSingleProps/BrokenBottle06_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+34 48 1 375.928 524.676 0.905384 0 0 0.437388 0.899273 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonSingleProps/BrokenBottle11_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+46 47 0 -3.08439 0 0 -0.999591 0.0285978 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonTorture/TortureSpikes_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+52 40 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinBench_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+24 19 0 2.95404 0 0 0.995606 0.0936412 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinCorner_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+37 6 0 -1.32065 0 0 -0.613375 0.789792 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinCorner_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Fills/fill_garrison_08.arm
+version 36
+1
+"Metadata/Terrain/Woods/Manor/InnerWall/courtyard_innerwall.et"
+3 0
+1 2
+""
+0 1
+k 3 6 0 0 0 0 9 9 18 18 9 9 18 18 0 0 0 0 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 3 3 0 0 1 0 9 9 9 9 4 9 9 9 0 0 0 0 0 0 0 0 0 0 n n
+n n n
+n n n
+k 3 3 1 0 0 0 4 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n
+n n n
+n n n
+45 74 1 493.005 805.737 -2.6427 0 0 -0.969049 0.246869 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinCorner_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+50 55 1 547.08 607.908 -1.00989 0 0 -0.483758 0.875202 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinSmall_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+50 41 1 544.947 449.659 -1.23755 0 0 -0.580039 0.814589 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinTable_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+50 26 1 553.224 288.283 2.675 0 0 0.97291 0.231184 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinSmall_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+57 40 1 620.945 438.182 -2.08139 0 0 -0.862756 0.50562 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinStraight_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+47 15 1 518.831 173.771 1.2457 0 0 0.583353 0.812219 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinMast_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+20 72 1 224.975 792.009 2.3277 0 0 0.918333 0.395809 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+25 83 1 279.322 911.574 1.05996 0 0 0.505516 0.862817 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+14 85 1 159.757 933.313 0.478936 0 0 0.237186 0.971464 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA09.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+18 98 1 203.235 1074.62 -0.211955 0 0 -0.105779 0.99439 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+13 87 1 146.746 954.291 2.44145 -0.0712406 0.0744517 0.935687 0.337449 1 0 1 -45 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+26 110 1 290.192 1205.05 -0.291572 0 0 -0.14527 0.989392 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+13 112 1 143.378 1218.7 2.5884 0 0 0.96199 0.273085 0 0 0 1 "Metadata/Terrain/Doodads/Islands/KedgeBay/ScatteredCrates/ScatteredCrates07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+10 70 1 113.253 762.294 -1.26887 0 0 -0.592721 0.805408 0 0 0 1 "Metadata/Terrain/Doodads/Islands/KedgeBay/ScatteredCrates/ScatteredCrates02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+17 119 1 192.366 1302.88 1.27069 0 0 0.593456 0.804866 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinTorture_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+23 79 1 257.583 868.096 -1.74327 0 0 -0.765381 0.643577 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinSmall_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+21 90 1 235.844 987.661 -2.18047 0 0 -0.886736 0.462276 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinSmall_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+27 49 1 301.062 542.009 -2.94346 0 0 -0.995097 0.0989041 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinCorner_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+30 74 1 333.67 813.748 2.6005 0 0 0.963625 0.267258 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinCorner_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+28 123 1 311.931 1346.36 2.6005 0 0 0.963625 0.267258 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinCorner_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+14 35 1 158.067 382.954 1.84798 0 0 0.798014 0.602639 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonSingleProps/Table03_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+14 39 1 152.643 429.666 -1.07285 0 0 -0.511067 0.859541 0 0 1 -85 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinBottles_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+14 31 1 159.511 338.161 -0.380564 0 0 -0.189136 0.981951 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinCorner_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Fills/fill_garrison_09.arm
+version 36
+1
+"Metadata/Terrain/Woods/Manor/InnerWall/courtyard_innerwall.et"
+3 0
+1 2
+""
+0 1
+k 3 6 0 0 0 0 9 9 18 18 9 9 18 18 0 0 0 0 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 3 3 0 0 1 0 9 9 9 9 4 9 9 9 0 0 0 0 0 0 0 0 0 0 n n
+n n n
+n n n
+k 3 3 1 0 0 0 4 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n
+n n n
+n n n
+48 68 1 529.305 742.531 -2.8837 0 -0 -0.991698 0.128589 1 0 1 -60 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonSingleProps/WoodenStorageAndBarrel01_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+48 68 1 529.305 742.531 -2.78745 0 -0 -0.984364 0.176146 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonSingleProps/Stool01_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+53 67 1 584.211 734.972 1.52471 0 0 0.690628 0.72321 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonSingleProps/Stool01_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+53 67 1 584.211 734.972 0.995371 0 0 0.477393 0.87869 0 0 1 -60 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonSingleProps/BrokenBottle08_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+58 68 1 637.801 749.111 -1.7681 0 -0 -0.773312 0.634026 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonSingleProps/BrokenBottle06_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+53 72 1 580.921 789.22 0.139106 0 0 0.0694967 0.997582 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonSingleProps/BrokenBottle05_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+57 72 1 624.319 791.852 1.06046 0 0 0.505732 0.862691 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonSingleProps/BrokenBottle03_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+48 53 1 528.324 579.128 3.06543 0 0 0.999275 0.0380711 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinCorner_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+54 45 1 587.835 495.622 -2.19281 0 -0 -0.889571 0.456797 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinStraight_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+51 121 1 561.375 1320.57 -1.95651 0 0 -0.829525 0.55847 0 0 0 1 "Metadata/Terrain/Doodads/Islands/KedgeBay/ScatteredCrates/ScatteredCrates04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+51 108 1 560.918 1177.6 -2.39792 0 0 -0.931662 0.363326 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinCorner_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+54 17 1 587.717 193.226 0.8574 0 0 0.415689 0.909507 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinStraight_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+53 39 1 577.841 427.66 2.31168 0 0 0.915133 0.403152 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonBarricades/Barricade_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+45 24 1 494.706 268.794 2.60585 0 0 0.964336 0.264681 0 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinWeaponRack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+19 98 0 -1.6992 0 0 -0.751015 0.660285 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonTorture/TortureSpikes_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+14 79 1 159.114 865.365 -2.86135 0 0 -0.990199 0.139663 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+10 57 1 116.984 629.041 0.658123 0 0 0.323155 0.946346 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+26 70 1 285.251 763.769 -2.80207 0 0 -0.985625 0.168948 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA09.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+24 80 1 271.645 880.045 -0.318099 0 0 -0.15838 0.987378 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+14 69 1 156.681 756.608 -1.0339 0 0 -0.49423 0.869331 1 0 0 1 "Metadata/Terrain/Doodads/Islands/KedgeBay/ScatteredCrates/ScatteredCrates06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+14 16 1 157.02 183.788 2.00549 0 0 0.842951 0.53799 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinBench_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+10 34 1 117.697 370.4 -1.42167 0 0 -0.652467 0.757817 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinStraight_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Fills/manor_1.arm
+version 29
+1
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+7 7 1
+1 1
+""
+0 0
+k 7 7 0 0 0 0 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+0 0
+0 0
+0 0
+0 0
+0
+0
+0
+0
+0
+0
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+0
+0
+0
+0
+0
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/open_1.arm
+version 36
+5
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"Metadata/Terrain/Woods/Manor/OuterTower/courtyard_towerledge.et"
+"stairs"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 5 5 5 5 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+5 0 0
+240 239 0 ""
+158 167 0 ""
+118 187 0 ""
+100 113 0 ""
+171 111 0 ""
+62 70 0 ""
+51 229 0 ""
+234 67 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 0 0 0 0 0 0 1 0 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 0 0 0 0 0 0 0 1 4 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 0 0 0 0 0 1 1 0 4 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 0 0 0 0 1 0 0 1 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 k 3 3 3 3 0 0 4 9 4 9 9 9 9 9 0 0 0 0 0 1 0 0 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 0 0 0 0 1 1 0 0 0 0 n n k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 0 0 0 0 1 0 0 0 4 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/open_2.arm
+version 36
+4
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"abyss"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 4 4 4 4 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+4 0 0
+4 0 0
+4 0 0
+4 0 0
+4 0 0
+4 0 0
+4 0 0
+4 0 0
+219 202 0 ""
+173 238 0 ""
+130 196 0 ""
+65 228 0 ""
+80 151 0 ""
+66 84 0 ""
+122 59 0 ""
+143 129 0 ""
+197 75 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s s s s s s s n n
+n n s s s s s s s s s n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 3 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s s s s n n n n n
+n n s s s s s s n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s s s s s s s n n
+n n s s s s s s s s s n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/side_1.arm
+version 36
+4
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"tree"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 4 4 0 4 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+4 0 0
+4 0 0
+4 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+4 0 0
+54 109 0 ""
+96 62 0 ""
+126 111 0 ""
+171 172 0 ""
+185 63 0 ""
+234 103 0 ""
+-1
+131 181 0.133675 ""
+-1
+185 151 4.71239 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s s s s s s s n n
+n n s s s s s s s s s n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 0 0 0 1 0 0 0 0 0 0 n n s s s k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n s f 3 s n n n n n
+n n n n n s s s n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/side_2.arm
+version 36
+5
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"tree"
+"abyss"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 5 5 0 5 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+5 0 0
+5 0 0
+5 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+5 0 0
+239 133 0 ""
+191 166 0 ""
+201 97 0 ""
+235 58 0 ""
+152 66 0 ""
+110 94 0 ""
+79 143 0 ""
+61 74 0 ""
+-1
+115 151 4.71239 ""
+-1
+222 183 -0.0218093 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s s s s s s s n n
+n n s s s s s s s s s n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 4 0 n n s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s n n n s s s n n
+n n s f 3 s n n n s f 3 s n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/small_corner_1.arm
+version 36
+3
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+1 1
+""
+0 1
+k 7 7 3 0 0 3 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+3 0 0
+0 0 0
+0 0 0
+3 0 0
+71 101 0 ""
+98 56 0 ""
+56 57 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s n n
+n n s s s n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/small_corner_2.arm
+version 36
+3
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+1 1
+""
+0 1
+k 7 7 3 0 0 3 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+3 0 0
+0 0 0
+0 0 0
+3 0 0
+46 108 0 ""
+103 46 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/small_end_1.arm
+version 36
+4
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"forcedblank"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+1 1
+""
+0 1
+k 7 7 0 0 0 4 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+4 0 0
+102 105 0 ""
+89 54 0 ""
+52 78 0 ""
+-1
+114 106 4.71239 ""
+100 44 3.08509 ""
+-1
+114 65 4.71239 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 f 3 f 3 f 3 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n f 3 f 3 f 3 n n
+n n f 3 s f 3 n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/small_end_2.arm
+version 36
+3
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+1 1
+""
+0 1
+k 7 7 0 0 0 3 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+3 0 0
+45 83 0 ""
+-1
+50 101 4.71239 ""
+-1
+50 64 4.71239 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/small_open_1.arm
+version 36
+3
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+1 1
+""
+0 1
+k 7 7 3 3 3 3 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+3 0 0
+3 0 0
+3 0 0
+3 0 0
+81 105 0 ""
+56 70 0 ""
+108 68 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s n n
+n n s s s n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/straight_1.arm
+version 36
+3
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 0 3 0 3 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+3 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+3 0 0
+133 235 0 ""
+157 187 0 ""
+150 126 0 ""
+84 102 0 ""
+69 59 0 ""
+144 61 0 ""
+210 105 0 ""
+245 63 0 ""
+-1
+184 187 4.71239 ""
+-1
+110 208 1.15496 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s s s s s s s n n
+n n s s s s s s s s s n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 0 0 0 1 0 0 0 0 0 0 n n s s s k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n s s s n n n n n
+n n n n n s s s n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 0 n n s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n s s s n n n n n
+n n n n n s s s n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/straight_2.arm
+version 36
+3
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+""
+0 1
+k 13 13 0 3 0 3 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+3 0 0
+0 0 0
+0 0 0
+0 0 0
+3 0 0
+0 0 0
+64 203 0 ""
+127 235 0 ""
+167 190 0 ""
+162 105 0 ""
+135 153 0 ""
+127 64 0 ""
+193 60 0 ""
+236 97 0 ""
+-1
+111 103 2.40081 ""
+-1
+187 200 -0.695402 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 0 n n s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n n n n s s s s s s n n
+n n n n n s s s s s s n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 0 0 0 0 0 0 0 0 0 n n s s s k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n s s s n n n n n
+n n n n n s s s n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n s s s s s s n n n n n
+n n s s s s s s n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Unique/blocked_feature_1.arm
+version 36
+4
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall_impassable.et"
+"Metadata/Terrain/impassable_ground_noflood.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+1 1
+"blockage"
+1 1
+k 7 7 4 4 4 4 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+4 0 0
+4 0 0
+4 0 0
+4 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+128 111 0 1.5708 0 0 0.707107 0.707107 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/WoodenWheel.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+33 50 0 -0 0 0 0 1 1 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/WoodenWheel.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+103 117 0 -0 0 0 0 1 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/Rubble03Wet.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+123 40 0 -3.14159 0 0 1 0 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/Rubble03Wet.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+130 71 0 -0 0 0 0 1 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/Wagon04Wet.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+29 87 0 -1.5708 0 0 -0.707107 0.707107 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/WoodPile01Wet.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+42 102 0 -0.657637 0 0 -0.322925 0.946425 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/CartWoodpileWet.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+74 79 0 -0 0 0 0 1 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/Rubble03Wet.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+89 68 0 0.663024 0 0 0.325473 0.945551 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/CartRubbleWet.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+59 126 0 -0 0 0 0 1 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/Rubble02Wet.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+55 51 0 -0 0 0 0 1 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/Rubble02Wet.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+94 39 0 -0 0 0 0 1 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/Rubble01Wet.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+30 122 0 -0 0 0 0 1 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/Rubble01Wet.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+74 47 0 -0.23058 0 0 -0.115035 0.993361 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/WoodPile03Wet.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+51 114 0 -0 0 0 0 1 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/RockBucket.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+76 66 0 -0 0 0 0 1 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/RockBucket.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Unique/boss_1.arm
+version 36
+11
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"forcedblank"
+"Metadata/Terrain/Woods/Manor/OuterWall/courtyard_manor_wall_outer_virutal.et"
+"Metadata/Terrain/Woods/Manor/OuterWall/courtyard_outerground.gt"
+"Metadata/Terrain/wildcard.et"
+"Metadata/Terrain/Woods/Manor/OuterWall/courtyard_outerwall.et"
+"Arena_Entrance"
+"Metadata/Terrain/Woods/Manor/OuterWall/courtyard_outerwall_virtual.et"
+"boss"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+4 3
+"map_boss"
+1 0
+k 25 19 0 0 0 11 75 75 57 57 75 75 57 57 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+11 0 0
+0 0 0
+419 216 4.71239 "mapboss"
+-1
+-1
+-1
+-1
+87 201 4.86813 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 0 n n k 3 3 0 7 7 0 9 9 4 9 4 9 9 9 0 0 5 0 0 0 -4 0 0 0 n n k 12 15 0 0 6 9 36 36 45 45 31 36 4 40 0 0 0 0 0 0 0 0 10 0 n n n n n n n n n n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 0 n n k 6 6 4 6 7 2 4 13 13 18 4 18 13 18 1 5 5 0 0 -4 -4 0 8 0 n n n n n n n n n n n n n n n n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 f 3 f 3 f 3 n n n n n n n n n n n n n n n n n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n f 3 f 3 f 3 n n n n n n n n n n n n n n n n n n n n
+n n f 3 f 3 f 3 n n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 0 0 0 1 0 0 0 0 0 0 n n k 3 3 7 0 7 0 4 9 9 9 4 9 9 9 0 5 5 0 0 -4 -4 0 0 0 n n n n n n n n n n n n n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 0 n n k 3 3 7 7 0 0 4 9 4 9 9 9 9 9 0 5 0 0 0 -4 0 0 0 0 n n n n n n n n n n n n n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n
+109 251 1 1190.98 2738.26 -1.63547 0 -0 -0.7296 0.683874 1 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinCorner_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+180 169 1 1960.43 1846.2 -3.02879 0 0 0.99841 -0.0563695 1 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinBench_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+118 245 1 1288.37 2670.76 -2.90926 0 0 0.99326 -0.115907 1 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinSmall_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+168 149 1 1829.24 1628.48 -1.79792 -0.00139716 -0.000472776 -0.78268 0.622423 0 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonBarricades/Barricade_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+177 159 1 1928.37 1729.78 -2.15548 0.00142357 0.000244141 0.88089 -0.473319 0 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonBarricades/Barricade_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+134 183 1 1463.26 1994.13 0.0172082 0 0 0.00860401 0.999963 0 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonBarricades/Barricade_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+158 183 1 1725.98 1993.04 -0.382039 0 -0 -0.18986 0.981811 1 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonBarricades/Barricade_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+177 137 1 1930.65 1489.78 -2.59934 0 0 0.96347 -0.267816 0 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonBarricades/Barricade_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+99 245 1 1085.33 2667.07 -2.79766 0 0 0.98525 -0.171121 1 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+90 249 1 981.74 2708.59 -0.460786 0 -0 -0.22836 0.973577 1 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA11.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+120 254 1 1305 2762.17 0.264732 0 0 0.13198 0.991252 1 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinStraight_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+148 172 1 1613.04 1877.5 2.51557 0 0 0.95141 0.307927 0 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinSmall_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+112 236 1 1220.76 2571.3 -1.07472 0 -0 -0.51187 0.859063 0 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinBench_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+181 178 1 1972.61 1942.83 -2.22361 0 0 0.8965 -0.443044 1 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonSingleProps/LadderRuin01_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+111 187 1 1207.39 2038.04 -1.86131 0 -0 -0.80201 0.597311 1 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonBarricades/Barricade_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+112 201 0 -2.15869 0 0 0.88165 -0.471904 1 0 1 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonTorture/TortureSpikes_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+373 218 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossFightController" 0
+265 356 1 2890.54 3873.48 1.64072 0 0 0.73139 0.681959 1 0 1 500 5.8 "Metadata/Terrain/Doodads/Tools/invisible_blocker.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+434 124 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+448 303 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+418 310 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+380 310 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+397 126 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+363 124 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+426 311 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+408 310 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+365 310 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+380 124 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+417 125 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+348 125 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+447 154 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+448 143 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+450 131 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+445 122 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+426 121 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+405 124 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+388 124 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+371 123 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 492.19 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+355 123 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+446 313 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+449 292 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+451 283 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+435 310 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+398 311 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+450 298 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+389 312 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+371 312 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+351 305 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 500 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/ExecutionerBossTargetMarkerSerialized" 0
+487 349 0 -0.682828 0 -0 -0.33482 0.942282 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+455 349 0 0.0031832 0 0 0.0015916 0.999999 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+423 349 0 0.0031832 0 0 0.0015916 0.999999 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/RangedMercSpawner" 0
+392 349 0 0.0031832 0 0 0.0015916 0.999999 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+353 352 0 -0.00316442 0 -0 -0.00158221 0.999999 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+363 346 0 -0.00316442 0 -0 -0.00158221 0.999999 1 1 1 184.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/RangedMercSpawner" 0
+367 353 0 -0.00316442 0 -0 -0.00158221 0.999999 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+386 346 0 -0.00316442 0 -0 -0.00158221 0.999999 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/RangedMercSpawner" 0
+409 352 0 -0.00316442 0 -0 -0.00158221 0.999999 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+433 345 0 -0.00316442 0 -0 -0.00158221 0.999999 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+464 353 0 -0.00316442 0 -0 -0.00158221 0.999999 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/RangedMercSpawner" 0
+474 348 0 -0.00316442 0 -0 -0.00158221 0.999999 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+490 340 0 -1.08626 0 -0 -0.51682 0.856094 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+486 286 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/RangedMercSpawner" 0
+487 320 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/RangedMercSpawner" 0
+491 279 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+488 294 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+491 313 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+490 327 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+487 150 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/RangedMercSpawner" 0
+488 117 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/RangedMercSpawner" 0
+488 88 0 -2.39461 0 0 0.93106 -0.364866 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+485 108 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+489 125 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+492 143 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+485 158 0 -1.57081 0 -0 -0.70711 0.707104 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+479 84 0 -2.78021 0 0 0.98372 -0.179708 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+458 84 0 -3.14159 0 0 1 0 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/RangedMercSpawner" 0
+424 84 0 -3.14159 0 0 1 0 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/RangedMercSpawner" 0
+389 84 0 -3.14159 0 0 1 0 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+358 84 0 -3.14159 0 0 1 0 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/RangedMercSpawner" 0
+350 88 0 -3.14159 0 0 1 0 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+366 88 0 -3.14159 0 0 1 0 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+381 81 0 -3.14159 0 0 1 0 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+396 90 0 -3.14159 0 0 1 0 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/RangedMercSpawner" 0
+414 85 0 -3.14159 0 0 1 0 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+432 89 0 -3.14159 0 0 1 0 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+448 81 0 -3.14159 0 0 1 0 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+466 87 0 -3.14159 0 0 1 0 1 1 1 179.69 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/MeleeMercSpawner" 0
+165 342 0 1.57081 0 0 0.70711 0.707104 1 0 1 0 4 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_2_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+160 99 0 1.57081 0 0 0.70711 0.707104 1 0 1 0 4 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_2_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+344 43 0 -3.14159 0 0 1 0 1 0 1 0 2.1 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_8_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+345 394 0 -3.14159 0 0 1 0 1 0 1 0 2 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_8_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+118 227 0 -0.369797 0 0 -0.183847 0.982955 1 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Manor/ElegantLamp_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+161 224 1 1751.43 2442.22 -0 0 0 0 1 0 0 1 -37.5 0.8 "Metadata/Terrain/Doodads/Islands/Karui/Lights/Fire_Arena_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+464 188 0 -0 0 0 0 1 1 0 1 468.75 0.8 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_3_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+471 225 0 -1.5708 0 0 -0.707107 0.707107 1 0 1 468.75 2.6 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_3_2_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+434 190 0 -0.661649 0 0 -0.324823 0.945775 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+443 174 0 -1.75289 0 0 -0.768469 0.639887 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+427 178 0 -0.0523114 0 0 -0.0261527 0.999658 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+446 184 0 -1.34379 -0.0490229 0.407609 -0.500367 0.762289 1 0 1 430.312 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA09.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+475 185 1 5170.71 2016.35 -1.97391 0 0 -0.834352 0.551232 1 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+454 188 1 4935.15 2052.65 -2.13649 0.268599 -0.147628 0.834179 -0.458482 1 0 1 338.75 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+469 193 1 5101.56 2106.39 0.6025 -0.0711338 0.261891 0.252283 0.92882 0 0 1 229.375 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA11.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+531 218 0 1.5708 0 0 0.707107 0.707107 1 0 1 0 2 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_8_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+101 201 1 1102.06 2192.39 -1.57416 0 0 -0.708296 0.705916 0 0 0 1 "Metadata/Terrain/Doodads/Checkpoints/unique/EzomyteCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame_Boss" 0
+235 219 1 2557.82 2386.25 1.5708 0 0 0.707107 0.707107 0 1 0 1 "Metadata/Effects/Environment/act1/tutorial/twilight_strand/force_wall/force_wall_extra_width.ao" "Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals" 0
+231 225 1 2513.4 2453.22 3.14158 0 0 1 4.55177e-06 0 0 1 492 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+231 231 1 2513.4 2518.44 3.14158 0 0 1 4.55177e-06 0 0 1 492 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+231 219 1 2513.4 2388.11 3.14158 0 0 1 4.55177e-06 0 0 1 492 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+231 213 1 2513.4 2322.78 3.14158 0 0 1 4.55177e-06 0 0 1 492 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+231 207 1 2513.4 2257.57 3.14158 0 0 1 4.55177e-06 0 0 1 492 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+231 201 1 2513.4 2192.35 3.14158 0 0 1 4.55177e-06 0 0 1 492 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+231 195 1 2513.4 2127.13 3.14158 0 0 1 4.55177e-06 0 0 1 492 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+319 216 1 3470.79 2357.13 -1.57078 0 0 -0.7071 0.707114 0 0 1 492 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaController" 0
+231 237 1 2513.4 2583.65 3.14158 0 0 1 4.55177e-06 0 0 1 492 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+403 265 0 -1.06465 0 -0 -0.507538 0.861629 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarkerMain" 0
+405 148 0 -2.09439 0 0 -0.866025 0.5 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+377 140 0 -2.3562 0 0 0.92388 -0.382683 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+369 291 0 -0.523599 0 0 -0.258819 0.965926 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+407 294 0 -0.785397 0 0 -0.382683 0.92388 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+399 197 1 4339.29 2148 0.0449178 0 0 0.022457 0.999748 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Construct_01.ao" "Metadata/MiscellaneousObjects/BossLeaguePrecursorBeacon" 0
+442 248 0 -1.58286 0 -0 -0.71136 0.702828 1 1 1 468.75 1 "Metadata/Effects/Environment/act1/tutorial/twilight_strand/force_wall/force_wall_half_width.ao" "Metadata/Monsters/GuillotineExecutioner/Objects/StageBlocking" 0
+-1
+-1
+-1
+0
+"hide_teleports" 197 42 504 387 "Metadata/MiscellaneousObjects/SectorDisableInstantTeleports" "" 0
+"highground" 338 74 502 96 "" "" 0
+"highground" 337 338 502 363 "" "" 0
+"highground" 478 265 502 362 "" "" 0
+"highground" 478 74 502 170 "" "" 0
+"no_critters" 106 80 477 349 "" "" 0
+"boss_sector" 231 78 488 344 "" "" 0
+"no_movement_skills" 229 171 231 262 "" "" 0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Unique/checkpoint_1.arm
+version 36
+7
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"forcedblank"
+"Metadata/Terrain/Woods/Manor/InnerWall/courtyard_innerwall_impassable.et"
+"Metadata/Terrain/impassable_ground_noflood.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall_impassable.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+"checkpoint"
+1 1
+k 13 13 7 7 7 7 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+7 0 0
+7 0 0
+7 0 0
+0 0 0
+0 0 0
+7 0 0
+7 0 0
+7 0 0
+55 236 0 ""
+98 222 0 ""
+87 169 0 ""
+57 124 0 ""
+57 83 0 ""
+112 65 0 ""
+158 103 0 ""
+236 100 0 ""
+214 55 0 ""
+-1
+-1
+118 220 4.71239 ""
+-1
+-1
+108 112 5.39173 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s s s s s s s n n
+n n s s f 3 f 3 f 3 f 3 s s s n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s f 3 k 3 3 0 4 4 0 9 9 4 9 4 9 9 9 0 0 5 0 0 0 0 0 0 0 n n k 3 3 0 2 6 4 9 9 4 9 4 9 4 9 0 0 1 5 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n s s f 3 n n n n n n n n
+n n s s f 3 n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s k 3 3 4 6 2 0 4 9 4 9 4 9 9 9 0 5 1 0 0 0 0 0 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 5 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n s s s n n n n n n n n
+n n s s s n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+122 125 1 1331.16 1359.75 -1.13211 0.0500896 -0.0319232 -0.536504 0.841805 0 0 1 0 1 "Metadata/Terrain/Doodads/Checkpoints/EzomyteCheckpointBaseless.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Unique/checkpoint_2.arm
+version 36
+6
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"Metadata/Terrain/Woods/Manor/OuterTower/courtyard_towerledge.et"
+"stairs"
+"abyss"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+"checkpoint"
+1 1
+k 13 13 6 6 6 6 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+6 0 0
+6 0 0
+6 0 0
+6 0 0
+6 0 0
+6 0 0
+6 0 0
+6 0 0
+240 239 0 ""
+118 187 0 ""
+100 113 0 ""
+171 111 0 ""
+62 70 0 ""
+51 229 0 ""
+234 67 0 ""
+-1
+-1
+-1
+-1
+105 140 4.66235 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 0 0 0 0 0 0 1 0 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 0 0 0 0 0 0 0 1 4 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 0 0 0 0 0 1 1 0 4 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 5 0 n n k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 0 0 0 0 1 0 0 1 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 k 3 3 3 3 0 0 4 9 4 9 9 9 9 9 0 0 0 0 0 1 0 0 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 0 0 0 0 1 1 0 0 0 0 n n k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 0 0 0 0 1 0 0 0 4 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+119 139 1 1301.84 1519.68 -1.57417 0 0 -0.7083 0.705912 0 0 1 -125 1 "Metadata/Terrain/Doodads/Checkpoints/EzomyteCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Unique/checkpoint_3.arm
+version 36
+6
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"forcedblank"
+"Metadata/Terrain/Woods/Manor/InnerWall/courtyard_innerwall.et"
+"vase"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+"checkpoint"
+1 1
+k 13 13 6 6 6 6 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+6 0 0
+6 0 0
+6 0 0
+6 0 0
+6 0 0
+6 0 0
+6 0 0
+6 0 0
+240 239 0 ""
+118 187 0 ""
+100 113 0 ""
+171 111 0 ""
+62 70 0 ""
+51 229 0 ""
+234 67 0 ""
+217 174 0 ""
+-1
+-1
+-1
+-1
+146 128 4.61525 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 4 2 9 9 4 9 4 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s k 3 3 4 0 0 0 4 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s n n n s s s n n
+n n s s f 3 n n n s s s n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s f 3 s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s s f 5 s s s s n n
+n n s s s s s s s s s n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s k 3 3 0 0 4 0 9 9 9 9 4 9 9 9 0 0 0 0 0 0 0 0 0 0 n n s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s n n n s s s n n
+n n s s s n n n s s s n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 4 2 0 2 4 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+146 112 1 1597.81 1221.35 3.11759 0 0 0.999928 0.0120002 0 0 1 0 1 "Metadata/Terrain/Doodads/Checkpoints/EzomyteCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Unique/checkpoint_4.arm
+version 36
+5
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"tree"
+"forcedblank"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+2 2
+"checkpoint"
+1 1
+k 13 13 5 5 5 5 39 39 39 39 39 39 39 39 1 1 1 1 0 0 0 0 0 0
+5 0 0
+5 0 0
+5 0 0
+0 0 0
+0 0 0
+5 0 0
+5 0 0
+5 0 0
+111 118 1.5708 ""
+185 100 1.5708 ""
+138 168 1.5708 ""
+228 62 1.5708 ""
+69 51 1.5708 ""
+70 147 1.5708 ""
+99 173 1.5708 ""
+70 234 1.5708 ""
+-1
+-1
+-1
+-1
+148 125 6.18605 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s s s s s s s k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n s s s s s s s s s n n
+n n s s s s s s f 4 s s n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s f 3 f 4 f 3 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n s s s s s s n n n n n
+n n s s s f 3 s s n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 s s s k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n s s s n n n n n n n n
+n n s s s n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+165 123 1 1798.52 1340.35 -1.68219 0.0802525 -0.0753576 -0.740647 0.662814 0 0 1 0 1 "Metadata/Terrain/Doodads/Checkpoints/EzomyteCheckpointBaseless.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Unique/entrance_1.arm
+version 36
+6
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"forcedblank"
+"Metadata/Terrain/Woods/Manor/InnerWall/courtyard_innerwall.et"
+"door"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+3 2
+"entrance"
+1 0
+k 19 13 0 0 6 0 57 57 39 39 57 57 39 39 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+6 0 0
+6 0 0
+0 0 0
+0 0 0
+71 242 0 ""
+220 102 0 "killzone=8"
+-1
+-1
+-1
+-1
+220 80 3.14159 "default"
+228 186 3.29733 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 0 n n f 3 f 3 f 3 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n f 3 f 3 f 3 n n n n n n n n
+n n n n n n n n f 3 f 3 f 3 n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 0 n n k 3 3 2 4 0 2 4 9 4 9 9 9 4 9 1 0 0 0 0 0 0 0 0 0 n n k 3 3 0 4 0 4 9 9 4 9 9 9 4 9 0 0 0 0 0 0 0 0 5 0 n n k 3 3 2 0 2 4 4 9 9 9 4 9 4 9 0 1 1 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 f 3 f 3 f 3 f 3 f 3 f 3 f 3 f 3 f 3 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n f 3 f 3 f 3 f 3 f 3 f 3 f 3 f 3 f 3 n n n n n n n n
+n n f 3 f 3 f 3 f 3 f 3 f 3 f 3 f 3 f 3 n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+220 59 0 -3.13757 0 0 0.999998 -0.00201324 0 0 0 1 "Metadata/Effects/Spells/portal/portal2.ao" "Metadata/MiscellaneousObjects/MapReturnPortal" 0
+178 148 0 1.5708 0 0 0.707107 0.707107 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/Rubble02Wet.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+258 148 0 -0 0 0 0 1 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/Courtyard/Rubble03Wet.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+251 86 0 -1.71739 0 0 -0.75699 0.653426 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonScatter/ruinTable_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+254 73 0 -1.5708 0 0 -0.707107 0.707107 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonTorture/TortureHangingRack01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+218 39 0 -3.14159 0 0 1 0 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonTorture/TortureHangingHole.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+253 135 0 -1.5708 0 0 -0.707107 0.707107 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonTorture/TortureHangingRack02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+181 128 0 1.5708 0 0 0.707107 0.707107 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonTorture/TortureSpikes_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+182 48 0 3.12305 0 0 0.999957 0.00927092 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+193 43 0 0.57265 0 0 0.282429 0.959288 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+180 62 0 1.93429 0 0 0.823267 0.567654 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonCages/CageA05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+181 102 0 1.5708 0 0 0.707107 0.707107 0 0 0 1 "Metadata/Terrain/Doodads/Islands/PrisonIsland/PrisonTorture/TortureSpikes_010.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+230 175 1 2503.06 1912.16 -1.57416 0 0 -0.708296 0.705916 0 0 0 1 "Metadata/Terrain/Doodads/Checkpoints/EzomyteCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+201 215 0 2.26398 0 0 0.90526 0.424859 1 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+226 236 1 2462.17 2568.26 2.26398 0 0 0.90526 0.424859 1 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+176 194 1 1918.26 2116.52 2.26398 0 0 0.90526 0.424859 1 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Unique/mission_01.arm
+version 36
+4
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"missiontile"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+1 1
+"mission"
+1 1
+k 7 7 4 4 4 4 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+4 0 0
+4 0 0
+4 0 0
+4 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 3 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Penitentiary/Rooms/Unique/no_boss_1.arm
+version 36
+8
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_inside_manor.gt"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_manorwall.et"
+"Metadata/Terrain/Woods/Manor/ManorWall/courtyard_outermanor_river.et"
+"Metadata/Terrain/Woods/WideRiver/wideriver_water.gt"
+"Metadata/Terrain/Woods/Manor/OuterTower/courtyard_outertower_river.et"
+"Metadata/Terrain/Woods/Manor/OuterTower/courtyard_towerledge.et"
+"stairs"
+"Metadata/Terrain/Dungeon/rooms.et"
+7 1
+4 3
+"no_boss"
+1 1
+k 25 19 0 0 0 8 75 75 57 57 75 75 57 57 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 1
+0 0 1
+0 0 1
+0 0 0
+0 0 0
+0 0 0
+0 0 1
+0 0 1
+0 0 1
+0 0 0
+0 0 0
+8 0 0
+0 0 0
+125 221 4.71239 "rare"
+-1
+-1
+-1
+-1
+108 185 1.72654 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 1 1 4 1 0 0 -4 0 0 2 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 1 1 4 4 0 0 -4 -4 0 2 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 1 1 4 4 0 0 -4 -4 0 2 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 1 1 4 4 0 0 -4 -4 0 2 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 1 1 4 4 0 0 -4 -4 0 2 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 1 1 1 4 0 0 0 -4 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 1 1 4 1 0 0 -4 0 0 0 n n k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 1 4 4 4 0 -4 -4 -4 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 4 1 1 4 -4 0 0 -4 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 n n n n n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 0 0 0 0 0 1 k 3 3 3 5 6 2 4 9 4 9 4 9 4 9 1 4 0 0 0 -4 1 0 0 0 n n k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 4 4 4 0 -4 -4 -4 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 4 1 1 4 -4 0 0 -4 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 n n n n n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 0 1 k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 0 0 0 0 0 1 1 0 7 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 0 4 4 0 1 -4 -4 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 4 1 1 4 -4 0 0 -4 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 n n n n n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 0 1 k 3 3 6 5 3 2 4 9 4 9 4 9 4 9 0 0 4 1 0 1 -4 0 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 0 4 4 4 1 -4 -4 -4 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 4 1 1 4 -4 0 0 -4 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 n n n n n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 3 3 0 0 4 9 4 9 9 9 9 9 1 4 1 1 0 -4 0 0 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 4 4 4 1 -4 -4 -4 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 4 1 1 4 -4 0 0 -4 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 n n n n n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 -4 -4 -4 -4 0 0 n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 3 3 0 0 4 9 4 9 9 9 9 9 1 4 1 1 0 -4 0 0 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 4 4 1 1 -4 -4 0 0 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 4 4 1 1 -4 -4 0 0 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 4 4 1 1 -4 -4 0 0 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 4 4 1 1 -4 -4 0 0 0 0 n n k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 4 1 1 1 -4 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n
+94 185 0 1.56742 0 0 0.705912 0.7083 0 0 0 1 "Metadata/Terrain/Doodads/Checkpoints/EzomyteCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+

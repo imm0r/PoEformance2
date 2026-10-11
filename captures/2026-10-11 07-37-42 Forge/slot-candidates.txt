@@ -1,0 +1,397 @@
+50 rooms of the area's set against 63 tiles its tilesets list - 1 master, lists Metadata/Terrain/Maps/Forge/tiles.tst
+Each kind of slot once with the tiles alike to it by the search's rule (SlotWants): the size either way round, the tag where the slot names one, every edge and ground type the slot names among the tile's. One tile alike settles the kind by the files; several is the generator's choice.
+
+summary: 1 of 50 rooms settled by the files alone (every kind of slot one tile) · arena rooms 0 of 2 · slots settled 49 of 942 · tiles that did not read 0
+
+##### Metadata/Terrain/Maps/Forge/Rooms/1x1/Cnr_01.arm  -  9 slots of 4 kinds · one tile answers 1 kinds (1 slots), several 3, none 0
+  5 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  2 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  1 slot (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, TitanEdge, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Cc_01
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+
+##### Metadata/Terrain/Maps/Forge/Rooms/1x1/Cnr_02.arm  -  8 slots of 2 kinds · one tile answers 0 kinds (0 slots), several 2, none 0
+  4 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  4 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/1x1/End_01.arm  -  9 slots of 2 kinds · one tile answers 0 kinds (0 slots), several 2, none 0
+  7 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  2 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+
+##### Metadata/Terrain/Maps/Forge/Rooms/1x1/End_02.arm  -  9 slots of 2 kinds · one tile answers 0 kinds (0 slots), several 2, none 0
+  7 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  2 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+
+##### Metadata/Terrain/Maps/Forge/Rooms/1x1/Open_01.arm  -  9 slots of 3 kinds · one tile answers 1 kinds (1 slots), several 2, none 0
+  4 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  4 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  1 slot (big) 3x3 edges [TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: Walkway_X_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/1x1/St_01.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  2 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  1 slot (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+
+##### Metadata/Terrain/Maps/Forge/Rooms/1x1/Tri_01.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 3, none 0
+  5 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  3 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  1 slot (big) 3x3 edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 5 tiles: Walkway_X_01, Walkway_Mid_Tri_01, Walkway_Mid_Tri_v02, Walkway_Upper_Tri_01, Walkway_Upper_Tri_02
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_01.arm  -  25 slots of 4 kinds · one tile answers 1 kinds (1 slots), several 3, none 0
+  19 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  4 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  1 slot (big) 3x3 edges [TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: Walkway_X_01
+  1 slot (big) 3x3 stair edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 2 tiles: Walkway_MidUpper_StairsCr_01, Walkway_MidUpper_StairsSt_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_02.arm  -  22 slots of 6 kinds · one tile answers 0 kinds (0 slots), several 6, none 0
+  14 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  2 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  2 slots (big) 3x3 stair edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 2 tiles: Walkway_MidUpper_StairsCr_01, Walkway_MidUpper_StairsSt_01
+  2 slots (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+  1 slot (big) 3x3 edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 5 tiles: Walkway_X_01, Walkway_Mid_Tri_01, Walkway_Mid_Tri_v02, Walkway_Upper_Tri_01, Walkway_Upper_Tri_02
+  1 slot (big) 6x6 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_03.arm  -  22 slots of 4 kinds · one tile answers 1 kinds (1 slots), several 3, none 0
+  16 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  3 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  2 slots (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+  1 slot (big) 6x6 Titanshoulder edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: WalkwayTitan_platform_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_04.arm  -  17 slots of 3 kinds · one tile answers 1 kinds (1 slots), several 2, none 0
+  14 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  2 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  1 slot (big) 9x9 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: Walkway_St_Metatile_03
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_05.arm  -  25 slots of 5 kinds · one tile answers 0 kinds (0 slots), several 5, none 0
+  15 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  3 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  3 slots (big) 3x3 edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 5 tiles: Walkway_X_01, Walkway_Mid_Tri_01, Walkway_Mid_Tri_v02, Walkway_Upper_Tri_01, Walkway_Upper_Tri_02
+  3 slots (big) 3x3 stair edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 2 tiles: Walkway_MidUpper_StairsCr_01, Walkway_MidUpper_StairsSt_01
+  1 slot (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_06.arm  -  17 slots of 6 kinds · one tile answers 1 kinds (1 slots), several 5, none 0
+  9 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  3 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  2 slots (big) 3x3 edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 5 tiles: Walkway_X_01, Walkway_Mid_Tri_01, Walkway_Mid_Tri_v02, Walkway_Upper_Tri_01, Walkway_Upper_Tri_02
+  1 slot (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+  1 slot (big) 9x9 edges [-, -, TitanWalkwayMid, wildcard] grounds [abyss, abyss, abyss, abyss] -> 1 tile: Walkway_BrokenBridge_Metatile_01
+  1 slot (big) 3x3 stair edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 2 tiles: Walkway_MidUpper_StairsCr_01, Walkway_MidUpper_StairsSt_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_07.arm  -  22 slots of 5 kinds · one tile answers 1 kinds (1 slots), several 4, none 0
+  15 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  3 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  1 slot (big) 6x6 Titanshoulder edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: WalkwayTitan_platform_01
+  1 slot (big) 3x3 stair edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 2 tiles: Walkway_MidUpper_StairsCr_01, Walkway_MidUpper_StairsSt_01
+  2 slots (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_08.arm  -  25 slots of 5 kinds · one tile answers 0 kinds (0 slots), several 5, none 0
+  13 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  6 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  2 slots (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  2 slots (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+  2 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_09.arm  -  25 slots of 5 kinds · one tile answers 0 kinds (0 slots), several 5, none 0
+  11 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  9 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  1 slot (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  1 slot (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01
+  3 slots (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_10.arm  -  17 slots of 4 kinds · one tile answers 1 kinds (1 slots), several 3, none 0
+  6 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  4 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  6 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  1 slot (big) 9x9 edges [TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge] grounds [-, abyss, abyss, TitanEdge] -> 1 tile: Walkway_AbyssEdge_Metatile_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/2open_11.arm  -  24 slots of 6 kinds · one tile answers 2 kinds (4 slots), several 4, none 0
+  7 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  8 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  3 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  3 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, TitanEdge, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Cc_01
+  2 slots (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  1 slot (big) 3x3 edges [TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Walkway_X_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_01.arm  -  22 slots of 5 kinds · one tile answers 1 kinds (1 slots), several 4, none 0
+  15 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  4 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  1 slot (big) 6x6 TitanHandBridge edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: WalkwayTitan_platform_02
+  1 slot (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+  1 slot (big) 3x3 edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 5 tiles: Walkway_X_01, Walkway_Mid_Tri_01, Walkway_Mid_Tri_v02, Walkway_Upper_Tri_01, Walkway_Upper_Tri_02
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_02.arm  -  25 slots of 5 kinds · one tile answers 0 kinds (0 slots), several 5, none 0
+  17 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  4 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  2 slots (big) 3x3 edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 5 tiles: Walkway_X_01, Walkway_Mid_Tri_01, Walkway_Mid_Tri_v02, Walkway_Upper_Tri_01, Walkway_Upper_Tri_02
+  1 slot (big) 3x3 stair edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 2 tiles: Walkway_MidUpper_StairsCr_01, Walkway_MidUpper_StairsSt_01
+  1 slot (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_03.arm  -  25 slots of 5 kinds · one tile answers 0 kinds (0 slots), several 5, none 0
+  14 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  4 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  3 slots (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+  2 slots (big) 3x3 stair edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 2 tiles: Walkway_MidUpper_StairsCr_01, Walkway_MidUpper_StairsSt_01
+  2 slots (big) 3x3 edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 5 tiles: Walkway_X_01, Walkway_Mid_Tri_01, Walkway_Mid_Tri_v02, Walkway_Upper_Tri_01, Walkway_Upper_Tri_02
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_04.arm  -  24 slots of 7 kinds · one tile answers 1 kinds (2 slots), several 6, none 0
+  10 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  1 slot (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  5 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  1 slot (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  1 slot (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+  4 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  2 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, TitanEdge, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Cc_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_05.arm  -  25 slots of 7 kinds · one tile answers 1 kinds (2 slots), several 6, none 0
+  12 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  3 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  2 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  3 slots (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  2 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, TitanEdge, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Cc_01
+  2 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  1 slot (big) 3x3 edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 5 tiles: Walkway_X_01, Walkway_Mid_Tri_01, Walkway_Mid_Tri_v02, Walkway_Upper_Tri_01, Walkway_Upper_Tri_02
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_06.arm  -  22 slots of 8 kinds · one tile answers 1 kinds (1 slots), several 7, none 0
+  11 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  1 slot (big) 6x6 edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 8 tiles
+  1 slot (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  5 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  1 slot (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  1 slot (big) 3x3 edges [TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Walkway_X_01
+  1 slot (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01
+  1 slot (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_07.arm  -  25 slots of 5 kinds · one tile answers 1 kinds (1 slots), several 4, none 0
+  13 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  7 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  2 slots (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  2 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  1 slot (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, TitanEdge, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Cc_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_08.arm  -  24 slots of 9 kinds · one tile answers 3 kinds (3 slots), several 6, none 0
+  7 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  6 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  4 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  1 slot (big) 3x3 edges [TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Walkway_X_01
+  2 slots (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01
+  1 slot (big) 3x3 edges [TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: Walkway_X_01
+  1 slot (big) 6x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 9 tiles
+  1 slot (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, TitanEdge, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Cc_01
+  1 slot (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_09.arm  -  25 slots of 8 kinds · one tile answers 3 kinds (3 slots), several 5, none 0
+  9 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  5 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  4 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  1 slot (big) 3x3 edges [TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Walkway_X_01
+  1 slot (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, TitanEdge, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Cc_01
+  2 slots (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  1 slot (big) 3x3 edges [TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: Walkway_X_01
+  2 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_10.arm  -  20 slots of 8 kinds · one tile answers 1 kinds (1 slots), several 7, none 0
+  7 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  5 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  3 slots (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  1 slot (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  1 slot (big) 6x9 edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: Walkway_Tri_Metatile_01
+  1 slot (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+  1 slot (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01
+  1 slot (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_11.arm  -  24 slots of 7 kinds · one tile answers 2 kinds (2 slots), several 5, none 0
+  12 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  5 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  3 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  1 slot (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, TitanEdge, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Cc_01
+  1 slot (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  1 slot (big) 6x3 StatueBack edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: WalkwayTitan_Statue_St_01
+  1 slot (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_12.arm  -  24 slots of 5 kinds · one tile answers 2 kinds (2 slots), several 3, none 0
+  9 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  7 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  6 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  1 slot (big) 3x3 edges [TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Walkway_X_01
+  1 slot (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, TitanEdge, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Cc_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_13.arm  -  22 slots of 6 kinds · one tile answers 1 kinds (1 slots), several 5, none 0
+  13 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  4 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  1 slot (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  1 slot (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01
+  1 slot (big) 6x6 TitanHandBridge edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: WalkwayTitan_platform_02
+  2 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/3open_14.arm  -  24 slots of 8 kinds · one tile answers 1 kinds (1 slots), several 7, none 0
+  10 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  4 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  2 slots (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  1 slot (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+  1 slot (big) 3x3 edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 5 tiles: Walkway_X_01, Walkway_Mid_Tri_01, Walkway_Mid_Tri_v02, Walkway_Upper_Tri_01, Walkway_Upper_Tri_02
+  1 slot (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  1 slot (big) 3x3 edges [TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Walkway_X_01
+  4 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/4open_01.arm  -  16 slots of 5 kinds · one tile answers 2 kinds (3 slots), several 3, none 0
+  4 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  5 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  2 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, TitanEdge, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Cc_01
+  4 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  1 slot (big) 9x9 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 1 tile: AbyssEdge_Metatile_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/8open_01.arm  -  22 slots of 7 kinds · one tile answers 1 kinds (1 slots), several 6, none 0
+  5 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  3 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  2 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  8 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  2 slots (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01
+  1 slot (big) 6x6 edges [TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 3 tiles: Abyss_Edge_Quad_01, HeadStairsMidUpper_Cr_01, HeadStairsMidUpper_Cr_02
+  1 slot (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, TitanEdge, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Cc_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/2x2/8open_02.arm  -  24 slots of 6 kinds · one tile answers 1 kinds (3 slots), several 5, none 0
+  7 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  1 slot (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  10 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  2 slots (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01
+  1 slot (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+  3 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, TitanEdge, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Cc_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Fills/fill_abyss.arm  -  9 slots of 1 kinds · one tile answers 0 kinds (0 slots), several 1, none 0
+  9 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Fills/fill_abyss_sink.arm  -  9 slots of 1 kinds · one tile answers 0 kinds (0 slots), several 1, none 0
+  9 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Fills/fill_abyss_source.arm  -  9 slots of 1 kinds · one tile answers 0 kinds (0 slots), several 1, none 0
+  9 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Fills/fill_Deco_Stalagmites_03.arm  -  the room's grid holds no slot that asks for a tile
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Fills/fill_Deco_Stalagmites_04.arm  -  the room's grid holds no slot that asks for a tile
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Overlays/overlay_walkwaymid_st_02.arm  -  1 slots of 1 kinds · one tile answers 1 kinds (1 slots), several 0, none 0 · settled by the files alone
+  1 slot (big) 3x6 StatueBack edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: WalkwayTitan_Statue_St_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/boss_01.arm  (arena)  -  38 slots of 5 kinds · one tile answers 3 kinds (3 slots), several 2, none 0
+  34 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  1 slot (big) 12x9 titan_arena edges [-, -, TitanWalkwayMid, wildcard] grounds [abyss, abyss, abyss, abyss] -> 1 tile: Titan_Arena_01
+  1 slot (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+  1 slot (big) 3x3 Blank edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: Walkway_Mid_St_01_blank
+  1 slot (big) 3x3 forcedblank edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 1 tile: Abyss_Fill_ForcedBlank
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/checkpoint_01.arm  -  22 slots of 5 kinds · one tile answers 1 kinds (1 slots), several 4, none 0
+  15 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  4 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  1 slot (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+  1 slot (big) 3x3 edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 5 tiles: Walkway_X_01, Walkway_Mid_Tri_01, Walkway_Mid_Tri_v02, Walkway_Upper_Tri_01, Walkway_Upper_Tri_02
+  1 slot (big) 6x6 FaceLift edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: Walkway_MidPlatform_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/checkpoint_02.arm  -  22 slots of 4 kinds · one tile answers 1 kinds (1 slots), several 3, none 0
+  14 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  5 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  1 slot (big) 6x6 TitanHandBridge edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: WalkwayTitan_platform_02
+  2 slots (big) 3x3 edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 5 tiles: Walkway_X_01, Walkway_Mid_Tri_01, Walkway_Mid_Tri_v02, Walkway_Upper_Tri_01, Walkway_Upper_Tri_02
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/checkpoint_03.arm  -  22 slots of 4 kinds · one tile answers 0 kinds (0 slots), several 4, none 0
+  15 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  4 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  2 slots (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+  1 slot (big) 6x6 edges [TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 3 tiles: Abyss_Edge_Quad_01, HeadStairsMidUpper_Cr_01, HeadStairsMidUpper_Cr_02
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/checkpoint_04.arm  -  25 slots of 8 kinds · one tile answers 1 kinds (2 slots), several 7, none 0
+  11 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  3 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  2 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, TitanEdge, TitanEdge, TitanEdge] -> 1 tile: Abyss_Edge_Cc_01
+  1 slot (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01
+  3 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  1 slot (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  3 slots (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  1 slot (big) 3x3 edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 5 tiles: Walkway_X_01, Walkway_Mid_Tri_01, Walkway_Mid_Tri_v02, Walkway_Upper_Tri_01, Walkway_Upper_Tri_02
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/entrance_01.arm  -  10 slots of 3 kinds · one tile answers 1 kinds (1 slots), several 2, none 0
+  8 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  1 slot (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  1 slot (big) 12x12 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: Entrance_Metatile_01
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/forced_rare_01.arm  -  22 slots of 3 kinds · one tile answers 1 kinds (1 slots), several 2, none 0
+  18 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  3 slots (big) 3x3 edges [-, -, -, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 19 tiles
+  1 slot (big) 6x6 TitanHandBridge edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 1 tile: WalkwayTitan_platform_02
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/mission_01.arm  -  9 slots of 3 kinds · one tile answers 0 kinds (0 slots), several 2, none 1
+  4 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  4 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  1 slot (big) 3x3 missiontile edges [-, -, -, -] grounds [-, -, -, -] -> 0 tiles
+
+##### Metadata/Terrain/Maps/Forge/Rooms/Unique/noboss_01.arm  (arena)  -  48 slots of 5 kinds · one tile answers 0 kinds (0 slots), several 5, none 0
+  39 slots (big) 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] -> 20 tiles
+  4 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] -> 3 tiles: Abyss_Edge_Cv_01, Abyss_Edge_Walkway_Cv_01, Abyss_Edge_Stairs_Cv_01
+  3 slots (big) 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 4 tiles: Abyss_Edge_St_01, Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01, Abyss_Edge_Walkway_X_01
+  1 slot (big) 3x3 edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] -> 17 tiles
+  1 slot (big) 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, TitanEdge, TitanEdge] -> 2 tiles: Abyss_Edge_Walkway_St_01, Abyss_Edge_Stairs_St_01
+
+##### the tilesets' tiles, each as a room's slot asks about it - tab-separated, or why it did not read (63)
+path	width	height	tag	edge down	edge right	edge up	edge left	ground down-left	ground down-right	ground up-right	ground up-left
+Metadata/Terrain/forced_blank.tdt	1	1	forcedblank								
+Metadata/Terrain/Desert/CaveTitans/Abyss/Crucible/Abyss_Fill_ForcedBlank.tdt	3	3	forcedblank					Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Maps/Forge/Tiles/Titan_Arena_01.tdt	12	9	titan_arena	Metadata/Terrain/wildcard.et			Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/Features/Crucible/Abyss_Edge_Quad_01.tdt	6	6		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/Features/Abyss_Walkway_Titan_01.tdt	6	6		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/Features/WalkwayTitan_Cr_01.tdt	6	6	LeanTitan		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/Features/WalkwayTitan_MidUpper_Cr_01.tdt	6	6	stair		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/Features/WalkwayTitan_platform_01.tdt	6	6	Titanshoulder	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/Features/WalkwayTitan_platform_02.tdt	6	6	TitanHandBridge	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/Features/WalkwayTitan_Quad_01.tdt	6	6	SlumpTitan		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/Features/Crucible/WalkwayTitan_Statue_St_01.tdt	3	6	StatueBack	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/Features/WalkwayTitan_Statue_St_End_01.tdt	3	6	ShrineTitan	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et				Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/Abyss/Abyss_Edge_Cc_01.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et			Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt
+Metadata/Terrain/Desert/CaveTitans/Abyss/Abyss_Edge_Cv_01.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et			Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/Abyss/Abyss_Edge_St_01.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et		Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et		Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt
+Metadata/Terrain/Desert/CaveTitans/Abyss/Abyss_Edge_Walkway_Cv_01.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/Abyss/Abyss_Edge_Walkway_St_01.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et		Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt
+Metadata/Terrain/Desert/CaveTitans/Abyss/Abyss_Edge_Stairs_St_01.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et		Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt
+Metadata/Terrain/Desert/CaveTitans/Abyss/Abyss_Edge_Stairs_Cv_01.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/Abyss/Abyss_Edge_Walkway_X_01.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/HeadPlatforms/HeadStairsMidUpper_Cr_01.tdt	6	6	stair	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/HeadPlatforms/HeadStairsMidUpper_Cr_02.tdt	6	6	stair	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/HeadPlatforms/Crucible/TitanWalkway_Statue_Tri_01.tdt	6	6			Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/Walkway_X_01.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/Walkway_Mid_Cr_01.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et			Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/Walkway_Mid_Cr_02.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et			Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/Walkway_Mid_End_01.tdt	3	3				Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/Walkway_Mid_St_01.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/Walkway_Mid_St_01_blank.tdt	3	3	Blank	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/Walkway_Mid_St_02.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/Walkway_Mid_St_03.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/Walkway_Mid_Tri_01.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/Walkway_Mid_Tri_v02.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/Walkway_MidUpper_StairsCr_01.tdt	3	3	stair		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/Walkway_MidUpper_StairsSt_01.tdt	3	3	stair	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/WalkwayTitan_Mid_St_01.tdt	3	6		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/WalkwayTitan_Mid_St_02.tdt	3	6		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/Walkway_Mid_BrokenBridge_01.tdt	3	6	mid_end_feature			Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayMid/Walkway_MidPlatform_01.tdt	6	6	FaceLift	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/LargeStairs/StairsEmpty_01.tdt	3	6	stair	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/LargeStairs/Walkway_LargeStair_Cr_01.tdt	6	6	stair		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/LargeStairs/Walkway_LargeStair_Cr_02.tdt	6	6	stair		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/LargeStairs/Walkway_LargeStair_St_02.tdt	6	6	stair		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayUpper/Walkway_Upper_Cr_01.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et			Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayUpper/Walkway_Upper_End_01.tdt	3	3				Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayUpper/Walkway_Upper_St_01.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayUpper/Walkway_Upper_St_02.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayUpper/Walkway_Upper_St_03.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayUpper/Walkway_Upper_Tri_01.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayUpper/Walkway_Upper_Tri_02.tdt	3	3		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayUpper/WalkwayTitan_Upper_St_01.tdt	3	6		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayUpper/WalkwayTitan_Upper_St_02.tdt	3	6		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Desert/CaveTitans/WalkwayUpper/Walkway_Upper_BrokenBridge_01.tdt	3	9	broken		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Maps/Forge/Tiles/Titan_Metatiles/Entrance_Metatile_01.tdt	12	12			Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et			Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Maps/Forge/Tiles/Titan_Metatiles/Walkway_End_Metatile_01.tdt	6	3					Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Maps/Forge/Tiles/Titan_Metatiles/Walkway_End_Metatile_02.tdt	6	6		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et				Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Maps/Forge/Tiles/Titan_Metatiles/Walkway_Tri_Metatile_01.tdt	6	9			Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Maps/Forge/Tiles/Titan_Metatiles/Walkway_St_Metatile_01.tdt	6	6	st_01		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Maps/Forge/Tiles/Titan_Metatiles/Walkway_St_Metatile_02.tdt	6	6	st_02		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Maps/Forge/Tiles/Titan_Metatiles/Walkway_St_Metatile_03.tdt	9	9			Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Maps/Forge/Tiles/Titan_Metatiles/Walkway_BrokenBridge_Metatile_01.tdt	9	9		Metadata/Terrain/Desert/CaveTitans/WalkwayMid/TitanWalkwayMid.et	Metadata/Terrain/wildcard.et			Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Maps/Forge/Tiles/Titan_Metatiles/AbyssEdge_Metatile_01.tdt	9	9			Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt
+Metadata/Terrain/Maps/Forge/Tiles/Titan_Metatiles/Walkway_AbyssEdge_Metatile_01.tdt	9	9		Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanAbyssEdge.et	Metadata/Terrain/Desert/CaveTitans/Abyss/TitanEdge.gt	Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt		Metadata/Terrain/Desert/CaveTitans/Abyss/abyss.gt

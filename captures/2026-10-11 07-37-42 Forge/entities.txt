@@ -1,0 +1,24 @@
+22 entities, 0 of them remembered rather than listed this read; distance and position in world units
+distance	kind	id	address	x	y	z	terrain	bounds z	remembered	path	name
+0	Player	769	0x55E3364D700	15385.87	8222.826	412.176	500	87.466	no	Metadata/Characters/Int/IntFourb	Sorceress
+1592.307	Object	138	0x55E3364F000	14146.74	9222.826	-113.962	0	109.822	no	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame	Checkpoint
+1863.9	Terrain	770	0x55E2BE6A580	13929.35	9385.869	-245	-120	125	no	Metadata/Terrain/Gallows/Leagues/Delirium/Objects/DeliriumInitiator	
+2001.889	Npc	771	0x55E2BE62D80	13733.7	9353.261	-94.305	0	94.305	no	Metadata/NPC/League/Affliction/ElderMadoxMapIntro	Elder Madox
+2620.106	Monster	540	0x55E2BE69E00	14907.61	10798.91	-93.869	0	93.45	no	Metadata/Monsters/Skeletons/Basic/GraveSkeletonOneHandSword__@70	Risen Rattler
+2646.519	Monster	686	0x55F0AE30A80	13009.2	9387.097	-138	0	138	no	Metadata/Monsters/HarpyMonster/MagmaHarpy/MagmaHarpy@70	Molten Imp
+2678.358	Monster	687	0x55F0AE31C00	13007.62	9454.707	-172.5	0	172.5	no	Metadata/Monsters/HarpyMonster/MagmaHarpy/MagmaHarpy@70	Molten Imp
+2716.393	Monster	689	0x55F0AE34400	12874.15	9257.256	-172.5	0	172.5	no	Metadata/Monsters/HarpyMonster/MagmaHarpy/MagmaHarpy@70	Molten Imp
+2730.187	Monster	539	0x55E2BE62380	15027.17	10929.35	-115.914	0	115.914	no	Metadata/Monsters/Knight/DeathKnightNecropolis@70	Death Knight
+2739.928	Monster	403	0x55E2BE66700	15983.7	10896.74	-197.98	0	197.98	no	Metadata/Monsters/TwoheadedTitan/TwoHeadedTitan_@70	Goliath
+2784.644	Monster	541	0x55E2BE67600	14899.44	10964.66	-99.558	0	99.114	no	Metadata/Monsters/Skeletons/Basic/GraveSkeletonOneHandSwordShield@70	Risen Rattler
+2937.317	Monster	688	0x55F0AE35300	12679.35	9364.13	-172.5	0	172.5	no	Metadata/Monsters/HarpyMonster/MagmaHarpy/MagmaHarpy@70	Molten Imp
+3070.551	Monster	725	0x55E2BE65300	17005.43	10831.52	32.847	125	91.821	no	Metadata/Monsters/BloodCultistDrones/BloodBatherMage@70	Bloodrite Priest
+3135.856	Monster	728	0x55E4F116680	17120.28	10835.38	17.338	125	107.662	no	Metadata/Monsters/BloodBathers/BloodBatherMace/BloodBatherMace@70	Bloodrite Guard
+3169.629	Monster	726	0x55E2BE68A00	17070.65	10907.61	30.504	125	94.496	no	Metadata/Monsters/BloodBathers/BloodBatherSpear/BloodBatherSpear@70	Bloodrite Guard
+3232.375	Monster	727	0x55E2BE65F80	17048.91	10994.57	33.283	125	91.717	no	Metadata/Monsters/BloodBathers/BloodBatherSpear/BloodBatherSpear@70	Bloodrite Guard
+3524.051	Monster	409	0x55E4F11F280	17673.95	10903.06	2.897	125	122.103	no	Metadata/Monsters/VaalSavage/VaalSavageGiant@70	Azak Mauler
+3646.557	Monster	690	0x55E2BE64400	13016.3	10994.57	-94.496	0	94.496	no	Metadata/Monsters/BloodBathers/BloodBatherSpear/BloodBatherSpear@70	Bloodrite Guard
+3690.406	Monster	537	0x55E4F116900	18059.78	10766.3	6.811	125	118.189	no	Metadata/Monsters/SkeletonSnake@70	Gilded Cobra
+3712.51	Monster	693	0x55E2BE68500	12788.04	10875	-117.862	0	117.862	no	Metadata/Monsters/BloodBathers/BloodBatherMace/BloodBatherMace@70	Bloodrite Guard
+3722.028	Monster	692	0x55E2BE68F00	12668.48	10766.3	-96.349	0	96.349	no	Metadata/Monsters/BloodBathers/BloodBatherSpear/BloodBatherSpear@70	Bloodrite Guard
+3881.592	Monster	691	0x55E2BE62B00	12668.48	10994.57	-96.349	0	96.349	no	Metadata/Monsters/BloodBathers/BloodBatherSpear/BloodBatherSpear@70	Bloodrite Guard

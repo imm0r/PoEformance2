@@ -1,0 +1,74 @@
+=== environments
+1624 files the area loaded, 1 of them tilesets
+--- loaded .tsi Metadata/Terrain/Maps/Forge/master.tsi
+
+=== .env Metadata/EnvironmentSettings/Maps/Crucible.env  (the area's own: its WorldAreas row's Environments row)
+{
+  "directional_light": {
+    "multiplier": 0.0
+  },
+  "player_light": {
+    "colour": [
+      1.0,
+      0.90368,
+      0.8751
+    ],
+    "intensity": 1.59985
+  },
+  "environment_mapping": {
+    "diffuse_cube": "Art/2DArt/Cubemaps/studio_small_06_G5_singlelight charcoal_diffuse.dds",
+    "specular_cube": "Art/2DArt/Cubemaps/studio_small_06_G5_singlelight charcoal_specular.dds",
+    "direct_light_env_ratio": 0.0,
+    "env_brightness": 0.3,
+    "gi_additional_env_light": 0.0,
+    "hor_angle": -2.28638,
+    "vert_angle": -0.13962
+  },
+  "screenspace_fog": {
+    "ssf_color": [
+      0.43083,
+      0.04947,
+      0.00127
+    ],
+    "ssf_color_alpha": 0.05,
+    "ssf_turbulence": 50.0,
+    "ssf_disperse_radius": 1500.0,
+    "ssf_feathering": 1.0
+  },
+  "area": {
+    "dust_color": [
+      0.15726,
+      0.15726,
+      0.15726
+    ],
+    "ground_scale": 0.004,
+    "player_environment_ao": "Metadata/Effects/weather_attachments/act1/Village/Forge_Embers.ao",
+    "wind_intensity": 80.0
+  },
+  "clouds": {
+    "clouds_intensity": 0.0
+  },
+  "camera": {
+    "far_plane": 6000.0,
+    "far_plane_zoomed": 8000.0,
+    "exposure": 1.0
+  },
+  "post_transform": {
+    "texture": "Metadata/EnvironmentSettings/Gallows/4_1_2.env.post.dds"
+  },
+  "audio": {
+    "env_bank_name": "General_Environment.bank",
+    "env_event_name": "/Environment/Endgame/Maps/Forge/Map_Forge.env",
+    "music": "FourMap_Forge",
+    "ambient_sound": "event:/Sound Effects/Ambient/4.0/Endgame/Maps/Forge/MapForge",
+    "footstep_materials": [],
+    "audio_environment_ao": "Metadata/Terrain/Tools/AudioTools/Endgame/Maps/Forge/Map_ForgeScatterer.ao"
+  },
+  "global_illumination": {
+    "thickness_angle": 10.0,
+    "gi_env_occlusion": 1.0,
+    "gi_multiplier": 1.0
+  }
+}
+diffuse_cube Art/2DArt/Cubemaps/studio_small_06_G5_singlelight charcoal_diffuse.dds: 32x32 · 6 levels · pixel format flags 0x4 · fourCC DX10 · DXGI format 95 (BC6H_UF16) · cube x1
+specular_cube Art/2DArt/Cubemaps/studio_small_06_G5_singlelight charcoal_specular.dds: 512x512 · 10 levels · pixel format flags 0x4 · fourCC DX10 · DXGI format 95 (BC6H_UF16) · cube x1

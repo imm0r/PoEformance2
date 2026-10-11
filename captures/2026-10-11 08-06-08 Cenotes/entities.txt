@@ -1,0 +1,74 @@
+72 entities, 13 of them remembered rather than listed this read; distance and position in world units
+distance	kind	id	address	x	y	z	terrain	bounds z	remembered	path	name
+0	Player	516	0x55E302EC780	12394.36	23361.62	-533.137	-445.313	87.466	no	Metadata/Characters/Int/IntFourb	Sorceress
+3.454	Effect	1196	0x55E30D14C80	12396.74	23364.13	-540.313	-540.313	0	no	Metadata/Effects/ServerEffect	
+146.004	Monster	1148	0x55E983B2F80	12494.57	23255.43	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+154.592	Monster	1160	0x55F0B03F100	12451.09	23505.43	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+168.137	Monster	1150	0x55E594E8B00	12559.78	23331.52	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+181.686	Monster	1156	0x55F0B031A00	12538.04	23472.83	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+218.586	Monster	1146	0x55E65AA8980	12472.83	23157.61	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+220.06	Monster	1164	0x55F0B03C180	12385.87	23581.52	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+263.586	Monster	1153	0x55F0B031C80	12657.61	23375	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+263.586	Monster	1152	0x55F0B037900	12657.61	23375	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+270.604	Monster	1154	0x55E65AA4880	12635.87	23483.7	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+319.158	Monster	1167	0x55F0B03D300	12364.13	23679.35	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+325.223	Monster	1144	0x55F661B4200	12483.7	23048.91	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+362.944	WorldItem	1187	0x55E67472A00	12744.57	23266.3	-446.17	-445.313	0.627	no	Metadata/MiscellaneousObjects/WorldItem	
+369.25	WorldItem	1184	0x55E67476B00	12744.57	23244.56	-450.434	-445.313	5.121	no	Metadata/MiscellaneousObjects/WorldItem	
+369.25	WorldItem	1189	0x55E67470700	12744.57	23244.56	-451.677	-445.313	6.365	no	Metadata/MiscellaneousObjects/WorldItem	
+369.25	WorldItem	1188	0x55E67476100	12744.57	23244.56	-450.434	-445.313	5.121	no	Metadata/MiscellaneousObjects/WorldItem	
+369.25	WorldItem	1191	0x55E67479580	12744.57	23244.56	-474.124	-445.313	28.812	no	Metadata/MiscellaneousObjects/WorldItem	
+369.25	WorldItem	1192	0x55E6747EA80	12744.57	23244.56	-451.61	-445.313	6.297	no	Metadata/MiscellaneousObjects/WorldItem	
+372.182	Monster	1151	0x55F0B032E00	12766.3	23375	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+372.843	Monster	1157	0x55F0B03D800	12722.83	23538.04	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+386.804	WorldItem	1186	0x55E6747AC00	12766.3	23255.43	-446.17	-445.313	0.627	no	Metadata/MiscellaneousObjects/WorldItem	
+393.327	WorldItem	1185	0x55E67473B80	12766.3	23233.7	-446.17	-445.313	0.627	no	Metadata/MiscellaneousObjects/WorldItem	
+415.636	Monster	1172	0x55F0AE6E880	12385.87	23777.17	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+418.39	Monster	1142	0x55F0B032680	12548.91	22972.83	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+453.82	Effect	430	0x55E594E2980	12211.96	23777.17	-445.313	-445.313	0	no	Metadata/Effects/Spells/ground_effects/VisibleServerGroundEffect	
+455.749	Monster	1162	0x55E594E4A00	12766.3	23625	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+460.724	Monster	1149	0x55E983BC300	12853.26	23320.65	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+494.896	Monster	1176	0x55F0AE6A000	12451.09	23853.26	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+504.682	Monster	1140	0x55E67478900	12635.87	22918.48	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+526.318	Monster	1166	0x55F0B03A880	12777.17	23722.83	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+537.029	Monster	1147	0x55E65AA5500	12918.48	23244.56	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+546.551	Monster	1178	0x55F0AE68980	12548.91	23885.87	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+546.551	Monster	1180	0x55F0AE64600	12548.91	23885.87	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+562.131	Monster	1170	0x55F0B036280	12733.7	23809.78	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+564.82	Monster	1139	0x55F0B03B780	12744.57	22918.48	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+572.056	Monster	1174	0x55F0AE60000	12646.74	23875	-453.125	-453.125	0	no	Metadata/Monsters/Anomalies/Firewall	
+580.668	Monster	1145	0x55F661BF380	12929.35	23135.87	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+592.194	Effect	400	0x55F0B035600	12298.91	22777.17	-445.313	-445.313	0	no	Metadata/Effects/Spells/ground_effects/VisibleServerGroundEffect	
+600.386	Monster	1141	0x55E67471100	12842.39	22961.96	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+606.735	Monster	1143	0x55F0B03F600	12907.61	23038.04	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+655.639	Monster	1177	0x55F0AE6AC80	12711.96	22788.04	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+682.074	Monster	1179	0x55F0AE61180	12809.78	22820.65	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+682.074	Monster	1181	0x55F0AE6CA80	12809.78	22820.65	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+696.967	Monster	1173	0x55F0AE6D480	12646.74	22711.96	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+745.66	Object	1195	0x55E30D14280	13135.87	23440.22	-676.75	-445.313	115.535	no	Metadata/MiscellaneousObjects/Endgame/AnomalyObjectKarui	Karui Beacon
+753.627	Monster	1175	0x55F0AE63700	12907.61	22809.78	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+782.267	Monster	1169	0x55F0B037400	12625	22614.13	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+860.818	Monster	1171	0x55F0B03CE00	12994.57	22744.56	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+882.191	Monster	1165	0x55F0B03B280	12646.74	22516.3	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+953.921	Monster	1168	0x55F0B035880	13038.04	22657.61	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+974.607	Monster	1161	0x55F0B039980	12711.96	22440.22	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+1021.471	Monster	1163	0x55E594E5E00	13027.17	22559.78	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+1036.248	Monster	1158	0x55F0B03B500	12798.91	22407.61	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+1066.432	Monster	1159	0x55F0B032180	12983.7	22472.83	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+1068.601	Monster	1155	0x55E65AA4600	12896.74	22418.48	-445.313	-445.313	0	no	Metadata/Monsters/Anomalies/Firewall	
+1222.297	Effect	427	0x55F0B039C00	13614.13	23440.22	-437.5	-437.5	0	no	Metadata/Effects/Spells/ground_effects/VisibleServerGroundEffect	
+1510.899	Object	21	0x55E4F110000	11983.7	21907.61	-494.139	-312.5	181.639	no	Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals	
+2226.069	Object	19	0x55E4F11AC80	11777.17	21222.83	-370.116	-250	119.711	yes	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame_Boss	Checkpoint
+5802.681	WorldItem	966	0x55E64E48A00	10505.43	17875	-259.166	-250	9.166	yes	Metadata/MiscellaneousObjects/WorldItem	
+5821.355	WorldItem	1029	0x55E338F1D80	11179.35	17668.48	-252.439	-250	2.439	yes	Metadata/MiscellaneousObjects/WorldItem	
+6135.871	WorldItem	951	0x55E64E40A80	10429.35	17548.91	-250.857	-250	0.627	yes	Metadata/MiscellaneousObjects/WorldItem	
+6228.44	WorldItem	1074	0x55E338F5C00	11983.7	17146.74	-258.539	-250	8.539	yes	Metadata/MiscellaneousObjects/WorldItem	
+7138.879	WorldItem	962	0x55E57CA6D80	10603.26	16451.09	-250.999	-250	0.629	yes	Metadata/MiscellaneousObjects/WorldItem	
+10555.13	WorldItem	895	0x55E33640A00	6788.043	14418.48	-500.999	-500	0.629	yes	Metadata/MiscellaneousObjects/WorldItem	
+15101.91	WorldItem	821	0x55F34E89C00	4211.957	10668.48	-256.388	-250	6.388	yes	Metadata/MiscellaneousObjects/WorldItem	
+17828.56	Object	15	0x55F0BF9C800	8364.13	5994.565	-370.116	-250	119.711	yes	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame	Checkpoint
+26445.9	WorldItem	1190	0x55E67478E00	0	0	0	-445.313	0	no	Metadata/MiscellaneousObjects/WorldItem	
+26445.9	WorldItem	1108	0x55E98320180	0	0	0	-250	0	yes	Metadata/MiscellaneousObjects/WorldItem	
+26445.9	WorldItem	1136	0x55F0BF9EB00	0	0	0	-500	0	yes	Metadata/MiscellaneousObjects/WorldItem	
+26445.9	WorldItem	1073	0x55E338FF980	0	0	0	-250	0	yes	Metadata/MiscellaneousObjects/WorldItem	
+26445.9	WorldItem	819	0x55F34E8CE00	0	0	0	-250	0	yes	Metadata/MiscellaneousObjects/WorldItem	

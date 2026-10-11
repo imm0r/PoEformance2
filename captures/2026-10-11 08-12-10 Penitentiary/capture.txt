@@ -1,0 +1,38 @@
+capture  2026-10-11 08:12:10 local, PoEformance v0.1.179 · 5dc98b8
+area     Penitentiary (MapPenitentiary), act 10, level 70, hash 0x02FB7D3E, state InGame
+light    Metadata/EnvironmentSettings/Maps/Penitentiary.env
+screen   game client at 0, 0, 3440 x 1440
+player   world 3421.683 9622.064 411.749, terrain height 499.573, level 96
+         grid cell 314, 885, tile 13, 38
+         the grid's height there 500, the tile's level -0
+tile     Metadata/Terrain/Maps/Penitentiary/Tiles/VillageArena_Garrison.tdt, laid 7, piece 7, 5
+camera   1.105 1.983 0.488 0.467 -1.105 1.983 0.488 0.467 0 -2.462 0.786 0.751 6849.439 -24478.38 -4688.186 -4279.822
+terrain  1587 x 1863 cells, 69 x 81 tiles
+
+=== rooms around the player
+(none laid within 3 tiles)
+
+=== what this capture holds
+  game.png  3440 x 1440, the game alone, the overlay hidden for 125 ms
+  overlay.png  3440 x 1440, the game with the overlay, as the key went down
+  entities.txt  5 entities, nearest first
+  loaded-files.txt  1295 files
+  environments.txt  the area's environment (Metadata/EnvironmentSettings/Maps/Penitentiary.env) and those of 0 rooms
+  room-files.txt  34 room files the area may lay - the loaded list's and every room of the sets its files and the install's masters name
+  tile-identities.txt  23 tile files laid in the area, each as a room's slot asks about it - tab-separated, or why it did not read
+  slot-candidates.txt  34 rooms of the area's set against 134 tiles its tilesets list - 1 master, lists metadata/terrain/maps/penitentiary/tiles.tst
+  tileset-lists.txt  1 tile list of 1 master, 135 tile lines - each list whole: an optional weight, the tile, then the words after it
+  rooms.txt  0 rooms within 3 tiles, their doodads' lights and the pieces attached to them, and the file of each room the player stands in
+  rooms-arranged.txt  not written: the rooms stand by their doodads - see rooms-placed.txt
+  doodads.txt  doodads: 277 entities stand where the rooms name a doodad, on 3 paths - sleeping map 957 of 957 walked, awake 277, 1234 with a path, read in 34 ms
+  rooms-placed.txt  rooms: 6 placed by their doodads at 15 places, 28 with no place
+  room-pick.txt  not written: nothing there when the key went down
+  routes.txt  not written: nothing there when the key went down
+  scene-light.txt  not written: nothing there when the key went down
+  model-probe.txt  not written: nothing there when the key went down
+  dissector.txt  not written: nothing there when the key went down
+  atlas-log.txt  not written: nothing there when the key went down
+  memory.rec  782 KB: the overlay's own reads for 90 reader ticks and one pass reading the world with every switch on, the loaded files, both entity maps with every named entity's model, every monster's mods, the raw bytes of the roots, one hop beyond them and the components around you from nothing - replay with --replay; memory.txt says what the pass read where
+  monsters.txt  written by the pass inside the recording - memory.txt says what it holds
+  every part of the catalogue was on
+  2026-10-11 08-12-10 Penitentiary.zip  beside this folder: every file here, packed to send

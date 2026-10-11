@@ -1,0 +1,1318 @@
+the pass reads the world with every switch on, the loaded files, both entity maps with every named entity's model, every monster's mods, the raw bytes of the roots, one hop beyond them and the components around you
+
+=== a fresh world read, every switch on: 109 ms
+state InGame, in game yes, area MapBloomingField hash 0xDDEA0546
+environment Metadata/EnvironmentSettings/Maps/BloomingField.env
+18 entities read
+  Chest 5
+  Object 5
+  Unknown 3
+  Effect 3
+  Monster 1
+  Player 1
+terrain 1587 x 1863 cells, 69 x 81 tiles, 385 tile rooms, heights read, tiles read
+
+=== the area's loaded files: 1385 files for area 35, 188 ms
+
+=== both entity maps, every named entity's path, position and model: 46 ms
+sleeping map 276 of 276 walked, awake 18, 294 with a path, 266 with a position
+
+=== every monster's mods, buffs and targetable byte, and the marked places beside them: 16 ms
+monsters.txt: 1 monsters among 18 entities, read fresh inside the recording with every switch on, nearest the player first; distance and position in world units
+
+=== raw: the roots, one hop from them, the components around the player: 78 ms
+chain: state InGame, GameState 0x55E56EC1D00, InGameState 0x55E56E51010, AreaInstance 0x55E35A73800, WorldData 0x55E56DB0A00, UiRoot 0x55E85746010, PlayerEntity 0x55F0BF97A80
+root GameState at 0x55E56EC1D00: 8192 of 8192 bytes
+root InGameState at 0x55E56E51010: 8192 of 8192 bytes
+root AreaInstance at 0x55E35A73800: 8192 of 8192 bytes
+root WorldData at 0x55E56DB0A00: 8192 of 8192 bytes
+root UiRoot at 0x55E85746010: 8192 of 8192 bytes
+root PlayerEntity at 0x55F0BF97A80: 8192 of 8192 bytes
+  GameState+0x0 -> 0x7FF7BDB84F88: 2048 bytes
+  GameState+0x10 -> 0x55E351E3550: 2048 bytes
+  GameState+0x18 -> 0x55E351E3560: 2048 bytes
+  GameState+0x20 -> 0x55E351E3580: 2048 bytes
+  GameState+0x28 -> 0x55E351E30D0: 2048 bytes
+  GameState+0x30 -> 0x55E351E30E0: 2048 bytes
+  GameState+0x38 -> 0x55E351E3100: 2048 bytes
+  GameState+0x50 -> 0x55E56E17010: 2048 bytes
+  GameState+0x58 -> 0x55E56E17000: 2048 bytes
+  GameState+0x80 -> 0x55E99662010: 2048 bytes
+  GameState+0x88 -> 0x55E99662000: 2048 bytes
+  GameState+0x98 -> 0x55E56E51000: 2048 bytes
+  GameState+0xA0 -> 0x55E56E10010: 2048 bytes
+  GameState+0xA8 -> 0x55E56E10000: 2048 bytes
+  GameState+0xB0 -> 0x55E56DB0410: 2048 bytes
+  GameState+0xB8 -> 0x55E56DB0400: 2048 bytes
+  GameState+0xC0 -> 0x55E99661010: 2048 bytes
+  GameState+0xC8 -> 0x55E99661000: 2048 bytes
+  GameState+0xD0 -> 0x55E7084C510: 2048 bytes
+  GameState+0xD8 -> 0x55E7084C500: 2048 bytes
+  GameState+0xE0 -> 0x55E7084CF10: 2048 bytes
+  GameState+0xE8 -> 0x55E7084CF00: 2048 bytes
+  GameState+0xF0 -> 0x55E56F52010: 2048 bytes
+  GameState+0xF8 -> 0x55E56F52000: 2048 bytes
+  GameState+0x100 -> 0x55E56E1A010: 2048 bytes
+  GameState+0x108 -> 0x55E56E1A000: 2048 bytes
+  GameState+0x110 -> 0x55E99669010: 2048 bytes
+  GameState+0x118 -> 0x55E99669000: 2048 bytes
+  GameState+0x120 -> 0x55E56D20530: 2048 bytes
+  GameState+0x128 -> 0x55F0B518A40: 2048 bytes
+  GameState+0x180 -> 0x55E56EC4280: 2048 bytes
+  GameState+0x240 -> 0x7FF7BBD6BEDC: 2048 bytes
+  GameState+0x248 -> 0x7FF7BBD6CB7F: 2048 bytes
+  GameState+0x250 -> 0x7FF7BBD27F7F: 2048 bytes
+  GameState+0x258 -> 0x7FF7BBCB5218: 2048 bytes
+  GameState+0x260 -> 0x7FF7BBCB64BE: 2048 bytes
+  GameState+0x268 -> 0x7FF7BBCB6A8E: 2048 bytes
+  GameState+0x270 -> 0x7FF7BBCB49EE: 2048 bytes
+  GameState+0x278 -> 0x7FF7BBC65151: 2048 bytes
+  GameState+0x280 -> 0x7FFC6FBB9D1A: 2048 bytes
+  GameState+0x288 -> 0x55E2A3F1F50: 2048 bytes
+  GameState+0x2A0 -> 0x55F51455060: 2048 bytes
+  GameState+0x2B0 -> 0x55F42529860: 2048 bytes
+  GameState+0x350 -> 0x8CEF3FDFD0: 2048 bytes
+  GameState+0x358 -> 0x55EE2A8A088: 2048 bytes
+  GameState+0x368 -> 0x55E2A4B8400: 2048 bytes
+  GameState+0x370 -> 0x55EE5F03980: 2048 bytes
+  GameState+0x378 -> 0x55E2A9B4D30: 2048 bytes
+  GameState+0x388 -> 0x8CEF3FCE00: 2048 bytes
+  GameState+0x390 -> 0x55EE5F03998: 2048 bytes
+  GameState+0x398 -> 0x8CEF3FCDD8: 2048 bytes
+  GameState+0x3A0 -> 0x7FF7BBDFE341: 2048 bytes
+  GameState+0x3B0 -> 0x55E702BCD64: 2048 bytes
+  GameState+0x3C0 -> 0x7FF7BBC4C331: 2048 bytes
+  GameState+0x3C8 -> 0x7FF7BBC39756: 2048 bytes
+  GameState+0x3D0 -> 0x55E2A996BF8: 2048 bytes
+  GameState+0x3E0 -> 0x7FF7BBCB2B3A: 2048 bytes
+  GameState+0x3F8 -> 0x8CEF3FCDF0: 2048 bytes
+  GameState+0x420 -> 0x55F5142A9A0: 2048 bytes
+  GameState+0x430 -> 0x55E4817FA60: 2048 bytes
+  GameState+0x4D8 -> 0x55E83D76858: 2048 bytes
+  GameState+0x4F0 -> 0x55ED8EC82C0: 2048 bytes
+  GameState+0x4F8 -> 0x55E2A9B8ED0: 2048 bytes
+  GameState+0x508 -> 0x8CEF3FE8E0: 2048 bytes
+  GameState+0x510 -> 0x55ED8EC82D8: 2048 bytes
+  GameState+0x518 -> 0x8CEF3FE8B8: 2048 bytes
+  GameState+0x530 -> 0x55E57827E14: 2048 bytes
+  GameState+0x548 -> 0x8CEF3FE900: 2048 bytes
+  GameState+0x550 -> 0x55E2A996978: 2048 bytes
+  GameState+0x578 -> 0x8CEF3FE8D0: 2048 bytes
+  GameState+0x5A0 -> 0x55F514A83A0: 2048 bytes
+  GameState+0x5B0 -> 0x55E72647A60: 2048 bytes
+  GameState+0x600 -> 0x55E56EC6B00: 2048 bytes
+  GameState+0x720 -> 0x55F513B5EC0: 2048 bytes
+  GameState+0x780 -> 0x55E56EC9C80: 2048 bytes
+  GameState+0x8B0 -> 0x219BBCF00D0: 2048 bytes
+  GameState+0x8C0 -> 0x7FF7BF19B140: 2048 bytes
+  GameState+0x8C8 -> 0x21E2CC142D0: 2048 bytes
+  GameState+0x900 -> 0x55E56ECD700: 2048 bytes
+  GameState+0xA48 -> 0x21E2CC166D0: 2048 bytes
+  GameState+0xA80 -> 0x55E56EC0800: 2048 bytes
+  GameState+0xBA0 -> 0x55F5142B940: 2048 bytes
+  GameState+0xC00 -> 0x55E56EC1580: 2048 bytes
+  GameState+0xD48 -> 0x21E2CC1B7D0: 2048 bytes
+  GameState+0xD80 -> 0x55E56ECDA00: 2048 bytes
+  GameState+0xEA0 -> 0x55F514F92F0: 2048 bytes
+  GameState+0xF00 -> 0x55E56ECC380: 2048 bytes
+  GameState+0x1048 -> 0x21E2CC1C9D0: 2048 bytes
+  GameState+0x10D8 -> 0x55ED6B069A8: 2048 bytes
+  GameState+0x10F0 -> 0x55ED8EC8040: 2048 bytes
+  GameState+0x10F8 -> 0x55E2A9B5A50: 2048 bytes
+  GameState+0x1110 -> 0x55ED8EC8058: 2048 bytes
+  GameState+0x1130 -> 0x55E57887E14: 2048 bytes
+  GameState+0x1150 -> 0x55E2A996AB8: 2048 bytes
+  GameState+0x11A0 -> 0x55F513BD9E0: 2048 bytes
+  GameState+0x11B0 -> 0x55E333E6260: 2048 bytes
+  GameState+0x1200 -> 0x55E56EC9F80: 2048 bytes
+  GameState+0x1320 -> 0x55F51470360: 2048 bytes
+  GameState+0x1380 -> 0x55E56EC4700: 2048 bytes
+  GameState+0x14C8 -> 0x21E2CC1AA50: 2048 bytes
+  GameState+0x1500 -> 0x55E56EC2780: 2048 bytes
+  GameState+0x1648 -> 0x21E2CC15950: 2048 bytes
+  GameState+0x1680 -> 0x55E56ECC980: 2048 bytes
+  GameState+0x17C8 -> 0x21E2CC178D0: 2048 bytes
+  GameState+0x17E8 -> 0x55E574A3464: 2048 bytes
+  GameState+0x1850 -> 0x55ED8EC7DC0: 2048 bytes
+  GameState+0x1858 -> 0x55ED5BF9028: 2048 bytes
+  GameState+0x1870 -> 0x55ED8EC8E00: 2048 bytes
+  GameState+0x1890 -> 0x55ED8EC8E18: 2048 bytes
+  GameState+0x1898 -> 0x8CEF3FE8D8: 2048 bytes
+  GameState+0x18B0 -> 0x55E5786CD64: 2048 bytes
+  GameState+0x18D0 -> 0x55E2A996C98: 2048 bytes
+  GameState+0x18F8 -> 0x8CEF3FE8F0: 2048 bytes
+  GameState+0x1920 -> 0x55F5140DC60: 2048 bytes
+  GameState+0x1930 -> 0x55EE4CF3660: 2048 bytes
+  GameState+0x1980 -> 0x55E56EC6C80: 2048 bytes
+  GameState+0x1AA0 -> 0x55F513D90A0: 2048 bytes
+  GameState+0x1B58 -> 0x55EDA6ABCA8: 2048 bytes
+  GameState+0x1B70 -> 0x55EDC2E5080: 2048 bytes
+  GameState+0x1B78 -> 0x55E2A9B4010: 2048 bytes
+  GameState+0x1B88 -> 0x8CEF3FE650: 2048 bytes
+  GameState+0x1B90 -> 0x55EDC2E5098: 2048 bytes
+  GameState+0x1B98 -> 0x8CEF3FE628: 2048 bytes
+  GameState+0x1BB0 -> 0x55E981554D4: 2048 bytes
+  GameState+0x1BC8 -> 0x8CEF3FE7C8: 2048 bytes
+  GameState+0x1BD0 -> 0x55E2A9968D8: 2048 bytes
+  GameState+0x1BE0 -> 0x55E57909844: 2048 bytes
+  GameState+0x1BF8 -> 0x8CEF3FE640: 2048 bytes
+  GameState+0x1C20 -> 0x55F5149FA20: 2048 bytes
+  GameState+0x1CB8 -> 0x55E2ABB2010: 2048 bytes
+  GameState+0x1CC0 -> 0x55E61F22068: 2048 bytes
+  GameState+0x1CC8 -> 0x55F68661200: 2048 bytes
+  GameState+0x1D20 -> 0x55E33F8E810: 2048 bytes
+  GameState+0x1D28 -> 0x55E6769A868: 2048 bytes
+  GameState+0x1D30 -> 0x55E98505B00: 2048 bytes
+  GameState+0x1D88 -> 0x55F0B2BC810: 2048 bytes
+  GameState+0x1D90 -> 0x55E70209868: 2048 bytes
+  GameState+0x1D98 -> 0x55F603CDA00: 2048 bytes
+  GameState+0x1E58 -> 0x55ED6B09728: 2048 bytes
+  GameState+0x1E70 -> 0x55EDC2E6D40: 2048 bytes
+  GameState+0x1E78 -> 0x55E2A9B7490: 2048 bytes
+  GameState+0x1E88 -> 0x8CEF3FE800: 2048 bytes
+  GameState+0x1E90 -> 0x55EDC2E6D58: 2048 bytes
+  GameState+0x1E98 -> 0x8CEF3FE7D8: 2048 bytes
+  GameState+0x1EB0 -> 0x55E57739DD4: 2048 bytes
+  GameState+0x1EE0 -> 0x7FF7BD7A085C: 2048 bytes
+  GameState+0x1EF8 -> 0x8CEF3FE7F0: 2048 bytes
+  GameState+0x1F20 -> 0x55F514D8EB0: 2048 bytes
+  GameState+0x1F30 -> 0x55EAB80F660: 2048 bytes
+  GameState+0x1FD8 -> 0x55E937B8C88: 2048 bytes
+  GameState+0x1FF0 -> 0x55ED8EC8CC0: 2048 bytes
+  InGameState+0x0 -> 0x7FF7BDD79ED0: 2048 bytes
+  InGameState+0x10 -> 0x55E56E51028: 2048 bytes
+  InGameState+0x30 -> 0x55E56E40000: 2048 bytes
+  InGameState+0x50 -> 0x55E56D60000: 2048 bytes
+  InGameState+0x90 -> 0x55E56E510A8: 2048 bytes
+  InGameState+0x110 -> 0x55E56E51128: 2048 bytes
+  InGameState+0x150 -> 0x55E56DC0000: 2048 bytes
+  InGameState+0x190 -> 0x55E56E511A8: 2048 bytes
+  InGameState+0x218 -> 0x55E56E51230: 2048 bytes
+  InGameState+0x2A0 -> 0x7FF7BDD79D38: 2048 bytes
+  InGameState+0x2A8 -> 0x7FF7BDD79D40: 2048 bytes
+  InGameState+0x2B0 -> 0x7FF7BDD79C68: 2048 bytes
+  InGameState+0x2B8 -> 0x7FF7BDD7A110: 2048 bytes
+  InGameState+0x2C0 -> 0x7FF7BDD79B50: 2048 bytes
+  InGameState+0x2C8 -> 0x7FF7BDD79DC8: 2048 bytes
+  InGameState+0x2D0 -> 0x55E56E512F0: 2048 bytes
+  InGameState+0x2E8 -> 0x55ED93F6000: 2048 bytes
+  InGameState+0x2F8 -> 0x55EF537F110: 2048 bytes
+  InGameState+0x300 -> 0x55ED8B74D00: 2048 bytes
+  InGameState+0x308 -> 0x55ED8B77500: 2048 bytes
+  InGameState+0x360 -> 0x55E56E54100: 2048 bytes
+  InGameState+0x378 -> 0x55E56E51390: 2048 bytes
+  InGameState+0x380 -> 0x7FF7BDBB17E8: 2048 bytes
+  InGameState+0x388 -> 0x55E7AF06710: 2048 bytes
+  InGameState+0x390 -> 0x7FF7BBA528B0: 2048 bytes
+  InGameState+0x3A0 -> 0x55E360315D0: 2048 bytes
+  InGameState+0x3F0 -> 0x55E7039AD00: 2048 bytes
+  InGameState+0x410 -> 0x55E56D201A0: 2048 bytes
+  InGameState+0x418 -> 0x7FF7BF323D10: 2048 bytes
+  InGameState+0x4C0 -> 0x55E34DFFD00: 2048 bytes
+  InGameState+0x4C8 -> 0x55E56E514F0: 2048 bytes
+  InGameState+0x4D0 -> 0x55E56E51500: 2048 bytes
+  InGameState+0x4E0 -> 0x55E57987010: 2048 bytes
+  InGameState+0x4E8 -> 0x55E57980010: 2048 bytes
+  InGameState+0x510 -> 0x55E2BF9B6D0: 2048 bytes
+  InGameState+0x518 -> 0x55E56D20100: 2048 bytes
+  InGameState+0x540 -> 0x55E56D20310: 2048 bytes
+  InGameState+0x580 -> 0x55E42CDA3F0: 2048 bytes
+  InGameState+0x588 -> 0x55E42091650: 2048 bytes
+  InGameState+0x5A0 -> 0x55E56E417F0: 2048 bytes
+  InGameState+0x5D8 -> 0x55F0A152F00: 2048 bytes
+  InGameState+0x5E8 -> 0x55E56E51610: 2048 bytes
+  InGameState+0x5F8 -> 0x55E56E51612: 2048 bytes
+  InGameState+0x618 -> 0x55E34D12070: 2048 bytes
+  InGameState+0x628 -> 0x55E34D12078: 2048 bytes
+  InGameState+0x630 -> 0x55E4E254730: 2048 bytes
+  InGameState+0x640 -> 0x55E4E254738: 2048 bytes
+  InGameState+0x650 -> 0x55E70858520: 2048 bytes
+  InGameState+0x698 -> 0x55E2A9773C0: 2048 bytes
+  InGameState+0x6A0 -> 0x55E2A977400: 2048 bytes
+  InGameState+0x700 -> 0x55E442D4492: 2048 bytes
+  InGameState+0x708 -> 0x55E3E0502D0: 2048 bytes
+  InGameState+0x710 -> 0x55E56E03AE0: 2048 bytes
+  InGameState+0x718 -> 0x55E442D4942: 2048 bytes
+  InGameState+0x728 -> 0x55E56E03B1C: 2048 bytes
+  InGameState+0x750 -> 0x55ED1B749BC: 2048 bytes
+  InGameState+0x7F0 -> 0x55E48508BCD: 2048 bytes
+  InGameState+0x890 -> 0x55E8B7E24F1: 2048 bytes
+  InGameState+0x8C0 -> 0x55E70850000: 2048 bytes
+  InGameState+0x930 -> 0x55EDCD754BE: 2048 bytes
+  InGameState+0x9D0 -> 0x55EE0D75B0A: 2048 bytes
+  InGameState+0xA70 -> 0x55EA1494F13: 2048 bytes
+  InGameState+0xB10 -> 0x55EFDB30564: 2048 bytes
+  InGameState+0xBB0 -> 0x55EF0455D50: 2048 bytes
+  InGameState+0xC50 -> 0x55E80A90391: 2048 bytes
+  InGameState+0xCF0 -> 0x55E7E3F0260: 2048 bytes
+  InGameState+0xD68 -> 0x55EE9310950: 2048 bytes
+  InGameState+0xDF0 -> 0x55E56D89DC0: 2048 bytes
+  InGameState+0xE10 -> 0x55E5731E540: 2048 bytes
+  InGameState+0xE30 -> 0x55E56E465D0: 2048 bytes
+  InGameState+0xE50 -> 0x55E5731E720: 2048 bytes
+  InGameState+0xE70 -> 0x55E5731E600: 2048 bytes
+  InGameState+0xE90 -> 0x55E5731E660: 2048 bytes
+  InGameState+0xEB0 -> 0x55E5731E6C0: 2048 bytes
+  InGameState+0xED0 -> 0x55E5731E7E0: 2048 bytes
+  InGameState+0xEF0 -> 0x55E56E46560: 2048 bytes
+  InGameState+0xF10 -> 0x55E5731E780: 2048 bytes
+  InGameState+0xF30 -> 0x55E5731E900: 2048 bytes
+  InGameState+0xF50 -> 0x55E56DC8020: 2048 bytes
+  InGameState+0xF70 -> 0x55E56DC8070: 2048 bytes
+  InGameState+0xF90 -> 0x55E5731E840: 2048 bytes
+  InGameState+0xFB0 -> 0x55E5731E8A0: 2048 bytes
+  InGameState+0xFD0 -> 0x55E5731C7A0: 2048 bytes
+  InGameState+0xFF0 -> 0x55E98933FA0: 2048 bytes
+  InGameState+0x1010 -> 0x55E56DC80C0: 2048 bytes
+  InGameState+0x1030 -> 0x55E56E464F0: 2048 bytes
+  InGameState+0x1050 -> 0x55E98934000: 2048 bytes
+  InGameState+0x1070 -> 0x55E98934060: 2048 bytes
+  InGameState+0x1090 -> 0x55E989340C0: 2048 bytes
+  InGameState+0x10B0 -> 0x55E98934120: 2048 bytes
+  InGameState+0x10D0 -> 0x55E98934180: 2048 bytes
+  InGameState+0x10F0 -> 0x55E56D89E60: 2048 bytes
+  InGameState+0x1110 -> 0x55E98934240: 2048 bytes
+  InGameState+0x1130 -> 0x55E56E46480: 2048 bytes
+  InGameState+0x1150 -> 0x55E56D89F00: 2048 bytes
+  InGameState+0x1170 -> 0x55E56D57680: 2048 bytes
+  InGameState+0x1190 -> 0x55E56D89FA0: 2048 bytes
+  InGameState+0x11B0 -> 0x55E56D8A040: 2048 bytes
+  InGameState+0x11D0 -> 0x55E56D8A0E0: 2048 bytes
+  InGameState+0x11F0 -> 0x55E56D8A180: 2048 bytes
+  InGameState+0x1210 -> 0x55E56EA4540: 2048 bytes
+  InGameState+0x1230 -> 0x55E56D8A220: 2048 bytes
+  InGameState+0x1250 -> 0x55E56D8A2C0: 2048 bytes
+  InGameState+0x1270 -> 0x55E56D57700: 2048 bytes
+  InGameState+0x1290 -> 0x55E56D57780: 2048 bytes
+  InGameState+0x12B0 -> 0x55E56D8A360: 2048 bytes
+  InGameState+0x12D0 -> 0x55E56D57800: 2048 bytes
+  InGameState+0x1330 -> 0x55E98930000: 2048 bytes
+  InGameState+0x13D0 -> 0x55E98940000: 2048 bytes
+  InGameState+0x14F0 -> 0x55E57315AE0: 2048 bytes
+  InGameState+0x1510 -> 0x55E57315B40: 2048 bytes
+  InGameState+0x1530 -> 0x55E56E45140: 2048 bytes
+  InGameState+0x1550 -> 0x55E57315BA0: 2048 bytes
+  InGameState+0x1570 -> 0x55E57315C00: 2048 bytes
+  InGameState+0x1590 -> 0x55E57315C60: 2048 bytes
+  InGameState+0x15B0 -> 0x55E57315CC0: 2048 bytes
+  InGameState+0x15D0 -> 0x55E57315D20: 2048 bytes
+  InGameState+0x15F0 -> 0x55E56E451B0: 2048 bytes
+  InGameState+0x1610 -> 0x55E57315D80: 2048 bytes
+  InGameState+0x1630 -> 0x55E57315DE0: 2048 bytes
+  InGameState+0x1650 -> 0x55E56DC4E70: 2048 bytes
+  InGameState+0x1670 -> 0x55E56DC4EC0: 2048 bytes
+  InGameState+0x1690 -> 0x55E57315E40: 2048 bytes
+  InGameState+0x16B0 -> 0x55E57315EA0: 2048 bytes
+  InGameState+0x16D0 -> 0x55E573155A0: 2048 bytes
+  InGameState+0x16F0 -> 0x55E57315F00: 2048 bytes
+  InGameState+0x1710 -> 0x55E56DC4F10: 2048 bytes
+  InGameState+0x1730 -> 0x55E56E45220: 2048 bytes
+  InGameState+0x1750 -> 0x55E57315F60: 2048 bytes
+  InGameState+0x1770 -> 0x55E57315FC0: 2048 bytes
+  InGameState+0x1790 -> 0x55E57316020: 2048 bytes
+  InGameState+0x17B0 -> 0x55E57316080: 2048 bytes
+  InGameState+0x17D0 -> 0x55E573160E0: 2048 bytes
+  InGameState+0x17F0 -> 0x55E57316140: 2048 bytes
+  InGameState+0x1810 -> 0x55E573161A0: 2048 bytes
+  InGameState+0x1830 -> 0x55E56E45290: 2048 bytes
+  InGameState+0x1850 -> 0x55E57316200: 2048 bytes
+  InGameState+0x1870 -> 0x55E56DC4F60: 2048 bytes
+  InGameState+0x1890 -> 0x55E57316260: 2048 bytes
+  InGameState+0x18B0 -> 0x55E573162C0: 2048 bytes
+  InGameState+0x18D0 -> 0x55E57316320: 2048 bytes
+  InGameState+0x18F0 -> 0x55E57316380: 2048 bytes
+  InGameState+0x1910 -> 0x55E56E45300: 2048 bytes
+  InGameState+0x1930 -> 0x55E573163E0: 2048 bytes
+  InGameState+0x1950 -> 0x55E57316440: 2048 bytes
+  InGameState+0x1970 -> 0x55E56DC4FB0: 2048 bytes
+  InGameState+0x1990 -> 0x55E56DC4A60: 2048 bytes
+  InGameState+0x19B0 -> 0x55E573164A0: 2048 bytes
+  InGameState+0x19D0 -> 0x55E56DC4A10: 2048 bytes
+  InGameState+0x19F0 -> 0x55E56DC49C0: 2048 bytes
+  InGameState+0x1A10 -> 0x55E56DC4970: 2048 bytes
+  InGameState+0x1A30 -> 0x55E57316500: 2048 bytes
+  InGameState+0x1A50 -> 0x55E56DC4920: 2048 bytes
+  InGameState+0x1A70 -> 0x55E57316560: 2048 bytes
+  InGameState+0x1A90 -> 0x55E56DC48D0: 2048 bytes
+  InGameState+0x1AB0 -> 0x55E56DC5000: 2048 bytes
+  InGameState+0x1AD0 -> 0x55E56D3B7C0: 2048 bytes
+  InGameState+0x1AF0 -> 0x55E56E45370: 2048 bytes
+  InGameState+0x1B10 -> 0x55E56E453E0: 2048 bytes
+  InGameState+0x1B30 -> 0x55E56E45450: 2048 bytes
+  InGameState+0x1BF0 -> 0x55E5731F020: 2048 bytes
+  InGameState+0x1C10 -> 0x55E5731F080: 2048 bytes
+  InGameState+0x1C30 -> 0x55E56E46D40: 2048 bytes
+  InGameState+0x1C50 -> 0x55E5731F0E0: 2048 bytes
+  InGameState+0x1C70 -> 0x55E5731F140: 2048 bytes
+  InGameState+0x1C90 -> 0x55E5731F1A0: 2048 bytes
+  InGameState+0x1CB0 -> 0x55E5731F200: 2048 bytes
+  InGameState+0x1CD0 -> 0x55E5731F260: 2048 bytes
+  InGameState+0x1CF0 -> 0x55E56E46DB0: 2048 bytes
+  InGameState+0x1D10 -> 0x55E5731F2C0: 2048 bytes
+  InGameState+0x1D30 -> 0x55E5731F320: 2048 bytes
+  InGameState+0x1D50 -> 0x55E56DC6BD0: 2048 bytes
+  InGameState+0x1D70 -> 0x55E56DC6B80: 2048 bytes
+  InGameState+0x1D90 -> 0x55E5731F380: 2048 bytes
+  InGameState+0x1DB0 -> 0x55E5731F3E0: 2048 bytes
+  InGameState+0x1DD0 -> 0x55E5731F440: 2048 bytes
+  InGameState+0x1DF0 -> 0x55E5731F4A0: 2048 bytes
+  InGameState+0x1E10 -> 0x55E56DC6B30: 2048 bytes
+  InGameState+0x1E30 -> 0x55E56E46E20: 2048 bytes
+  InGameState+0x1E50 -> 0x55E5731F500: 2048 bytes
+  InGameState+0x1E70 -> 0x55E5731F560: 2048 bytes
+  InGameState+0x1E90 -> 0x55E5731F5C0: 2048 bytes
+  InGameState+0x1EB0 -> 0x55E5731F620: 2048 bytes
+  InGameState+0x1ED0 -> 0x55E5731F680: 2048 bytes
+  InGameState+0x1EF0 -> 0x55E5731F6E0: 2048 bytes
+  InGameState+0x1F10 -> 0x55E5731F740: 2048 bytes
+  InGameState+0x1F30 -> 0x55E56E46E90: 2048 bytes
+  InGameState+0x1F50 -> 0x55E5731F7A0: 2048 bytes
+  InGameState+0x1F70 -> 0x55E56DC6FE0: 2048 bytes
+  InGameState+0x1F90 -> 0x55E5731F800: 2048 bytes
+  InGameState+0x1FB0 -> 0x55E5731F860: 2048 bytes
+  InGameState+0x1FD0 -> 0x55E5731F8C0: 2048 bytes
+  InGameState+0x1FF0 -> 0x55E5731F920: 2048 bytes
+  AreaInstance+0x0 -> 0x7FF7BDFACF18: 2048 bytes
+  AreaInstance+0x8 -> 0x55E31871390: 2048 bytes
+  AreaInstance+0x10 -> 0x55E31871548: 2048 bytes
+  AreaInstance+0x18 -> 0x55E318715A0: 2048 bytes
+  AreaInstance+0x30 -> 0x55F34BB94C0: 2048 bytes
+  AreaInstance+0x70 -> 0x55E2A41AFC8: 2048 bytes
+  AreaInstance+0x78 -> 0x55F0A560480: 2048 bytes
+  AreaInstance+0x88 -> 0x55F0A5604C0: 2048 bytes
+  AreaInstance+0x98 -> 0x55E42CFA970: 2048 bytes
+  AreaInstance+0xF8 -> 0x55E2A41B290: 2048 bytes
+  AreaInstance+0x100 -> 0x55E2A41B294: 2048 bytes
+  AreaInstance+0x128 -> 0x7FF7BDBE17C0: 2048 bytes
+  AreaInstance+0x130 -> 0x55E3371F700: 2048 bytes
+  AreaInstance+0x138 -> 0x55E3371FBA8: 2048 bytes
+  AreaInstance+0x150 -> 0x55F3490B670: 2048 bytes
+  AreaInstance+0x158 -> 0x55F3490B6B8: 2048 bytes
+  AreaInstance+0x1B8 -> 0x55F346D4B40: 2048 bytes
+  AreaInstance+0x1C0 -> 0x55F346D4B30: 2048 bytes
+  AreaInstance+0x1E0 -> 0x55F491380F0: 2048 bytes
+  AreaInstance+0x1E8 -> 0x55F491337D0: 2048 bytes
+  AreaInstance+0x250 -> 0x7FF7BDAF51D8: 2048 bytes
+  AreaInstance+0x258 -> 0x7FF7BDCF06A0: 2048 bytes
+  AreaInstance+0x260 -> 0x7FF7BDCF1A60: 2048 bytes
+  AreaInstance+0x270 -> 0x55E35A73A78: 2048 bytes
+  AreaInstance+0x288 -> 0x55F0A2F15D0: 2048 bytes
+  AreaInstance+0x2A0 -> 0x55F0A2F6C10: 2048 bytes
+  AreaInstance+0x2B8 -> 0x55F0A2F8650: 2048 bytes
+  AreaInstance+0x2D0 -> 0x55F348E9490: 2048 bytes
+  AreaInstance+0x2E8 -> 0x55F348E18D0: 2048 bytes
+  AreaInstance+0x300 -> 0x55F0A2FD3D0: 2048 bytes
+  AreaInstance+0x318 -> 0x55F348EEFD0: 2048 bytes
+  AreaInstance+0x330 -> 0x55F348E68D0: 2048 bytes
+  AreaInstance+0x348 -> 0x55F348E3E50: 2048 bytes
+  AreaInstance+0x360 -> 0x55F348E27D0: 2048 bytes
+  AreaInstance+0x378 -> 0x55E35A73B80: 2048 bytes
+  AreaInstance+0x390 -> 0x55F348ED090: 2048 bytes
+  AreaInstance+0x3A8 -> 0x55F348EA4D0: 2048 bytes
+  AreaInstance+0x3C0 -> 0x55E35A73BC8: 2048 bytes
+  AreaInstance+0x3D8 -> 0x55F348E1790: 2048 bytes
+  AreaInstance+0x3F0 -> 0x55F348E4C10: 2048 bytes
+  AreaInstance+0x408 -> 0x55F348E2B90: 2048 bytes
+  AreaInstance+0x420 -> 0x55F348ED590: 2048 bytes
+  AreaInstance+0x438 -> 0x55F348E8310: 2048 bytes
+  AreaInstance+0x450 -> 0x55F348E4850: 2048 bytes
+  AreaInstance+0x468 -> 0x55F348E8810: 2048 bytes
+  AreaInstance+0x480 -> 0x55F348E0890: 2048 bytes
+  AreaInstance+0x498 -> 0x55F348E9990: 2048 bytes
+  AreaInstance+0x4A8 -> 0x55E3A071010: 2048 bytes
+  AreaInstance+0x4C0 -> 0x55F44C56110: 2048 bytes
+  AreaInstance+0x4C8 -> 0x55F44C561A8: 2048 bytes
+  AreaInstance+0x4F0 -> 0x55F4F3350F0: 2048 bytes
+  AreaInstance+0x4F8 -> 0x55F4F335104: 2048 bytes
+  AreaInstance+0x520 -> 0x55E35A73D38: 2048 bytes
+  AreaInstance+0x530 -> 0x55E35A73D98: 2048 bytes
+  AreaInstance+0x5B0 -> 0x55E33825000: 2048 bytes
+  AreaInstance+0x5B8 -> 0x55E35A73DD0: 2048 bytes
+  AreaInstance+0x5C0 -> 0x55E35A73DD8: 2048 bytes
+  AreaInstance+0x5C8 -> 0x55E35A73DE0: 2048 bytes
+  AreaInstance+0x5E0 -> 0x55E35A73DF8: 2048 bytes
+  AreaInstance+0x5E8 -> 0x55E35A73E00: 2048 bytes
+  AreaInstance+0x5F0 -> 0x55E35A73E08: 2048 bytes
+  AreaInstance+0x608 -> 0x55E35A73E20: 2048 bytes
+  AreaInstance+0x610 -> 0x55E35A73E24: 2048 bytes
+  AreaInstance+0x618 -> 0x55E35A73E28: 2048 bytes
+  AreaInstance+0x630 -> 0x55E35A73E48: 2048 bytes
+  AreaInstance+0x638 -> 0x55E35A73E4C: 2048 bytes
+  AreaInstance+0x640 -> 0x55E35A73E50: 2048 bytes
+  AreaInstance+0x688 -> 0x55F0B13AC80: 2048 bytes
+  AreaInstance+0x690 -> 0x55F0A605940: 2048 bytes
+  AreaInstance+0x6B0 -> 0x55E4881D700: 2048 bytes
+  AreaInstance+0x6B8 -> 0x55E4881D708: 2048 bytes
+  AreaInstance+0x6C0 -> 0x55E4881DB68: 2048 bytes
+  AreaInstance+0x6D0 -> 0x7FF7BE1182A8: 2048 bytes
+  AreaInstance+0x6D8 -> 0x55E35A73A58: 2048 bytes
+  AreaInstance+0x6E0 -> 0x7FF7BE118288: 2048 bytes
+  AreaInstance+0x6F0 -> 0x55F346D8A30: 2048 bytes
+  AreaInstance+0x700 -> 0x55F346D3150: 2048 bytes
+  AreaInstance+0x710 -> 0x55E56D90858: 2048 bytes
+  AreaInstance+0x720 -> 0x55E56D90860: 2048 bytes
+  AreaInstance+0x728 -> 0x55F0A5668D0: 2048 bytes
+  AreaInstance+0x730 -> 0x55F0A566900: 2048 bytes
+  AreaInstance+0x740 -> 0x55F3F8501D0: 2048 bytes
+  AreaInstance+0x748 -> 0x55F3F8501F0: 2048 bytes
+  AreaInstance+0x758 -> 0x55F34BBEF50: 2048 bytes
+  AreaInstance+0x760 -> 0x55F34BBEF58: 2048 bytes
+  AreaInstance+0x770 -> 0x55F34BBD930: 2048 bytes
+  AreaInstance+0x778 -> 0x55F34BBD938: 2048 bytes
+  AreaInstance+0x788 -> 0x55E31685C20: 2048 bytes
+  AreaInstance+0x7C8 -> 0x55E4F54F540: 2048 bytes
+  AreaInstance+0x7D8 -> 0x55E4F54F560: 2048 bytes
+  AreaInstance+0x800 -> 0x55F3490AB40: 2048 bytes
+  AreaInstance+0x808 -> 0x55F3490AB78: 2048 bytes
+  AreaInstance+0x880 -> 0x7FF7BDFAE718: 2048 bytes
+  AreaInstance+0x890 -> 0x7FF7BDCF3C40: 2048 bytes
+  AreaInstance+0x898 -> 0x7FF7BDCF1008: 2048 bytes
+  AreaInstance+0x8A0 -> 0x7FF7BDCF6438: 2048 bytes
+  AreaInstance+0x8D0 -> 0x7FF7BDF95B10: 2048 bytes
+  AreaInstance+0x8F8 -> 0x55F4F2C0010: 2048 bytes
+  AreaInstance+0x900 -> 0x55F4F30C6A8: 2048 bytes
+  AreaInstance+0x920 -> 0x55F0DE53010: 2048 bytes
+  AreaInstance+0x928 -> 0x55F0DE57354: 2048 bytes
+  AreaInstance+0x938 -> 0x55EE5EF7ED0: 2048 bytes
+  AreaInstance+0x940 -> 0x55EE5EF7F18: 2048 bytes
+  AreaInstance+0x9A0 -> 0x55F48010010: 2048 bytes
+  AreaInstance+0x9A8 -> 0x55F48179246: 2048 bytes
+  AreaInstance+0x9B8 -> 0x55F6C4B0010: 2048 bytes
+  AreaInstance+0x9C0 -> 0x55F6C619246: 2048 bytes
+  AreaInstance+0x9D0 -> 0x55F6C010010: 2048 bytes
+  AreaInstance+0x9D8 -> 0x55F6C179246: 2048 bytes
+  AreaInstance+0x9E8 -> 0x55EFCF50010: 2048 bytes
+  AreaInstance+0x9F0 -> 0x55EFD0B9246: 2048 bytes
+  AreaInstance+0xA70 -> 0x55E35A74288: 2048 bytes
+  AreaInstance+0xA78 -> 0x55E35A74378: 2048 bytes
+  AreaInstance+0xA80 -> 0x55E35A74648: 2048 bytes
+  AreaInstance+0xE48 -> 0x7FF7BDF97140: 2048 bytes
+  AreaInstance+0xE50 -> 0x7FF7BDF95E60: 2048 bytes
+  AreaInstance+0xE58 -> 0x7FF7BDF97188: 2048 bytes
+  AreaInstance+0xE60 -> 0x55F2D9A5810: 2048 bytes
+  AreaInstance+0xE68 -> 0x55F2D9A5FA8: 2048 bytes
+  AreaInstance+0xEA0 -> 0x55F346DD270: 2048 bytes
+  AreaInstance+0xED8 -> 0x55F346D99A0: 2048 bytes
+  AreaInstance+0xF08 -> 0x55F48218010: 2048 bytes
+  AreaInstance+0xF10 -> 0x55F48223370: 2048 bytes
+  AreaInstance+0xF70 -> 0x55F4986EE10: 2048 bytes
+  AreaInstance+0xF78 -> 0x55F4986F440: 2048 bytes
+  AreaInstance+0xF80 -> 0x55F4986F6E0: 2048 bytes
+  AreaInstance+0xF88 -> 0x55F76F50010: 2048 bytes
+  AreaInstance+0xFB0 -> 0x55F76FA034D: 2048 bytes
+  AreaInstance+0xFC0 -> 0x55EFCA1C820: 2048 bytes
+  AreaInstance+0xFC8 -> 0x55EE4C06480: 2048 bytes
+  AreaInstance+0xFD0 -> 0x55F3AC82010: 2048 bytes
+  AreaInstance+0xFD8 -> 0x55F3AC82438: 2048 bytes
+  AreaInstance+0xFF0 -> 0x55F0A809800: 2048 bytes
+  AreaInstance+0x1008 -> 0x55F346D1EF0: 2048 bytes
+  AreaInstance+0x1018 -> 0x55F0B5B0E80: 2048 bytes
+  AreaInstance+0x1020 -> 0x55F0B5B0F00: 2048 bytes
+  AreaInstance+0x1048 -> 0x55E35A74860: 2048 bytes
+  AreaInstance+0x1058 -> 0x55E35A74870: 2048 bytes
+  AreaInstance+0x1078 -> 0x55E35A74890: 2048 bytes
+  AreaInstance+0x1088 -> 0x55E35A748A0: 2048 bytes
+  AreaInstance+0x11E8 -> 0x7FF7BDDB05C0: 2048 bytes
+  AreaInstance+0x11F8 -> 0x55E2A620500: 2048 bytes
+  AreaInstance+0x1210 -> 0x55F3F4540E0: 2048 bytes
+  AreaInstance+0x1220 -> 0x55F3F454178: 2048 bytes
+  AreaInstance+0x1260 -> 0x55F0A6D7180: 2048 bytes
+  AreaInstance+0x1268 -> 0x55F0A6DAD80: 2048 bytes
+  AreaInstance+0x1270 -> 0x55F6C774800: 2048 bytes
+  AreaInstance+0x1288 -> 0x55E37D6DB4C: 2048 bytes
+  AreaInstance+0x1290 -> 0x55E4DFF3D90: 2048 bytes
+  AreaInstance+0x15B8 -> 0x55E304E8000: 2048 bytes
+  AreaInstance+0x15C0 -> 0x55E304E8FA0: 2048 bytes
+  AreaInstance+0x15E0 -> 0x55E304E9000: 2048 bytes
+  AreaInstance+0x15E8 -> 0x55E304E9FA0: 2048 bytes
+  AreaInstance+0x1608 -> 0x55E304EC000: 2048 bytes
+  AreaInstance+0x1610 -> 0x55E304ECFA0: 2048 bytes
+  AreaInstance+0x1630 -> 0x55E304EB000: 2048 bytes
+  AreaInstance+0x1638 -> 0x55E304EBFA0: 2048 bytes
+  AreaInstance+0x1668 -> 0x55E35A74E80: 2048 bytes
+  AreaInstance+0x1678 -> 0x55E35A74FC0: 2048 bytes
+  AreaInstance+0x1800 -> 0x55E35A7B000: 2048 bytes
+  WorldData+0x8 -> 0x55E56DB0A10: 2048 bytes
+  WorldData+0x50 -> 0x55E56D30000: 2048 bytes
+  WorldData+0xA0 -> 0x7FF7BDD96FC0: 2048 bytes
+  WorldData+0x580 -> 0x55E56D40000: 2048 bytes
+  WorldData+0x618 -> 0x55E56E70810: 2048 bytes
+  WorldData+0x628 -> 0x55E56E70824: 2048 bytes
+  WorldData+0x638 -> 0x55E56E70838: 2048 bytes
+  WorldData+0x648 -> 0x55E56E7084C: 2048 bytes
+  WorldData+0x658 -> 0x55E56E70860: 2048 bytes
+  WorldData+0x668 -> 0x55E56E70874: 2048 bytes
+  WorldData+0x678 -> 0x55E56E70888: 2048 bytes
+  WorldData+0x688 -> 0x55E56E7089C: 2048 bytes
+  WorldData+0x698 -> 0x55E56E708B0: 2048 bytes
+  WorldData+0x6A8 -> 0x55E56E708C4: 2048 bytes
+  WorldData+0x6B8 -> 0x55E56E708D8: 2048 bytes
+  WorldData+0x6C8 -> 0x55E56E708EC: 2048 bytes
+  WorldData+0x6D8 -> 0x55E56E70900: 2048 bytes
+  WorldData+0x6E8 -> 0x55E56E70914: 2048 bytes
+  WorldData+0x6F8 -> 0x55E56E70928: 2048 bytes
+  WorldData+0x708 -> 0x55E56E7093C: 2048 bytes
+  WorldData+0x718 -> 0x55E56E70950: 2048 bytes
+  WorldData+0x728 -> 0x55E56E70964: 2048 bytes
+  WorldData+0x738 -> 0x55E56E70978: 2048 bytes
+  WorldData+0x748 -> 0x55E56E7098C: 2048 bytes
+  WorldData+0x758 -> 0x55E56E709A0: 2048 bytes
+  WorldData+0x768 -> 0x55E56E709B4: 2048 bytes
+  WorldData+0x778 -> 0x55E56E709C8: 2048 bytes
+  WorldData+0x788 -> 0x55E56E709DC: 2048 bytes
+  WorldData+0x798 -> 0x55E56E709F0: 2048 bytes
+  WorldData+0x7A8 -> 0x55E56E70A04: 2048 bytes
+  WorldData+0x7B8 -> 0x55E56E70A18: 2048 bytes
+  WorldData+0x7C8 -> 0x55E56E70A2C: 2048 bytes
+  WorldData+0x7D8 -> 0x55E56E70A40: 2048 bytes
+  WorldData+0x7E8 -> 0x55E56E70A54: 2048 bytes
+  WorldData+0x7F8 -> 0x55E56E70A68: 2048 bytes
+  WorldData+0x808 -> 0x55E56E70A7C: 2048 bytes
+  WorldData+0x818 -> 0x55E56E70A90: 2048 bytes
+  WorldData+0x828 -> 0x55E56E70AA4: 2048 bytes
+  WorldData+0x838 -> 0x55E56E70AB8: 2048 bytes
+  WorldData+0x848 -> 0x55E56E70ACC: 2048 bytes
+  WorldData+0x858 -> 0x55E56E70AE0: 2048 bytes
+  WorldData+0x868 -> 0x55E56E70AF4: 2048 bytes
+  WorldData+0x878 -> 0x55E56E70B08: 2048 bytes
+  WorldData+0x888 -> 0x55E56E70B1C: 2048 bytes
+  WorldData+0x898 -> 0x55E56E70B30: 2048 bytes
+  WorldData+0x8A8 -> 0x55E56E70B44: 2048 bytes
+  WorldData+0x8B8 -> 0x55E56E70B58: 2048 bytes
+  WorldData+0x8C8 -> 0x55E56E70B6C: 2048 bytes
+  WorldData+0x8D8 -> 0x55E56E70B80: 2048 bytes
+  WorldData+0x8E8 -> 0x55E56E70B94: 2048 bytes
+  WorldData+0x8F8 -> 0x55E56E70BA8: 2048 bytes
+  WorldData+0x908 -> 0x55E56E70BBC: 2048 bytes
+  WorldData+0x918 -> 0x55E56E70BD0: 2048 bytes
+  WorldData+0x928 -> 0x55E56E70BE4: 2048 bytes
+  WorldData+0x938 -> 0x55E56E70BF8: 2048 bytes
+  WorldData+0x948 -> 0x55E56E70C0C: 2048 bytes
+  WorldData+0x958 -> 0x55E56E70C20: 2048 bytes
+  WorldData+0x968 -> 0x55E56E70C34: 2048 bytes
+  WorldData+0x978 -> 0x55E56E70C48: 2048 bytes
+  WorldData+0x988 -> 0x55E56E70C5C: 2048 bytes
+  WorldData+0x998 -> 0x55E56E70C70: 2048 bytes
+  WorldData+0x9A8 -> 0x55E56E70C84: 2048 bytes
+  WorldData+0x9B8 -> 0x55E56E70C98: 2048 bytes
+  WorldData+0x9C8 -> 0x55E56E70CAC: 2048 bytes
+  WorldData+0x9D8 -> 0x55E56E70CC0: 2048 bytes
+  WorldData+0x9E8 -> 0x55E56E70CD4: 2048 bytes
+  WorldData+0x9F8 -> 0x55E56E70CE8: 2048 bytes
+  WorldData+0xA08 -> 0x55E56E70CFC: 2048 bytes
+  WorldData+0xA18 -> 0x55E56E70D10: 2048 bytes
+  WorldData+0xA28 -> 0x55E56E70D24: 2048 bytes
+  WorldData+0xA38 -> 0x55E56E70D38: 2048 bytes
+  WorldData+0xA48 -> 0x55E56E70D4C: 2048 bytes
+  WorldData+0xA58 -> 0x55E56E70D60: 2048 bytes
+  WorldData+0xA68 -> 0x55E56E70D74: 2048 bytes
+  WorldData+0xA78 -> 0x55E56E70D88: 2048 bytes
+  WorldData+0xA88 -> 0x55E56E70D9C: 2048 bytes
+  WorldData+0xA98 -> 0x55E56E70DB0: 2048 bytes
+  WorldData+0xAA8 -> 0x55E56E70DC4: 2048 bytes
+  WorldData+0xAB8 -> 0x55E56E70DD8: 2048 bytes
+  WorldData+0xAC8 -> 0x55E56E70DEC: 2048 bytes
+  WorldData+0xAD8 -> 0x55E56E70E00: 2048 bytes
+  WorldData+0xAE8 -> 0x55E56E70E14: 2048 bytes
+  WorldData+0xAF8 -> 0x55E56E70E28: 2048 bytes
+  WorldData+0xB08 -> 0x55E56E70E3C: 2048 bytes
+  WorldData+0xB18 -> 0x55E56E70E50: 2048 bytes
+  WorldData+0xB28 -> 0x55E56E70E64: 2048 bytes
+  WorldData+0xB38 -> 0x55E56E70E78: 2048 bytes
+  WorldData+0xB48 -> 0x55E56E70E8C: 2048 bytes
+  WorldData+0xB58 -> 0x55E56E70EA0: 2048 bytes
+  WorldData+0xB68 -> 0x55E56E70EB4: 2048 bytes
+  WorldData+0xB78 -> 0x55E56E70EC8: 2048 bytes
+  WorldData+0xB88 -> 0x55E56E70EDC: 2048 bytes
+  WorldData+0xB98 -> 0x55E56E70EF0: 2048 bytes
+  WorldData+0xBA8 -> 0x55E56E70F04: 2048 bytes
+  WorldData+0xBB8 -> 0x55E56E70F18: 2048 bytes
+  WorldData+0xBC8 -> 0x55E56E70F2C: 2048 bytes
+  WorldData+0xC20 -> 0x55E89FF451A: 2048 bytes
+  WorldData+0xC38 -> 0x55E89FF4570: 2048 bytes
+  WorldData+0xC50 -> 0x55E89FF45C6: 2048 bytes
+  WorldData+0xC68 -> 0x55E89FF461C: 2048 bytes
+  WorldData+0xC80 -> 0x55E89FF4672: 2048 bytes
+  WorldData+0xC98 -> 0x55E89FF471E: 2048 bytes
+  WorldData+0xCB0 -> 0x55E89FF4774: 2048 bytes
+  WorldData+0xCC8 -> 0x55E89FF4B26: 2048 bytes
+  WorldData+0xCE0 -> 0x55E89FF4B7C: 2048 bytes
+  WorldData+0xCF8 -> 0x55E89FF5234: 2048 bytes
+  WorldData+0xD10 -> 0x55E89FF528A: 2048 bytes
+  WorldData+0xD28 -> 0x55E89FF52E0: 2048 bytes
+  WorldData+0xD40 -> 0x55E89FF5336: 2048 bytes
+  WorldData+0xD58 -> 0x55E89FF538C: 2048 bytes
+  WorldData+0xD70 -> 0x55E89FF53E2: 2048 bytes
+  WorldData+0xD78 -> 0x55E3A28484B: 2048 bytes
+  WorldData+0xD80 -> 0x55E3B605D90: 2048 bytes
+  WorldData+0xD88 -> 0x55E89FF42C0: 2048 bytes
+  WorldData+0xDA0 -> 0x55E89FF4316: 2048 bytes
+  WorldData+0xDA8 -> 0x55E3A284886: 2048 bytes
+  WorldData+0xDB8 -> 0x55E89FF4010: 2048 bytes
+  WorldData+0xDD0 -> 0x55E89FF4066: 2048 bytes
+  WorldData+0xDE8 -> 0x55E89FF40BC: 2048 bytes
+  WorldData+0xDF0 -> 0x55E3A2848C1: 2048 bytes
+  WorldData+0xE00 -> 0x55E89FF4112: 2048 bytes
+  WorldData+0xE18 -> 0x55E89FF4168: 2048 bytes
+  WorldData+0xE30 -> 0x55E89FF41BE: 2048 bytes
+  WorldData+0xE38 -> 0x55E3A2848FC: 2048 bytes
+  WorldData+0xE48 -> 0x55E89FF4214: 2048 bytes
+  WorldData+0xE60 -> 0x55E89FF426A: 2048 bytes
+  WorldData+0xE78 -> 0x55E89FF46C8: 2048 bytes
+  WorldData+0xE80 -> 0x55E3A284937: 2048 bytes
+  WorldData+0xE90 -> 0x55E89FF446E: 2048 bytes
+  WorldData+0xEA8 -> 0x55E89FF4820: 2048 bytes
+  WorldData+0xEB0 -> 0x55E3A284972: 2048 bytes
+  WorldData+0xEC0 -> 0x55E89FF4A24: 2048 bytes
+  WorldData+0xEC8 -> 0x55E3A2849AD: 2048 bytes
+  WorldData+0xED8 -> 0x55E89FF4A7A: 2048 bytes
+  WorldData+0xEE0 -> 0x55E3A2849E8: 2048 bytes
+  WorldData+0xEF0 -> 0x55E89FF436C: 2048 bytes
+  WorldData+0xEF8 -> 0x55E3A284A23: 2048 bytes
+  WorldData+0xF08 -> 0x55E89FF43C2: 2048 bytes
+  WorldData+0xF20 -> 0x55E89FF4418: 2048 bytes
+  WorldData+0xF28 -> 0x55E3A284A5E: 2048 bytes
+  WorldData+0xF38 -> 0x55E89FF44C4: 2048 bytes
+  WorldData+0xF50 -> 0x55E89FF47CA: 2048 bytes
+  WorldData+0xF68 -> 0x55E89FF4AD0: 2048 bytes
+  WorldData+0xF70 -> 0x55E3A284A99: 2048 bytes
+  WorldData+0xF80 -> 0x55E89FF4876: 2048 bytes
+  WorldData+0xF98 -> 0x55E89FF48CC: 2048 bytes
+  WorldData+0xFB0 -> 0x55E89FF4922: 2048 bytes
+  WorldData+0xFC8 -> 0x55E89FF4978: 2048 bytes
+  WorldData+0xFE0 -> 0x55E89FF49CE: 2048 bytes
+  WorldData+0xFF8 -> 0x55E89FF4FDA: 2048 bytes
+  WorldData+0x1010 -> 0x55E89FF5030: 2048 bytes
+  WorldData+0x1028 -> 0x55E89FF5086: 2048 bytes
+  WorldData+0x1040 -> 0x55E89FF50DC: 2048 bytes
+  WorldData+0x1058 -> 0x55E89FF5132: 2048 bytes
+  WorldData+0x1070 -> 0x55E89FF5188: 2048 bytes
+  WorldData+0x1078 -> 0x55E3A284B4A: 2048 bytes
+  WorldData+0x1088 -> 0x55E89FF4BD2: 2048 bytes
+  WorldData+0x10A0 -> 0x55E89FF4C28: 2048 bytes
+  WorldData+0x10B8 -> 0x55E89FF4C7E: 2048 bytes
+  WorldData+0x10C0 -> 0x55E3A284B85: 2048 bytes
+  WorldData+0x10D0 -> 0x55E89FF4CD4: 2048 bytes
+  WorldData+0x10E8 -> 0x55E89FF4D2A: 2048 bytes
+  WorldData+0x1100 -> 0x55E89FF4D80: 2048 bytes
+  WorldData+0x1108 -> 0x55E3A284D5D: 2048 bytes
+  WorldData+0x1118 -> 0x55E89FF51DE: 2048 bytes
+  WorldData+0x1120 -> 0x55E3A285A45: 2048 bytes
+  WorldData+0x1130 -> 0x55E89FF4DD6: 2048 bytes
+  WorldData+0x1148 -> 0x55E89FF4E2C: 2048 bytes
+  WorldData+0x1160 -> 0x55E89FF4E82: 2048 bytes
+  WorldData+0x1168 -> 0x55E3A285A80: 2048 bytes
+  WorldData+0x1178 -> 0x55E89FF4ED8: 2048 bytes
+  WorldData+0x1190 -> 0x55E89FF4F2E: 2048 bytes
+  WorldData+0x11A8 -> 0x55E89FF4F84: 2048 bytes
+  WorldData+0x1210 -> 0x55E56D1B3A0: 2048 bytes
+  WorldData+0x1250 -> 0x55E56D39540: 2048 bytes
+  WorldData+0x1280 -> 0x55E56D1B3C0: 2048 bytes
+  WorldData+0x12C0 -> 0x55E56DC3CF0: 2048 bytes
+  WorldData+0x12F0 -> 0x55E56D1B3E0: 2048 bytes
+  WorldData+0x1330 -> 0x55E56DC34D0: 2048 bytes
+  WorldData+0x1360 -> 0x55E56D1B400: 2048 bytes
+  WorldData+0x1380 -> 0x55E70392B40: 2048 bytes
+  WorldData+0x13A0 -> 0x55E56DC35C0: 2048 bytes
+  WorldData+0x13D0 -> 0x55E56D1B420: 2048 bytes
+  WorldData+0x13F0 -> 0x55E56D1B440: 2048 bytes
+  WorldData+0x1410 -> 0x55E56DC3610: 2048 bytes
+  WorldData+0x1440 -> 0x55E56D1B460: 2048 bytes
+  WorldData+0x1480 -> 0x55E56D39580: 2048 bytes
+  WorldData+0x14B0 -> 0x55E56D1B480: 2048 bytes
+  WorldData+0x14F0 -> 0x55E56DC3430: 2048 bytes
+  WorldData+0x1520 -> 0x55E56D1B4A0: 2048 bytes
+  WorldData+0x1560 -> 0x55E56DC2CB0: 2048 bytes
+  WorldData+0x1590 -> 0x55E56D1B4C0: 2048 bytes
+  WorldData+0x15B0 -> 0x55E70392B70: 2048 bytes
+  WorldData+0x15D0 -> 0x55E57311640: 2048 bytes
+  WorldData+0x1600 -> 0x55E56D1B4E0: 2048 bytes
+  WorldData+0x1620 -> 0x55E70392BA0: 2048 bytes
+  WorldData+0x1640 -> 0x55E573116A0: 2048 bytes
+  WorldData+0x1670 -> 0x55E56D1B500: 2048 bytes
+  WorldData+0x1690 -> 0x55E56D1B520: 2048 bytes
+  WorldData+0x16B0 -> 0x55E56D395C0: 2048 bytes
+  WorldData+0x16E0 -> 0x55E56D1B540: 2048 bytes
+  WorldData+0x1700 -> 0x55E70392BD0: 2048 bytes
+  WorldData+0x1720 -> 0x55E57311700: 2048 bytes
+  WorldData+0x1810 -> 0x55E56D1DE20: 2048 bytes
+  WorldData+0x1850 -> 0x55E56D3B600: 2048 bytes
+  WorldData+0x1880 -> 0x55E56D1DE40: 2048 bytes
+  WorldData+0x18C0 -> 0x55E56DC46F0: 2048 bytes
+  WorldData+0x18F0 -> 0x55E56D1DE60: 2048 bytes
+  WorldData+0x1930 -> 0x55E56DC4740: 2048 bytes
+  WorldData+0x1960 -> 0x55E56D1DE80: 2048 bytes
+  WorldData+0x1980 -> 0x55E703971F0: 2048 bytes
+  WorldData+0x19A0 -> 0x55E56DC4790: 2048 bytes
+  WorldData+0x19D0 -> 0x55E56D1DEA0: 2048 bytes
+  WorldData+0x19F0 -> 0x55E56D1DEC0: 2048 bytes
+  WorldData+0x1A10 -> 0x55E56DC47E0: 2048 bytes
+  WorldData+0x1A40 -> 0x55E56D1DEE0: 2048 bytes
+  WorldData+0x1A80 -> 0x55E56D3B640: 2048 bytes
+  WorldData+0x1AB0 -> 0x55E56D1DF00: 2048 bytes
+  WorldData+0x1AF0 -> 0x55E56DC4830: 2048 bytes
+  WorldData+0x1B20 -> 0x55E56D1DF20: 2048 bytes
+  WorldData+0x1B60 -> 0x55E56DC4880: 2048 bytes
+  WorldData+0x1B90 -> 0x55E56D1DF40: 2048 bytes
+  WorldData+0x1BB0 -> 0x55E70397220: 2048 bytes
+  WorldData+0x1BD0 -> 0x55E573153C0: 2048 bytes
+  WorldData+0x1C00 -> 0x55E56D1DF60: 2048 bytes
+  WorldData+0x1C20 -> 0x55E70397250: 2048 bytes
+  WorldData+0x1C40 -> 0x55E57315420: 2048 bytes
+  WorldData+0x1C70 -> 0x55E56D1DF80: 2048 bytes
+  WorldData+0x1C90 -> 0x55E56D1DFA0: 2048 bytes
+  WorldData+0x1CB0 -> 0x55E56D3B680: 2048 bytes
+  WorldData+0x1CE0 -> 0x55E56D1DFC0: 2048 bytes
+  WorldData+0x1D00 -> 0x55E70397280: 2048 bytes
+  WorldData+0x1D20 -> 0x55E57315480: 2048 bytes
+  WorldData+0x1E00 -> 0x55E56DBAC00: 2048 bytes
+  WorldData+0x1E18 -> 0x55EDB564969: 2048 bytes
+  WorldData+0x1E20 -> 0x55E67280000: 2048 bytes
+  UiRoot+0x0 -> 0x7FF7BDD77CB0: 2048 bytes
+  UiRoot+0x10 -> 0x55E82F5D810: 2048 bytes
+  UiRoot+0x18 -> 0x55E82F5DBF0: 2048 bytes
+  UiRoot+0x20 -> 0x55E82F5DD08: 2048 bytes
+  UiRoot+0x28 -> 0x55E374E0330: 2048 bytes
+  UiRoot+0x30 -> 0x55E374E1230: 2048 bytes
+  UiRoot+0x38 -> 0x55E7064C910: 2048 bytes
+  UiRoot+0x40 -> 0x55E37860650: 2048 bytes
+  UiRoot+0x48 -> 0x55E82F5DE10: 2048 bytes
+  UiRoot+0x50 -> 0x55E82F5E1F0: 2048 bytes
+  UiRoot+0x58 -> 0x55E82F5E308: 2048 bytes
+  UiRoot+0xB8 -> 0x55E7064AF30: 2048 bytes
+  UiRoot+0x228 -> 0x7FF7BDB90768: 2048 bytes
+  UiRoot+0x230 -> 0x7FF7BDB8FAD0: 2048 bytes
+  UiRoot+0x238 -> 0x7FF7BDAF5038: 2048 bytes
+  UiRoot+0x2C8 -> 0x7FF7BDD777F8: 2048 bytes
+  UiRoot+0x2D0 -> 0x7FF7BDD79298: 2048 bytes
+  UiRoot+0x2D8 -> 0x7FF7BDD793F0: 2048 bytes
+  UiRoot+0x2E0 -> 0x7FF7BDD79558: 2048 bytes
+  UiRoot+0x2E8 -> 0x7FF7BDD79A38: 2048 bytes
+  UiRoot+0x2F0 -> 0x7FF7BDD79780: 2048 bytes
+  UiRoot+0x2F8 -> 0x7FF7BDD77A98: 2048 bytes
+  UiRoot+0x310 -> 0x55E4EB34000: 2048 bytes
+  UiRoot+0x330 -> 0x55E85746358: 2048 bytes
+  UiRoot+0x338 -> 0x55E85746368: 2048 bytes
+  UiRoot+0x340 -> 0x55E85746378: 2048 bytes
+  UiRoot+0x348 -> 0x55E36030800: 2048 bytes
+  UiRoot+0x350 -> 0x55E360304E0: 2048 bytes
+  UiRoot+0x370 -> 0x55E7AD6AC90: 2048 bytes
+  UiRoot+0x380 -> 0x55E34329010: 2048 bytes
+  UiRoot+0x388 -> 0x55E3432B010: 2048 bytes
+  UiRoot+0x3A8 -> 0x55ED9245390: 2048 bytes
+  UiRoot+0x3B8 -> 0x55E70659AF0: 2048 bytes
+  UiRoot+0x3C0 -> 0x55E7068E830: 2048 bytes
+  UiRoot+0x3C8 -> 0x55ED8BC2810: 2048 bytes
+  UiRoot+0x3D0 -> 0x55ED8BC1C10: 2048 bytes
+  UiRoot+0x3D8 -> 0x55E379F69C0: 2048 bytes
+  UiRoot+0x3E0 -> 0x55E379EB700: 2048 bytes
+  UiRoot+0x3E8 -> 0x55E379EBF20: 2048 bytes
+  UiRoot+0x3F0 -> 0x55E37A1E380: 2048 bytes
+  UiRoot+0x3F8 -> 0x55ED8B73410: 2048 bytes
+  UiRoot+0x400 -> 0x55ED92AB810: 2048 bytes
+  UiRoot+0x408 -> 0x55E37A1DF70: 2048 bytes
+  UiRoot+0x410 -> 0x55E379E3910: 2048 bytes
+  UiRoot+0x428 -> 0x55E37A19650: 2048 bytes
+  UiRoot+0x430 -> 0x55E82051F10: 2048 bytes
+  UiRoot+0x438 -> 0x55E374E7530: 2048 bytes
+  UiRoot+0x440 -> 0x55ED8BCA610: 2048 bytes
+  UiRoot+0x458 -> 0x55ED8B71B10: 2048 bytes
+  UiRoot+0x460 -> 0x55ED8B78E10: 2048 bytes
+  UiRoot+0x468 -> 0x55ED8B7F710: 2048 bytes
+  UiRoot+0x470 -> 0x55ED8B7D910: 2048 bytes
+  UiRoot+0x478 -> 0x55ED8B7B610: 2048 bytes
+  UiRoot+0x480 -> 0x55ED8B7A210: 2048 bytes
+  UiRoot+0x488 -> 0x55ED8B79D10: 2048 bytes
+  UiRoot+0x490 -> 0x55ED8B79310: 2048 bytes
+  UiRoot+0x498 -> 0x55ED8B7D410: 2048 bytes
+  UiRoot+0x4A0 -> 0x55ED8B7CF10: 2048 bytes
+  UiRoot+0x4A8 -> 0x55ED8B7C010: 2048 bytes
+  UiRoot+0x4B0 -> 0x55ED8B7C510: 2048 bytes
+  UiRoot+0x4B8 -> 0x55ED8B7A710: 2048 bytes
+  UiRoot+0x4C0 -> 0x55ED8B7AC10: 2048 bytes
+  UiRoot+0x4C8 -> 0x55ED8B7CA10: 2048 bytes
+  UiRoot+0x4D0 -> 0x55ED8B7BB10: 2048 bytes
+  UiRoot+0x4D8 -> 0x55ED8B7B110: 2048 bytes
+  UiRoot+0x4E0 -> 0x55ED8B79810: 2048 bytes
+  UiRoot+0x4E8 -> 0x55ED8B7DE10: 2048 bytes
+  UiRoot+0x500 -> 0x55E7B6A0030: 2048 bytes
+  UiRoot+0x508 -> 0x55E7B6A1430: 2048 bytes
+  UiRoot+0x510 -> 0x55E85746538: 2048 bytes
+  UiRoot+0x518 -> 0x55E85746548: 2048 bytes
+  UiRoot+0x528 -> 0x55E36030610: 2048 bytes
+  UiRoot+0x530 -> 0x55E36030760: 2048 bytes
+  UiRoot+0x548 -> 0x55E7B6A0A30: 2048 bytes
+  UiRoot+0x560 -> 0x55E7B6A0F30: 2048 bytes
+  UiRoot+0x570 -> 0x55EF53C1C10: 2048 bytes
+  UiRoot+0x578 -> 0x55E37E90010: 2048 bytes
+  UiRoot+0x580 -> 0x55E37A19240: 2048 bytes
+  UiRoot+0x590 -> 0x55E7AB6E310: 2048 bytes
+  UiRoot+0x598 -> 0x55E3786B4E0: 2048 bytes
+  UiRoot+0x5A0 -> 0x55E706A8070: 2048 bytes
+  UiRoot+0x5B0 -> 0x55EF42B7970: 2048 bytes
+  UiRoot+0x5B8 -> 0x55E70659DD0: 2048 bytes
+  UiRoot+0x5C0 -> 0x55E2AC8B230: 2048 bytes
+  UiRoot+0x5C8 -> 0x55E37860960: 2048 bytes
+  UiRoot+0x5D0 -> 0x55E37860C70: 2048 bytes
+  UiRoot+0x5D8 -> 0x55ED3184A10: 2048 bytes
+  UiRoot+0x5E0 -> 0x55E37533730: 2048 bytes
+  UiRoot+0x5E8 -> 0x55ED9244D70: 2048 bytes
+  UiRoot+0x5F0 -> 0x55ED9245080: 2048 bytes
+  UiRoot+0x5F8 -> 0x55E374E1E30: 2048 bytes
+  UiRoot+0x600 -> 0x55ED8BCBE10: 2048 bytes
+  UiRoot+0x608 -> 0x55ED8BCC410: 2048 bytes
+  UiRoot+0x610 -> 0x55ED8BCFA10: 2048 bytes
+  UiRoot+0x618 -> 0x55E8335C210: 2048 bytes
+  UiRoot+0x620 -> 0x55E8335C810: 2048 bytes
+  UiRoot+0x628 -> 0x55ED9BF4A10: 2048 bytes
+  UiRoot+0x630 -> 0x55E7BCD5010: 2048 bytes
+  UiRoot+0x638 -> 0x55E37A28E20: 2048 bytes
+  UiRoot+0x640 -> 0x55E37506A30: 2048 bytes
+  UiRoot+0x648 -> 0x55E37506D30: 2048 bytes
+  UiRoot+0x650 -> 0x55E37A1EBA0: 2048 bytes
+  UiRoot+0x658 -> 0x55E37A1EFB0: 2048 bytes
+  UiRoot+0x660 -> 0x55F0A589810: 2048 bytes
+  UiRoot+0x668 -> 0x55F0A589E40: 2048 bytes
+  UiRoot+0x670 -> 0x55F0A58A0E0: 2048 bytes
+  UiRoot+0x680 -> 0x55ED99B1030: 2048 bytes
+  UiRoot+0x698 -> 0x55EF5276000: 2048 bytes
+  UiRoot+0x6A0 -> 0x55EF52766E0: 2048 bytes
+  UiRoot+0x6A8 -> 0x55EF52767E0: 2048 bytes
+  UiRoot+0x6E8 -> 0x55E7AFE4410: 2048 bytes
+  UiRoot+0x6F8 -> 0x55E7BC9F210: 2048 bytes
+  UiRoot+0x700 -> 0x55ED9690910: 2048 bytes
+  UiRoot+0x708 -> 0x55ED9694010: 2048 bytes
+  UiRoot+0x710 -> 0x55E7BC92F10: 2048 bytes
+  UiRoot+0x718 -> 0x55E37CDBC10: 2048 bytes
+  UiRoot+0x720 -> 0x55E37CDB510: 2048 bytes
+  UiRoot+0x728 -> 0x55E7BC5AF10: 2048 bytes
+  UiRoot+0x730 -> 0x55E8462E210: 2048 bytes
+  UiRoot+0x738 -> 0x55ED96E4E10: 2048 bytes
+  UiRoot+0x740 -> 0x55ED9290810: 2048 bytes
+  UiRoot+0x748 -> 0x55E82F16410: 2048 bytes
+  UiRoot+0x750 -> 0x55E7BC93910: 2048 bytes
+  UiRoot+0x758 -> 0x55ED9C10B10: 2048 bytes
+  UiRoot+0x760 -> 0x55E7BB3B810: 2048 bytes
+  UiRoot+0x768 -> 0x55E82E5E810: 2048 bytes
+  UiRoot+0x770 -> 0x55E37CD1410: 2048 bytes
+  UiRoot+0x778 -> 0x55ED9AC8E10: 2048 bytes
+  UiRoot+0x780 -> 0x55ED99B2480: 2048 bytes
+  UiRoot+0x788 -> 0x55ED99B7DE0: 2048 bytes
+  UiRoot+0x790 -> 0x55ED99BAA90: 2048 bytes
+  UiRoot+0x798 -> 0x55ED99BD330: 2048 bytes
+  UiRoot+0x7A0 -> 0x55ED99BDB50: 2048 bytes
+  UiRoot+0x7A8 -> 0x55ED99BCB10: 2048 bytes
+  UiRoot+0x7B0 -> 0x55ED3927210: 2048 bytes
+  UiRoot+0x7B8 -> 0x55E37868A00: 2048 bytes
+  UiRoot+0x7C8 -> 0x55E7AF01310: 2048 bytes
+  UiRoot+0x7D0 -> 0x55E37868D10: 2048 bytes
+  UiRoot+0x7D8 -> 0x55E37A1F3C0: 2048 bytes
+  UiRoot+0x7E8 -> 0x55E706A9D30: 2048 bytes
+  UiRoot+0x7F0 -> 0x55EF421D0F0: 2048 bytes
+  UiRoot+0x800 -> 0x55ED8ED5500: 2048 bytes
+  UiRoot+0x810 -> 0x55E82056F10: 2048 bytes
+  UiRoot+0x818 -> 0x55E82057310: 2048 bytes
+  UiRoot+0x848 -> 0x55E37A29230: 2048 bytes
+  UiRoot+0x850 -> 0x55ED95F2A10: 2048 bytes
+  UiRoot+0x858 -> 0x55E8300E360: 2048 bytes
+  UiRoot+0x860 -> 0x55ED99D40D0: 2048 bytes
+  UiRoot+0x868 -> 0x55E82F5E410: 2048 bytes
+  UiRoot+0x870 -> 0x55E83312010: 2048 bytes
+  UiRoot+0x878 -> 0x55E82FFF7C0: 2048 bytes
+  UiRoot+0x880 -> 0x55E82FFFBD0: 2048 bytes
+  UiRoot+0x888 -> 0x55E83000800: 2048 bytes
+  UiRoot+0x890 -> 0x55ED99D2870: 2048 bytes
+  UiRoot+0x898 -> 0x55ED99D2050: 2048 bytes
+  UiRoot+0x8A0 -> 0x55ED923B760: 2048 bytes
+  UiRoot+0x8A8 -> 0x55ED99D2460: 2048 bytes
+  UiRoot+0x8B0 -> 0x55ED99D1C40: 2048 bytes
+  UiRoot+0x8B8 -> 0x55ED99D3CC0: 2048 bytes
+  UiRoot+0x8C0 -> 0x55ED99EDF30: 2048 bytes
+  UiRoot+0x8C8 -> 0x55ED99EE340: 2048 bytes
+  UiRoot+0x8D0 -> 0x55ED99EE750: 2048 bytes
+  UiRoot+0x8D8 -> 0x55E8301D720: 2048 bytes
+  UiRoot+0x8E0 -> 0x55ED99EEB60: 2048 bytes
+  UiRoot+0x8E8 -> 0x55E832C0B10: 2048 bytes
+  UiRoot+0x8F0 -> 0x55E37AF8C30: 2048 bytes
+  UiRoot+0x8F8 -> 0x55E82F59610: 2048 bytes
+  UiRoot+0x900 -> 0x55E37AF9050: 2048 bytes
+  UiRoot+0x908 -> 0x55E3752E630: 2048 bytes
+  UiRoot+0x910 -> 0x55E82FF9E60: 2048 bytes
+  UiRoot+0x918 -> 0x55ED9973D20: 2048 bytes
+  UiRoot+0x920 -> 0x55ED9973910: 2048 bytes
+  UiRoot+0x928 -> 0x55ED9696D10: 2048 bytes
+  UiRoot+0x930 -> 0x55E83000C10: 2048 bytes
+  UiRoot+0x938 -> 0x55E83004900: 2048 bytes
+  UiRoot+0x940 -> 0x55E830034B0: 2048 bytes
+  UiRoot+0x948 -> 0x55E830179B0: 2048 bytes
+  UiRoot+0x950 -> 0x55E820C2C10: 2048 bytes
+  UiRoot+0x958 -> 0x55E8301CAF0: 2048 bytes
+  UiRoot+0x960 -> 0x55E8301D310: 2048 bytes
+  UiRoot+0x968 -> 0x55E8335E610: 2048 bytes
+  UiRoot+0x970 -> 0x55E82ED4A10: 2048 bytes
+  UiRoot+0x978 -> 0x55E37A20400: 2048 bytes
+  UiRoot+0x980 -> 0x55E37A2BEE0: 2048 bytes
+  UiRoot+0x988 -> 0x55E7B8220B0: 2048 bytes
+  UiRoot+0x990 -> 0x55E7B8224C0: 2048 bytes
+  UiRoot+0x998 -> 0x55E7B822CE0: 2048 bytes
+  UiRoot+0x9A0 -> 0x55ED9167A10: 2048 bytes
+  UiRoot+0x9A8 -> 0x55ED8F3C010: 2048 bytes
+  UiRoot+0x9B0 -> 0x55E706BBF90: 2048 bytes
+  UiRoot+0x9B8 -> 0x55E379E0030: 2048 bytes
+  UiRoot+0x9C0 -> 0x55E374E0930: 2048 bytes
+  UiRoot+0x9C8 -> 0x55E379E0440: 2048 bytes
+  UiRoot+0x9D0 -> 0x55E379E1890: 2048 bytes
+  UiRoot+0x9D8 -> 0x55E379E0850: 2048 bytes
+  UiRoot+0x9E0 -> 0x55E379E1CA0: 2048 bytes
+  UiRoot+0x9E8 -> 0x55E37A26170: 2048 bytes
+  UiRoot+0x9F0 -> 0x55E37A25D60: 2048 bytes
+  UiRoot+0x9F8 -> 0x55E37A271B0: 2048 bytes
+  UiRoot+0xA00 -> 0x55E82050610: 2048 bytes
+  UiRoot+0xA08 -> 0x55E8300C2E0: 2048 bytes
+  UiRoot+0xA10 -> 0x55E8300C6F0: 2048 bytes
+  UiRoot+0xA18 -> 0x55E83011420: 2048 bytes
+  UiRoot+0xA28 -> 0x55E8300FFD0: 2048 bytes
+  UiRoot+0xA30 -> 0x55E83011010: 2048 bytes
+  UiRoot+0xA38 -> 0x55E8335E010: 2048 bytes
+  UiRoot+0xA40 -> 0x55E82055B10: 2048 bytes
+  UiRoot+0xA48 -> 0x55E82FFB2B0: 2048 bytes
+  UiRoot+0xA50 -> 0x55E83012460: 2048 bytes
+  UiRoot+0xA58 -> 0x55E830134A0: 2048 bytes
+  UiRoot+0xA60 -> 0x55ED9693110: 2048 bytes
+  UiRoot+0xA68 -> 0x55EF4216690: 2048 bytes
+  UiRoot+0xA70 -> 0x55E82055610: 2048 bytes
+  UiRoot+0xA78 -> 0x55E83016D80: 2048 bytes
+  UiRoot+0xA80 -> 0x55E830175A0: 2048 bytes
+  UiRoot+0xA88 -> 0x55E83004D10: 2048 bytes
+  UiRoot+0xA90 -> 0x55E830B7E10: 2048 bytes
+  UiRoot+0xA98 -> 0x55E7B7D6530: 2048 bytes
+  UiRoot+0xAA0 -> 0x55EF4C1C030: 2048 bytes
+  UiRoot+0xAA8 -> 0x55E7B7D5630: 2048 bytes
+  UiRoot+0xAB0 -> 0x55E83358C10: 2048 bytes
+  UiRoot+0xAB8 -> 0x55EF4C1D230: 2048 bytes
+  UiRoot+0xAC0 -> 0x55E83005530: 2048 bytes
+  UiRoot+0xAC8 -> 0x55E83005940: 2048 bytes
+  UiRoot+0xAD0 -> 0x55E37A1D340: 2048 bytes
+  UiRoot+0xAD8 -> 0x55E706A9A50: 2048 bytes
+  UiRoot+0xAE0 -> 0x55E37A1DB60: 2048 bytes
+  UiRoot+0xAF0 -> 0x55ED2DEEB40: 2048 bytes
+  UiRoot+0xB08 -> 0x55ED2DE8CC0: 2048 bytes
+  UiRoot+0xB20 -> 0x55E8301DF40: 2048 bytes
+  UiRoot+0xB28 -> 0x55ED99EF380: 2048 bytes
+  UiRoot+0xB30 -> 0x55ED99EFFB0: 2048 bytes
+  UiRoot+0xB38 -> 0x55E37A29E60: 2048 bytes
+  UiRoot+0xB40 -> 0x55EF455A230: 2048 bytes
+  UiRoot+0xB48 -> 0x55ED9248DC0: 2048 bytes
+  UiRoot+0xB58 -> 0x55ED8ED0AC0: 2048 bytes
+  UiRoot+0xB68 -> 0x55ED8FEB1F0: 2048 bytes
+  UiRoot+0xB70 -> 0x55ED8FEB270: 2048 bytes
+  UiRoot+0xB90 -> 0x55E82052910: 2048 bytes
+  UiRoot+0xB98 -> 0x55E82053D10: 2048 bytes
+  UiRoot+0xBA8 -> 0x55E706A7D90: 2048 bytes
+  UiRoot+0xBB8 -> 0x55E37A1F7D0: 2048 bytes
+  UiRoot+0xBC0 -> 0x55E37869C60: 2048 bytes
+  UiRoot+0xBC8 -> 0x55E37869020: 2048 bytes
+  UiRoot+0xBD0 -> 0x55E37A1FFF0: 2048 bytes
+  UiRoot+0xBD8 -> 0x55E3786A8A0: 2048 bytes
+  UiRoot+0xBE0 -> 0x55E3786C740: 2048 bytes
+  UiRoot+0xBE8 -> 0x55E37A24910: 2048 bytes
+  UiRoot+0xBF0 -> 0x55E37A21440: 2048 bytes
+  UiRoot+0xBF8 -> 0x55E37A25130: 2048 bytes
+  UiRoot+0xC00 -> 0x55E83005120: 2048 bytes
+  UiRoot+0xC08 -> 0x55E37A19A60: 2048 bytes
+  UiRoot+0xC10 -> 0x55ED3498E10: 2048 bytes
+  UiRoot+0xC18 -> 0x55ED349B210: 2048 bytes
+  UiRoot+0xC20 -> 0x55E37860F80: 2048 bytes
+  UiRoot+0xC28 -> 0x55E37A1BAE0: 2048 bytes
+  UiRoot+0xC30 -> 0x55E37A1CF30: 2048 bytes
+  UiRoot+0xC38 -> 0x55E37861290: 2048 bytes
+  UiRoot+0xC40 -> 0x55E8300CF10: 2048 bytes
+  UiRoot+0xC48 -> 0x55EF421CE10: 2048 bytes
+  UiRoot+0xC50 -> 0x55EF4938330: 2048 bytes
+  UiRoot+0xC60 -> 0x7FF7BDBED948: 2048 bytes
+  UiRoot+0xC68 -> 0x55F0AA14010: 2048 bytes
+  UiRoot+0xC70 -> 0x55F0AA16430: 2048 bytes
+  UiRoot+0xC78 -> 0x55F0AA18408: 2048 bytes
+  UiRoot+0xC80 -> 0x55E328B7B00: 2048 bytes
+  UiRoot+0xC88 -> 0x55E328B7B10: 2048 bytes
+  UiRoot+0xC90 -> 0x55E328B7B20: 2048 bytes
+  UiRoot+0xC98 -> 0x55E328B7B30: 2048 bytes
+  UiRoot+0xCA0 -> 0x55E328B7B40: 2048 bytes
+  UiRoot+0xCA8 -> 0x55E328B7B50: 2048 bytes
+  UiRoot+0xCB0 -> 0x55E328B7B60: 2048 bytes
+  UiRoot+0xCB8 -> 0x55E328B7B70: 2048 bytes
+  UiRoot+0xCC0 -> 0x55E328B7B80: 2048 bytes
+  UiRoot+0xCC8 -> 0x55E328B7B90: 2048 bytes
+  UiRoot+0xCD0 -> 0x55E328B7BA0: 2048 bytes
+  UiRoot+0xCD8 -> 0x55E328B7BB0: 2048 bytes
+  UiRoot+0xCE0 -> 0x55E328B7BC0: 2048 bytes
+  UiRoot+0xCE8 -> 0x55E328B7BD0: 2048 bytes
+  UiRoot+0xCF0 -> 0x55E328B7BE0: 2048 bytes
+  UiRoot+0xCF8 -> 0x55E328B7BF0: 2048 bytes
+  UiRoot+0xD00 -> 0x55E85746D28: 2048 bytes
+  UiRoot+0xD10 -> 0x55E85746DA8: 2048 bytes
+  UiRoot+0xDA0 -> 0x55ED2FB55B0: 2048 bytes
+  UiRoot+0xDE8 -> 0x55ED2FB9660: 2048 bytes
+  UiRoot+0xE20 -> 0x55E7BC12730: 2048 bytes
+  UiRoot+0xE28 -> 0x55E7BC145F0: 2048 bytes
+  UiRoot+0xE30 -> 0x55E2B4BBB50: 2048 bytes
+  UiRoot+0xE38 -> 0x55E2B4BBB58: 2048 bytes
+  UiRoot+0xE48 -> 0x55E2B4BE830: 2048 bytes
+  UiRoot+0xE50 -> 0x55E2B4BE838: 2048 bytes
+  UiRoot+0xE68 -> 0x55ED8EC4150: 2048 bytes
+  UiRoot+0xE78 -> 0x55E56DD2AD0: 2048 bytes
+  UiRoot+0xE90 -> 0x55F0B1340F0: 2048 bytes
+  UiRoot+0xEA8 -> 0x55F0B137AD0: 2048 bytes
+  UiRoot+0xEB0 -> 0x55E82F11010: 2048 bytes
+  UiRoot+0xEB8 -> 0x55ED99EDB20: 2048 bytes
+  UiRoot+0xFF0 -> 0x7FF7BDDA2CD0: 2048 bytes
+  UiRoot+0x1018 -> 0x55E85747040: 2048 bytes
+  UiRoot+0x1020 -> 0x55E85747060: 2048 bytes
+  UiRoot+0x1028 -> 0x55E85747140: 2048 bytes
+  UiRoot+0x1130 -> 0x55E85747158: 2048 bytes
+  UiRoot+0x1138 -> 0x55E85747178: 2048 bytes
+  UiRoot+0x1140 -> 0x55E85747258: 2048 bytes
+  UiRoot+0x1248 -> 0x55E85747270: 2048 bytes
+  UiRoot+0x1250 -> 0x55E857472B0: 2048 bytes
+  UiRoot+0x1258 -> 0x55E85747670: 2048 bytes
+  UiRoot+0x1660 -> 0x55E85747688: 2048 bytes
+  UiRoot+0x1668 -> 0x55E8574769C: 2048 bytes
+  UiRoot+0x1670 -> 0x55E85747888: 2048 bytes
+  UiRoot+0x1880 -> 0x55E857478A8: 2048 bytes
+  UiRoot+0x1888 -> 0x55E857478D8: 2048 bytes
+  UiRoot+0x1890 -> 0x55E85747CA8: 2048 bytes
+  UiRoot+0x1C98 -> 0x55E85747CC0: 2048 bytes
+  UiRoot+0x1CA0 -> 0x55E85747CCC: 2048 bytes
+  UiRoot+0x1CA8 -> 0x55E85747EC0: 2048 bytes
+  UiRoot+0x1EB8 -> 0x55E855AF630: 2048 bytes
+  UiRoot+0x1EC0 -> 0x55E855AF680: 2048 bytes
+  UiRoot+0x1EC8 -> 0x55E855AF690: 2048 bytes
+  UiRoot+0x1ED0 -> 0x55E85747EF8: 2048 bytes
+  UiRoot+0x1ED8 -> 0x55E85747EFA: 2048 bytes
+  UiRoot+0x1EE0 -> 0x55E85747F18: 2048 bytes
+  PlayerEntity+0x0 -> 0x7FF7BE0EB838: 2048 bytes
+  PlayerEntity+0x8 -> 0x55E40016650: 2048 bytes
+  PlayerEntity+0x10 -> 0x55E31686010: 2048 bytes
+  PlayerEntity+0x18 -> 0x55E31686078: 2048 bytes
+  PlayerEntity+0x28 -> 0x7FF7BE0EB7F8: 2048 bytes
+  PlayerEntity+0x30 -> 0x55E316866B0: 2048 bytes
+  PlayerEntity+0x38 -> 0x55E31686708: 2048 bytes
+  PlayerEntity+0x58 -> 0x55F7527AAC0: 2048 bytes
+  PlayerEntity+0x60 -> 0x55F7527AAE0: 2048 bytes
+  PlayerEntity+0x68 -> 0x55F7527AB20: 2048 bytes
+  PlayerEntity+0x98 -> 0x55EAD5D9740: 2048 bytes
+  PlayerEntity+0xB0 -> 0x55F0A56A080: 2048 bytes
+  PlayerEntity+0xB8 -> 0x55F0A56A0C0: 2048 bytes
+  PlayerEntity+0x108 -> 0x55E30876C10: 2048 bytes
+  PlayerEntity+0x118 -> 0x55E35FF3210: 2048 bytes
+  PlayerEntity+0x120 -> 0x7FF7BCA96110: 2048 bytes
+  PlayerEntity+0x130 -> 0x55F0B131C20: 2048 bytes
+  PlayerEntity+0x138 -> 0x7FF7BDB8D1B0: 2048 bytes
+  PlayerEntity+0x140 -> 0x55E35FFD410: 2048 bytes
+  PlayerEntity+0x158 -> 0x55F0B1347B0: 2048 bytes
+  PlayerEntity+0x188 -> 0x55F0BF97C10: 2048 bytes
+  PlayerEntity+0x208 -> 0x55F0BF97C90: 2048 bytes
+  PlayerEntity+0x280 -> 0x55F0BF97F80: 2048 bytes
+  PlayerEntity+0x490 -> 0x55F0BF9AEB0: 2048 bytes
+  PlayerEntity+0x510 -> 0x7FF7BDAF5300: 2048 bytes
+  PlayerEntity+0x518 -> 0x55F3F4034C0: 2048 bytes
+  PlayerEntity+0x520 -> 0x7FF7BCC72910: 2048 bytes
+  PlayerEntity+0x530 -> 0x55E2BED5EC0: 2048 bytes
+  PlayerEntity+0x548 -> 0x55E2BED8C40: 2048 bytes
+  PlayerEntity+0x560 -> 0x55E2BED1FC0: 2048 bytes
+  PlayerEntity+0x578 -> 0x55F0BF97AB0: 2048 bytes
+  PlayerEntity+0x590 -> 0x55E343B5FC0: 2048 bytes
+  PlayerEntity+0x5A8 -> 0x55E4E29A840: 2048 bytes
+  PlayerEntity+0x5C0 -> 0x55E4E29FC40: 2048 bytes
+  PlayerEntity+0x5D8 -> 0x55F3EFFA240: 2048 bytes
+  PlayerEntity+0x5F0 -> 0x55F3EFFC1C0: 2048 bytes
+  PlayerEntity+0x608 -> 0x55E344E5640: 2048 bytes
+  PlayerEntity+0x620 -> 0x55E351D88C0: 2048 bytes
+  PlayerEntity+0x710 -> 0x55F0BF913B0: 2048 bytes
+  PlayerEntity+0x768 -> 0x55E3DCCCCCD: 2048 bytes
+  PlayerEntity+0x788 -> 0x55F4925B7D0: 2048 bytes
+  PlayerEntity+0x790 -> 0x55F34907B60: 2048 bytes
+  PlayerEntity+0x798 -> 0x55F34907BA8: 2048 bytes
+  PlayerEntity+0x7B0 -> 0x55E31684C70: 2048 bytes
+  PlayerEntity+0x7B8 -> 0x55E31684CC8: 2048 bytes
+  PlayerEntity+0x818 -> 0x55EAD5DE6F0: 2048 bytes
+  PlayerEntity+0x830 -> 0x55E2B4B75A0: 2048 bytes
+  PlayerEntity+0x838 -> 0x55E2B4B75C0: 2048 bytes
+  PlayerEntity+0x888 -> 0x55F0BF98310: 2048 bytes
+  PlayerEntity+0x898 -> 0x55E351D03C0: 2048 bytes
+  PlayerEntity+0x8A0 -> 0x7FF7BCC727F0: 2048 bytes
+  PlayerEntity+0x908 -> 0x55F0BF98390: 2048 bytes
+  PlayerEntity+0x988 -> 0x55F0BF98410: 2048 bytes
+  PlayerEntity+0x1180 -> 0x55F0BF99D80: 2048 bytes
+  PlayerEntity+0x11A0 -> 0x55E2BE62DA0: 2048 bytes
+  PlayerEntity+0x1400 -> 0x55F0BF93C00: 2048 bytes
+  PlayerEntity+0x1680 -> 0x55F0BF91400: 2048 bytes
+  PlayerEntity+0x16A0 -> 0x55E32399A20: 2048 bytes
+  PlayerEntity+0x1900 -> 0x55F0BF9A280: 2048 bytes
+  PlayerEntity+0x1B88 -> 0x55F49255010: 2048 bytes
+  PlayerEntity+0x1B90 -> 0x55F3490D380: 2048 bytes
+  PlayerEntity+0x1B98 -> 0x55F3490D3C8: 2048 bytes
+  PlayerEntity+0x1BB0 -> 0x55E31682190: 2048 bytes
+  PlayerEntity+0x1BB8 -> 0x55E316821E8: 2048 bytes
+  PlayerEntity+0x1C18 -> 0x55EAD5E1C10: 2048 bytes
+  PlayerEntity+0x1C30 -> 0x55E2B4B05E0: 2048 bytes
+  PlayerEntity+0x1C38 -> 0x55E2B4B0600: 2048 bytes
+  PlayerEntity+0x1C88 -> 0x55F0BF99710: 2048 bytes
+  PlayerEntity+0x1C98 -> 0x55E351D57C0: 2048 bytes
+  PlayerEntity+0x1D08 -> 0x55F0BF99790: 2048 bytes
+  PlayerEntity+0x1D88 -> 0x55F0BF99810: 2048 bytes
+  PlayerEntity+0x1DE8 -> 0x55E3F800000: 2048 bytes
+entities: 17 within 2500 world units, nearest first
+entity 0x55F0A6D7180 id 3221225735 Metadata/Effects/PermanentEffect at 8201.1 4809.8 -250: 1024 bytes, details 0x55E3E052E90 1024 bytes
+  Animated 0x55F797936B0: 1024 bytes
+  BaseEvents 0x55EAAEF6BC0: 1024 bytes
+  Positioned 0x55F71EB8FA0: 1024 bytes
+  Render 0x55F798F3B10: 1024 bytes
+entity 0x55F0BF97A80 id 494 Metadata/Characters/Int/IntFourb at 8201.1 4809.8 -337.8: 1024 bytes, details 0x55E40016650 1024 bytes
+  Actor 0x55E357097D0: 1024 bytes
+  Animated 0x55F750DB9B0: 1024 bytes
+  BuffOrbs 0x55E3423E6F0: 1024 bytes
+  Buffs 0x55EE54FC7A0: 1024 bytes
+  Inventories 0x55E67E3C030: 1024 bytes
+  Life 0x55F0A721C10: 1024 bytes
+  Pathfinding 0x55F48B65490: 1024 bytes
+  Player 0x55E4E6B3670: 1024 bytes
+  PlayerClass 0x55E3526EEB0: 1024 bytes
+  Positioned 0x55EAD5D9740: 1024 bytes
+  Render 0x55F7988B470: 1024 bytes
+  Stats 0x55F4C259470: 1024 bytes
+  Targetable 0x55E4E2BBDF0: 1024 bytes
+entity 0x55F0A6DAD80 id 3221225736 Metadata/Effects/PermanentEffect at 8201.1 4809.8 -250: 1024 bytes, details 0x55E3E052E90 1024 bytes
+  Animated 0x55F79793A30: 1024 bytes
+  BaseEvents 0x55EAAEFAC70: 1024 bytes
+  Positioned 0x55F71EB7A60: 1024 bytes
+  Render 0x55F798EFD30: 1024 bytes
+entity 0x55F0BF9A000 id 493 Metadata/Effects/Microtransactions/Town_Portals/RustKingPortal/RustKingPortal at 8179.3 4625 -416.9: 1024 bytes, details 0x55F334FC1D0 1024 bytes
+  Animated 0x55F750DB2B0: 1024 bytes
+  BaseEvents 0x55EAAEFAAC0: 1024 bytes
+  ControlZone 0x55E4EA11830: 1024 bytes
+  InteractionAction 0x55E48918BB0: 1024 bytes
+  MinimapIcon 0x55E33739570: 1024 bytes
+  Portal 0x55E4E713AB0: 1024 bytes
+  Positioned 0x55EAD5D91F0: 1024 bytes
+  Render 0x55F7988BAA0: 1024 bytes
+  StateMachine 0x55E68C70570: 1024 bytes
+  Targetable 0x55E4E2BCD90: 1024 bytes
+  Transitionable 0x55F428EA530: 1024 bytes
+entity 0x55F0BF9AA00 id 21 Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame at 8407.6 5244.6 -340.7: 1024 bytes, details 0x55E3E051F90 1024 bytes
+  Animated 0x55F750D9DB0: 1024 bytes
+  BaseEvents 0x55EAAEFA3D0: 1024 bytes
+  ControlZone 0x55E4EA11930: 1024 bytes
+  InteractionAction 0x55E489188B0: 1024 bytes
+  MinimapIcon 0x55E337396C0: 1024 bytes
+  Positioned 0x55EAD5D8CA0: 1024 bytes
+  Preload 0x55E4EA58160: 1024 bytes
+  Render 0x55F7988C0D0: 1024 bytes
+  StateMachine 0x55E4E618620: 1024 bytes
+  Targetable 0x55E4E2BD470: 1024 bytes
+entity 0x55F44860080 id 3221225725 Metadata/Critters/Pukeko/Pukeko at 8873.4 5865.3 -278.3: 1024 bytes, details 0x55EE5F037D0 1024 bytes
+  Actor 0x55E356C2AD0: 1024 bytes
+  Animated 0x55F750DEAB0: 1024 bytes
+  BaseEvents 0x55EAAEFBED0: 1024 bytes
+  Buffs 0x55EE54FBB20: 1024 bytes
+  CritterAI 0x55F4FFE6950: 1024 bytes
+  Life 0x55F0A70BD70: 1024 bytes
+  Pathfinding 0x55F48B62790: 1024 bytes
+  Positioned 0x55EAD5DEC40: 1024 bytes
+  Render 0x55F798882F0: 1024 bytes
+  Stats 0x55F4C241D10: 1024 bytes
+entity 0x55F4E8CEA80 id 3221225663 Metadata/Critters/Pukeko/Pukeko at 6538 5896.7 -278.3: 1024 bytes, details 0x55EE5F037D0 1024 bytes
+  Actor 0x55E35749DD0: 1024 bytes
+  Animated 0x55F79773EB0: 1024 bytes
+  BaseEvents 0x55EAAEFC800: 1024 bytes
+  Buffs 0x55E59417B90: 1024 bytes
+  CritterAI 0x55F4E90C5B0: 1024 bytes
+  Life 0x55F0A6FDA90: 1024 bytes
+  Pathfinding 0x55E5FCEA350: 1024 bytes
+  Positioned 0x55F3549B920: 1024 bytes
+  Render 0x55F79866ED0: 1024 bytes
+  Stats 0x55F4C257DC0: 1024 bytes
+entity 0x55F4E8C0E80 id 3221225683 Metadata/Critters/Pukeko/Pukeko at 7103.3 6581.5 -286.1: 1024 bytes, details 0x55EE5F037D0 1024 bytes
+  Actor 0x55E35632A30: 1024 bytes
+  Animated 0x55F750F02B0: 1024 bytes
+  BaseEvents 0x55EAAEFB120: 1024 bytes
+  Buffs 0x55E594152F0: 1024 bytes
+  CritterAI 0x55F4E90C970: 1024 bytes
+  Life 0x55F0A6FFB90: 1024 bytes
+  Pathfinding 0x55E5FCF2FF0: 1024 bytes
+  Positioned 0x55F354A5DD0: 1024 bytes
+  Render 0x55F7986FD20: 1024 bytes
+  Stats 0x55F4C25FB90: 1024 bytes
+entity 0x55EA9ABD080 id 3221225572 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7846.8 6871.4 -259.7: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79778830: 1024 bytes
+  BaseEvents 0x55EAAEFD100: 1024 bytes
+  Positioned 0x55F71EF0C20: 1024 bytes
+  Render 0x55F79836F90: 1024 bytes
+entity 0x55ED5A57100 id 3221225575 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8235 6907.4 -259.7: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79777DB0: 1024 bytes
+  BaseEvents 0x55EAAEF9260: 1024 bytes
+  Positioned 0x55F71EF1C10: 1024 bytes
+  Render 0x55F79838220: 1024 bytes
+entity 0x55EA9AB2400 id 3221225573 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8373.3 6944.5 -254.1: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F797784B0: 1024 bytes
+  BaseEvents 0x55EAAEF7FD0: 1024 bytes
+  Positioned 0x55F71EF1170: 1024 bytes
+  Render 0x55F798375C0: 1024 bytes
+entity 0x55F0BF99600 id 126 Metadata/Chests/EzomyteStatueGreen4 at 9646.7 6429.3 -293.1: 1024 bytes, details 0x55F49255010 1024 bytes
+  Animated 0x55F750D8C30: 1024 bytes
+  BaseEvents 0x55EAAEFD790: 1024 bytes
+  Chest 0x55E2B590410: 1024 bytes
+  InteractionAction 0x55E63FBE3B0: 1024 bytes
+  ObjectMagicProperties 0x55E33801610: 1024 bytes
+  Positioned 0x55EAD5E1C10: 1024 bytes
+  Render 0x55F7988D360: 1024 bytes
+  Stats 0x55F4C2539B0: 1024 bytes
+  Targetable 0x55E674B6930: 1024 bytes
+entity 0x55F0BF98200 id 123 Metadata/Chests/EzomyteStatueGreen2 at 9701.1 6407.6 -291.4: 1024 bytes, details 0x55F4925B7D0 1024 bytes
+  Animated 0x55F750D9330: 1024 bytes
+  BaseEvents 0x55EAAEFD400: 1024 bytes
+  Chest 0x55E2B590030: 1024 bytes
+  InteractionAction 0x55E48918C30: 1024 bytes
+  ObjectMagicProperties 0x55E33801030: 1024 bytes
+  Positioned 0x55EAD5DE6F0: 1024 bytes
+  Render 0x55F7988C700: 1024 bytes
+  Stats 0x55F4C255060: 1024 bytes
+  Targetable 0x55E4E2BB7B0: 1024 bytes
+entity 0x55F0BF92F80 id 124 Metadata/Chests/EzomyteStatueGreen7 at 9744.6 6385.9 -309.8: 1024 bytes, details 0x55F49253FD0 1024 bytes
+  Animated 0x55F750D8FB0: 1024 bytes
+  BaseEvents 0x55EAAEFBA20: 1024 bytes
+  Chest 0x55E2B590220: 1024 bytes
+  InteractionAction 0x55E63FBE7B0: 1024 bytes
+  ObjectMagicProperties 0x55E33801320: 1024 bytes
+  Positioned 0x55EAD5E90F0: 1024 bytes
+  Render 0x55F7988CD30: 1024 bytes
+  Stats 0x55F4C25F560: 1024 bytes
+  Targetable 0x55F5EB27BB0: 1024 bytes
+entity 0x55E31872A00 id 122 Metadata/Chests/EzomyteStatueGreen1 at 9635.9 6559.8 -281.7: 1024 bytes, details 0x55F4925AC90 1024 bytes
+  Animated 0x55F750D6CB0: 1024 bytes
+  BaseEvents 0x55EAAEF8F60: 1024 bytes
+  Chest 0x55E2B590600: 1024 bytes
+  InteractionAction 0x55E63FBE230: 1024 bytes
+  ObjectMagicProperties 0x55E338027B0: 1024 bytes
+  Positioned 0x55EAD5E7110: 1024 bytes
+  Render 0x55F7988FEB0: 1024 bytes
+  Stats 0x55F4C25D460: 1024 bytes
+  Targetable 0x55E674B6110: 1024 bytes
+entity 0x55E31872780 id 125 Metadata/Chests/EzomyteStatueGreen4 at 9690.2 6516.3 -293.1: 1024 bytes, details 0x55F49255010 1024 bytes
+  Animated 0x55F750D6930: 1024 bytes
+  BaseEvents 0x55EAAEF91A0: 1024 bytes
+  Chest 0x55E2B5907F0: 1024 bytes
+  InteractionAction 0x55E63FBE630: 1024 bytes
+  ObjectMagicProperties 0x55E33802AA0: 1024 bytes
+  Positioned 0x55EAD5EC0C0: 1024 bytes
+  Render 0x55F798904E0: 1024 bytes
+  Stats 0x55F4C254A30: 1024 bytes
+  Targetable 0x55E674B5170: 1024 bytes
+entity 0x55ED5A5D000 id 3221225576 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8235.7 7082.9 -254.8: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79777A30: 1024 bytes
+  BaseEvents 0x55EAAEFD550: 1024 bytes
+  Positioned 0x55F71EF2160: 1024 bytes
+  Render 0x55F79838850: 1024 bytes
+2 542 592 bytes read in all
+
+the whole pass took 437 ms

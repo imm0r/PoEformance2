@@ -1,0 +1,2023 @@
+34 room files the area may lay - the loaded list's and every room of the sets its files and the install's masters name
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/Overlays/cliff_smooth_overlay_bend_01.arm
+version 36
+2
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+6 0
+1 1
+""
+1 1
+k 6 6 0 1 0 1 18 18 13 18 18 18 13 18 0 0 2 2 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 6 6 0 1 0 1 18 18 13 18 18 18 13 18 0 0 2 2 0 0 0 0 0 0 n n n n n
+n n n n n n
+n n n n n n
+n n n n n n
+n n n n n n
+n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/Overlays/unwalkable_ledge_overlay_bend_01.arm
+version 36
+2
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+6 0
+1 1
+""
+1 1
+k 6 6 0 1 0 1 18 18 13 18 18 18 13 18 0 0 2 2 1 1 0 0 0 0
+0 1 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 6 6 0 1 0 1 18 18 13 18 18 18 13 18 0 0 2 2 1 1 0 0 0 0 n n n n n
+n n n n n n
+n n n n n n
+n n n n n n
+n n n n n n
+n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/Overlays/unwalkable_ledge_overlay_cc_01.arm
+version 36
+2
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+6 0
+1 1
+""
+1 1
+k 6 6 2 2 0 0 4 18 13 18 18 18 18 18 1 0 1 1 0 1 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 6 6 2 2 0 0 4 18 13 18 18 18 18 18 1 0 1 1 0 1 0 0 0 0 n n n n n
+n n n n n n
+n n n n n n
+n n n n n n
+n n n n n n
+n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/Overlays/unwalkable_ledge_overlay_st_01.arm
+version 31
+2
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+6 0
+1 1
+""
+1 1
+k 6 6 0 1 0 1 18 18 4 18 18 18 13 18 0 0 2 2 1 1 0 0 0 0
+0 1 0
+0 0 0
+0 0 0
+0 0 0
+0
+0
+0
+0
+0
+0
+k 6 6 0 1 0 1 18 18 4 18 18 18 13 18 0 0 2 2 1 1 0 0 0 0 n n n n n
+n n n n n n
+n n n n n n
+n n n n n n
+n n n n n n
+n n n n n n
+0
+0
+0
+0
+0
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_2_01.arm
+version 36
+8
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_thickwall.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_cave_ground.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 8 0 0 8 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+8 0 1
+0 0 0
+0 0 1
+0 0 0
+0 0 1
+0 0 1
+0 0 1
+8 0 1
+-1
+209 321 -1.42334 ""
+121 129 0 ""
+92 273 0.785398 ""
+-1
+185 349 0 ""
+83 125 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 5 7 2 9 9 4 9 4 9 4 9 1 1 6 0 1 1 0 1 0 2 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 1 1 6 6 1 1 0 0 0 2 n n k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 1 1 1 6 1 1 1 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 3 n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 0 0 0 1 1 1 1 0 0 n n k 3 3 7 0 7 0 4 9 9 9 4 9 9 9 0 6 6 0 1 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 6 1 1 6 0 1 1 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 n n n n n n n n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 1 1 1 1 0 0 n n k 3 3 7 5 0 2 4 9 4 9 9 9 4 9 0 6 1 1 1 0 1 1 0 0 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 6 6 1 1 0 0 1 1 0 0 n n k 3 3 5 5 5 5 4 9 4 9 4 9 4 9 6 1 6 1 0 1 0 1 0 0 n n k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 1 1 1 6 1 1 1 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 2 3 3 2 4 9 4 9 4 9 4 9 0 1 4 1 1 1 2 1 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 1 1 1 4 2 2 2 2 0 0 n n k 3 3 0 5 5 0 9 9 4 9 4 9 9 9 1 1 6 1 1 1 0 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 1 6 6 6 1 0 0 0 0 0 n n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 6 1 6 6 0 1 0 0 0 0 n n k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 1 1 1 6 1 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 3 3 0 0 4 9 4 9 9 9 9 9 1 4 1 1 2 2 2 2 0 0 n n k 3 3 3 3 3 3 4 9 4 9 4 9 4 9 4 1 4 1 2 2 2 2 0 0 n n k 3 3 5 5 3 3 4 9 4 9 4 9 4 9 1 6 1 4 1 0 1 2 0 0 n n k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 6 6 6 1 0 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 6 1 1 6 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 n n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 6 6 6 6 0 0 0 0 0 0 n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 5 5 0 9 9 4 9 4 9 9 9 1 1 6 1 1 1 0 1 0 0 n n k 3 3 3 3 5 5 4 9 4 9 4 9 4 9 1 4 1 6 1 2 1 0 0 0 n n k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 4 1 1 1 2 2 2 2 0 0 n n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 6 1 1 1 0 1 1 0 0 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 6 6 1 1 0 0 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 6 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 6 1 1 1 0 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 6 1 1 1 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_2_02.arm
+version 36
+8
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_thickwall.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_cave_ground.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 8 0 0 8 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+8 0 1
+0 0 0
+0 0 0
+0 1 0
+0 1 0
+0 1 0
+0 0 1
+8 0 1
+-1
+140 318 -1.42334 ""
+91 326 1.5708 ""
+127 200 0.261799 ""
+-1
+88 348 0.934563 ""
+121 304 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 7 3 2 9 9 4 9 4 9 4 9 1 1 4 0 1 1 0 1 0 2 n n k 3 3 0 7 0 7 9 9 4 9 9 9 4 9 1 1 4 4 1 1 0 0 0 2 n n k 3 3 0 7 0 7 9 9 4 9 9 9 4 9 1 1 4 4 1 1 0 0 0 2 k 3 3 0 0 7 7 9 9 9 9 4 9 4 9 1 1 1 4 1 1 1 0 0 3 n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 2 3 3 2 4 9 4 9 4 9 4 9 1 0 4 0 1 1 0 1 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 0 0 0 4 1 1 1 0 0 0 n n k 3 3 3 7 2 0 4 9 4 9 4 9 9 9 0 4 1 0 1 0 1 1 0 0 n n k 3 3 0 0 7 7 9 9 9 9 4 9 4 9 4 4 4 1 0 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 3 3 7 0 7 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 3 3 0 0 4 9 4 9 9 9 9 9 0 4 0 0 1 0 1 1 0 0 n n k 3 3 3 3 3 3 4 9 4 9 4 9 4 9 4 0 4 0 0 1 0 1 0 0 n n k 3 3 2 7 0 3 4 9 4 9 9 9 4 9 0 1 4 4 1 1 0 0 0 0 n n k 3 3 7 7 7 7 4 9 4 9 4 9 4 9 1 4 1 4 1 0 1 0 0 0 n n k 3 3 0 7 0 7 9 9 4 9 9 9 4 9 4 4 1 1 0 0 1 1 0 0 n n k 3 3 7 0 0 7 4 9 9 9 9 9 4 9 4 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 1 1 1 1 0 0 n n k 3 3 3 0 7 2 4 9 9 9 4 9 4 9 0 4 4 1 1 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 3 3 7 0 7 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n n n n n n n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 2 5 5 2 4 9 4 9 4 9 4 9 0 1 6 1 1 1 2 1 0 0 n n k 3 3 7 7 5 5 4 9 4 9 4 9 4 9 1 4 1 6 1 0 1 2 0 0 n n k 3 3 0 7 0 7 9 9 4 9 9 9 4 9 4 4 1 1 0 0 1 1 0 0 n n k 3 3 7 0 0 7 4 9 9 9 9 9 4 9 4 1 1 1 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 6 1 1 2 2 2 2 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 6 1 1 1 2 2 2 2 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_3_01.arm
+version 36
+9
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_thickwall.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_cave_ground.gt"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_corridor.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 9 0 9 9 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+9 0 1
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+9 0 1
+0 0 1
+9 0 1
+-1
+338 176 -1.42334 ""
+208 182 4.71239 ""
+97 323 0.523599 ""
+-1
+184 269 0 ""
+311 170 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 1 1 7 1 1 1 0 1 0 2 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 1 1 7 7 1 1 0 0 0 2 k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 1 1 1 7 1 1 1 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 1 7 7 1 1 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 2 3 3 2 4 9 4 9 4 9 4 9 0 1 4 1 1 1 2 1 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 1 1 1 4 2 2 2 2 0 0 n n k 3 3 6 8 2 0 4 9 4 9 4 9 9 9 1 7 0 1 1 0 1 1 0 0 n n k 3 3 0 6 2 8 9 9 4 9 4 9 4 9 7 7 1 0 0 0 1 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 1 1 4 1 2 2 2 2 0 0 n n k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 1 4 4 4 2 2 2 2 0 0 n n k 3 3 3 3 0 0 4 9 4 9 9 9 9 9 4 1 4 4 2 2 2 2 0 0 n n k 3 3 2 2 3 3 4 9 4 9 4 9 4 9 1 0 1 4 1 1 1 2 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 1 4 4 1 2 2 2 2 0 0 n n k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 4 4 1 4 2 2 2 2 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 4 4 1 1 2 2 2 2 0 0 n n k 3 3 3 6 6 3 4 9 4 9 4 9 4 9 4 1 7 1 2 1 0 1 0 0 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 1 1 7 7 1 1 0 0 0 0 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 1 1 1 7 1 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 6 3 5 2 2 0 4 13 4 9 13 18 9 9 1 1 0 1 1 1 1 1 0 0 n n n n n k 3 3 0 6 8 2 9 9 4 9 4 9 4 9 1 1 7 0 1 1 0 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 1 7 7 7 1 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 8 6 0 2 4 9 4 9 9 9 4 9 0 7 1 1 1 0 1 1 0 0 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 7 7 1 1 0 0 1 1 0 0 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 7 7 1 1 0 0 1 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_3_02.arm
+version 36
+10
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/LowerLedge/island_lower_ledge.et"
+"door"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/WalkableCliffOcean/island_walkable_cliff_ocean.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 0 0 10 10 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+0 0 1
+0 0 0
+0 0 0
+0 0 1
+0 0 0
+10 0 1
+10 0 1
+10 0 1
+-1
+186 120 4.70827 ""
+172 109 3.14159 ""
+270 269 5.49779 ""
+-1
+268 253 4.52324 ""
+193 185 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 1 1 7 1 1 1 0 1 0 2 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 1 1 7 7 1 1 0 0 0 2 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 1 1 1 7 1 1 1 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 3 n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 0 n n k 3 3 0 3 4 2 9 9 4 9 4 9 4 9 1 1 0 0 1 1 2 1 0 0 n n k 3 3 6 0 8 3 4 9 9 9 4 9 4 9 1 7 7 0 1 0 0 2 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 3 3 6 6 0 0 4 9 4 9 9 9 9 9 7 1 7 7 0 1 0 0 0 0 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 1 1 1 7 1 1 1 0 0 0 n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n n n n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 4 4 0 0 4 9 4 9 9 9 9 9 0 0 0 0 1 2 1 1 5 0 n n k 3 3 8 0 9 4 4 9 9 9 4 9 4 9 0 7 7 0 2 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 0 0 0 1 1 1 1 1 0 0 n n k 3 3 9 9 0 0 4 9 4 9 9 9 9 9 0 7 0 0 1 0 1 1 0 0 n n k 3 3 0 6 2 9 9 9 4 9 4 9 4 9 7 7 1 0 0 0 1 1 0 0 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 7 7 1 1 0 0 1 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 0 0 0 1 1 1 1 0 0 n n k 3 3 0 9 9 0 9 9 4 9 4 9 9 9 0 0 7 0 1 1 0 1 0 0 n n k 3 3 2 6 0 9 4 9 4 9 9 9 4 9 0 1 7 7 1 1 0 0 0 0 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 1 1 1 7 1 1 1 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 9 0 9 0 4 9 9 9 4 9 9 9 0 7 7 0 1 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n n n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 9 6 0 2 4 9 4 9 9 9 4 9 0 7 1 1 1 0 1 1 0 0 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 7 7 1 1 0 0 1 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_3_03.arm
+version 36
+9
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_corridor.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_thickwall.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_cave_ground.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 9 0 9 9 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+9 0 1
+0 0 0
+0 0 0
+0 0 1
+0 0 0
+9 0 1
+9 0 1
+0 0 1
+-1
+196 167 4.02326 ""
+257 337 0 ""
+98 111 2.35619 ""
+-1
+268 333 -1.53536 ""
+197 203 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 8 6 2 9 9 4 9 4 9 4 9 1 1 7 0 1 1 0 1 0 2 n n k 3 3 0 8 0 8 9 9 4 9 9 9 4 9 1 1 7 7 1 1 0 0 0 2 n n k 3 3 0 8 0 8 9 9 4 9 9 9 4 9 1 1 7 7 1 1 0 0 0 2 k 3 3 0 0 8 8 9 9 9 9 4 9 4 9 1 1 1 7 1 1 1 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 6 3 2 2 3 0 4 18 4 9 4 13 9 9 1 0 1 1 1 1 1 1 0 0 n n n n n k 3 3 6 0 8 2 4 9 9 9 4 9 4 9 0 7 7 1 1 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 3 3 8 0 8 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 1 5 5 1 2 2 2 2 0 0 n n k 3 3 4 4 0 0 4 9 4 9 9 9 9 9 5 1 5 5 2 2 2 2 0 0 n n k 3 3 8 8 4 4 4 9 4 9 4 9 4 9 1 7 1 5 1 0 1 2 0 0 n n k 3 3 0 0 8 8 9 9 9 9 4 9 4 9 7 7 7 1 0 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 3 3 8 0 8 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 1 5 5 1 2 2 2 2 0 0 n n k 3 3 0 4 4 0 9 9 4 9 4 9 9 9 5 5 1 5 2 2 2 2 0 0 n n k 3 3 4 0 0 4 4 9 9 9 9 9 4 9 5 1 1 1 2 2 2 2 0 0 n n k 3 3 8 8 0 0 4 9 4 9 9 9 9 9 1 7 1 1 1 0 1 1 0 0 n n k 3 3 0 8 0 8 9 9 4 9 9 9 4 9 7 7 1 1 0 0 1 1 0 0 n n k 3 3 8 0 0 8 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 6 6 3 2 0 2 4 13 13 18 18 18 13 18 1 1 0 0 1 1 1 1 0 0 n n n n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 n n n n n n k 3 3 2 6 6 2 4 9 4 9 4 9 4 9 1 0 7 0 1 1 0 1 0 0 n n k 3 3 2 8 0 6 4 9 4 9 9 9 4 9 0 1 7 7 1 1 0 0 0 0 n n k 3 3 0 0 8 8 9 9 9 9 4 9 4 9 1 1 1 7 1 1 1 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 6 8 0 2 4 9 4 9 9 9 4 9 0 7 1 1 1 0 1 1 0 0 n n k 3 3 0 8 0 8 9 9 4 9 9 9 4 9 7 7 1 1 0 0 1 1 0 0 n n k 3 3 8 0 0 8 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_4_01.arm
+version 36
+10
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/WalkableCliffOcean/island_walkable_cliff_ocean.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/LowerLedge/island_lower_ledge.et"
+"door"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 10 10 10 10 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+0 0 1
+10 0 1
+10 0 1
+0 0 1
+0 0 1
+10 0 1
+10 0 1
+0 0 1
+-1
+279 212 -0.471438 ""
+191 114 3.14159 ""
+113 182 2.35619 ""
+-1
+112 209 1.82778 ""
+323 120 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 1 1 0 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 1 1 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 1 1 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 1 1 1 0 0 2 n n k 3 3 0 4 4 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 4 0 4 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 k 3 3 0 0 4 4 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 1 0 0 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 3 3 0 5 5 0 9 9 4 9 4 9 9 9 3 3 0 3 0 0 2 0 0 0 n n k 3 3 2 4 7 5 4 9 4 9 4 9 4 9 3 1 0 0 0 1 1 2 0 0 n n k 3 3 4 0 0 4 4 9 9 9 9 9 4 9 1 0 0 0 1 1 1 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 1 0 1 1 0 1 k 3 3 0 5 6 2 9 9 4 9 4 9 4 9 3 3 0 1 0 0 2 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 3 0 0 0 0 2 2 2 0 0 n n k 3 3 7 0 7 0 4 9 9 9 4 9 9 9 0 0 0 0 2 1 1 2 8 0 n n k 3 3 0 4 4 0 9 9 4 9 4 9 9 9 0 0 1 0 1 1 1 1 0 0 n n k 3 3 0 0 4 4 9 9 9 9 4 9 4 9 0 0 0 1 1 1 1 1 0 0 n n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 1 0 0 1 1 2 2 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 3 3 7 4 6 0 4 9 4 9 4 9 9 9 0 0 1 0 2 1 1 2 0 0 n n k 3 3 4 2 2 4 4 9 4 9 4 9 4 9 0 1 3 1 1 1 0 1 0 0 n n k 3 3 4 9 0 2 4 9 4 9 9 9 4 9 1 0 3 3 1 1 0 0 0 0 n n k 3 3 4 0 2 9 4 9 9 9 4 9 4 9 0 1 1 3 1 1 1 0 0 0 n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 n n n n n n n n n n n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 n n n n n n n n n n n
+n k 3 3 0 4 4 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 6 7 0 4 4 9 4 9 9 9 4 9 1 0 0 0 1 2 1 1 0 0 n n k 3 3 0 7 0 7 9 9 4 9 9 9 4 9 0 0 0 0 2 2 1 1 8 0 n n k 3 3 6 2 9 7 4 9 4 9 4 9 4 9 0 1 3 0 2 1 0 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 3 3 3 1 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n
+n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 9 0 9 0 4 9 9 9 4 9 9 9 0 3 3 0 1 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 1 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 1 1 1 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n
+n k 3 3 4 4 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 4 0 4 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 4 0 4 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 9 2 0 4 4 9 4 9 9 9 4 9 0 3 1 1 1 0 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_4_02.arm
+version 36
+9
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_corridor.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_thickwall.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_cave_ground.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 9 0 0 9 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+9 0 1
+9 0 1
+0 0 0
+0 0 1
+0 0 0
+0 0 1
+9 0 1
+9 0 1
+-1
+276 241 -1.42334 ""
+163 197 1.5708 ""
+89 132 5.75959 ""
+-1
+189 344 0.122162 ""
+202 184 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 5 3 2 9 9 4 9 4 9 4 9 1 1 4 0 1 1 0 1 0 2 k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 1 1 1 4 1 1 1 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 1 1 1 1 0 0 n n k 3 3 0 3 5 2 9 9 4 9 4 9 4 9 0 0 4 1 1 1 0 1 0 0 n n k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 0 4 4 4 1 0 0 0 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n n n
+n k 3 3 2 3 5 0 4 9 4 9 4 9 9 9 1 0 4 1 1 1 0 1 0 1 k 3 3 0 2 5 3 9 9 4 9 4 9 4 9 0 0 1 4 1 1 1 0 0 0 n n k 6 3 2 0 6 2 13 18 9 9 4 13 4 9 0 1 1 1 1 1 1 1 0 0 n n n n n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 4 1 1 1 0 1 1 0 0 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 4 4 1 1 0 0 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 4 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 5 3 2 0 4 9 4 9 4 9 9 9 1 4 0 1 1 0 1 1 0 1 k 3 3 5 0 2 3 4 9 9 9 4 9 4 9 4 1 1 0 0 1 1 1 0 0 n n k 3 3 7 7 0 0 4 9 4 9 9 9 9 9 1 8 1 1 2 2 2 2 0 0 n n k 3 3 7 7 7 7 4 9 4 9 4 9 4 9 8 1 8 1 2 2 2 2 0 0 n n k 3 3 0 0 7 7 9 9 9 9 4 9 4 9 1 1 1 8 2 2 2 2 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 6 6 2 6 2 0 4 18 4 13 4 18 18 18 0 1 1 0 1 1 1 1 0 0 n n n n n k 3 3 7 7 7 7 4 9 4 9 4 9 4 9 1 8 1 8 2 2 2 2 0 0 n n k 3 3 7 5 5 7 4 9 4 9 4 9 4 9 8 1 4 1 2 1 0 1 0 0 n n k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 1 1 1 4 1 1 1 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 n n n n n n k 3 3 7 5 5 7 4 9 4 9 4 9 4 9 8 1 4 1 2 1 0 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 1 4 4 4 1 0 0 0 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 4 1 1 1 0 1 1 0 0 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 4 4 1 1 0 0 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 4 1 1 1 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_5_01.arm
+version 36
+13
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/LowerLedge/island_lower_ledge.et"
+"door"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_corridor.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_thickwall.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_cave_ground.gt"
+"Metadata/Terrain/Islands/Tiles/Island/WalkableCliffOcean/island_walkable_cliff_ocean.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 13 0 13 13 57 57 57 57 57 57 57 57 1 1 1 1 1 0 1 1 0 0
+13 0 1
+13 0 1
+0 0 1
+0 0 1
+0 0 1
+13 0 1
+13 0 1
+13 0 1
+-1
+347 71 -1.31821 ""
+172 130 0 ""
+120 310 3.92699 ""
+-1
+317 324 4.69177 ""
+240 189 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 2 3 3 2 4 9 4 9 4 9 4 9 1 0 4 0 1 1 0 1 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 0 0 0 4 1 1 1 0 0 0 n n k 6 6 0 2 9 2 18 18 4 18 4 13 4 18 0 0 1 1 1 1 1 1 0 0 n n n n n k 3 3 2 5 5 2 4 9 4 9 4 9 4 9 0 1 4 1 1 1 0 1 0 0 n n k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 1 1 1 4 1 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 3 5 0 4 9 4 9 4 9 9 9 1 0 4 1 1 1 0 1 0 1 k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 0 4 4 4 1 0 0 0 0 0 n n k 3 3 3 2 5 0 4 9 4 9 4 9 9 9 4 0 1 4 0 1 1 0 0 0 n n n n n n n n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 4 1 1 1 0 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 4 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 4 1 1 1 0 1 1 0 1 k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 4 4 4 1 0 0 0 1 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n n k 3 3 10 0 10 0 4 9 9 9 4 9 9 9 1 11 11 1 2 2 2 2 0 0 n n k 3 3 10 0 10 0 4 9 9 9 4 9 9 9 11 1 1 11 2 2 2 2 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 5 3 0 2 4 9 4 9 9 9 4 9 1 4 0 0 1 0 1 1 0 0 n n k 3 3 5 6 7 3 4 9 4 9 4 9 4 9 4 1 0 0 0 1 2 1 0 0 n n k 6 3 9 6 0 6 4 13 4 9 18 18 4 9 1 1 0 0 1 1 2 2 0 0 n n n n n k 3 3 0 5 12 6 9 9 4 9 4 9 4 9 1 1 4 0 1 1 0 2 0 0 n n k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 1 1 1 4 1 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 7 7 0 0 4 9 4 9 9 9 9 9 0 0 0 0 1 2 1 1 8 0 n n k 3 3 0 6 2 7 9 9 4 9 4 9 4 9 0 0 1 0 2 2 1 1 0 0 n n k 3 3 0 12 5 6 9 9 4 9 4 9 4 9 0 0 4 1 2 2 0 1 0 0 n n k 3 3 12 0 0 12 4 9 9 9 9 9 4 9 0 4 4 4 2 0 0 0 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n n n n n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 4 1 1 1 0 1 1 0 0 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 4 4 1 1 0 0 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 4 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_5_02.arm
+version 36
+12
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/WalkableCliffOcean/island_walkable_cliff_ocean.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/LowerLedge/island_lower_ledge.et"
+"door"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliffOcean/island_unwalkable_cliff_ocean.et"
+"Metadata/Terrain/Islands/Tiles/Island/CliffTop/island_cliff_top.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 0 12 12 12 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+0 0 1
+0 0 1
+12 0 1
+12 0 1
+12 0 1
+12 0 1
+12 0 1
+0 0 1
+-1
+117 189 2.4957 ""
+285 181 3.14159 ""
+124 359 4.71239 ""
+-1
+60 333 4.51762 ""
+259 216 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 1 1 0 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 1 1 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 1 1 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 1 1 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 1 1 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 1 1 1 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 1 0 0 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 3 3 0 9 9 0 9 9 4 9 4 9 9 9 3 3 0 3 0 0 1 0 0 0 n n k 3 3 2 4 0 9 4 9 4 9 9 9 4 9 3 1 0 0 0 1 1 1 0 0 n n k 3 3 0 0 4 4 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n n n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 1 0 1 1 0 1 k 3 3 0 5 6 2 9 9 4 9 4 9 4 9 3 3 0 1 0 0 2 1 0 0 n n k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 3 3 3 0 0 0 0 2 0 0 n n k 3 3 0 10 10 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 0 0 0 0 n n k 3 3 9 7 11 10 4 9 4 9 4 9 4 9 3 0 0 1 0 1 2 0 0 0 n n k 3 3 0 0 7 7 9 9 9 9 4 9 4 9 0 0 0 0 1 1 1 2 8 0 n n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 4 4 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 6 0 7 4 4 9 9 9 4 9 4 9 1 0 0 0 1 2 2 1 0 0 n n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 0 3 0 0 2 0 2 2 0 0 n n k 3 3 10 11 0 5 4 9 4 9 9 9 4 9 3 1 0 0 0 0 2 2 0 0 n n k 3 3 11 0 0 11 4 9 9 9 9 9 4 9 1 0 0 0 0 2 2 2 0 0 n n k 3 3 7 4 6 0 4 9 4 9 4 9 9 9 0 0 1 0 2 1 1 2 0 0 n n k 3 3 4 0 0 4 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 7 7 0 0 4 9 4 9 9 9 9 9 0 0 0 0 1 2 1 1 8 0 n n k 3 3 0 5 9 7 9 9 4 9 4 9 4 9 0 0 3 0 2 2 0 1 0 0 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 0 0 3 3 2 2 0 0 0 0 n n k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 0 0 0 3 2 2 2 0 0 0 n n k 3 3 6 4 7 0 4 9 4 9 4 9 9 9 0 1 0 0 2 1 1 2 0 0 n n k 3 3 0 0 4 4 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 9 0 9 0 4 9 9 9 4 9 9 9 0 3 3 0 1 0 0 1 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 1 0 0 0 n n k 3 3 5 7 4 2 4 9 4 9 4 9 4 9 3 0 0 1 0 2 1 1 0 0 n n k 3 3 7 0 0 7 4 9 9 9 9 9 4 9 0 0 0 0 2 1 1 1 8 0 n n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n n n n n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n n n n n n
+n k 3 3 4 4 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 4 0 4 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 9 2 0 4 4 9 4 9 9 9 4 9 0 3 1 1 1 0 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 1 1 1 0 0 n n k 3 3 4 4 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 0 n n k 3 3 0 4 0 4 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 4 0 0 4 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+345 233 0 -3.07082 0 0 -0.999374 0.0353785 0 0 1 -498 1 "Metadata/Terrain/Doodads/Foliage/Islands_Foliage_Grouped/LargeGardenDoodad04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+273 262 0 1.44154 0 0 0.659965 0.751296 0 0 1 -500 1 "Metadata/Terrain/Doodads/Foliage/Islands_Foliage_Grouped/gardenPlants01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+128 333 0 -0.69701 0 0 -0.341493 0.939884 1 0 0 1 "Metadata/Terrain/Doodads/Foliage/Islands_Foliage_Grouped/LargeGardenDoodad04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_6_01.arm
+version 36
+10
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/LowerLedge/island_lower_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/WalkableCliffOcean/island_walkable_cliff_ocean.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"door"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 10 10 10 10 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+10 0 1
+10 0 1
+10 0 1
+0 0 1
+0 0 1
+10 0 1
+10 0 1
+10 0 1
+-1
+319 124 0.586244 ""
+251 250 4.71239 ""
+95 276 1.0472 ""
+-1
+201 324 0 ""
+185 174 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 3 n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 0 0 0 1 1 1 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 1 1 1 1 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 0 0 0 1 1 1 1 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n k 3 3 2 3 5 0 4 9 4 9 4 9 9 9 1 0 4 1 1 1 0 1 0 1 k 3 3 0 6 7 3 9 9 4 9 4 9 4 9 0 0 0 4 1 1 2 0 0 0 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 0 0 0 0 1 1 2 2 9 0 n n k 3 3 2 0 8 6 4 9 9 9 4 9 4 9 0 1 1 0 1 1 1 2 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 0 n n k 3 3 0 3 5 2 9 9 4 9 4 9 4 9 0 0 4 1 1 1 0 1 0 0 n n k 3 3 2 0 5 3 4 9 9 9 4 9 4 9 0 1 1 4 1 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 4 1 1 1 0 1 1 0 1 k 3 3 7 0 8 5 4 9 9 9 4 9 4 9 4 0 0 1 0 2 2 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 3 3 8 8 0 0 4 9 4 9 9 9 9 9 0 1 0 0 2 1 2 2 0 0 n n k 3 3 0 5 7 8 9 9 4 9 4 9 4 9 1 1 4 0 1 1 0 2 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 1 4 4 4 1 0 0 0 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 n n n n n n n n n n n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 8 6 0 2 4 9 4 9 9 9 4 9 1 0 0 0 1 2 1 1 0 0 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 0 0 0 0 2 2 1 1 9 0 n n k 3 3 0 7 3 6 9 9 4 9 4 9 4 9 0 0 4 0 2 2 0 1 0 0 n n k 3 3 7 0 0 7 4 9 9 9 9 9 4 9 0 4 4 4 2 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 3 3 0 0 4 9 4 9 9 9 9 9 0 4 0 0 1 0 1 1 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 4 4 4 0 0 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 3 5 0 2 4 9 4 9 9 9 4 9 0 4 1 1 1 0 1 1 0 0 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 4 4 1 1 0 0 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 4 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_6_02.arm
+version 36
+12
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_corridor.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_thickwall.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_cave_ground.gt"
+"Metadata/Terrain/Islands/Tiles/Island/LowerLedge/island_lower_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"door"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 12 12 0 12 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+12 0 1
+12 0 1
+12 0 1
+12 0 1
+0 0 1
+0 0 1
+12 0 1
+12 0 1
+-1
+204 258 -0.43618 ""
+346 135 5.49779 ""
+82 82 2.35619 ""
+-1
+358 232 2.58051 ""
+324 99 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 1 1 0 1 0 2 n n k 3 3 0 5 4 2 9 9 4 9 4 9 4 9 1 1 0 3 1 1 1 0 0 2 n n k 3 3 0 2 4 5 9 9 4 9 4 9 4 9 1 1 3 0 1 1 0 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 1 1 0 0 0 2 n n k 3 3 0 5 4 2 9 9 4 9 4 9 4 9 1 1 0 3 1 1 1 0 0 2 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 3 n
+n k 3 3 2 4 5 0 4 9 4 9 4 9 9 9 1 3 0 1 1 0 1 1 0 1 k 3 3 4 0 0 4 4 9 9 9 9 9 4 9 3 0 0 0 0 1 1 1 0 0 n n k 3 3 4 2 5 0 4 9 4 9 4 9 9 9 0 3 1 0 1 0 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 1 1 0 0 n n k 3 3 4 9 10 2 4 9 4 9 4 9 4 9 3 0 0 1 0 1 2 1 0 0 n n k 3 3 0 0 9 9 9 9 9 9 4 9 4 9 0 0 0 0 1 1 1 2 11 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 0 5 5 0 9 9 4 9 4 9 9 9 0 0 1 0 1 1 1 1 0 0 n n k 3 3 5 7 7 5 4 9 4 9 4 9 4 9 0 1 8 1 1 1 2 1 0 0 n n k 3 3 0 7 0 7 9 9 4 9 9 9 4 9 1 1 8 8 2 2 2 2 0 0 n n k 3 3 10 10 7 7 4 9 4 9 4 9 4 9 1 0 1 8 1 2 1 2 0 0 n n k 3 3 9 0 5 10 4 9 9 9 4 9 4 9 0 0 0 1 2 1 1 1 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 6 5 6 5 0 4 9 4 13 4 9 18 18 0 1 1 0 1 1 1 1 0 0 n n k 3 3 7 0 0 7 4 9 9 9 9 9 4 9 1 8 8 8 2 2 2 2 0 0 n n k 3 3 0 7 7 0 9 9 4 9 4 9 9 9 8 8 1 8 2 2 2 2 0 0 n n k 3 3 7 5 5 7 4 9 4 9 4 9 4 9 8 1 0 1 2 1 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 1 0 0 0 1 1 1 1 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 n n n k 3 3 0 7 0 7 9 9 4 9 9 9 4 9 8 8 1 1 2 2 2 2 0 0 n n k 3 3 7 2 2 7 4 9 4 9 4 9 4 9 8 1 3 1 2 1 0 1 0 0 n n k 3 3 5 4 0 2 4 9 4 9 9 9 4 9 1 0 3 3 1 1 0 0 0 0 n n k 3 3 0 0 4 4 9 9 9 9 4 9 4 9 0 0 0 3 1 1 1 0 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 5 4 2 0 4 9 4 9 4 9 9 9 1 0 3 1 1 1 0 1 0 1 k 3 3 5 2 0 4 4 9 4 9 9 9 4 9 0 1 3 3 1 1 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 1 1 1 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 1 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 3 3 4 5 2 0 4 9 4 9 4 9 9 9 3 0 1 3 0 1 1 0 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 1 0 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 1 1 1 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 1 0 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_6_03.arm
+version 36
+9
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_corridor.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_thickwall.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_cave_ground.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 9 9 9 9 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+9 0 1
+9 0 1
+9 0 1
+0 0 1
+0 0 1
+9 0 1
+9 0 1
+9 0 1
+-1
+202 96 3.58261 ""
+266 197 5.49779 ""
+359 138 0 ""
+-1
+191 200 0.207268 ""
+158 119 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 1 1 1 1 0 0 n n k 3 3 2 7 7 2 4 9 4 9 4 9 4 9 0 1 8 1 1 1 2 1 0 0 n n k 3 3 0 0 7 7 9 9 9 9 4 9 4 9 1 1 1 8 2 2 2 2 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 6 2 6 2 0 4 9 4 13 4 9 18 18 0 1 1 0 1 1 1 1 0 0 n n k 3 3 7 0 0 7 4 9 9 9 9 9 4 9 1 8 8 8 2 2 2 2 0 0 n n k 3 3 7 7 0 0 4 9 4 9 9 9 9 9 8 1 8 8 2 2 2 2 0 0 n n k 3 3 2 2 7 7 4 9 4 9 4 9 4 9 1 0 1 8 1 1 1 2 0 0 n n k 3 3 0 3 5 2 9 9 4 9 4 9 4 9 0 0 4 1 1 1 0 1 0 0 n n k 3 3 2 0 5 3 4 9 9 9 4 9 4 9 0 1 1 4 1 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 n n n k 3 3 0 7 0 7 9 9 4 9 9 9 4 9 8 8 1 1 2 2 2 2 0 0 n n k 3 3 0 7 0 7 9 9 4 9 9 9 4 9 8 8 1 1 2 2 2 2 0 0 n n k 3 3 7 5 5 7 4 9 4 9 4 9 4 9 8 1 4 1 2 1 0 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 1 4 4 4 1 0 0 0 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 0 1 0 0 1 1 1 1 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 0 n n k 3 3 0 5 5 0 9 9 4 9 4 9 9 9 1 1 4 1 1 1 0 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 1 4 4 4 1 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n
+n k 3 3 2 3 5 0 4 9 4 9 4 9 9 9 1 0 4 1 1 1 0 1 0 1 k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 0 0 0 4 1 1 1 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 0 1 0 0 1 1 1 1 0 0 n n k 3 3 5 0 3 2 4 9 9 9 4 9 4 9 1 4 4 0 1 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n
+n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 4 1 1 1 0 1 1 0 1 k 3 3 3 2 0 5 4 9 4 9 9 9 4 9 4 0 1 1 0 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 3 5 0 2 4 9 4 9 9 9 4 9 0 4 1 1 1 0 1 1 0 0 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 4 4 1 1 0 0 1 1 0 0 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 4 4 1 1 0 0 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 4 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_7_01.arm
+version 36
+10
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/LowerLedge/island_lower_ledge.et"
+"door"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/WalkableCliffOcean/island_walkable_cliff_ocean.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 10 10 10 10 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+10 0 1
+10 0 1
+10 0 1
+10 0 1
+10 0 1
+10 0 1
+0 0 1
+10 0 1
+-1
+185 176 0.304949 ""
+309 310 2.35619 ""
+319 131 0.785398 ""
+-1
+330 308 0 ""
+207 103 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 0 0 0 0 1 1 2 1 7 0 n n k 3 3 2 8 0 6 4 9 4 9 9 9 4 9 0 1 0 0 1 1 2 2 0 0 n n k 3 3 2 6 0 8 4 9 4 9 9 9 4 9 1 0 0 0 1 1 2 2 0 0 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 0 0 0 0 1 1 1 2 7 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 0 1 0 0 1 1 1 1 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 3 5 0 4 9 4 9 4 9 9 9 1 0 4 1 1 1 0 1 0 1 k 3 3 6 8 5 3 4 9 4 9 4 9 4 9 0 0 1 4 1 2 1 0 0 0 n n k 3 3 0 0 8 8 9 9 9 9 4 9 4 9 0 0 0 1 2 2 2 1 0 0 n n k 3 3 0 9 9 0 9 9 4 9 4 9 9 9 0 0 4 0 2 2 0 2 0 0 n n k 3 3 6 3 0 9 4 9 4 9 9 9 4 9 0 0 4 4 2 1 0 0 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 0 0 0 4 1 1 1 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 1 4 4 1 1 0 0 1 0 1 k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 4 1 4 4 0 1 0 0 0 0 n n k 3 3 8 9 0 5 4 9 4 9 9 9 4 9 1 0 4 4 1 2 0 0 0 0 n n k 3 3 9 0 0 9 4 9 9 9 9 9 4 9 0 4 4 4 2 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 4 0 0 4 0 1 1 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n n n n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n n n n
+n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 1 4 4 1 1 0 0 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 3 3 0 5 5 0 9 9 4 9 4 9 9 9 4 4 1 4 0 0 1 0 0 0 n n k 3 3 0 3 2 5 9 9 4 9 4 9 4 9 4 4 0 1 0 0 1 1 0 0 n n k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 4 0 0 0 0 1 1 1 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n n n n n n n n n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n n n n n n n n n n
+n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 4 1 1 1 0 1 1 0 1 k 3 3 0 3 2 5 9 9 4 9 4 9 4 9 4 4 0 1 0 0 1 1 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 4 4 0 0 0 0 1 1 0 0 n n k 3 3 5 2 0 3 4 9 4 9 9 9 4 9 4 1 0 0 0 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 0 0 0 1 1 1 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_7_02.arm
+version 36
+9
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_corridor.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_thickwall.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_cave_ground.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 9 9 9 9 57 57 57 57 57 57 57 57 1 1 1 1 0 1 1 1 0 0
+9 0 1
+9 0 1
+9 0 1
+9 0 1
+9 0 1
+0 0 1
+9 0 1
+9 0 1
+-1
+336 202 -0.834675 ""
+196 167 3.92699 ""
+234 60 0.785398 ""
+-1
+119 138 4.41884 ""
+245 266 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 5 3 2 9 9 4 9 4 9 4 9 1 1 4 0 1 1 0 1 0 2 n n k 3 3 0 2 3 5 9 9 4 9 4 9 4 9 1 1 0 4 1 1 1 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 3 n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 0 0 0 1 1 1 1 0 0 n n k 3 3 3 5 2 0 4 9 4 9 4 9 9 9 0 4 1 0 1 0 1 1 0 0 n n k 3 3 3 2 0 5 4 9 4 9 9 9 4 9 4 0 1 1 0 1 1 1 0 0 n n k 6 6 0 2 6 2 18 18 13 18 4 13 13 18 0 0 1 1 1 1 1 1 0 0 n n n n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 6 2 6 0 2 4 9 4 13 9 9 4 18 0 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 7 7 9 9 9 9 4 9 4 9 1 1 1 8 2 2 2 2 0 0 n n n n n n n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n n n n n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 1 1 1 1 0 0 n n n n n k 3 3 7 7 7 7 4 9 4 9 4 9 4 9 8 1 8 1 2 2 2 2 0 0 n n k 3 3 7 7 7 7 4 9 4 9 4 9 4 9 1 8 1 8 2 2 2 2 0 0 n n k 3 3 7 0 0 7 4 9 9 9 9 9 4 9 8 1 1 1 2 2 2 2 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 2 5 3 0 4 9 4 9 4 9 9 9 0 1 4 0 1 1 0 1 0 0 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 1 1 4 4 1 1 0 0 0 0 n n k 3 3 7 7 5 5 4 9 4 9 4 9 4 9 1 8 1 4 1 2 1 0 0 0 n n k 3 3 7 2 2 7 4 9 4 9 4 9 4 9 8 1 0 1 2 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 3 5 0 4 9 4 9 4 9 9 9 1 0 4 1 1 1 0 1 0 1 k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 0 4 4 4 1 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 4 1 4 4 0 1 0 0 0 0 n n k 3 3 2 0 3 5 4 9 9 9 4 9 4 9 1 0 0 4 1 1 1 0 0 0 n n k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 0 0 4 0 1 1 0 1 0 0 n n k 3 3 2 0 5 3 4 9 9 9 4 9 4 9 0 1 1 4 1 1 1 0 0 0 n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n n n n n n n n n n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n n n n n n n n n n
+n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 4 1 1 1 0 1 1 0 1 k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 4 4 1 1 0 0 1 1 0 0 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 4 4 1 1 0 0 1 1 0 0 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 4 4 1 1 0 0 1 1 0 0 n n k 3 3 3 2 0 5 4 9 4 9 9 9 4 9 4 0 1 1 0 1 1 1 0 0 n n k 3 3 3 5 0 2 4 9 4 9 9 9 4 9 0 4 1 1 1 0 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 4 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_8_01.arm
+version 36
+8
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliffOcean/island_unwalkable_cliff_ocean.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 8 8 8 8 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+8 0 1
+8 0 1
+8 0 1
+8 0 1
+8 0 1
+8 0 1
+8 0 1
+8 0 1
+-1
+185 132 -0.527909 ""
+241 306 3.14159 ""
+319 118 1.5708 ""
+-1
+207 314 3.2223 ""
+337 130 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 3 n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 0 0 0 1 1 1 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 0 7 7 0 9 9 4 9 4 9 9 9 0 0 1 0 1 1 0 1 0 0 n n k 3 3 0 0 7 7 9 9 9 9 4 9 4 9 0 0 0 1 1 1 1 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n k 3 3 2 3 5 0 4 9 4 9 4 9 9 9 1 0 4 1 1 1 0 1 0 1 k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 0 0 0 4 1 1 1 0 0 0 n n k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 0 0 4 0 1 1 0 1 0 0 n n k 3 3 7 6 0 3 4 9 4 9 9 9 4 9 0 1 4 4 1 0 0 0 0 0 n n k 3 3 7 3 0 6 4 9 4 9 9 9 4 9 1 0 4 4 0 1 0 0 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 0 0 0 4 1 1 1 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 1 4 4 1 1 0 0 1 0 1 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 4 0 0 4 0 1 1 0 0 0 n n k 3 3 3 6 7 0 4 9 4 9 4 9 9 9 0 4 1 0 1 0 0 1 0 0 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 4 4 4 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 4 0 0 4 0 1 1 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n n n n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n n n n
+n k 3 3 5 3 2 0 4 9 4 9 4 9 9 9 1 4 0 1 1 0 1 1 0 1 k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 4 0 0 0 0 1 1 1 0 0 n n k 3 3 7 7 0 0 4 9 4 9 9 9 9 9 0 1 0 0 1 0 1 1 0 0 n n k 3 3 6 3 0 7 4 9 4 9 9 9 4 9 1 4 0 0 0 0 1 1 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 4 4 0 0 0 0 1 1 0 0 n n k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 4 0 0 0 0 1 1 1 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 1 1 1 1 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 0 0 0 1 1 1 1 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_8_02.arm
+version 36
+10
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/WalkableCliffOcean/island_walkable_cliff_ocean.et"
+"Metadata/Terrain/Islands/Tiles/Island/LowerLedge/island_lower_ledge.et"
+"door"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 10 10 10 10 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+10 0 1
+10 0 1
+10 0 1
+10 0 1
+10 0 1
+10 0 1
+10 0 1
+10 0 1
+-1
+254 119 3.66063 ""
+321 234 2.35619 ""
+370 138 1.8326 ""
+-1
+219 271 0.105705 ""
+258 170 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 3 n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 0 0 0 1 1 1 1 0 0 n n k 3 3 0 7 7 0 9 9 4 9 4 9 9 9 0 0 0 0 1 1 2 1 8 0 n n k 3 3 2 9 0 7 4 9 4 9 9 9 4 9 0 1 0 0 1 1 2 2 0 0 n n k 3 3 2 2 9 9 4 9 4 9 4 9 4 9 1 0 1 0 1 1 1 2 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 0 0 0 1 1 1 1 1 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 3 5 0 4 9 4 9 4 9 9 9 1 0 4 1 1 1 0 1 0 1 k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 0 0 4 4 1 1 0 0 0 0 n n k 3 3 7 0 6 3 4 9 9 9 4 9 4 9 0 0 0 4 1 2 2 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 3 3 9 5 6 0 4 9 4 9 4 9 9 9 0 1 4 0 2 1 0 2 0 0 n n k 3 3 2 0 3 5 4 9 9 9 4 9 4 9 1 0 0 4 1 1 1 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 n n n n n n n n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 n n n n n n n n
+n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 1 4 4 1 1 0 0 1 0 1 k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 4 4 0 4 0 0 2 0 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 4 0 0 0 0 2 2 2 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 3 3 6 3 7 0 4 9 4 9 4 9 9 9 0 4 0 0 2 0 1 2 0 0 n n k 3 3 3 3 3 3 4 9 4 9 4 9 4 9 4 0 4 0 0 1 0 1 0 0 n n k 3 3 2 0 5 3 4 9 9 9 4 9 4 9 0 1 1 4 1 1 1 0 0 0 n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 n n n n n n n n
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 n n n n n n n n
+n k 3 3 5 3 2 0 4 9 4 9 4 9 9 9 1 4 0 1 1 0 1 1 0 1 k 3 3 6 7 0 3 4 9 4 9 9 9 4 9 4 0 0 0 0 2 1 1 0 0 n n k 3 3 0 7 0 7 9 9 4 9 9 9 4 9 0 0 0 0 2 2 1 1 8 0 n n k 3 3 0 7 0 7 9 9 4 9 9 9 4 9 0 0 0 0 2 2 1 1 0 0 n n k 3 3 7 0 0 7 4 9 9 9 9 9 4 9 0 0 0 0 2 1 1 1 8 0 n n k 3 3 3 3 0 0 4 9 4 9 9 9 9 9 0 4 0 0 1 0 1 1 0 0 n n k 3 3 5 0 2 3 4 9 9 9 4 9 4 9 4 1 1 0 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 0 0 4 0 1 1 0 1 0 0 n n k 3 3 0 2 5 3 9 9 4 9 4 9 4 9 0 0 1 4 1 1 1 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 0 0 0 1 1 1 1 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 3 5 0 2 4 9 4 9 9 9 4 9 0 4 1 1 1 0 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 4 1 1 1 0 1 1 1 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_8_03.arm
+version 36
+8
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliffOcean/island_unwalkable_cliff_ocean.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 8 8 8 8 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+8 0 1
+8 0 1
+8 0 1
+8 0 1
+8 0 1
+8 0 1
+8 0 1
+8 0 1
+-1
+128 130 -1.40882 ""
+308 134 1.5708 ""
+145 226 0.785398 ""
+-1
+357 201 -0.581466 ""
+144 76 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 5 3 2 9 9 4 9 4 9 4 9 1 1 4 0 1 1 0 1 0 2 k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 1 1 1 4 1 1 1 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 0 0 4 0 1 1 0 1 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 0 0 4 4 1 1 0 0 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 0 0 0 4 1 1 1 0 0 0 n n k 3 3 3 3 0 0 4 9 4 9 9 9 9 9 0 4 0 0 1 0 1 1 0 0 n n k 3 3 5 0 2 3 4 9 9 9 4 9 4 9 4 1 1 0 0 1 1 1 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n n n n n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n n n n n n
+n k 3 3 2 3 5 0 4 9 4 9 4 9 9 9 1 0 4 1 1 1 0 1 0 1 k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 0 0 0 4 1 1 1 0 0 0 n n k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 0 4 4 0 1 0 0 1 0 0 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 4 4 1 4 0 0 0 0 0 0 n n k 3 3 3 0 7 6 4 9 9 9 4 9 4 9 4 0 0 1 0 1 1 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n k 3 3 5 3 2 0 4 9 4 9 4 9 9 9 1 4 0 1 1 0 1 1 0 1 k 3 3 3 2 2 3 4 9 4 9 4 9 4 9 4 0 1 0 0 1 1 1 0 0 n n k 3 3 3 3 2 2 4 9 4 9 4 9 4 9 0 4 0 1 1 0 1 1 0 0 n n k 3 3 6 7 0 3 4 9 4 9 9 9 4 9 4 1 0 0 0 0 1 1 0 0 n n k 3 3 7 0 0 7 4 9 9 9 9 9 4 9 1 0 0 0 0 1 1 1 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 1 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 0 1 0 0 1 1 1 1 0 0 n n k 3 3 2 3 3 2 4 9 4 9 4 9 4 9 1 0 4 0 1 1 0 1 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 0 0 4 4 1 1 0 0 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 0 0 0 4 1 1 1 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 0 1 0 0 1 1 1 1 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 0 4 4 0 1 0 0 1 0 0 n n k 3 3 0 5 5 0 9 9 4 9 4 9 9 9 4 4 1 4 0 0 1 0 0 0 n n k 3 3 3 0 2 5 4 9 9 9 4 9 4 9 4 0 0 1 0 1 1 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 3 5 0 2 4 9 4 9 9 9 4 9 0 4 1 1 1 0 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 4 1 1 1 0 1 1 1 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_8_04.arm
+version 36
+8
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliffOcean/island_unwalkable_cliff_ocean.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 8 8 8 8 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+8 0 1
+8 0 1
+8 0 1
+8 0 1
+8 0 1
+8 0 1
+8 0 1
+8 0 1
+-1
+251 321 2.35619 ""
+125 298 5.23599 ""
+308 225 1.0472 ""
+-1
+285 318 0 ""
+82 351 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 0 0 4 0 1 1 0 1 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 0 0 4 4 1 1 0 0 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 0 0 4 4 1 1 0 0 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 0 0 4 4 1 1 0 0 0 0 n n k 3 3 2 2 3 3 4 9 4 9 4 9 4 9 0 1 0 4 1 1 1 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 0 4 4 0 1 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 4 4 0 4 0 0 1 0 0 0 n n k 3 3 3 2 2 3 4 9 4 9 4 9 4 9 4 0 1 0 0 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n n n n n n n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 3 3 2 2 4 9 4 9 4 9 4 9 0 4 0 1 1 0 1 1 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 4 4 4 0 0 0 0 1 0 0 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 4 4 1 4 0 0 0 0 0 0 n n k 3 3 3 0 7 6 4 9 9 9 4 9 4 9 4 0 0 1 0 1 1 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 0 1 0 0 1 1 1 1 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 0 0 0 1 1 1 1 0 0 n n k 3 3 3 6 7 0 4 9 4 9 4 9 9 9 0 4 1 0 1 0 0 1 0 0 n n k 3 3 6 7 7 6 4 9 4 9 4 9 4 9 4 1 0 1 0 0 1 0 0 0 n n k 3 3 7 0 0 7 4 9 9 9 9 9 4 9 1 0 0 0 0 1 1 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n k 3 3 2 3 5 0 4 9 4 9 4 9 9 9 1 0 4 1 1 1 0 1 0 1 k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 0 0 0 4 1 1 1 0 0 0 n n k 3 3 7 7 0 0 4 9 4 9 9 9 9 9 0 1 0 0 1 0 1 1 0 0 n n k 3 3 7 0 0 7 4 9 9 9 9 9 4 9 1 0 0 0 0 1 1 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 4 1 1 1 0 1 1 0 1 k 3 3 3 2 0 5 4 9 4 9 9 9 4 9 4 0 1 1 0 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/rooms_8_05.arm
+version 36
+9
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_corridor.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_thickwall.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_cave_ground.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+""
+0 1
+k 19 19 9 9 9 9 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+9 0 1
+9 0 1
+9 0 1
+9 0 1
+9 0 1
+9 0 1
+9 0 1
+9 0 1
+-1
+242 197 0.785398 ""
+133 253 4.18879 ""
+147 69 0 ""
+-1
+336 186 0 ""
+131 294 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 0 0 4 0 1 1 0 1 0 0 n n k 3 3 0 2 5 3 9 9 4 9 4 9 4 9 0 0 1 4 1 1 1 0 0 0 n n k 6 3 0 2 6 2 18 18 4 9 4 13 4 9 0 0 1 1 1 1 1 1 0 0 n n n n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 0 0 0 1 1 1 1 1 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 0 4 4 0 1 0 0 1 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n n k 3 3 7 0 7 0 4 9 9 9 4 9 9 9 1 8 8 1 2 2 2 2 0 0 n n k 3 3 7 7 0 0 4 9 4 9 9 9 9 9 8 1 8 8 2 2 2 2 0 0 n n k 3 3 2 2 7 7 4 9 4 9 4 9 4 9 1 0 1 8 1 1 1 2 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 3 3 2 2 4 9 4 9 4 9 4 9 0 4 0 1 1 0 1 1 0 0 n n k 3 3 5 5 3 3 4 9 4 9 4 9 4 9 4 1 4 0 0 0 0 1 0 0 n n k 3 3 7 7 5 5 4 9 4 9 4 9 4 9 1 8 1 4 1 2 1 0 0 0 n n k 3 3 0 0 7 7 9 9 9 9 4 9 4 9 8 8 8 1 2 2 2 2 0 0 n n k 3 3 7 0 7 0 4 9 9 9 4 9 9 9 8 1 1 8 2 2 2 2 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 0 0 0 1 1 1 1 0 0 n n k 3 3 3 5 2 0 4 9 4 9 4 9 9 9 0 4 1 0 1 0 1 1 0 0 n n k 3 3 5 7 7 5 4 9 4 9 4 9 4 9 4 1 8 1 0 1 2 1 0 0 n n k 3 3 7 7 7 7 4 9 4 9 4 9 4 9 1 8 1 8 2 2 2 2 0 0 n n k 3 3 7 2 2 7 4 9 4 9 4 9 4 9 8 1 0 1 2 1 1 1 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 0 0 0 1 1 1 1 1 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 0 1 0 0 1 1 1 1 0 0 n n k 6 3 6 2 0 2 4 13 4 9 18 18 4 9 1 1 0 0 1 1 1 1 0 0 n n n n n k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 1 0 1 0 1 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/small_cnr_01.arm
+version 36
+6
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+""
+0 1
+k 10 10 0 6 6 0 30 30 30 30 30 30 30 30 1 1 1 1 1 1 1 1 0 0
+0 0 1
+6 0 1
+6 0 1
+0 0 1
+-1
+151 151 2.35619 ""
+-1
+171 100 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 1 1 0 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 1 1 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 1 1 1 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 1 0 0 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 3 3 2 5 4 0 4 9 4 9 4 9 9 9 3 1 0 3 0 1 1 0 0 0 n n k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 1 0 1 1 0 1 k 3 3 0 4 5 2 9 9 4 9 4 9 4 9 3 3 0 1 0 0 1 1 0 0 n n k 3 3 4 0 0 4 4 9 9 9 9 9 4 9 3 0 0 0 0 1 1 1 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 0 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/small_open_01.arm
+version 36
+6
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+""
+0 1
+k 10 10 6 6 6 6 30 30 30 30 30 30 30 30 1 1 1 1 1 1 1 1 0 0
+6 0 1
+6 0 1
+6 0 1
+6 0 1
+-1
+146 147 5.49779 ""
+-1
+105 80 0 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 3 n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 0 0 0 1 1 1 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 0 0 4 0 1 1 0 1 0 0 n n k 3 3 2 0 5 3 4 9 9 9 4 9 4 9 0 1 1 4 1 1 1 0 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 3 5 0 2 4 9 4 9 9 9 4 9 0 4 1 1 1 0 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 4 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/Unique/boss_01.arm
+version 36
+12
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_corridor.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_thickwall.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_cave_ground.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/wildcard_double.et"
+"cenotes_arena"
+"Metadata/Terrain/Dungeon/rooms.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_cliff_outer_trim.gt"
+10 1
+3 3
+"map_boss"
+1 0
+k 28 28 0 0 0 11 84 84 84 84 84 84 84 84 1 1 1 1 1 1 1 1 0 0
+0 0 1
+0 0 1
+0 0 0
+0 0 1
+0 0 0
+0 0 0
+0 0 0
+0 0 1
+0 0 1
+11 0 1
+0 0 1
+0 0 1
+512 316 4.71239 "mapboss"
+176 452 0 "magic"
+-1
+-1
+-1
+-1
+269 399 5.75959 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 1 1 7 1 1 1 0 1 0 2 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 1 1 7 7 1 1 0 0 0 2 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 1 1 1 7 1 1 1 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 1 1 7 1 1 1 0 1 0 0 n n k 3 3 6 6 6 6 4 9 4 9 4 9 4 9 1 7 1 7 1 0 1 0 0 0 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 7 7 7 1 0 0 0 1 0 0 n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 1 1 7 1 1 1 0 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 1 7 7 7 1 0 0 0 0 0 n n k 3 3 6 6 0 0 4 9 4 9 9 9 9 9 7 1 7 7 0 1 0 0 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 1 7 7 7 1 0 0 0 0 0 n n k 3 3 6 6 0 0 4 9 4 9 9 9 9 9 7 1 7 7 0 1 0 0 0 0 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 1 1 1 7 1 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 1 7 7 1 1 0 0 1 0 0 n n k 12 12 0 0 0 9 36 36 36 36 36 36 4 13 7 7 7 7 0 0 0 0 10 0 n n n n n n n n n n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 1 1 7 1 1 1 0 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 1 7 7 7 1 0 0 0 0 0 n n n n n n n n n n n n n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 6 8 2 0 4 9 4 9 4 9 9 9 1 7 0 1 1 0 1 1 0 0 n n k 3 3 0 8 0 8 9 9 4 9 9 9 4 9 7 7 0 0 0 0 1 1 0 0 n n n n n n n n n n n n n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 0 n n k 3 3 0 4 4 0 9 9 4 9 4 9 9 9 1 1 5 1 2 2 2 2 0 0 n n k 3 3 2 2 4 4 4 9 4 9 4 9 4 9 1 0 1 5 1 1 1 2 0 0 n n k 3 3 0 8 6 2 9 9 4 9 4 9 4 9 0 0 7 1 1 1 0 1 0 0 n n n n n n n n n n n n n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 6 2 3 0 2 4 9 4 13 9 9 4 18 0 1 1 1 1 1 1 1 0 0 n n k 3 3 4 4 4 4 4 9 4 9 4 9 4 9 1 5 1 5 2 2 2 2 0 0 n n k 3 3 4 6 6 4 4 9 4 9 4 9 4 9 5 1 7 1 2 1 0 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 1 7 7 7 1 0 0 0 0 0 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 7 7 1 7 0 0 1 0 0 0 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 7 7 7 1 0 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 7 7 1 7 0 0 1 0 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n n n n
+n n n n n n n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 n n n k 3 3 4 0 0 4 4 9 9 9 9 9 4 9 5 1 1 1 2 2 2 2 0 0 n n k 3 3 6 6 0 0 4 9 4 9 9 9 9 9 1 7 1 1 1 0 1 1 0 0 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 7 7 1 1 0 0 1 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 1 7 7 1 1 0 0 1 0 0 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 7 7 1 7 0 0 1 0 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 6 6 0 0 4 9 4 9 9 9 9 9 1 7 1 1 1 0 1 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+273 411 1 2973.21 4470.45 -1.51762 0 0 -0.68806 0.725654 0 0 1 -250 1 "Metadata/Terrain/Doodads/Checkpoints/unique/VaalCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame_Boss" 0
+444 313 0 1.58876 0 0 0.71343 0.700727 0 0 0 1 "Metadata/Terrain/Doodads/Tools/marker3.ao" "Metadata/Terrain/Gallows/Act3/3_10/Objects/OwlBossArenaMiddle" 0
+336 392 1 3657.61 4261.8 0.685423 0 0 0.336042 0.941847 0 1 0 1 "Metadata/Effects/Environment/act1/tutorial/twilight_strand/force_wall/force_wall_extra_width.ao" "Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals" 0
+342 402 1 3719.28 4379.71 2.49353 0 0 0.94796 0.318391 0 0 1 -445 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+338 398 1 3679.92 4327.71 2.49353 0 0 0.94796 0.318391 0 0 1 -445 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+334 393 1 3640.55 4275.72 2.49353 0 0 0.94796 0.318391 0 0 1 -445 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+331 388 1 3601.18 4223.72 2.49353 0 0 0.94796 0.318391 0 0 1 -445 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+327 383 1 3561.81 4171.73 2.49353 0 0 0.94796 0.318391 0 0 1 -445 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+419 343 1 4554.37 3732.4 -2.21884 0 0 0.895441 -0.445181 0 0 1 -445 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaController" 0
+489 359 0 -0.558505 0 0 -0.275637 0.961262 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarkerMain" 0
+466 272 0 -2.79253 0 0 0.984808 -0.173648 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+432 273 0 -3.02623 0 0 0.998337 -0.0576499 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+460 367 0 -1.10972 0 0 -0.526825 0.849974 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+490 284 0 -1.33543 0 0 -0.619195 0.785237 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+469 328 1 5101.6 3569.15 0.0449178 0 0 0.022457 0.999748 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Construct_01.ao" "Metadata/MiscellaneousObjects/BossLeaguePrecursorBeacon" 0
+-1
+-1
+-1
+0
+"hide_teleports" 318 179 600 456 "Metadata/MiscellaneousObjects/SectorDisableInstantTeleports" "" 0
+"no_critters" 227 155 627 482 "" "" 0
+"boss_sector" 342 226 545 411 "" "" 0
+"boss_sector" 336 373 342 401 "" "" 0
+"boss_sector" 330 373 336 392 "" "" 0
+"no_movement_skills" 330 318 333 393 "" "" 0
+"no_movement_skills" 330 390 336 393 "" "" 0
+"no_movement_skills" 333 390 336 396 "" "" 0
+"no_movement_skills" 333 393 339 396 "" "" 0
+"no_movement_skills" 336 393 339 399 "" "" 0
+"no_movement_skills" 336 396 342 399 "" "" 0
+"no_movement_skills" 339 396 342 402 "" "" 0
+"no_movement_skills" 339 399 411 402 "" "" 0
+-1
+0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 12 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/Unique/boss_02.arm
+version 36
+12
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_thickwall.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_cave_ground.gt"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_corridor.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/wildcard_double.et"
+"cenotes_arena"
+"Metadata/Terrain/Dungeon/rooms.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_cliff_outer_trim.gt"
+10 1
+3 3
+"map_boss"
+1 0
+k 28 28 0 0 11 0 84 84 84 84 84 84 84 84 1 1 1 1 1 1 1 1 0 0
+0 0 1
+0 0 1
+0 0 0
+0 0 1
+0 0 0
+0 0 0
+0 0 0
+0 0 1
+11 0 1
+0 0 1
+0 0 1
+0 0 1
+512 316 4.71239 "mapboss"
+176 452 0 "magic"
+-1
+-1
+-1
+-1
+270 400 5.75959 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 1 1 7 1 1 1 0 1 0 2 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 1 1 7 7 1 1 0 0 0 2 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 1 1 1 7 1 1 1 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 1 1 7 1 1 1 0 1 0 0 n n k 3 3 6 6 6 6 4 9 4 9 4 9 4 9 1 7 1 7 1 0 1 0 0 0 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 7 7 7 1 0 0 0 1 0 0 n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 1 1 7 1 1 1 0 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 1 7 7 7 1 0 0 0 0 0 n n k 3 3 6 6 0 0 4 9 4 9 9 9 9 9 7 1 7 7 0 1 0 0 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 1 7 7 7 1 0 0 0 0 0 n n k 3 3 6 6 0 0 4 9 4 9 9 9 9 9 7 1 7 7 0 1 0 0 0 0 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 1 1 1 7 1 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 1 7 7 1 1 0 0 1 0 0 n n k 12 12 0 0 0 9 36 36 36 36 36 36 4 13 7 7 7 7 0 0 0 0 10 0 n n n n n n n n n n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 1 1 7 1 1 1 0 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 1 7 7 7 1 0 0 0 0 0 n n n n n n n n n n n n n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 6 8 2 0 4 9 4 9 4 9 9 9 1 7 0 1 1 0 1 1 0 0 n n k 3 3 0 8 0 8 9 9 4 9 9 9 4 9 7 7 0 0 0 0 1 1 0 0 n n n n n n n n n n n n n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 1 1 4 1 2 2 2 2 0 0 n n k 3 3 2 2 3 3 4 9 4 9 4 9 4 9 1 0 1 4 1 1 1 2 0 0 n n k 3 3 0 8 6 2 9 9 4 9 4 9 4 9 0 0 7 1 1 1 0 1 0 0 n n n n n n n n n n n n n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 1 1 4 1 2 2 2 2 0 0 n n k 3 3 3 3 3 3 4 9 4 9 4 9 4 9 1 4 1 4 2 2 2 2 0 0 n n k 3 3 3 6 6 3 4 9 4 9 4 9 4 9 4 1 7 1 2 1 0 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 1 7 7 7 1 0 0 0 0 0 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 7 7 1 7 0 0 1 0 0 0 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 7 7 7 1 0 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 7 7 1 7 0 0 1 0 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n n n n
+n n n n n n n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 6 3 5 0 2 2 4 13 9 9 4 18 4 9 1 1 1 0 1 1 1 1 0 0 n n n n n k 3 3 6 6 0 0 4 9 4 9 9 9 9 9 1 7 1 1 1 0 1 1 0 0 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 7 7 1 1 0 0 1 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 1 7 7 1 1 0 0 1 0 0 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 7 7 1 7 0 0 1 0 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 6 6 0 0 4 9 4 9 9 9 9 9 1 7 1 1 1 0 1 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n n n n n n n n n n
+273 411 1 2973.21 4470.45 -1.51762 0 0 -0.68806 0.725654 0 0 1 -250 1 "Metadata/Terrain/Doodads/Checkpoints/unique/VaalCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame_Boss" 0
+444 313 0 1.58876 0 0 0.71343 0.700727 0 0 0 1 "Metadata/Terrain/Doodads/Tools/marker3.ao" "Metadata/Terrain/Gallows/Act3/3_10/Objects/OwlBossArenaMiddle" 0
+336 392 1 3657.61 4261.85 0.68542 0 0 0.336041 0.941847 0 1 0 1 "Metadata/Effects/Environment/act1/tutorial/twilight_strand/force_wall/force_wall_extra_width.ao" "Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals" 0
+342 402 1 3719.24 4379.67 2.49353 0 0 0.94796 0.31839 0 0 1 -445 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+338 398 1 3679.89 4327.72 2.49353 0 0 0.94796 0.31839 0 0 1 -445 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+334 393 1 3640.54 4275.76 2.49353 0 0 0.94796 0.31839 0 0 1 -445 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+331 388 1 3601.2 4223.7 2.49353 0 0 0.94796 0.31839 0 0 1 -445 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+327 383 1 3561.85 4171.74 2.49353 0 0 0.94796 0.31839 0 0 1 -445 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+404 344 1 4396.52 3741.41 -2.21884 0 0 0.895441 -0.445181 0 0 1 -445 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaController" 0
+489 359 0 -0.558511 0 0 -0.27564 0.961261 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarkerMain" 0
+466 272 0 -2.79253 0 0 0.984808 -0.173649 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+432 273 0 -3.02623 0 0 0.998337 -0.0576495 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+460 367 0 -1.10973 0 0 -0.52683 0.849971 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+490 284 0 -1.33542 0 0 -0.61919 0.785241 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+469 328 1 5101.63 3569.13 0.0449178 0 0 0.022457 0.999748 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Construct_01.ao" "Metadata/MiscellaneousObjects/BossLeaguePrecursorBeacon" 0
+-1
+-1
+-1
+0
+"hide_teleports" 318 179 600 456 "Metadata/MiscellaneousObjects/SectorDisableInstantTeleports" "" 0
+"no_critters" 227 155 627 482 "" "" 0
+"boss_sector" 342 226 545 411 "" "" 0
+"boss_sector" 336 373 342 401 "" "" 0
+"boss_sector" 330 373 336 392 "" "" 0
+"no_movement_skills" 330 318 333 393 "" "" 0
+"no_movement_skills" 330 390 336 393 "" "" 0
+"no_movement_skills" 333 390 336 396 "" "" 0
+"no_movement_skills" 333 393 339 396 "" "" 0
+"no_movement_skills" 336 393 339 399 "" "" 0
+"no_movement_skills" 336 396 342 399 "" "" 0
+"no_movement_skills" 339 396 342 402 "" "" 0
+"no_movement_skills" 339 399 411 402 "" "" 0
+-1
+0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 12 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/Unique/checkpoint_5open_01.arm
+version 36
+13
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/LowerLedge/island_lower_ledge.et"
+"door"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_corridor.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_thickwall.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_cave_ground.gt"
+"Metadata/Terrain/Islands/Tiles/Island/WalkableCliffOcean/island_walkable_cliff_ocean.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+"special1"
+1 1
+k 19 19 13 0 13 13 57 57 57 57 57 57 57 57 1 1 1 1 1 0 1 1 0 0
+13 0 1
+13 0 1
+0 0 1
+0 0 1
+0 0 1
+13 0 1
+13 0 1
+13 0 1
+-1
+347 71 -1.31821 ""
+172 130 0 ""
+120 310 3.92699 ""
+-1
+317 324 4.69177 ""
+240 189 0 ""
+-1
+-1
+258 177 3.33786e-06 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 2 3 3 2 4 9 4 9 4 9 4 9 1 0 4 0 1 1 0 1 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 0 0 0 4 1 1 1 0 0 0 n n k 6 6 0 2 9 2 18 18 4 18 4 13 4 18 0 0 1 1 1 1 1 1 0 0 n n n n n k 3 3 2 5 5 2 4 9 4 9 4 9 4 9 0 1 4 1 1 1 0 1 0 0 n n k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 1 1 1 4 1 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 3 5 0 4 9 4 9 4 9 9 9 1 0 4 1 1 1 0 1 0 1 k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 0 4 4 4 1 0 0 0 0 0 n n k 3 3 3 2 5 0 4 9 4 9 4 9 9 9 4 0 1 4 0 1 1 0 0 0 n n n n n n n n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 4 1 1 1 0 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 4 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 4 1 1 1 0 1 1 0 1 k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 4 4 4 1 0 0 0 1 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n n k 3 3 10 0 10 0 4 9 9 9 4 9 9 9 1 11 11 1 2 2 2 2 0 0 n n k 3 3 10 0 10 0 4 9 9 9 4 9 9 9 11 1 1 11 2 2 2 2 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 5 3 0 2 4 9 4 9 9 9 4 9 1 4 0 0 1 0 1 1 0 0 n n k 3 3 5 6 7 3 4 9 4 9 4 9 4 9 4 1 0 0 0 1 2 1 0 0 n n k 6 3 9 6 0 6 4 13 4 9 18 18 4 9 1 1 0 0 1 1 2 2 0 0 n n n n n k 3 3 0 5 12 6 9 9 4 9 4 9 4 9 1 1 4 0 1 1 0 2 0 0 n n k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 1 1 1 4 1 1 1 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 7 7 0 0 4 9 4 9 9 9 9 9 0 0 0 0 1 2 1 1 8 0 n n k 3 3 0 6 2 7 9 9 4 9 4 9 4 9 0 0 1 0 2 2 1 1 0 0 n n k 3 3 0 12 5 6 9 9 4 9 4 9 4 9 0 0 4 1 2 2 0 1 0 0 n n k 3 3 12 0 0 12 4 9 9 9 9 9 4 9 0 4 4 4 2 0 0 0 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n n n n n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n n k 3 3 5 5 0 0 4 9 4 9 9 9 9 9 1 4 1 1 1 0 1 1 0 0 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 4 4 1 1 0 0 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 4 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+280 179 0 -1.61025 0 -0 -0.720918 0.69302 1 0 1 -500 1 "Metadata/Terrain/Doodads/Checkpoints/VaalCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/Unique/checkpoint_6open_01.arm
+version 36
+12
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_corridor.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_coral_thickwall.et"
+"Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/island_cave_ground.gt"
+"Metadata/Terrain/Islands/Tiles/Island/LowerLedge/island_lower_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"door"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+"special2"
+1 1
+k 19 19 12 12 0 12 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 1 0 0
+12 0 1
+12 0 1
+12 0 1
+12 0 1
+0 0 1
+0 0 1
+12 0 1
+12 0 1
+-1
+204 258 -0.43618 ""
+346 135 5.49779 ""
+82 82 2.35619 ""
+-1
+358 232 2.58051 ""
+324 99 0 ""
+-1
+-1
+189 236 3.33786e-06 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 1 1 0 1 0 2 n n k 3 3 0 5 4 2 9 9 4 9 4 9 4 9 1 1 0 3 1 1 1 0 0 2 n n k 3 3 0 2 4 5 9 9 4 9 4 9 4 9 1 1 3 0 1 1 0 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 1 1 0 0 0 2 n n k 3 3 0 5 4 2 9 9 4 9 4 9 4 9 1 1 0 3 1 1 1 0 0 2 n n k 3 3 0 5 0 5 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 k 3 3 0 0 5 5 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 3 n
+n k 3 3 2 4 5 0 4 9 4 9 4 9 9 9 1 3 0 1 1 0 1 1 0 1 k 3 3 4 0 0 4 4 9 9 9 9 9 4 9 3 0 0 0 0 1 1 1 0 0 n n k 3 3 4 2 5 0 4 9 4 9 4 9 9 9 0 3 1 0 1 0 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 1 1 0 0 n n k 3 3 4 9 10 2 4 9 4 9 4 9 4 9 3 0 0 1 0 1 2 1 0 0 n n k 3 3 0 0 9 9 9 9 9 9 4 9 4 9 0 0 0 0 1 1 1 2 11 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 3 0 5 5 0 9 9 4 9 4 9 9 9 0 0 1 0 1 1 1 1 0 0 n n k 3 3 5 7 7 5 4 9 4 9 4 9 4 9 0 1 8 1 1 1 2 1 0 0 n n k 3 3 0 7 0 7 9 9 4 9 9 9 4 9 1 1 8 8 2 2 2 2 0 0 n n k 3 3 10 10 7 7 4 9 4 9 4 9 4 9 1 0 1 8 1 2 1 2 0 0 n n k 3 3 9 0 5 10 4 9 9 9 4 9 4 9 0 0 0 1 2 1 1 1 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 3 6 5 6 5 0 4 9 4 13 4 9 18 18 0 1 1 0 1 1 1 1 0 0 n n k 3 3 7 0 0 7 4 9 9 9 9 9 4 9 1 8 8 8 2 2 2 2 0 0 n n k 3 3 0 7 7 0 9 9 4 9 4 9 9 9 8 8 1 8 2 2 2 2 0 0 n n k 3 3 7 5 5 7 4 9 4 9 4 9 4 9 8 1 0 1 2 1 1 1 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 1 0 0 0 1 1 1 1 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 n n n k 3 3 0 7 0 7 9 9 4 9 9 9 4 9 8 8 1 1 2 2 2 2 0 0 n n k 3 3 7 2 2 7 4 9 4 9 4 9 4 9 8 1 3 1 2 1 0 1 0 0 n n k 3 3 5 4 0 2 4 9 4 9 9 9 4 9 1 0 3 3 1 1 0 0 0 0 n n k 3 3 0 0 4 4 9 9 9 9 4 9 4 9 0 0 0 3 1 1 1 0 0 0 n n k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 5 4 2 0 4 9 4 9 4 9 9 9 1 0 3 1 1 1 0 1 0 1 k 3 3 5 2 0 4 4 9 4 9 9 9 4 9 0 1 3 3 1 1 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 1 1 1 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 1 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 3 3 4 5 2 0 4 9 4 9 4 9 9 9 3 0 1 3 0 1 1 0 0 0 n n k 3 3 5 0 0 5 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 1 0 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 1 1 1 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 1 0 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+213 239 0 -1.53133 0 0 -0.693018 0.72092 0 0 1 -500 1 "Metadata/Terrain/Doodads/Checkpoints/VaalCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/Unique/entrance_01.arm
+version 36
+7
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"forcedblank"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 2
+"entrance"
+1 0
+k 10 19 7 0 0 7 30 30 57 57 30 30 57 57 1 1 1 1 1 1 1 0 0 0
+7 0 1
+0 0 1
+0 0 0
+0 0 0
+0 0 0
+7 0 1
+105 193 0 "killzone=8"
+-1
+-1
+-1
+-1
+107 238 6.28318 "default"
+107 125 5.75959 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 0 1 1 1 1 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 5 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 5 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 5 0 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 1 1 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 1 1 1 1 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 5 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 5 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 5 0 n n n n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 5 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 5 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 5 0 n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 0 0 0 1 1 1 1 1 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 0 3 3 0 9 9 4 9 4 9 9 9 1 1 4 1 1 1 0 1 0 1 k 3 3 2 0 6 3 4 9 9 9 4 9 4 9 1 0 0 4 1 1 1 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 1 4 4 1 1 0 0 1 0 1 k 3 3 6 6 0 0 4 9 4 9 9 9 9 9 4 0 4 4 0 1 0 0 0 0 n n k 3 3 2 3 0 6 4 9 4 9 9 9 4 9 0 1 4 4 1 1 0 0 0 0 n n k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 1 1 1 4 1 1 1 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 3 3 0 0 4 9 4 9 9 9 9 9 1 4 1 1 1 0 1 1 0 1 k 3 3 0 0 3 3 9 9 9 9 4 9 4 9 4 4 4 1 0 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 3 3 3 0 3 0 4 9 9 9 4 9 9 9 4 1 1 4 0 1 1 0 0 0 n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 4 4 4 4 0 0 0 0 0 0 n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 3 3 0 0 4 9 4 9 9 9 9 9 1 4 1 1 1 0 1 1 0 0 n n k 3 3 0 3 0 3 9 9 4 9 9 9 4 9 4 4 1 1 0 0 1 1 0 0 n n k 3 3 3 0 0 3 4 9 9 9 9 9 4 9 4 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n
+101 253 0 0.527474 0 0 0.26069 0.965423 0 0 0 1 "Metadata/Effects/Spells/portal/portal2.ao" "Metadata/MiscellaneousObjects/MapReturnPortal" 0
+125 115 0 -1.39489 0 0 -0.64226 0.766487 0 0 1 -250 1 "Metadata/Terrain/Doodads/Checkpoints/VaalCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+95 108 1 1039.92 1176.38 -2.618 0 0 0.965927 -0.258816 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+65 103 1 708.165 1125.91 -2.618 0 0 0.965927 -0.258816 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+114 84 1 1245.51 914.297 -2.618 0 0 0.965927 -0.258816 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/Unique/forced_rare_01.arm
+version 36
+10
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/island_unwalkable_ledge.et"
+"Metadata/Terrain/Islands/Tiles/Island/LowerLedge/island_lower_ledge.et"
+"door"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+"Metadata/Terrain/Islands/Tiles/Island/WalkableCliffOcean/island_walkable_cliff_ocean.et"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedge/island_ocean_ledge.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+"no_boss"
+1 1
+k 19 19 0 0 10 10 57 57 57 57 57 57 57 57 1 1 1 1 1 1 1 0 0 0
+0 0 1
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+10 0 1
+10 0 1
+10 0 1
+227 215 4.18879 "rare"
+-1
+-1
+-1
+-1
+99 280 4.18879 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 1 1 7 1 1 1 0 1 0 2 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 1 1 7 7 1 1 0 0 0 2 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 1 1 1 7 1 1 1 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 3 n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 0 1 1 1 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 1 1 1 1 0 0 n n k 3 3 0 3 4 2 9 9 4 9 4 9 4 9 1 1 0 0 1 1 2 1 0 0 n n k 3 3 6 0 8 3 4 9 9 9 4 9 4 9 1 7 7 0 1 0 0 2 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 3 3 6 6 0 0 4 9 4 9 9 9 9 9 7 1 7 7 0 1 0 0 0 0 n n k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 1 1 1 7 1 1 1 0 0 0 n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n n n n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 0 0 0 0 1 2 2 1 5 0 n n k 3 3 8 8 0 0 4 9 4 9 9 9 9 9 0 7 0 0 2 0 2 2 0 0 n n k 3 3 0 0 8 8 9 9 9 9 4 9 4 9 7 7 7 0 0 0 0 2 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 0 0 0 0 1 2 2 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 3 3 8 0 8 0 4 9 9 9 4 9 9 9 0 7 7 0 2 0 0 2 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 2 2 2 2 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 1 1 1 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 4 4 0 0 4 9 4 9 9 9 9 9 0 0 0 0 1 2 1 1 5 0 n n k 3 3 0 8 9 4 9 9 4 9 4 9 4 9 0 0 7 0 2 2 0 1 0 0 n n k 3 3 8 0 0 8 4 9 9 9 9 9 4 9 0 7 7 7 2 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 7 1 1 7 0 1 1 0 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 0 0 0 1 1 1 1 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 3 3 9 0 9 0 4 9 9 9 4 9 9 9 0 7 7 0 1 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 7 7 1 7 0 0 1 0 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n n n n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 7 7 7 7 0 0 0 0 0 0 n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 1 1 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 1 1 1 1 0 0 n n k 3 3 9 6 0 2 4 9 4 9 9 9 4 9 0 7 1 1 1 0 1 1 0 0 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 7 7 1 1 0 0 1 1 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 7 1 1 1 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+115 270 1 1260.26 2935.3 -2.04122 0 0 -0.852427 0.522846 0 0 1 -250 1 "Metadata/Terrain/Doodads/Checkpoints/VaalCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/Void/void_fill_01.arm
+version 36
+1
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+10 1
+1 1
+""
+0 0
+k 10 10 0 0 0 0 30 30 30 30 30 30 30 30 1 1 1 1 1 1 1 1 0 0
+0 1 0
+0 1 0
+0 1 0
+0 1 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/Void/void_fill_02.arm
+version 35
+3
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+10 1
+1 1
+""
+0 0
+k 10 10 0 0 0 0 30 30 30 30 30 30 30 30 1 1 1 1 1 1 1 1 0 0
+0 0 0
+0 0 1
+0 0 1
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 1 1 0 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 1 1 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 1 1 1 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 1 0 0 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 1 1 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 1 0 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/Cenotes/Rooms/Void/void_fill_03.arm
+version 36
+3
+"Metadata/Terrain/Islands/Tiles/Island/island_inner_cliff.gt"
+"Metadata/Terrain/Islands/Tiles/Island/OceanLedgeCliff/island_ocean_ledge_cliff.et"
+"Metadata/Terrain/Islands/Tiles/Island/island_ocean.gt"
+10 1
+1 1
+""
+0 0
+k 10 10 0 0 0 0 30 30 30 30 30 30 30 30 1 1 1 1 1 1 1 1 0 0
+0 0 0
+0 0 1
+0 0 1
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 1 1 0 1 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 1 1 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 1 1 1 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 1 0 0 1 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 1 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 1 1 1 0 0 0 n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 1 0 1 1 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 3 3 3 1 0 0 0 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 1 1 0 0 0 n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 1 0 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 1 1 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 1 1 1 0 0 n
+n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+

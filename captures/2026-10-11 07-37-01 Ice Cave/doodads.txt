@@ -1,0 +1,899 @@
+doodads: 844 entities stand where the rooms name a doodad, on 7 paths - sleeping map 1305 of 1305 walked, awake 114, 1419 with a path, read in 191 ms, 49 remembered from the bubble since
+insidewall_gapfill_1: its doodad lines name no stub
+Cc_01: 1 of its 1 doodad lines name a path found in the area, 4 such entities over 1 paths
+cc_02: 1 of its 1 doodad lines name a path found in the area, 4 such entities over 1 paths
+Cc_03: 1 of its 1 doodad lines name a path found in the area, 4 such entities over 1 paths
+end_01: 1 of its 1 doodad lines name a path found in the area, 4 such entities over 1 paths
+end_02: 2 of its 2 doodad lines name a path found in the area, 50 such entities over 2 paths
+end_03: 2 of its 2 doodad lines name a path found in the area, 50 such entities over 2 paths
+end_04: 2 of its 2 doodad lines name a path found in the area, 50 such entities over 2 paths
+St_01: 4 of its 4 doodad lines name a path found in the area, 232 such entities over 1 paths
+st_02: 1 of its 1 doodad lines name a path found in the area, 4 such entities over 1 paths
+st_03: 1 of its 1 doodad lines name a path found in the area, 4 such entities over 1 paths
+St_04: 1 of its 1 doodad lines name a path found in the area, 4 such entities over 1 paths
+St_05: 1 of its 1 doodad lines name a path found in the area, 4 such entities over 1 paths
+tri_01: 2 of its 2 doodad lines name a path found in the area, 50 such entities over 2 paths
+tri_02: 1 of its 1 doodad lines name a path found in the area, 4 such entities over 1 paths
+tri_03: 1 of its 1 doodad lines name a path found in the area, 4 such entities over 1 paths
+Tri_04: 1 of its 1 doodad lines name a path found in the area, 4 such entities over 1 paths
+X_01: 2 of its 2 doodad lines name a path found in the area, 236 such entities over 2 paths
+x_02: 1 of its 1 doodad lines name a path found in the area, 4 such entities over 1 paths
+x_03: 1 of its 1 doodad lines name a path found in the area, 4 such entities over 1 paths
+X_04: 1 of its 1 doodad lines name a path found in the area, 4 such entities over 1 paths
+1open_01: 7 of its 7 doodad lines name a path found in the area, 4 such entities over 1 paths
+2open_corner_01: 35 of its 35 doodad lines name a path found in the area, 278 such entities over 2 paths
+2open_corner_02: 31 of its 31 doodad lines name a path found in the area, 278 such entities over 2 paths
+2open_corner_03: 32 of its 32 doodad lines name a path found in the area, 278 such entities over 2 paths
+3open_corner_01: 31 of its 31 doodad lines name a path found in the area, 836 such entities over 3 paths
+3open_corner_02: 30 of its 30 doodad lines name a path found in the area, 278 such entities over 2 paths
+3open_corner_03: 30 of its 30 doodad lines name a path found in the area, 278 such entities over 2 paths
+4open_diagonal_01: 30 of its 30 doodad lines name a path found in the area, 278 such entities over 2 paths
+4open_side_01: 29 of its 29 doodad lines name a path found in the area, 278 such entities over 2 paths
+4open_side_02: 29 of its 29 doodad lines name a path found in the area, 278 such entities over 2 paths
+4open_side_03: 30 of its 30 doodad lines name a path found in the area, 278 such entities over 2 paths
+6open_corner_01: 29 of its 29 doodad lines name a path found in the area, 278 such entities over 2 paths
+6open_corner_02: 31 of its 31 doodad lines name a path found in the area, 278 such entities over 2 paths
+6open_corner_03: 44 of its 44 doodad lines name a path found in the area, 836 such entities over 3 paths
+8open_01: 28 of its 28 doodad lines name a path found in the area, 278 such entities over 2 paths
+8open_02: 29 of its 29 doodad lines name a path found in the area, 278 such entities over 2 paths
+bossman: 4 of its 20 doodad lines name a path found in the area, 6 such entities over 8 paths
+entrance1: 3 of its 7 doodad lines name a path found in the area, 6 such entities over 4 paths
+mission_01: 1 of its 1 doodad lines name a path found in the area, 4 such entities over 1 paths
+mission_02: 29 of its 29 doodad lines name a path found in the area, 278 such entities over 2 paths
+no_boss: 3 of its 3 doodad lines name a path found in the area, 6 such entities over 2 paths
+rare_01: 29 of its 29 doodad lines name a path found in the area, 280 such entities over 3 paths
+Metadata/MiscellaneousObjects/DoodadNoBlocking: 558 entities, 517 asleep
+Metadata/MiscellaneousObjects/Doodad: 232 entities, 231 asleep
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight: 46 entities, 0 asleep
+Metadata/MiscellaneousObjects/Doodad_Distant_4: 4 entities, 2 asleep
+Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame: 2 entities, 0 asleep
+Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals: 1 entities, 0 asleep
+Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame_Boss: 1 entities, 0 asleep
+found nowhere: Metadata/MiscellaneousObjects/BossArenaBlocker, Metadata/MiscellaneousObjects/BossArenaController, Metadata/MiscellaneousObjects/BossLeagueContentMarker, Metadata/MiscellaneousObjects/BossLeagueContentMarkerMain, Metadata/MiscellaneousObjects/BossLeaguePrecursorBeacon, Metadata/MiscellaneousObjects/EntranceLeagueContentMarker, Metadata/MiscellaneousObjects/MapReturnPortal
+
+844 sightings; position in world units, z the game's way up
+id	path	model	x	y	z	map
+3221225728	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6875	14375	289	sleeping
+3221225600	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	13125	4375	15.594	sleeping
+3221225984	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite05_01.ao	8903.209	3824.713	-129.456	sleeping
+3221226883	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	8250	14000	-499	sleeping
+3221225536	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	7625	4375	152.313	sleeping
+3221225664	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10125	12875	140.594	sleeping
+3221225856	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	6565.052	2291.459	-93.202	sleeping
+3221226976	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	11750	15000	-499	sleeping
+3221225504	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	16375	8875	78.094	sleeping
+3221225568	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	17125	4875	144.5	sleeping
+3221225632	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14875	13625	132.781	sleeping
+3221225696	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	12375	6125	144.5	sleeping
+3221225792	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_01.ao	8059.782	16201.09	-2.291	sleeping
+3221225924	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation04_01.ao	7050.5	3218.241	-119.698	sleeping
+3221226176	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	9134.908	5149.653	-40.481	sleeping
+3221226304	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	9345.003	6488.656	-54.965	sleeping
+3221226560	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	14406.67	8993.227	-216.385	sleeping
+3221226688	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	12081.37	12075.54	-24.033	sleeping
+3221225488	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14125	10375	144.5	sleeping
+3221225552	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	15625	7125	289	sleeping
+3221225584	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	9125	7625	85.906	sleeping
+3221225616	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10875	2875	78.094	sleeping
+3221225648	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	17125	15125	144.5	sleeping
+3221225680	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10875	8375	289	sleeping
+3221225712	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	9125	15125	144.5	sleeping
+3221225760	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_03.ao	12146.74	14733.7	-3.875	sleeping
+3221225824	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_05.ao	6777.174	5255.435	-4.845	sleeping
+3221226145	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	9965.74	5104.705	-216.006	sleeping
+3221226272	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	12073.89	5997.485	-30.926	sleeping
+3221226336	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8577.989	6872.595	-154.83	sleeping
+3221226464	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	14170.36	8181.4	-91.644	sleeping
+3221226544	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	12000	9000	-249	sleeping
+3221226720	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10291.46	12565.05	-93.202	sleeping
+3221226784	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation05_01.ao	11110.13	13163.44	-148.811	sleeping
+3221226961	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/CavePath/Effects/Ao/cave_dust.ao	14749.8	14752.58	-26.875	sleeping
+3221227064	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	8919.614	17504.34	-45.282	sleeping
+3221225496	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14875	8125	144.5	sleeping
+3221225512	Metadata/MiscellaneousObjects/Doodad_Distant_4	Metadata/Terrain/Islands/Tiles/CoralDungeon/WaterMesh.ao	7380.43	17130.43	250	sleeping
+3221225528	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	9125	5125	136.688	sleeping
+3221225544	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6125	2125	144.5	sleeping
+3221225560	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14875	5625	210.906	sleeping
+3221225576	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6875	6125	97.625	sleeping
+3221225592	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	7625	8375	289	sleeping
+3221225608	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	12375	2125	167.938	sleeping
+3221225624	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14125	12125	144.5	sleeping
+3221225640	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	16375	12875	289	sleeping
+3221225656	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	12375	14375	210.906	sleeping
+3221225672	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	11625	12125	144.5	sleeping
+3221225688	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	13125	7625	289	sleeping
+3221225704	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation05_01.ao	11696.58	6875.85	-223.178	sleeping
+3221225720	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	8375	13625	132.781	sleeping
+3221225745	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones4.ao	7929.348	18266.3	-7.041	sleeping
+3221225776	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_09.ao	12885.87	6288.043	-1.238	sleeping
+3221225809	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_03.ao	13364.13	8625	-3.875	sleeping
+3221225840	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	3185.464	2153.177	-17.612	sleeping
+3221225904	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	6378.385	3064.848	-68.297	sleeping
+3221225960	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	8493.408	3555.815	-169.529	sleeping
+3221226064	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation05_01.ao	13836.56	4110.126	-148.811	sleeping
+3221226096	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite13_01.ao	11868.07	4523.578	-109.948	sleeping
+3221226188	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	13185.46	5096.824	-17.612	sleeping
+3221226288	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	6841.79	6242.453	-29.179	sleeping
+3221226320	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/CavePath/Effects/Ao/cave_dust.ao	6497.416	6749.802	-26.875	sleeping
+3221226353	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/CavePath/Effects/Ao/cave_dust.ao	7999.802	6997.416	-26.875	sleeping
+3221226552	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite13_01.ao	12881.93	9023.578	-109.948	sleeping
+3221226736	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	12818.59	12501.28	-26.047	sleeping
+3221226952	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v03.ao	8109.416	14750	-114.391	sleeping
+3221225492	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14875	11125	144.5	sleeping
+3221225500	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	15625	9625	183.563	sleeping
+3221225508	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	17125	10375	144.5	sleeping
+3221225524	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	9125	2125	167.938	sleeping
+3221225532	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	8375	3625	144.5	sleeping
+3221225540	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6875	2875	144.5	sleeping
+3221225548	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6125	5125	144.5	sleeping
+3221225556	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	16375	6375	289	sleeping
+3221225564	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14125	4875	144.5	sleeping
+3221225572	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	15625	4125	167.938	sleeping
+3221225580	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	8375	6875	167.938	sleeping
+3221225588	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6125	7625	50.75	sleeping
+3221225596	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6875	9125	144.5	sleeping
+3221225604	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	12375	5125	144.5	sleeping
+3221225612	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	11625	3625	148.406	sleeping
+3221225620	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10125	4375	144.5	sleeping
+3221225628	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14125	15125	289	sleeping
+3221225636	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	15625	14375	289	sleeping
+3221225644	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	17125	12125	144.5	sleeping
+3221225652	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	11625	15125	289	sleeping
+3221225660	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10875	13625	289	sleeping
+3221225668	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	13125	12875	144.5	sleeping
+3221225676	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	12375	9125	144.5	sleeping
+3221225684	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10125	7625	289	sleeping
+3221225692	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	11625	6875	140.594	sleeping
+3221225700	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	12084.5	7720.47	-236.942	sleeping
+3221225708	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	12053.96	7734.51	-79.634	sleeping
+3221225716	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	9125	12125	156.219	sleeping
+3221225724	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	7625	12875	289	sleeping
+3221225736	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6125	12125	144.5	sleeping
+3221225752	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_13.ao	9668.479	6820.652	-3.36	sleeping
+3221225768	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones9.ao	9385.869	12385.87	-4.25	sleeping
+3221225784	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_15.ao	8788.043	3983.696	-1.727	sleeping
+3221225801	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_01.ao	6679.348	6201.087	-2.291	sleeping
+3221225816	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_14.ao	12168.48	3190.217	-1.153	sleeping
+3221225832	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_18.ao	9396.739	4907.608	-2.423	sleeping
+3221225885	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v03.ao	6500	2640.584	-135.472	sleeping
+3221225928	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	6997.485	3323.886	-30.925	sleeping
+3221225938	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	11250	3250	-499	sleeping
+3221225958	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/CavePath/Effects/Ao/cave_dust.ao	8571.743	3488.394	-20.754	sleeping
+3221225992	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10114.14	3649.815	-48.174	sleeping
+3221226010	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	6829.642	3818.6	-91.644	sleeping
+3221226024	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10634.84	3949.768	-158.54	sleeping
+3221226104	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	12476.8	4542.108	-31.364	sleeping
+3221226120	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	6501.277	4818.588	-26.047	sleeping
+3221226132	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10623.07	4598.932	-26.291	sleeping
+3221226152	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite05_01.ao	12074.71	4903.209	-129.456	sleeping
+3221226216	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	14021.29	5404.559	-162.044	sleeping
+3221226264	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	11404.56	6021.287	-162.044	sleeping
+3221226312	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite12_01.ao	11081.39	6436.398	-147.887	sleeping
+3221226328	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	7243.408	6805.815	-169.529	sleeping
+3221226372	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	9123.067	7401.068	-26.292	sleeping
+3221226408	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8315.052	7458.541	-93.202	sleeping
+3221226468	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	15174.46	8081.368	-24.033	sleeping
+3221226486	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	11250	8250	-499	sleeping
+3221226548	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	12158.21	9007.547	-29.18	sleeping
+3221226558	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v01.ao	14411.04	9160.578	-82.28	sleeping
+3221226562	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	14425.71	9079.087	-21.493	sleeping
+3221226632	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	14884.48	10631.3	-148.374	sleeping
+3221226648	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	13865.09	10899.65	-40.482	sleeping
+3221226680	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	9865.155	11800.23	-158.54	sleeping
+3221226696	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	14458.93	11911.75	-32.563	sleeping
+3221226716	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	8500	12500	-499	sleeping
+3221226728	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite08_01.ao	11384.46	12656.68	-131.742	sleeping
+3221226744	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation06_01.ao	14733.62	12509.37	-190.41	sleeping
+3221226760	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	12058.08	12547.46	-20.181	sleeping
+3221226776	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	9000	13000	-499	sleeping
+3221226792	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	15575.54	13081.37	-24.033	sleeping
+3221226812	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	15179.1	13209.03	-114.978	sleeping
+3221226932	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	11500	14500	-499	sleeping
+3221226942	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v03.ao	13640.58	14500	-126.152	sleeping
+3221226956	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8403.652	14663.38	-83.303	sleeping
+3221226964	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite05_01.ao	14653.21	14675.29	-129.456	sleeping
+3221226984	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	13412.59	14928.11	-74.267	sleeping
+3221227032	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8976.799	16042.11	-31.364	sleeping
+3221227048	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	7931.4	16829.64	-91.644	sleeping
+3221227060	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite13_01.ao	7976.422	17618.07	-109.948	sleeping
+3221225490	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14125	9625	121.063	sleeping
+3221225494	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14875	8875	62.469	sleeping
+3221225498	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	15625	10375	144.5	sleeping
+3221225502	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	16375	11125	78.094	sleeping
+3221225506	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	16375	8125	289	sleeping
+3221225510	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	17125	9625	167.938	sleeping
+3221225526	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	9125	4375	144.5	sleeping
+3221225530	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	8375	2875	289	sleeping
+3221225534	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	7625	2125	289	sleeping
+3221225538	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	7625	5125	50.75	sleeping
+3221225542	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6875	3625	144.5	sleeping
+3221225546	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6125	4375	144.5	sleeping
+3221225550	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14875	7125	156.219	sleeping
+3221225554	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14125	6375	144.5	sleeping
+3221225558	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	17125	6375	289	sleeping
+3221225562	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	15625	5625	78.094	sleeping
+3221225566	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	16375	4875	62.469	sleeping
+3221225570	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14875	4125	78.094	sleeping
+3221225574	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	9125	6125	144.5	sleeping
+3221225578	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6125	6125	289	sleeping
+3221225582	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	7625	6875	132.781	sleeping
+3221225586	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6875	7625	289	sleeping
+3221225590	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	8375	8375	289	sleeping
+3221225594	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	9125	9125	144.5	sleeping
+3221225598	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6125	9125	144.5	sleeping
+3221225602	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	13125	3625	167.938	sleeping
+3221225606	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	12375	2875	78.094	sleeping
+3221225610	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	11625	4375	140.594	sleeping
+3221225614	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10875	5125	140.594	sleeping
+3221225618	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10875	2125	144.5	sleeping
+3221225622	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10125	3625	113.25	sleeping
+3221225626	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14125	14375	152.313	sleeping
+3221225630	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14875	12875	167.938	sleeping
+3221225634	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	15625	12125	31.219	sleeping
+3221225638	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	15625	15125	121.063	sleeping
+3221225642	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	16375	13625	289	sleeping
+3221225646	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	17125	14375	144.5	sleeping
+3221225650	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10875	15125	289	sleeping
+3221225654	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10125	14375	289	sleeping
+3221225658	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	13125	14375	144.5	sleeping
+3221225662	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	11625	13625	156.219	sleeping
+3221225666	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	12375	12875	78.094	sleeping
+3221225670	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10875	12125	144.5	sleeping
+3221225674	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10125	9125	144.5	sleeping
+3221225678	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	13125	9125	289	sleeping
+3221225682	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	11625	8375	148.406	sleeping
+3221225686	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	12375	7625	78.094	sleeping
+3221225690	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10875	6875	113.25	sleeping
+3221225694	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10125	6125	-23.469	sleeping
+3221225698	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	13125	6125	144.5	sleeping
+3221225702	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation05_01.ao	12517.48	6342.06	-238.417	sleeping
+3221225706	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	11707.04	7938.25	-18.925	sleeping
+3221225710	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	12505.28	6283.13	-45.949	sleeping
+3221225714	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	9125	12875	152.313	sleeping
+3221225718	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	8375	14375	167.938	sleeping
+3221225722	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	7625	15125	31.219	sleeping
+3221225726	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	7625	12125	140.594	sleeping
+3221225732	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6125	15125	144.5	sleeping
+3221225740	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_17.ao	11266.3	7168.478	-2.191	sleeping
+3221225749	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_04.ao	12701.09	15048.91	-3.641	sleeping
+3221225756	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_13.ao	10625	5429.348	-3.36	sleeping
+3221225764	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_08.ao	9168.479	4157.608	-0.95	sleeping
+3221225772	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_17.ao	8461.956	15331.52	-2.191	sleeping
+3221225780	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_03.ao	8635.869	17353.26	-3.875	sleeping
+3221225788	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones10.ao	7755.435	13701.09	-3.629	sleeping
+3221225796	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_03.ao	13288.04	4592.391	-3.875	sleeping
+3221225804	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones2.ao	11527.17	7364.13	-3.422	sleeping
+3221225813	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_17.ao	8951.087	7527.174	-2.191	sleeping
+3221225820	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones5.ao	12548.91	15059.78	-9.107	sleeping
+3221225828	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones7.ao	8103.261	18581.52	-6.587	sleeping
+3221225844	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	5873.453	1997.627	-154.694	sleeping
+3221225902	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation02_01.ao	6382.747	3119.206	-192.62	sleeping
+3221225908	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	7750	3000	-499	sleeping
+3221225916	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	11684.95	2958.541	-93.202	sleeping
+3221225926	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	7100.347	3115.092	-40.481	sleeping
+3221225940	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	11452.54	3191.924	-20.181	sleeping
+3221225956	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	6502.373	3373.453	-154.694	sleeping
+3221225959	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	8500	3500	-249	sleeping
+3221225981	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/CavePath/Effects/Ao/cave_dust.ao	8999.802	3747.416	-26.875	sleeping
+3221225996	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/CavePath/Effects/Ao/cave_dust.ao	11874.8	3872.416	0	sleeping
+3221226022	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite08_01.ao	10656.68	3865.536	-131.741	sleeping
+3221226028	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10865.09	3899.653	-40.482	sleeping
+3221226034	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite12_01.ao	12557.78	3836.195	-123.517	sleeping
+3221226062	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation11_01.ao	14066.41	4333.921	-197.931	sleeping
+3221226066	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	13815.14	4233.464	-26.131	sleeping
+3221226094	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	11750	4500	-249	sleeping
+3221226100	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	12380.95	4372.338	-154.915	sleeping
+3221226118	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	6368.7	4634.479	-148.374	sleeping
+3221226122	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	6483.624	4615.169	-153.815	sleeping
+3221226130	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	10630.95	4622.338	-154.915	sleeping
+3221226134	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10726.8	4792.108	-31.364	sleeping
+3221226148	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	9958.541	5065.052	-93.202	sleeping
+3221226174	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation04_01.ao	9031.759	5199.5	-119.698	sleeping
+3221226186	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	13125.78	5222.972	-145.716	sleeping
+3221226190	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v04.ao	13640.58	5000	-102.335	sleeping
+3221226260	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation06_01.ao	10170.05	5874.046	-150.362	sleeping
+3221226268	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation04_01.ao	11968.24	6050.5	-119.698	sleeping
+3221226276	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	13256.77	6093.33	-216.385	sleeping
+3221226284	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	7000	6250	-249	sleeping
+3221226292	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation02_01.ao	10630.79	6132.747	-192.62	sleeping
+3221226300	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	14511.34	6154.997	-54.966	sleeping
+3221226308	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation02_01.ao	10119.21	6617.253	-192.62	sleeping
+3221226324	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	6572.339	6630.011	-21.78	sleeping
+3221226332	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation06_01.ao	8740.626	6733.623	-190.409	sleeping
+3221226340	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10814.85	6871.615	-68.297	sleeping
+3221226348	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	14504.34	6580.386	-45.28	sleeping
+3221226356	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite05_01.ao	7903.209	7074.713	-129.456	sleeping
+3221226370	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	9130.946	7377.662	-154.915	sleeping
+3221226374	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	9226.799	7207.892	-31.364	sleeping
+3221226380	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite05_01.ao	10346.79	7175.287	-129.456	sleeping
+3221226412	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	11248.31	7529.072	-210.037	sleeping
+3221226466	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	15284.26	7895.295	-216.007	sleeping
+3221226546	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite05_01.ao	12074.71	8903.209	-129.456	sleeping
+3221226550	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	13000	9000	-249	sleeping
+3221226561	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	14395.72	8845.475	-56.726	sleeping
+3221226628	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	14373.07	10348.93	-26.291	sleeping
+3221226636	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	14865.17	10516.38	-153.814	sleeping
+3221226684	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	11425.94	11882.31	-130.364	sleeping
+3221226700	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation05_01.ao	15389.87	12163.44	-148.811	sleeping
+3221226718	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	10279.07	12498.31	-210.038	sleeping
+3221226724	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10894.05	12483.4	-42.784	sleeping
+3221226748	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	14872.59	12672.01	-154.831	sleeping
+3221226772	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	8000	13000	-499	sleeping
+3221226780	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	10000	13000	-499	sleeping
+3221226814	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	15072.34	13369.99	-21.781	sleeping
+3221226897	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	7854.705	14284.26	-216.007	sleeping
+3221226916	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	14250	14250	-499	sleeping
+3221226934	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	11702.54	14558.08	-20.181	sleeping
+3221226940	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	12750	14500	-499	sleeping
+3221226954	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation06_01.ao	8374.046	14670.05	-150.362	sleeping
+3221226962	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	14750	14750	-249	sleeping
+3221226966	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	14757.55	14591.79	-29.18	sleeping
+3221226980	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmiteSm05_01.ao	13121.11	15118.89	-161.71	sleeping
+3221226996	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	7865.092	15149.65	-40.482	sleeping
+3221227004	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8628.385	15185.15	-68.297	sleeping
+3221227028	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	8880.946	15872.34	-154.915	sleeping
+3221227036	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	7748.723	16318.59	-26.047	sleeping
+3221227044	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	9511.344	16595	-54.964	sleeping
+3221227058	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	8000	17500	-249	sleeping
+3221225487	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14125	11125	140.594	sleeping
+3221225489	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14125	8875	144.5	sleeping
+3221225491	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14125	8125	156.219	sleeping
+3221225493	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14875	10375	15.594	sleeping
+3221225495	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14875	9625	289	sleeping
+3221225497	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	15625	11125	19.5	sleeping
+3221225499	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	15625	8875	156.219	sleeping
+3221225501	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	15625	8125	144.5	sleeping
+3221225503	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	16375	10375	289	sleeping
+3221225505	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	16375	9625	78.094	sleeping
+3221225507	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	17125	11125	144.5	sleeping
+3221225509	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	17125	8875	78.098	sleeping
+3221225511	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	17125	8125	144.5	sleeping
+3221225513	Metadata/MiscellaneousObjects/Doodad_Distant_4	Metadata/Terrain/Islands/Tiles/CoralDungeon/WaterMesh.ao	7380.43	18630.43	40.055	sleeping
+3221225525	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	9125	2875	289	sleeping
+3221225527	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	9125	3625	210.906	sleeping
+3221225529	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	8375	2125	289	sleeping
+3221225531	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	8375	4375	210.906	sleeping
+3221225533	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	8375	5125	144.5	sleeping
+3221225535	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	7625	2875	289	sleeping
+3221225537	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	7625	3625	156.219	sleeping
+3221225539	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6875	2125	140.594	sleeping
+3221225543	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6875	5125	144.5	sleeping
+3221225545	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6125	2875	144.5	sleeping
+3221225547	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6125	3625	144.5	sleeping
+3221225549	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14125	7125	156.219	sleeping
+3221225551	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	16375	7125	289	sleeping
+3221225553	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	17125	7125	167.938	sleeping
+3221225555	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14875	6375	167.938	sleeping
+3221225557	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	15625	6375	289	sleeping
+3221225559	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14125	5625	140.594	sleeping
+3221225561	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	16375	5625	289	sleeping
+3221225563	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	17125	5625	289	sleeping
+3221225565	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14875	4875	289	sleeping
+3221225567	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	15625	4875	289	sleeping
+3221225569	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14125	4125	-50.813	sleeping
+3221225571	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	16375	4125	144.5	sleeping
+3221225573	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	17125	4125	144.5	sleeping
+3221225575	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	8375	6125	-0.031	sleeping
+3221225577	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	7625	6125	78.094	sleeping
+3221225579	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	9125	6875	144.5	sleeping
+3221225581	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6875	6875	144.5	sleeping
+3221225583	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6125	6875	289	sleeping
+3221225585	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	8375	7625	144.5	sleeping
+3221225587	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	7625	7625	156.219	sleeping
+3221225589	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	9125	8375	167.938	sleeping
+3221225591	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6875	8375	167.938	sleeping
+3221225593	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6125	8375	144.5	sleeping
+3221225595	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	8375	9125	289	sleeping
+3221225597	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	7625	9125	78.094	sleeping
+3221225599	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	13125	5125	144.5	sleeping
+3221225601	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	13125	2875	289	sleeping
+3221225603	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	13125	2125	144.5	sleeping
+3221225605	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	12375	4375	140.594	sleeping
+3221225607	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	12375	3625	156.219	sleeping
+3221225609	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	11625	5125	289	sleeping
+3221225611	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	11625	2875	58.563	sleeping
+3221225613	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	11625	2125	144.5	sleeping
+3221225615	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10875	4375	144.5	sleeping
+3221225617	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10875	3625	144.5	sleeping
+3221225619	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10125	5125	144.5	sleeping
+3221225621	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10125	2875	78.094	sleeping
+3221225623	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10125	2125	167.938	sleeping
+3221225625	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14125	12875	156.219	sleeping
+3221225627	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14125	13625	78.094	sleeping
+3221225629	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14875	12125	144.5	sleeping
+3221225631	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14875	14375	144.5	sleeping
+3221225633	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	14875	15125	289	sleeping
+3221225635	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	15625	12875	144.5	sleeping
+3221225637	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	15625	13625	156.219	sleeping
+3221225639	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	16375	12125	167.938	sleeping
+3221225641	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	16375	14375	167.938	sleeping
+3221225643	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	16375	15125	144.5	sleeping
+3221225645	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	17125	12875	289	sleeping
+3221225647	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	17125	13625	78.098	sleeping
+3221225649	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10125	15125	167.938	sleeping
+3221225651	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	12375	15125	144.5	sleeping
+3221225653	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	13125	15125	136.688	sleeping
+3221225655	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10875	14375	289	sleeping
+3221225657	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	11625	14375	144.5	sleeping
+3221225659	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10125	13625	289	sleeping
+3221225661	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	12375	13625	152.313	sleeping
+3221225663	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	13125	13625	50.75	sleeping
+3221225665	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10875	12875	144.5	sleeping
+3221225667	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	11625	12875	144.5	sleeping
+3221225669	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10125	12125	144.5	sleeping
+3221225671	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	12375	12125	144.5	sleeping
+3221225673	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	13125	12125	144.5	sleeping
+3221225675	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10875	9125	78.094	sleeping
+3221225677	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	11625	9125	289	sleeping
+3221225679	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10125	8375	289	sleeping
+3221225681	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	12375	8375	144.5	sleeping
+3221225683	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	13125	8375	156.219	sleeping
+3221225685	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10875	7625	148.406	sleeping
+3221225687	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	11625	7625	132.781	sleeping
+3221225689	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10125	6875	144.5	sleeping
+3221225691	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	12375	6875	289	sleeping
+3221225693	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	13125	6875	144.5	sleeping
+3221225695	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	10875	6125	144.5	sleeping
+3221225697	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	11625	6125	140.594	sleeping
+3221225699	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation06_01.ao	11614.13	7907.609	-252.611	sleeping
+3221225701	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation06_01.ao	12641.94	6499.16	-239.266	sleeping
+3221225703	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation06_01.ao	11596.55	6739.48	-185.609	sleeping
+3221225705	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	11590.87	7986.49	-21.904	sleeping
+3221225707	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	12108.89	7639.35	-98.513	sleeping
+3221225709	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	11547.93	6710.91	-16.011	sleeping
+3221225711	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	12713.39	6515.41	-14.092	sleeping
+3221225713	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	9125	14375	-0.031	sleeping
+3221225715	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	9125	13625	78.094	sleeping
+3221225717	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	8375	15125	144.5	sleeping
+3221225719	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	8375	12875	144.5	sleeping
+3221225721	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	8375	12125	289	sleeping
+3221225723	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	7625	14375	144.5	sleeping
+3221225725	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	7625	13625	156.219	sleeping
+3221225727	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6875	15125	167.938	sleeping
+3221225730	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6875	13625	289	sleeping
+3221225734	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6125	12875	144.5	sleeping
+3221225738	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_03.ao	11385.87	3494.565	-3.875	sleeping
+3221225742	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_07.ao	7777.174	7690.217	-1.311	sleeping
+3221225746	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones4.ao	9135.869	4255.435	-7.041	sleeping
+3221225750	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_09.ao	14864.13	11179.35	-1.238	sleeping
+3221225755	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_10.ao	7494.565	14396.74	-1.823	sleeping
+3221225758	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones5.ao	13027.17	14744.56	-9.107	sleeping
+3221225762	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones4.ao	9548.913	12483.7	-7.041	sleeping
+3221225766	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_15.ao	13505.43	4940.217	-1.727	sleeping
+3221225770	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones1.ao	14516.3	10994.57	-5.702	sleeping
+3221225774	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_18.ao	10190.22	4266.304	-2.423	sleeping
+3221225778	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_06.ao	8429.348	5146.739	-5.607	sleeping
+3221225782	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_06.ao	14277.17	5701.087	-5.607	sleeping
+3221225786	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_14.ao	13657.61	8733.695	-1.153	sleeping
+3221225790	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_09.ao	6222.826	1864.13	-1.238	sleeping
+3221225794	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_03.ao	8559.782	7701.087	-3.875	sleeping
+3221225798	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_09.ao	11885.87	14733.7	-1.238	sleeping
+3221225802	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_14.ao	15385.87	13885.87	-1.153	sleeping
+3221225806	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_14.ao	2798.913	2179.348	-1.153	sleeping
+3221225810	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_16.ao	13081.52	14581.52	0.096	sleeping
+3221225814	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_01.ao	14668.48	8168.478	-2.291	sleeping
+3221225818	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_11.ao	14875	14331.52	-2.567	sleeping
+3221225822	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_06.ao	14070.65	5103.261	-5.607	sleeping
+3221225826	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones7.ao	14418.48	5603.261	-6.587	sleeping
+3221225830	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones2.ao	14277.17	6005.435	-3.422	sleeping
+3221225838	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	3125.775	2027.028	-145.716	sleeping
+3221225842	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v01.ao	3890.584	2000	-76.264	sleeping
+3221225854	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	6498.312	2279.072	-210.038	sleeping
+3221225901	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation01_01.ao	6517.577	2872.409	-197.623	sleeping
+3221225903	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	6483.396	2894.048	-42.784	sleeping
+3221225914	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	11751.69	2970.928	-210.038	sleeping
+3221225925	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	6872.338	3369.054	-154.915	sleeping
+3221225927	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	6848.932	3376.933	-26.291	sleeping
+3221225939	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	11431.4	3170.358	-91.644	sleeping
+3221225957	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	6504.34	3330.386	-45.282	sleeping
+3221225962	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	8397.373	3616.919	-30.228	sleeping
+3221225982	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	9000	3750	-249	sleeping
+3221225986	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	9007.547	3908.21	-29.18	sleeping
+3221225990	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation05_01.ao	10111.37	3660.4	-165.443	sleeping
+3221225994	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	9947.404	3907.088	-78.256	sleeping
+3221226006	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	6075.544	4081.368	-24.033	sleeping
+3221226009	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	6750	4000	-499	sleeping
+3221226011	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	6808.076	3797.459	-20.181	sleeping
+3221226023	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10460.19	3919.247	-124.729	sleeping
+3221226026	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation04_01.ao	10968.24	3949.5	-119.698	sleeping
+3221226030	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	11073.89	4002.515	-30.926	sleeping
+3221226035	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	12610.09	3881.878	-153.711	sleeping
+3221226057	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v03.ao	9640.584	4250	-132.698	sleeping
+3221226063	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation09_01.ao	13939.38	4280.138	-150.844	sleeping
+3221226065	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	14019.11	4340.596	-37.084	sleeping
+3221226067	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite02_01.ao	14032.32	4378.682	-152.995	sleeping
+3221226082	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	7750	4500	-499	sleeping
+3221226093	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/CavePath/Effects/Ao/cave_dust.ao	11678.26	4511.606	-20.753	sleeping
+3221226095	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	11756.59	4444.185	-169.529	sleeping
+3221226102	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	12373.07	4348.932	-26.291	sleeping
+3221226106	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	12971.66	4599.033	-100.018	sleeping
+3221226119	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmiteSm05_01.ao	6618.888	4878.894	-161.71	sleeping
+3221226121	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	6638.338	4809.024	-146.671	sleeping
+3221226127	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	8500	4750	-499	sleeping
+3221226129	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation04_01.ao	10781.76	4800.5	-119.698	sleeping
+3221226131	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10884.91	4850.347	-40.481	sleeping
+3221226133	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10676.11	4747.485	-30.925	sleeping
+3221226146	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	9970.928	4998.312	-210.038	sleeping
+3221226150	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	12000	5000	-249	sleeping
+3221226154	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	12158.21	5007.547	-29.18	sleeping
+3221226175	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	8880.946	5377.662	-154.915	sleeping
+3221226178	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8926.114	5252.515	-30.926	sleeping
+3221226183	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	11000	5250	-499	sleeping
+3221226185	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation05_01.ao	13339.6	5138.627	-165.443	sleeping
+3221226187	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	13350.18	5135.856	-48.175	sleeping
+3221226189	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	13092.91	5302.596	-78.26	sleeping
+3221226210	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v04.ao	10000	5390.584	-111.016	sleeping
+3221226218	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	13988.66	5404.997	-54.965	sleeping
+3221226247	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v01.ao	12750	5609.416	-77.585	sleeping
+3221226262	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10163.38	5903.652	-83.302	sleeping
+3221226266	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	11405	5988.656	-54.965	sleeping
+3221226270	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	11865.09	6100.347	-40.481	sleeping
+3221226278	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	13170.91	6074.289	-21.493	sleeping
+3221226282	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	6250	6250	-499	sleeping
+3221226286	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite05_01.ao	6925.287	6346.791	-129.456	sleeping
+3221226294	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10685.15	6128.385	-68.297	sleeping
+3221226298	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	14478.71	6154.559	-162.044	sleeping
+3221226302	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	9345.441	6521.287	-162.044	sleeping
+3221226306	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v04.ao	9640.584	6500	-99.292	sleeping
+3221226310	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10064.85	6621.615	-68.297	sleeping
+3221226314	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	11125.07	6491.01	-28.11	sleeping
+3221226322	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	6679.099	6790.967	-114.978	sleeping
+3221226326	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/CavePath/Effects/Ao/cave_dust.ao	7321.743	6738.394	-20.754	sleeping
+3221226330	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	7147.373	6866.919	-30.228	sleeping
+3221226334	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	8731.29	6742.563	-47.593	sleeping
+3221226338	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation02_01.ao	10869.21	6867.253	-192.62	sleeping
+3221226354	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	8000	7000	-249	sleeping
+3221226358	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8007.547	7158.21	-29.18	sleeping
+3221226367	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	7000	7250	-499	sleeping
+3221226369	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation04_01.ao	9281.759	7199.5	-119.698	sleeping
+3221226371	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	9384.908	7149.653	-40.482	sleeping
+3221226373	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	9176.114	7252.515	-30.926	sleeping
+3221226378	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	10250	7250	-249	sleeping
+3221226382	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10242.45	7091.79	-29.179	sleeping
+3221226406	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	8248.312	7470.928	-210.037	sleeping
+3221226410	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	10750	7500	-499	sleeping
+3221226414	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	11315.05	7541.459	-93.202	sleeping
+3221226463	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	14250	8000	-499	sleeping
+3221226465	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	14191.92	8202.541	-20.181	sleeping
+3221226467	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	15279.07	8001.688	-210.038	sleeping
+3221226504	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	11750	8500	-499	sleeping
+3221226543	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/CavePath/Effects/Ao/cave_dust.ao	11997.42	8999.802	-26.875	sleeping
+3221226545	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	12179.1	9040.967	-114.978	sleeping
+3221226547	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	12072.34	8880.011	-21.781	sleeping
+3221226549	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/CavePath/Effects/Ao/cave_dust.ao	13071.74	9011.606	-20.753	sleeping
+3221226551	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	12993.41	8944.185	-169.529	sleeping
+3221226553	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	12897.37	8883.081	-30.228	sleeping
+3221226626	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	14380.95	10372.34	-154.915	sleeping
+3221226630	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	14476.8	10542.11	-31.364	sleeping
+3221226634	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	15068.59	10498.72	-26.047	sleeping
+3221226646	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation04_01.ao	13968.24	10949.5	-119.699	sleeping
+3221226650	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	14073.89	11002.51	-30.925	sleeping
+3221226678	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite08_01.ao	9843.317	11884.46	-131.742	sleeping
+3221226682	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmiteSm05_01.ao	11340.31	11920.07	-178.754	sleeping
+3221226686	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	11895.29	11965.74	-216.007	sleeping
+3221226694	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	14539.19	11946.74	-217.617	sleeping
+3221226698	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation11_01.ao	15166.08	11933.59	-197.931	sleeping
+3221226702	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	15266.54	12184.86	-26.131	sleeping
+3221226717	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	10284.26	12604.71	-216.007	sleeping
+3221226719	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	10174.46	12418.63	-24.033	sleeping
+3221226722	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation01_01.ao	10872.41	12517.58	-197.623	sleeping
+3221226730	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	11300.23	12634.84	-158.54	sleeping
+3221226734	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	12634.48	12368.7	-148.374	sleeping
+3221226738	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	12615.17	12483.62	-153.814	sleeping
+3221226746	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	14742.56	12518.71	-47.594	sleeping
+3221226758	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	12000	12750	-499	sleeping
+3221226762	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v01.ao	15109.42	12500	-91.708	sleeping
+3221226774	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	8202.541	12941.92	-20.181	sleeping
+3221226782	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation11_01.ao	11333.92	12933.59	-197.931	sleeping
+3221226786	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	11233.46	13184.86	-26.131	sleeping
+3221226790	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	15465.74	12895.29	-216.007	sleeping
+3221226793	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	15458.54	12934.95	-93.202	sleeping
+3221226810	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/CavePath/Effects/Ao/cave_dust.ao	14997.42	13250.2	-26.875	sleeping
+3221226813	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite05_01.ao	15074.71	13346.79	-129.456	sleeping
+3221226815	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	15158.21	13242.45	-29.18	sleeping
+3221226857	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	11000	13750	-499	sleeping
+3221226863	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	12500	13750	-499	sleeping
+3221226900	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	7815.052	14291.46	-93.202	sleeping
+3221226918	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	15250	14250	-499	sleeping
+3221226933	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	11681.4	14579.64	-91.644	sleeping
+3221226955	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation07_01.ao	8594.519	14851.13	-236.28	sleeping
+3221226957	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8626.702	14792.94	-159.726	sleeping
+3221226963	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	14790.97	14570.9	-114.978	sleeping
+3221226965	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	14630.01	14677.66	-21.781	sleeping
+3221226978	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation05_01.ao	13189.92	14999.13	-149.016	sleeping
+3221226982	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	13190.98	15138.34	-146.671	sleeping
+3221226987	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	14250	15000	-499	sleeping
+3221226994	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation04_01.ao	7968.241	15199.5	-119.699	sleeping
+3221226998	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8073.886	15252.51	-30.926	sleeping
+3221227002	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation02_01.ao	8632.747	15130.79	-192.62	sleeping
+3221227014	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v02.ao	13000	15390.58	-103.527	sleeping
+3221227030	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8873.067	15848.93	-26.291	sleeping
+3221227034	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	7881.3	16134.48	-148.374	sleeping
+3221227038	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	7766.376	16115.17	-153.814	sleeping
+3221227042	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	9478.713	16595.44	-162.044	sleeping
+3221227047	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	7750	16750	-499	sleeping
+3221227049	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	7952.541	16808.08	-20.181	sleeping
+3221227057	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/CavePath/Effects/Ao/cave_dust.ao	7988.394	17428.26	-20.754	sleeping
+3221227059	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	8055.815	17506.59	-169.529	sleeping
+3221227061	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	8116.919	17602.63	-30.228	sleeping
+3221227063	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	8876.547	17502.37	-154.694	sleeping
+3221227068	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	9131.878	17360.09	-153.711	sleeping
+3221227073	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v03.ao	8750	17890.58	-117.11	sleeping
+3221227088	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Mtx/equip_preview_backdrop_act3.ao	0	0	0	sleeping
+3221225729	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6875	12875	167.938	sleeping
+3221225731	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6875	12125	144.5	sleeping
+3221225733	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6125	14375	289	sleeping
+3221225735	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6125	13625	78.094	sleeping
+3221225737	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones6.ao	13168.48	12559.78	-4.73	sleeping
+3221225739	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_07.ao	8429.348	17331.52	-1.311	sleeping
+3221225741	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_05.ao	12788.04	6320.652	-4.845	sleeping
+3221225757	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_09.ao	10483.7	11918.48	-1.238	sleeping
+3221225761	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones3.ao	12309.78	4853.261	-11.022	sleeping
+3221225765	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_13.ao	11711.96	3385.869	-3.36	sleeping
+3221225767	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_14.ao	14929.35	14103.26	-1.153	sleeping
+3221225769	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_04.ao	14211.96	6625	-3.641	sleeping
+3221225771	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_01.ao	14298.91	14668.48	-2.291	sleeping
+3221225773	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones5.ao	7005.435	6896.739	-9.107	sleeping
+3221225775	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_18.ao	12918.48	6548.913	-2.423	sleeping
+3221225777	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones10.ao	7972.826	16244.56	-3.629	sleeping
+3221225779	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_07.ao	12896.74	12114.13	-1.311	sleeping
+3221225781	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_10.ao	14896.74	11972.83	-1.823	sleeping
+3221225783	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones2.ao	12309.78	7461.957	-3.422	sleeping
+3221225785	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_16.ao	8907.608	12690.22	0.096	sleeping
+3221225787	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_04.ao	9983.695	12440.22	-3.641	sleeping
+3221225789	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones5.ao	14331.52	5320.652	-9.107	sleeping
+3221225791	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones10.ao	11885.87	7353.261	-3.629	sleeping
+3221225793	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_04.ao	14451.09	5788.043	-3.641	sleeping
+3221225795	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_14.ao	8516.304	16168.48	-1.153	sleeping
+3221225797	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_10.ao	15222.83	10853.26	-1.823	sleeping
+3221225799	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_09.ao	14429.35	10961.96	-1.238	sleeping
+3221225803	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_14.ao	11527.17	14168.48	-1.153	sleeping
+3221225805	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones10.ao	13603.26	6603.261	-3.629	sleeping
+3221225807	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_11.ao	7440.217	3244.565	-2.567	sleeping
+3221225811	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_18.ao	12766.3	15103.26	-2.423	sleeping
+3221225817	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_13.ao	11396.74	6733.695	-3.36	sleeping
+3221225819	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones8.ao	10581.52	12114.13	-3.054	sleeping
+3221225821	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_04.ao	8190.217	16070.65	-3.641	sleeping
+3221225823	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_06.ao	7951.087	16440.22	-5.607	sleeping
+3221225825	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_07.ao	11820.65	4298.913	-1.311	sleeping
+3221225827	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_10.ao	6135.87	1831.522	-1.823	sleeping
+3221225829	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_07.ao	13146.74	7157.608	-1.311	sleeping
+3221225831	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones2.ao	9744.565	6711.957	-3.422	sleeping
+3221225833	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v03.ao	2640.584	1750	-115.39	sleeping
+3221225835	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v04.ao	6609.416	1750	-103.185	sleeping
+3221225837	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation05_01.ao	3339.6	2111.373	-165.443	sleeping
+3221225839	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	3350.185	2114.144	-48.174	sleeping
+3221225841	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	3092.912	1947.404	-78.258	sleeping
+3221225845	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	5830.386	1995.66	-45.28	sleeping
+3221225847	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	7000	2000	-499	sleeping
+3221225853	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	6604.705	2284.26	-216.007	sleeping
+3221225855	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	6418.632	2174.456	-24.033	sleeping
+3221225891	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v04.ao	11859.42	2750	-110.658	sleeping
+3221225913	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	11645.29	2965.74	-216.008	sleeping
+3221225915	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	11831.37	3075.544	-24.033	sleeping
+3221225929	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	7042.108	3273.201	-31.364	sleeping
+3221225961	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite13_01.ao	8381.934	3476.422	-109.948	sleeping
+3221225983	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	9040.967	3929.099	-114.978	sleeping
+3221225985	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8880.011	3822.339	-21.781	sleeping
+3221225991	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	10027.03	3874.225	-145.715	sleeping
+3221225993	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	10153.18	3814.536	-17.612	sleeping
+3221226021	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	10486.32	3891.091	-173.214	sleeping
+3221226027	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	11119.05	4127.662	-154.915	sleeping
+3221226029	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	11126.93	4151.068	-26.291	sleeping
+3221226031	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	11023.2	3957.892	-31.364	sleeping
+3221226097	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	11852.63	4383.081	-30.228	sleeping
+3221226099	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation04_01.ao	12531.76	4550.5	-119.698	sleeping
+3221226101	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	12634.91	4600.347	-40.481	sleeping
+3221226103	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	12426.11	4497.485	-30.926	sleeping
+3221226105	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	13053.26	4539.194	-217.616	sleeping
+3221226107	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	13088.25	4458.935	-32.563	sleeping
+3221226117	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation05_01.ao	6499.133	4810.082	-149.016	sleeping
+3221226123	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	6428.107	4587.405	-74.266	sleeping
+3221226147	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	10075.54	4918.632	-24.033	sleeping
+3221226149	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/CavePath/Effects/Ao/cave_dust.ao	11997.42	4999.802	-26.875	sleeping
+3221226151	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	12179.1	5040.967	-114.978	sleeping
+3221226153	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	12072.34	4880.011	-21.78	sleeping
+3221226177	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8873.067	5401.068	-26.291	sleeping
+3221226179	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8976.799	5207.892	-31.364	sleeping
+3221226217	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation01_01.ao	14078.15	5570.335	-212.363	sleeping
+3221226219	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	14085.45	5518.142	-20.869	sleeping
+3221226261	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation07_01.ao	10351.13	6094.519	-236.28	sleeping
+3221226263	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10292.94	6126.702	-159.726	sleeping
+3221226265	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation01_01.ao	11570.33	6078.148	-212.363	sleeping
+3221226267	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	11518.14	6085.446	-20.869	sleeping
+3221226269	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	12119.05	5872.338	-154.915	sleeping
+3221226271	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	12126.93	5848.932	-26.291	sleeping
+3221226273	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	12023.2	6042.108	-31.364	sleeping
+3221226275	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v02.ao	13089.42	6088.958	-105.168	sleeping
+3221226277	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	13404.53	6104.277	-56.725	sleeping
+3221226283	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/CavePath/Effects/Ao/cave_dust.ao	7002.584	6250.198	-26.875	sleeping
+3221226285	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	6820.901	6209.033	-114.978	sleeping
+3221226287	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	6927.661	6369.989	-21.781	sleeping
+3221226291	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation01_01.ao	10877.59	6267.577	-197.623	sleeping
+3221226293	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10855.95	6233.396	-42.784	sleeping
+3221226299	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation01_01.ao	14421.85	6320.335	-212.364	sleeping
+3221226301	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	14414.55	6268.142	-20.869	sleeping
+3221226303	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation01_01.ao	9179.665	6578.148	-212.363	sleeping
+3221226305	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	9231.858	6585.446	-20.869	sleeping
+3221226307	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation01_01.ao	9872.409	6482.423	-197.623	sleeping
+3221226309	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	9894.048	6516.604	-42.784	sleeping
+3221226313	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite08_01.ao	11152.87	6619.839	-121.34	sleeping
+3221226321	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	6500	6750	-249	sleeping
+3221226323	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite05_01.ao	6574.713	6653.209	-129.456	sleeping
+3221226325	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	6658.21	6757.547	-29.18	sleeping
+3221226327	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	7250	6750	-249	sleeping
+3221226329	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite13_01.ao	7131.934	6726.422	-109.948	sleeping
+3221226331	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation07_01.ao	8914.045	6634.846	-253.676	sleeping
+3221226333	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation07_01.ao	8605.049	6925.662	-280.831	sleeping
+3221226335	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	8897.934	6721.268	-20.252	sleeping
+3221226337	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation01_01.ao	10622.41	6732.423	-197.623	sleeping
+3221226339	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10644.05	6766.604	-42.784	sleeping
+3221226347	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	14502.37	6623.453	-154.694	sleeping
+3221226355	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	8040.967	7179.099	-114.978	sleeping
+3221226357	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	7880.011	7072.339	-21.78	sleeping
+3221226377	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/CavePath/Effects/Ao/cave_dust.ao	10250.2	7252.584	-26.875	sleeping
+3221226379	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	10209.03	7070.901	-114.978	sleeping
+3221226381	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10369.99	7177.661	-21.781	sleeping
+3221226405	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	8354.705	7465.74	-216.007	sleeping
+3221226407	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	8168.632	7575.544	-24.033	sleeping
+3221226411	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	11354.71	7534.26	-216.007	sleeping
+3221226413	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	11168.63	7424.456	-24.033	sleeping
+3221226469	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	15291.46	7934.948	-93.203	sleeping
+3221226625	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation04_01.ao	14531.76	10550.5	-119.698	sleeping
+3221226627	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	14634.91	10600.35	-40.481	sleeping
+3221226629	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	14426.11	10497.49	-30.926	sleeping
+3221226631	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation05_01.ao	15060.08	10500.87	-149.016	sleeping
+3221226633	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmiteSm05_01.ao	15128.89	10381.11	-161.71	sleeping
+3221226635	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	15059.02	10361.66	-146.671	sleeping
+3221226637	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	14837.41	10571.89	-74.267	sleeping
+3221226647	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	14119.05	11127.66	-154.915	sleeping
+3221226649	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	14126.93	11151.07	-26.291	sleeping
+3221226651	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	14023.2	10957.89	-31.364	sleeping
+3221226671	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v04.ao	10640.58	11750	-106.407	sleeping
+3221226673	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v02.ao	12859.42	11750	-126.61	sleeping
+3221226677	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	10013.68	11858.91	-173.214	sleeping
+3221226679	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	10039.81	11830.75	-124.729	sleeping
+3221226681	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	11628.74	11925.39	-171.545	sleeping
+3221226683	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite13_01.ao	11447.76	11910.74	-148.011	sleeping
+3221226685	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	11633.44	11852.1	-146.227	sleeping
+3221226687	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	12001.69	11970.93	-210.037	sleeping
+3221226689	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	11934.95	11958.54	-93.202	sleeping
+3221226695	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	14599.03	12028.34	-100.018	sleeping
+3221226699	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation09_01.ao	15219.86	12060.62	-150.844	sleeping
+3221226701	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	15159.4	11980.89	-37.085	sleeping
+3221226703	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite02_01.ao	15121.32	11967.68	-152.995	sleeping
+3221226705	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	9000	12250	-499	sleeping
+3221226723	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation02_01.ao	11119.21	12382.75	-192.62	sleeping
+3221226725	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	11064.85	12378.38	-68.297	sleeping
+3221226727	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	11358.91	12486.32	-173.214	sleeping
+3221226729	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	11330.75	12460.19	-124.729	sleeping
+3221226733	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation05_01.ao	12810.08	12499.13	-149.016	sleeping
+3221226735	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmiteSm05_01.ao	12878.89	12618.89	-161.71	sleeping
+3221226737	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	12809.02	12638.34	-146.671	sleeping
+3221226739	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	12587.41	12428.11	-74.267	sleeping
+3221226743	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation07_01.ao	14634.85	12335.96	-253.676	sleeping
+3221226745	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation07_01.ao	14925.66	12644.95	-280.831	sleeping
+3221226747	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	14721.27	12352.07	-20.252	sleeping
+3221226759	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	12079.64	12568.6	-91.644	sleeping
+3221226773	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	8181.4	12920.36	-91.644	sleeping
+3221226783	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation09_01.ao	11280.14	13060.62	-150.844	sleeping
+3221226785	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	11340.6	12980.89	-37.084	sleeping
+3221226787	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite02_01.ao	11378.68	12967.68	-152.995	sleeping
+3221226791	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	15470.93	13001.69	-210.037	sleeping
+3221226801	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	8500	13250	-499	sleeping
+3221226811	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	15000	13250	-249	sleeping
+3221226889	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	14750	14000	-499	sleeping
+3221226898	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	7748.312	14279.07	-210.039	sleeping
+3221226979	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	13365.52	14868.7	-148.374	sleeping
+3221226981	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	13181.41	15001.28	-26.047	sleeping
+3221226983	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	13384.83	14983.62	-153.815	sleeping
+3221226995	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	8119.054	15377.66	-154.915	sleeping
+3221226997	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8126.933	15401.07	-26.291	sleeping
+3221226999	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8023.201	15207.89	-31.364	sleeping
+3221227001	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation01_01.ao	8767.577	15377.59	-197.623	sleeping
+3221227003	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8733.396	15355.95	-42.784	sleeping
+3221227027	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation04_01.ao	9031.759	16050.5	-119.698	sleeping
+3221227029	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	9134.908	16100.35	-40.481	sleeping
+3221227031	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	8926.114	15997.49	-30.925	sleeping
+3221227033	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation05_01.ao	7750.867	16310.08	-149.016	sleeping
+3221227035	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmiteSm05_01.ao	7631.112	16378.89	-161.71	sleeping
+3221227037	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	7611.662	16309.02	-146.671	sleeping
+3221227039	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	7821.893	16087.41	-74.265	sleeping
+3221227043	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation01_01.ao	9421.852	16429.66	-212.363	sleeping
+3221227045	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	9414.554	16481.86	-20.869	sleeping
+3221227067	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite12_01.ao	9086.195	17307.78	-123.517	sleeping
+3221226899	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_02.ao	7668.632	14174.46	-24.033	sleeping
+3221225946	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	4210.191	3330.753	-124.728	awake
+3221225898	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	3900.967	2971.662	-100.019	awake
+3221225861	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v02.ao	4359.416	2250	-120.541	awake
+3221225922	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v02.ao	5609.416	3000	-111.984	awake
+3221225951	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmiteSm05_01.ao	5920.067	3340.309	-178.754	awake
+3221226004	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	5965.74	3895.295	-216.007	awake
+3221226049	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v04.ao	5750	4140.584	-106.004	awake
+3221225759	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_09.ao	5896.739	2385.87	-1.238	awake
+3221225944	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite11_01.ao	4236.319	3358.909	-173.214	awake
+3221225948	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v04.ao	5250	3359.416	-98.487	awake
+3221225953	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	5882.313	3425.94	-130.365	awake
+3221226041	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation06_01.ao	2670.053	4124.046	-150.362	awake
+3221225748	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_02.ao	3472.826	2331.522	-3.756	awake
+3221225859	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v02.ao	2750	2390.584	-126.162	awake
+3221225882	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/CliffRocks/Quarryrocks_v01.ao	3750	2640.584	-92.001	awake
+3221225899	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	4041.065	3088.249	-32.563	awake
+3221225945	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite08_01.ao	4406.683	3384.464	-131.742	awake
+3221225947	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	4384.845	3300.232	-158.54	awake
+3221225952	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite13_01.ao	5910.735	3447.76	-148.012	awake
+3221225954	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_03.ao	5852.103	3633.443	-146.227	awake
+3221226007	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	5958.541	3934.948	-93.202	awake
+3221226043	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	2663.383	4153.652	-83.302	awake
+13	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame	Metadata/Terrain/Doodads/Checkpoints/EzomyteCheckpointBaseless.ao	3918.478	3168.478	-91.256	awake
+3221225743	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_09.ao	4788.043	3570.652	-1.238	awake
+3221225753	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_07.ao	3646.739	2625	-1.311	awake
+3221225808	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_15.ao	5809.783	2744.565	-1.727	awake
+3221225897	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	3960.806	3053.262	-217.616	awake
+3221225950	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation03_01.ao	5925.389	3628.736	-171.544	awake
+3221226005	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite10_01.ao	5970.928	4001.688	-210.037	awake
+3221226042	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceFormation07_01.ao	2851.131	4344.519	-236.28	awake
+3221226044	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_01.ao	2792.936	4376.702	-159.726	awake
+3221226138	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Oriath/IceCistern/IceStalagmite/IceCisternStalagmite09_01.ao	4431.4	5079.642	-91.644	awake
+3221225486	Metadata/MiscellaneousObjects/Doodad_Distant_4	Metadata/Terrain/Islands/Tiles/CoralDungeon/WaterMesh.ao	4125	4875	136.719	awake
+3221225747	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_11.ao	4777.174	2255.435	-2.567	awake
+3221225751	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_12.ao	3592.391	3994.565	-1.934	awake
+3221225754	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_09.ao	3288.043	3875	-1.238	awake
+3221225800	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_02.ao	4135.87	3657.609	-3.756	awake
+3221225815	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_03.ao	3592.391	2505.435	-3.875	awake
+3221226137	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Desert/Quarry/light_off.ao	4250	5000	-499	awake
+3221226139	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Jungle/MudPiles/Algae01_04.ao	4452.541	5058.076	-20.181	awake
+3221225485	Metadata/MiscellaneousObjects/Doodad_Distant_4	Metadata/Terrain/Islands/Tiles/CoralDungeon/WaterMesh.ao	3125	3125	148.438	awake
+3221225541	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Water/WaterMesh_LowerPrison_3x3.ao	6875	4375	78.094	awake
+3221225744	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_14.ao	3451.087	3896.739	-1.153	awake
+3221225763	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_rocks_v02_18.ao	4516.304	4809.783	-2.423	awake
+3221225812	Metadata/MiscellaneousObjects/DoodadNoBlocking	Metadata/Terrain/Doodads/Leagues/Abyss/abysscave_stones5.ao	4733.696	3614.13	-9.107	awake
+44	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		7038.043	4331.521	-110.688	remembered
+48	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		7461.957	2114.13	-68.188	remembered
+49	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		7755.435	4885.87	-56.188	remembered
+45	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		8157.608	2722.826	-37.688	remembered
+47	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		8875	2733.696	-61.188	remembered
+60	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		7440.217	6331.521	-50.188	remembered
+46	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		9027.174	3418.478	-115.688	remembered
+62	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		10451.09	2744.565	-128.688	remembered
+56	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		8005.435	6505.435	-142.688	remembered
+57	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		6179.348	6951.087	-138.188	remembered
+64	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		11548.91	4918.478	-124.188	remembered
+61	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		11929.35	3896.739	-143.688	remembered
+86	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		12244.57	6809.783	-41.188	remembered
+63	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		12951.09	2972.826	-59.188	remembered
+77	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		10342.39	7635.87	-158.688	remembered
+84	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		12940.22	7766.304	-124.688	remembered
+88	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		10548.91	8461.956	-117.188	remembered
+59	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		8679.348	8505.435	-70.188	remembered
+85	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		11527.17	8885.869	-154.688	remembered
+87	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		13211.96	9233.695	-120.188	remembered
+23	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		14440.22	9788.043	-103.188	remembered
+21	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		15190.22	9309.782	-77.688	remembered
+51	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		15679.35	6711.957	-138.688	remembered
+20	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame		15831.52	8505.435	-91.256	remembered
+54	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		16461.96	6711.957	-99.188	remembered
+22	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		16788.04	9461.956	-103.688	remembered
+50	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		16483.7	5842.391	-105.688	remembered
+53	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		15320.65	5690.217	-142.188	remembered
+52	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		15581.52	4831.521	-136.688	remembered
+69	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		16505.43	12570.65	-59.188	remembered
+66	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		14505.43	13244.57	-107.688	remembered
+71	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		12331.52	13038.04	-104.688	remembered
+65	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		16668.48	13722.83	-144.688	remembered
+70	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		14331.52	13809.78	-59.188	remembered
+76	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		12885.87	13755.43	-97.188	remembered
+68	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		15853.26	14277.17	-24.188	remembered
+67	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		14951.09	15070.65	-83.188	remembered
+73	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		11418.48	15027.17	-74.688	remembered
+72	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		10722.83	14157.61	-138.688	remembered
+74	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		10733.7	14875	-51.188	remembered
+75	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		10114.13	13461.96	-37.188	remembered
+94	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		8918.479	13440.22	-134.188	remembered
+90	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		8744.565	14005.43	-146.688	remembered
+91	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		8298.913	12179.35	-23.188	remembered
+92	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		7396.739	12972.83	-97.188	remembered
+89	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		6581.521	13527.17	-112.688	remembered
+93	Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Objects/WispLight		6744.565	14679.35	-93.188	remembered
+24	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame_Boss		8722.826	18135.87	-91.256	remembered
+37	Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals		8918.479	18690.22	-25.389	remembered

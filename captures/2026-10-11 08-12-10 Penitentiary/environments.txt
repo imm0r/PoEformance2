@@ -1,0 +1,199 @@
+=== environments
+1295 files the area loaded, 0 of them tilesets
+
+=== .env Metadata/EnvironmentSettings/Maps/Penitentiary.env  (the area's own: its WorldAreas row's Environments row)
+{
+  "directional_light": {
+    "shadows_enabled": true,
+    "colour": [
+      0.19043,
+      0.19043,
+      0.19043
+    ],
+    "cam_extra_z": 1500.0,
+    "cam_min_offset": -1000.0,
+    "cam_max_offset": 1000.0,
+    "multiplier": 5.0,
+    "penumbra_radius": 5.0,
+    "penumbra_dist": 0.5,
+    "phi": 2.09436,
+    "theta": -0.12217
+  },
+  "player_light": {
+    "colour": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "intensity": 1.0
+  },
+  "environment_mapping": {
+    "diffuse_cube": "Art/2DArt/Cubemaps/ehingen_hillside_02_1k copy_diffuse.dds",
+    "specular_cube": "Art/2DArt/Cubemaps/ehingen_hillside_02_1k copy_specular.dds",
+    "direct_light_env_ratio": 0.0,
+    "env_brightness": 0.4,
+    "gi_additional_env_light": 0.0,
+    "hor_angle": 0.52359,
+    "vert_angle": 0.0
+  },
+  "screenspace_fog": {
+    "ssf_color": [
+      0.16421,
+      0.1833,
+      0.21762
+    ],
+    "ssf_color_alpha": 0.1,
+    "ssf_layer_count": 4.0,
+    "ssf_thickness": 20.0,
+    "ssf_turbulence": 0.0,
+    "ssf_disperse_radius": 1500.0,
+    "ssf_feathering": 0.4
+  },
+  "area": {
+    "dust_color": [
+      0.19045,
+      0.19045,
+      0.19045
+    ],
+    "ground_scale": 0.004,
+    "global_particle_effect": "Metadata/Particles/rainsparse.pet",
+    "player_environment_ao": "Metadata/Effects/weather_attachments/G3_1/weather_attachment.ao",
+    "wind_direction_angle": -1.0821,
+    "wind_intensity": 50.0
+  },
+  "clouds": {
+    "clouds_scale": 0.8,
+    "clouds_intensity": 1.0,
+    "clouds_midpoint": 0.70398,
+    "clouds_sharpness": 0.476,
+    "clouds_speed": 0.1,
+    "clouds_angle": -1.0821,
+    "clouds_fade_radius": 800.0,
+    "clouds_pre_fade": 0.1,
+    "clouds_post_fade": 0.15
+  },
+  "camera": {
+    "far_plane": 4500.0,
+    "near_plane": 200.0,
+    "exposure": 1.0
+  },
+  "post_transform": {
+    "texture": "Metadata/EnvironmentSettings/Gallows/5_2.env.post.dds"
+  },
+  "audio": {
+    "env_bank_name": "General_Environment.bank",
+    "env_event_name": "/Environment/Endgame/Maps/Penitentiary/Map_Penitentiary.env",
+    "music": "FourMap_Penitentiary",
+    "ambient_sound": "event:/Sound Effects/Ambient/4.0/Endgame/Maps/Penitentiary/MapPenitentiary",
+    "ambient_bank": "Amb7.bank",
+    "footstep_materials": [
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/g2_4_1/G_DuneSand.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/g2_4_1/G_DuneSand_2.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Models/Terrain/Maps/Penitentiary/Textures/Ground/G_MPNT_GravelMud01.mat",
+        "audio_id": "Gravel"
+      },
+      {
+        "material": "Art/Models/Terrain/Maps/Penitentiary/Textures/Ground/G_MPNT_GravelMud02.mat",
+        "audio_id": "Gravel"
+      },
+      {
+        "material": "Art/Models/Terrain/Maps/Penitentiary/Textures/Ground/G_MPNT_GravelMud03.mat",
+        "audio_id": "Gravel"
+      },
+      {
+        "material": "Art/Models/Terrain/Maps/Penitentiary/Textures/Ground/G_MPNT_GravelMudEdge01.mat",
+        "audio_id": "Gravel"
+      },
+      {
+        "material": "Art/Models/Terrain/Maps/Penitentiary/Textures/Ground/G_MPNT_GravelMudEdge02.mat",
+        "audio_id": "Mud2"
+      },
+      {
+        "material": "Art/Models/Terrain/Maps/Penitentiary/Textures/Ground/G_MPNT_GravelMudGrass01.mat",
+        "audio_id": "ShortGrass"
+      },
+      {
+        "material": "Art/Models/Terrain/Maps/Penitentiary/Textures/Ground/G_MPNT_GravelMudGrass02.mat",
+        "audio_id": "ShortGrass"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/G_RockySand.mat",
+        "audio_id": "G2_4_1_Stone"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/G_RockySand_2.mat",
+        "audio_id": "G2_4_1_Stone"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/G_RockySand_3.mat",
+        "audio_id": "G2_4_1_Stone"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/recolour/G_SandTiles1.mat",
+        "audio_id": "G2_4_1_Stone"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/recolour/G_SandTiles2.mat",
+        "audio_id": "G2_4_1_Stone"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/G_SmoothSand.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/recolour/G_SoilSandBlend1.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/recolour/G_SoilSandBlend2.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/recolour/G_SoilSandBlend3.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/g2_4_1/G_WavySand.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/G_WetSandTiles01.mat",
+        "audio_id": "G2_4_1_Stone"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/G_WetSandTiles02.mat",
+        "audio_id": "G2_4_1_Stone"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/SandBankc.mat",
+        "audio_id": "Sand"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/Slipfacec.mat",
+        "audio_id": "Sand"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/DryRuins/SlipfaceEdgec.mat",
+        "audio_id": "Sand"
+      },
+      {
+        "material": "Art/Textures/Environment/desert/Waypoints/Waypoints01DryRuinsc.mat",
+        "audio_id": "G2_4_1_Stone"
+      }
+    ],
+    "audio_environment_ao": "Metadata/Terrain/Tools/AudioTools/Endgame/Maps/Penitentiary/Map_PenitentiaryScatterer.ao"
+  },
+  "global_illumination": {
+    "thickness_angle": 100.0,
+    "gi_multiplier": 2.5
+  }
+}
+diffuse_cube Art/2DArt/Cubemaps/ehingen_hillside_02_1k copy_diffuse.dds: 32x32 · 6 levels · pixel format flags 0x4 · fourCC DX10 · DXGI format 95 (BC6H_UF16) · cube x1
+specular_cube Art/2DArt/Cubemaps/ehingen_hillside_02_1k copy_specular.dds: 512x512 · 10 levels · pixel format flags 0x4 · fourCC DX10 · DXGI format 95 (BC6H_UF16) · cube x1

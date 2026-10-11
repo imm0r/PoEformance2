@@ -1,0 +1,166 @@
+=== environments
+1204 files the area loaded, 1 of them tilesets
+--- loaded .tsi Metadata/Terrain/Maps/Cenotes/master.tsi
+
+=== .env Metadata/EnvironmentSettings/Maps/Cenotes.env  (the area's own: its WorldAreas row's Environments row)
+{
+  "directional_light": {
+    "shadows_enabled": true,
+    "colour": [
+      0.83552,
+      0.7724,
+      0.57402
+    ],
+    "cam_extra_z": 3000.0,
+    "cam_min_offset": -1100.0,
+    "cam_max_offset": 1000.0,
+    "multiplier": 5.0,
+    "penumbra_radius": 8.0,
+    "penumbra_dist": 0.3,
+    "phi": 2.47831,
+    "theta": -0.59341
+  },
+  "player_light": {
+    "colour": [
+      1.0,
+      0.96183,
+      0.83552
+    ]
+  },
+  "environment_mapping": {
+    "diffuse_cube": "Art/2DArt/Cubemaps/cenotev1_diffuse.dds",
+    "specular_cube": "Art/2DArt/Cubemaps/cenotev1_specular.dds",
+    "env_brightness": 0.5,
+    "gi_additional_env_light": 0.0,
+    "hor_angle": 3.14159
+  },
+  "screenspace_fog": {
+    "ssf_color": [
+      0.04174,
+      0.12003,
+      0.1483
+    ],
+    "ssf_color_alpha": 0.00999,
+    "ssf_layer_count": 6.0,
+    "ssf_thickness": 20.0,
+    "ssf_turbulence": 20.0,
+    "ssf_disperse_radius": 1000.0,
+    "ssf_feathering": 0.4
+  },
+  "area": {
+    "dust_color": [
+      0.31253,
+      0.22686,
+      0.1684
+    ],
+    "ground_scale": 0.004,
+    "player_environment_ao": "Metadata/Effects/weather_attachments/G4_7/weather_attachment.ao",
+    "wind_intensity": 100.0
+  },
+  "clouds": {
+    "clouds_scale": 0.633,
+    "clouds_intensity": 0.6,
+    "clouds_midpoint": 0.5,
+    "clouds_sharpness": 0.698,
+    "clouds_speed": 30.0,
+    "clouds_angle": 2.93899,
+    "clouds_fade_radius": 887.07202,
+    "clouds_pre_fade": 0.3,
+    "clouds_post_fade": 0.3
+  },
+  "water": {
+    "caustics_mult": 3.0,
+    "flow_foam": 2.0,
+    "flow_wait_init": true,
+    "open_water_color": [
+      0.03198,
+      0.32842,
+      0.35863
+    ],
+    "open_water_murkiness": 0.00437,
+    "reflectiveness": 0.05299,
+    "subsurface_scattering": 4.0
+  },
+  "camera": {
+    "far_plane": 4750.0,
+    "near_plane": 200.0,
+    "exposure": 1.0
+  },
+  "post_transform": {
+    "texture": "Metadata/EnvironmentSettings/Maps/Cenotes.env.post.dds"
+  },
+  "audio": {
+    "env_event_name": "/Environment/Endgame/Maps/Cenotes/Map_Cenotes.env",
+    "music": "FourMap_Cenotes",
+    "ambient_sound": "Audio/Sound Effects/Ambient/4.0/Endgame/Maps/Cenotes/MapCenotes",
+    "footstep_materials": [
+      {
+        "material": "Art/Models/Terrain/Islands/Tiles/BirdIsland/Textures/G_BRD_PackedDirt01.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Models/Terrain/Islands/Tiles/BirdIsland/Textures/G_BRD_PackedDirt02.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Models/Terrain/Islands/Tiles/BirdIsland/Textures/G_BRD_PackedDirt03.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Models/Terrain/Islands/Tiles/BirdIsland/Textures/G_BRD_PackedDirtBedrock01.mat",
+        "audio_id": "Rock"
+      },
+      {
+        "material": "Art/Models/Terrain/Woods/Tiles/HuntingGrounds/Textures/Ground/G_HTG_LawnUnkempt01.mat",
+        "audio_id": "ShortGrass"
+      },
+      {
+        "material": "Art/Models/Terrain/Woods/Tiles/HuntingGrounds/Textures/Ground/G_HTG_LawnUnkempt02.mat",
+        "audio_id": "ShortGrass"
+      },
+      {
+        "material": "Art/Models/Terrain/Woods/Tiles/HuntingGrounds/Textures/Ground/G_HTG_LawnUnkempt03.mat",
+        "audio_id": "LongGrass"
+      },
+      {
+        "material": "Art\\Models\\Terrain\\Woods\\Tiles\\HuntingGrounds\\Textures\\Ground\\G_HTG_LawnUnkemptDirt01.mat",
+        "audio_id": "Dirt"
+      },
+      {
+        "material": "Art\\Models\\Terrain\\Woods\\Tiles\\HuntingGrounds\\Textures\\Ground\\G_HTG_LawnUnkemptDirt02.mat",
+        "audio_id": "Dirt"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Textures/G_JungleMud01.mat",
+        "audio_id": "Mud2"
+      },
+      {
+        "material": "Art\\Models\\Terrain\\Maps\\Cenotes\\Ground\\G_MCNT_PackedDirtBedrock01.mat",
+        "audio_id": "Stone"
+      },
+      {
+        "material": "Art\\Models\\Terrain\\Maps\\Cenotes\\Ground\\G_MCNT_PackedDirtBedrock02.mat",
+        "audio_id": "Stone"
+      },
+      {
+        "material": "Art/Models/Terrain/Islands/Tiles/TropicalIsland/Textures/Ground/G_TRO_DirtMossy01.mat",
+        "audio_id": "Dirt"
+      },
+      {
+        "material": "Art/Models/Terrain/Islands/Tiles/TropicalIsland/Textures/Ground/G_TRO_DirtMossy02.mat",
+        "audio_id": "Dirt"
+      },
+      {
+        "material": "Art/Models/Terrain/Islands/Tiles/TropicalIsland/Textures/Ground/G_TRO_DirtMossy03.mat",
+        "audio_id": "Dirt"
+      }
+    ],
+    "audio_environment_ao": "Metadata/Terrain/Tools/AudioTools/Endgame/Maps/Cenotes/Map_CenotesScatterer.ao"
+  },
+  "global_illumination": {
+    "thickness_angle": 120.0,
+    "gi_multiplier": 2.0
+  }
+}
+diffuse_cube Art/2DArt/Cubemaps/cenotev1_diffuse.dds: 32x32 · 6 levels · pixel format flags 0x4 · fourCC DX10 · DXGI format 95 (BC6H_UF16) · cube x1
+specular_cube Art/2DArt/Cubemaps/cenotev1_specular.dds: 512x512 · 10 levels · pixel format flags 0x4 · fourCC DX10 · DXGI format 95 (BC6H_UF16) · cube x1

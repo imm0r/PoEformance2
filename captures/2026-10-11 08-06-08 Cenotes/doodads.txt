@@ -1,0 +1,48 @@
+doodads: 5 entities stand where the rooms name a doodad, on 4 paths - sleeping map 10755 of 10755 walked, awake 203, 10958 with a path, read in 292 ms, 3 remembered from the bubble since
+cliff_smooth_overlay_bend_01: its doodad lines name no stub
+unwalkable_ledge_overlay_bend_01: its doodad lines name no stub
+unwalkable_ledge_overlay_cc_01: its doodad lines name no stub
+unwalkable_ledge_overlay_st_01: its doodad lines name no stub
+rooms_2_01: its doodad lines name no stub
+rooms_2_02: its doodad lines name no stub
+rooms_3_01: its doodad lines name no stub
+rooms_3_02: its doodad lines name no stub
+rooms_3_03: its doodad lines name no stub
+rooms_4_01: its doodad lines name no stub
+rooms_4_02: its doodad lines name no stub
+rooms_5_01: its doodad lines name no stub
+rooms_5_02: 3 of its 3 doodad lines name a path found in the area, 1 such entities over 1 paths
+rooms_6_01: its doodad lines name no stub
+rooms_6_02: its doodad lines name no stub
+rooms_6_03: its doodad lines name no stub
+rooms_7_01: its doodad lines name no stub
+rooms_7_02: its doodad lines name no stub
+rooms_8_01: its doodad lines name no stub
+rooms_8_02: its doodad lines name no stub
+rooms_8_03: its doodad lines name no stub
+rooms_8_04: its doodad lines name no stub
+rooms_8_05: its doodad lines name no stub
+small_cnr_01: its doodad lines name no stub
+small_open_01: its doodad lines name no stub
+boss_01: 2 of its 15 doodad lines name a path found in the area, 2 such entities over 8 paths
+boss_02: 2 of its 15 doodad lines name a path found in the area, 2 such entities over 8 paths
+checkpoint_5open_01: 1 of its 1 doodad lines name a path found in the area, 2 such entities over 1 paths
+checkpoint_6open_01: 1 of its 1 doodad lines name a path found in the area, 2 such entities over 1 paths
+entrance_01: 1 of its 5 doodad lines name a path found in the area, 2 such entities over 3 paths
+forced_rare_01: 1 of its 1 doodad lines name a path found in the area, 2 such entities over 1 paths
+void_fill_01: its doodad lines name no stub
+void_fill_02: its doodad lines name no stub
+void_fill_03: its doodad lines name no stub
+Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame: 2 entities, 0 asleep
+Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals: 1 entities, 0 asleep
+Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame_Boss: 1 entities, 0 asleep
+Metadata/MiscellaneousObjects/Doodad: 1 entities, 1 asleep
+found nowhere: Metadata/MiscellaneousObjects/BossArenaBlocker, Metadata/MiscellaneousObjects/BossArenaController, Metadata/MiscellaneousObjects/BossLeagueContentMarker, Metadata/MiscellaneousObjects/BossLeagueContentMarkerMain, Metadata/MiscellaneousObjects/BossLeaguePrecursorBeacon, Metadata/MiscellaneousObjects/EntranceLeagueContentMarker, Metadata/MiscellaneousObjects/MapReturnPortal, Metadata/Terrain/Gallows/Act3/3_10/Objects/OwlBossArenaMiddle
+
+5 sightings; position in world units, z the game's way up
+id	path	model	x	y	z	map
+3221236413	Metadata/MiscellaneousObjects/Doodad	Metadata/Terrain/Doodads/Mtx/equip_preview_backdrop_act3.ao	0	0	0	sleeping
+15	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame	Metadata/Terrain/Doodads/Checkpoints/VaalCheckpoint.ao	8364.13	5994.565	-370.116	awake
+34	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame		6896.739	18320.65	-620.116	remembered
+19	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame_Boss		11777.17	21222.83	-370.116	remembered
+21	Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals		11983.7	21907.61	-494.139	remembered

@@ -1,0 +1,13 @@
+1 monsters among 18 entities, read fresh inside the recording with every switch on, nearest the player first; distance and position in world units
+mods are the game's own ids off ObjectMagicProperties, named where its Mods table names them; buffs carry their clocks; targetable is the game's own byte
+a marked place within 100 of a monster is listed under it - an essence prison stands on its monster and carries the icon the monster does not
+
+### 7122.8  Unique The Black Crow  (Metadata/Monsters/CrowBell/CrowBellBossMap_@70)  id 145  at 0x55E31871D80
+  position 13972.8 8983.7 -535.9   life 808230/808230 (100%)   targetable yes   hidden yes   friendly no   effect no
+  mods: MonsterUnique, MonsterUnique1, MonsterUnique2, MonsterUnique3, MonsterUnique4, MonsterUnique5, MonsterUnique6, MonsterUnique7, MonsterUnique8, MonsterUnique9, MonsterUnique10, MonsterUnique11, MonsterUnique12, MonsterUnique13, MonsterUnique14, MonsterUniqueT2Boss
+  buffs: hidden_monster (permanent) x1
+
+=== 2 marked places - every entity the game gives a map icon, nearest the player first
+distance	icon	present	id	address	x	y	z	path	name
+186.1	Portal	yes	493	0x55F0BF9A000	8179.3	4625	-416.9	Metadata/Effects/Microtransactions/Town_Portals/RustKingPortal/RustKingPortal	Canal Hideout
+481.3	CheckpointNotActive	yes	21	0x55F0BF9AA00	8407.6	5244.6	-340.7	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame	Checkpoint

@@ -1,0 +1,38 @@
+capture  2026-10-11 07:44:13 local, PoEformance v0.1.179 · 5dc98b8
+area     Blooming Field (MapBloomingField), act 10, level 70, hash 0xDDEA0546, state InGame
+light    Metadata/EnvironmentSettings/Maps/BloomingField.env
+screen   game client at 0, 0, 3440 x 1440
+player   world 8201.087 4809.783 -337.825, terrain height -250, level 96
+         grid cell 754, 442, tile 32, 19
+         the grid's height there -250, the tile's level -250
+tile     Metadata/Terrain/Woods/Cliff/Brambles/CvSS_01.tdt, laid 6, piece 2, 1
+camera   1.105 1.983 0.497 0.467 -1.105 1.983 0.497 0.467 0 -2.462 0.8 0.751 -3746.306 -26258.56 -4152.995 -3701.298
+terrain  1587 x 1863 cells, 69 x 81 tiles
+
+=== rooms around the player
+(none laid within 3 tiles)
+
+=== what this capture holds
+  game.png  3440 x 1440, the game alone, the overlay hidden for 172 ms
+  overlay.png  3440 x 1440, the game with the overlay, as the key went down
+  entities.txt  8 entities, nearest first
+  loaded-files.txt  1382 files
+  environments.txt  the area's environment (Metadata/EnvironmentSettings/Maps/BloomingField.env) and those of 0 rooms
+  room-files.txt  53 room files the area may lay - the loaded list's and every room of the sets its files and the install's masters name
+  tile-identities.txt  62 tile files laid in the area, each as a room's slot asks about it - tab-separated, or why it did not read
+  slot-candidates.txt  53 rooms of the area's set against 245 tiles its tilesets list - 1 master, lists Metadata/Terrain/Maps/BloomingField/tiles.tst
+  tileset-lists.txt  1 tile list of 1 master, 303 tile lines - each list whole: an optional weight, the tile, then the words after it
+  rooms.txt  0 rooms within 3 tiles, their doodads' lights and the pieces attached to them, and the file of each room the player stands in
+  rooms-arranged.txt  not written: the rooms stand by their doodads - see rooms-placed.txt
+  doodads.txt  doodads: 156 entities stand where the rooms name a doodad, on 3 paths - sleeping map 273 of 273 walked, awake 21, 294 with a path, read in 17 ms
+  rooms-placed.txt  rooms: 1 placed by their doodads at 1 places, 2 by their tiles at 2 places, 51 with no place
+  room-pick.txt  not written: nothing there when the key went down
+  routes.txt  not written: nothing there when the key went down
+  scene-light.txt  not written: nothing there when the key went down
+  model-probe.txt  not written: nothing there when the key went down
+  dissector.txt  not written: nothing there when the key went down
+  atlas-log.txt  not written: nothing there when the key went down
+  memory.rec  674 KB: the overlay's own reads for 90 reader ticks and one pass reading the world with every switch on, the loaded files, both entity maps with every named entity's model, every monster's mods, the raw bytes of the roots, one hop beyond them and the components around you from nothing - replay with --replay; memory.txt says what the pass read where
+  monsters.txt  written by the pass inside the recording - memory.txt says what it holds
+  every part of the catalogue was on
+  2026-10-11 07-44-13 Blooming Field.zip  beside this folder: every file here, packed to send

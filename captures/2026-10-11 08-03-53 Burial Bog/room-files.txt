@@ -1,0 +1,1560 @@
+25 room files the area may lay - the loaded list's and every room of the sets its files and the install's masters name
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Overlays/sand_overlay_cv2.arm
+version 35
+3
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+3 0
+2 2
+"tile_overlay"
+1 1
+k 6 6 2 2 0 0 4 18 13 18 18 18 18 18 1 3 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 6 6 2 2 0 0 4 18 13 18 18 18 18 18 1 3 1 1 0 0 0 0 0 0 n n n n n
+n n n n n n
+n n n n n n
+n n n n n n
+n n n n n n
+n n n n n n
+77 94 0 -2.6268 -0.065229 0.00894035 -0.96509 0.253509 1 0 1 150.625 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_08.ao" "Metadata/MiscellaneousObjects/Doodad"
+93 88 1 1012.88 959.307 0.40472 0.240167 -0.0492744 0.194848 0.949698 0 0 1 157.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/DoubleTomb_02.ao" "Metadata/MiscellaneousObjects/Doodad"
+73 82 1 798.723 892.344 -2.22228 -0.0959098 0.133382 -0.878944 0.447737 1 0 1 154.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_01.ao" "Metadata/MiscellaneousObjects/Doodad"
+42 67 1 463.885 738.598 -2.60047 0.10791 0.0715896 -0.95771 0.256947 1 0 1 143.75 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad"
+100 105 1 1097.82 1145.82 0.103755 -0.00624232 -0.120211 0.0514771 0.991393 0 1 1 110 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad"
+53 81 1 583.289 881.902 2.84459 0 0 0.988994 0.147956 0 0 1 207.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_11.ao" "Metadata/MiscellaneousObjects/Doodad"
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Overlays/sand_overlay_end1.arm
+version 35
+2
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_bridge_virtual.et"
+3 0
+1 2
+"tile_overlay"
+1 1
+k 3 6 0 2 0 0 9 9 4 13 9 9 18 18 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 3 6 0 2 0 0 9 9 4 13 9 9 18 18 1 1 1 1 0 0 0 0 0 0 n n
+n n n
+n n n
+n n n
+n n n
+n n n
+48 101 0 1.84811 -0.178396 0.0222958 0.794836 0.57958 0 0 1 160 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_07.ao" "Metadata/MiscellaneousObjects/Doodad"
+54 47 0 -0.479766 0 0 -0.237589 0.971366 1 0 1 135.938 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardEdgeStack_02.ao" "Metadata/MiscellaneousObjects/Doodad"
+48 88 0 -2.53517 0 0 -0.954383 0.298585 1 0 1 115.313 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardCluster_06.ao" "Metadata/MiscellaneousObjects/Doodad"
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Overlays/sand_overlay_st1.arm
+version 36
+3
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+3 0
+1 2
+"tile_overlay"
+1 1
+k 3 6 0 2 0 2 9 9 13 18 9 9 13 18 1 1 3 3 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 3 6 0 2 0 2 9 9 13 18 9 9 13 18 1 1 3 3 0 0 0 0 0 0 n n
+n n n
+n n n
+n n n
+n n n
+n n n
+44 85 0 -1.3529 0.0174727 0.0340729 -0.625144 0.77957 0 0 1 125.938 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeCluster_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+41 78 0 -0.92418 0 0 -0.44582 0.895123 1 0 1 100.938 1 "Metadata/Terrain/Doodads/Woods/Graveyard/BytomHeadStones04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+23 62 0 0.571737 0.0881123 0.133906 0.285308 0.944936 1 0 1 152.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/ExquisiteTomb04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+10 50 0 3.00643 -0.013183 -0.181925 0.980653 0.0710576 0 0 1 160 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Overlays/sand_overlay_st2.arm
+version 35
+3
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+3 0
+1 2
+"tile_overlay"
+1 1
+k 3 6 2 0 2 0 4 9 18 18 4 9 18 18 1 3 3 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 3 6 2 0 2 0 4 9 18 18 4 9 18 18 1 3 3 1 0 0 0 0 0 0 n n
+n n n
+n n n
+n n n
+n n n
+n n n
+30 69 0 -2.44378 -0.214182 0.0752722 -0.915407 0.332401 0 0 1 139.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/DoubleTomb_03.ao" "Metadata/MiscellaneousObjects/Doodad"
+22 86 0 -0.369478 -0.0138112 0.168796 -0.178107 0.969327 0 0 1 323.438 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveEdge01.ao" "Metadata/MiscellaneousObjects/Doodad"
+34 119 0 0.849063 0 0 0.411894 0.911232 0 0 1 133.125 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardLens_03.ao" "Metadata/MiscellaneousObjects/Doodad"
+34 109 0 1.57277 0 0 0.707803 0.70641 1 0 1 153.125 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardLens_02.ao" "Metadata/MiscellaneousObjects/Doodad"
+36 97 0 -1.27177 -0.275451 0.218871 -0.582337 0.732875 1 0 1 138.125 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardRow_04.ao" "Metadata/MiscellaneousObjects/Doodad"
+27 17 0 -2.42869 -0.0341967 0.0905395 -0.931105 0.351677 0 0 1 152.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad"
+25 37 0 -0.965551 -0.197174 0.109614 -0.473363 0.85149 1 0 1 157.813 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad"
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/boss_01.arm
+version 36
+5
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"forcedblank"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+"map_boss"
+1 0
+k 19 19 0 5 0 0 57 57 57 57 57 57 57 57 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+5 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+177 183 2.3562 "mapboss"
+-1
+-1
+-1
+-1
+331 329 9.53674e-07 "checkpoint"
+-1
+-1
+""
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 4 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 4 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 4 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 4 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 4 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 4 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 4 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 4 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 4 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 0 n n k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 1 3 1 3 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 6 3 2 2 2 2 4 18 4 9 13 18 4 9 3 1 3 1 0 0 0 0 0 0 n n n n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n n n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n n n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 6 3 2 2 0 0 4 18 4 9 18 18 9 9 1 3 1 1 0 0 0 0 0 0 n n n n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+158 140 0 0.802851 0 0 0.390731 0.920505 0 0 0 1 "Metadata/Terrain/Doodads/Tools/invisible_blocker.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+305 329 0 0.309636 0 0 0.1542 0.98804 1 0 1 95.9375 1 "Metadata/Terrain/Doodads/Desert/Gates/DeadTrees/Ruinedtree_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+152 310 0 0.583075 0 0 0.287425 0.957803 1 0 1 135.938 1 "Metadata/Terrain/Doodads/Desert/Gates/DeadTrees/Ruinedtree_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+341 142 0 1.5219 0 0 0.689611 0.72418 0 0 1 115.938 1 "Metadata/Terrain/Doodads/Desert/Gates/DeadTrees/Ruinedtree_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+285 373 0 -0.719314 0 0 -0.351953 0.936018 1 0 1 115.938 1 "Metadata/Terrain/Doodads/Desert/Gates/DeadTrees/Ruinedtree_set.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+327 288 0 -1.42994 0 0 -0.655595 0.755113 1 0 1 115.938 1 "Metadata/Terrain/Doodads/Desert/Gates/DeadTrees/Ruinedtree_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+184 116 0 2.95532 0.065019 0.204943 0.970652 0.10773 1 0 1 184.812 1 "Metadata/Terrain/Doodads/Desert/Gates/DeadTrees/Ruinedtree_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+141 250 0 -1.44599 0 0 -0.661632 0.749829 0 0 1 146.938 1 "Metadata/Terrain/Doodads/Desert/Gates/DeadTrees/Ruinedtree_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+357 286 0 -1.38848 -0.126451 0.0093252 -0.640842 0.757129 0 0 1 135.938 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/ExquisiteTomb03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+132 217 0 3.13824 -0.0508182 -0.0412865 0.997847 0.00377432 0 0 0 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Graveyard_MausoleumTombs_02.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+217 150 0 2.74603 0.00228373 0.0302523 0.980007 0.196636 0 0 1 114.375 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+220 298 0 -1.68687 -0.0640226 0.0941171 -0.740023 0.662879 0 0 0 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeCluster_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+135 184 0 -0.0353474 0 0 -0.0176728 0.999844 1 0 0 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeCluster_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+91 303 0 1.57114 0 0 0.707229 0.706985 0 0 1 123.125 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeCluster_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+89 326 0 0.421043 0 0 0.20897 0.977922 0 0 1 118.75 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeCluster_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+103 345 0 2.28882 -0.0513683 0.0232357 0.909669 0.41149 1 0 1 128.125 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeCluster_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+136 333 0 2.24163 0 0 0.900456 0.434947 0 0 1 138.125 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeRow_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+141 336 0 -1.36506 0.139571 -0.11498 -0.625351 0.759102 0 0 1 168.75 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+302 224 0 0.295312 -0.04086 -0.0924491 0.148964 0.983663 1 0 0 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeCluster_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+297 253 0 2.43657 -0.0302665 -0.0189677 0.93782 0.345279 0 0 0 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/DoubleTomb_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+308 186 0 1.29085 -0.0258489 -0.0343256 0.600982 0.798107 0 0 0 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/DoubleTomb_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+311 71 0 -0.523365 -0.0443161 0.0315272 -0.259728 0.964149 0 0 1 186.25 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+367 223 0 -1.4633 -0.0636353 0.0155149 -0.668152 0.741136 0 0 1 230 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+249 363 0 -1.57159 0.00587986 0.0606344 -0.704782 0.706804 0 0 1 200 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+281 147 0 -0.862839 -0.0629941 -0.128706 -0.404592 0.903201 0 0 1 199.375 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_04.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+136 146 0 0.545754 -0.0196047 0.0361396 0.268461 0.962413 0 0 0 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+79 254 0 -0.872891 -0.138774 0.0195148 -0.426744 0.893449 0 0 1 290 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+154 377 0 0.974355 -0.000791103 -0.0339632 0.467455 0.883364 0 0 1 205 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+125 271 0 2.22923 0.0472434 0.0948768 0.89027 0.442929 0 0 1 181.875 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+138 296 0 -1.94059 0 0 -0.825051 0.565058 0 0 0 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeCluster_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+129 291 0 2.3703 0 0 0.926556 0.376157 0 0 0 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeRow_04.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+164 292 0 -1.79127 0 0 -0.780605 0.625025 1 0 1 129.375 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeCluster_01.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+123 312 0 -0.239724 0 0 -0.119575 0.992825 0 0 0 4.35 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_Hex_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+252 122 0 -2.86318 -0.0126601 -0.102299 0.985027 -0.13819 1 0 1 184.812 1 "Metadata/Terrain/Doodads/Desert/Gates/DeadTrees/Ruinedtree_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+186 324 0 0.271182 0 0 0.135176 0.990822 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+251 301 0 -0.377416 0 -0 -0.18759 0.982247 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+319 153 0 -2.10862 0 0 0.86956 -0.493827 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+326 209 0 -1.61742 0 -0 -0.723398 0.690431 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+272 135 0 -2.53026 0 0 0.953647 -0.300927 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+246 135 0 -2.78525 0 0 0.984169 -0.177232 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+237 111 0 -2.94584 0 0 0.995214 -0.0977197 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+189 137 0 2.79838 0 0 0.985312 0.170764 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+166 115 0 2.6699 0 0 0.972317 0.233666 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+152 120 0 2.54035 0 0 0.955153 0.296113 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+157 141 0 2.458 0 0 0.942155 0.335178 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+174 141 0 2.61445 0 0 0.965466 0.260529 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+150 154 0 2.30534 0 0 0.913851 0.40605 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+138 168 0 2.10156 0 0 0.867811 0.496894 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+116 169 0 1.99247 0 0 0.839431 0.543466 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+110 182 0 1.86346 0 0 0.802654 0.596445 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+115 201 0 1.69915 0 0 0.750999 0.660303 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+114 235 0 1.36982 0 0 0.632602 0.774477 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+200 322 0 0.15224 0 0 0.0760466 0.997104 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+218 322 0 -0.0134034 0 -0 -0.00670165 0.999978 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+232 321 0 -0.143508 0 -0 -0.0716926 0.997427 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+249 313 0 -0.317028 0 -0 -0.157851 0.987463 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+256 322 0 -0.350507 0 -0 -0.174358 0.984682 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+313 245 0 -1.26081 0 -0 -0.58947 0.80779 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+318 168 0 -1.99738 0 -0 -0.840763 0.541403 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+218 210 0 0.104917 0.0388632 0.083179 0.0551527 0.994248 0 0 1 144.938 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Ustron02.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+214 219 0 0.979631 0 0 0.470463 0.88242 0 0 0 0.55 "Metadata/Terrain/Doodads/Jungle/MudPiles/MudPileLarge_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+186 305 0 -0.0998279 0 0 -0.0498932 0.998755 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+182 338 0 -0.0998279 0 0 -0.0498932 0.998755 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+110 249 0 0.615221 0 0 0.302782 0.95306 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+110 228 0 2.04334 0 0 0.85298 0.521944 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+93 230 0 1.84263 0 0 0.796398 0.604773 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Monster_01.ao" "Metadata/Monsters/BogZombie/BogZombieEmitter" 0
+228 217 0 -3.13479 -0.0217696 -0.0283182 0.999358 -0.00278363 0 0 1 140.938 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/StoneCoffin_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+206 212 0 -2.89601 -0.0238846 -0.0767682 0.989396 -0.120962 0 0 1 140.938 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/StoneCoffin_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+210 228 0 2.37351 -0.0582069 -0.0554602 0.923323 0.375514 0 0 1 105.938 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+221 229 0 2.79382 0.0358211 0.162972 0.969343 0.180364 0 0 1 135.938 1 "Metadata/Terrain/Doodads/Woods/Graveyard/BytomHeadStones03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+229 229 0 1.53059 0.206638 0.198099 0.666294 0.688556 0 0 1 205.938 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Cieszyn_Clean_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+217 219 0 -0.0173607 0.025842 -0.00843611 -0.00890026 0.999591 0 0 1 105.938 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveEdge08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+220 223 0 1.55792 0 0 0.702539 0.711645 0 0 0 0.55 "Metadata/Terrain/Doodads/Jungle/MudPiles/MudPileLarge_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+215 208 0 0.979631 0 0 0.470463 0.88242 0 0 0 0.3 "Metadata/Terrain/Doodads/Jungle/MudPiles/MudPileLarge_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+218 218 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_1_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+315 330 0 1.62397 0 0 0.725654 0.68806 0 0 1 93.75 1 "Metadata/Terrain/Doodads/Checkpoints/unique/VaalCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame_Boss" 0
+272 297 1 2960.72 3230.84 2.44088 0 0 0.93925 0.343234 0 1 0 1 "Metadata/Effects/Environment/act1/tutorial/twilight_strand/force_wall/force_wall_extra_width.ao" "Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals" 0
+299 269 1 3259.9 2931.75 2.27023 0 0 0.906583 0.422027 0 1 0 1 "Metadata/Effects/Environment/act1/tutorial/twilight_strand/force_wall/force_wall_extra_width.ao" "Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals" 0
+292 282 1 3178.44 3072.99 0.785397 0 0 0.382683 0.92388 0 0 1 0 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+296 278 1 3226.58 3026.44 0.785397 0 0 0.382683 0.92388 0 0 1 0 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+288 286 1 3132.84 3118.38 0.785397 0 0 0.382683 0.92388 0 0 1 0 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+283 291 1 3085.88 3163.14 0.785397 0 0 0.382683 0.92388 0 0 1 0 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+279 295 1 3036.16 3211 0.785397 0 0 0.382683 0.92388 0 0 1 0 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+275 299 1 2989.34 3257.73 0.785397 0 0 0.382683 0.92388 0 0 1 0 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+236 235 1 2567.83 2561.53 2.3562 0 0 0.923881 0.382679 0 0 1 7.8125 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaController" 0
+301 274 1 3273.29 2980.12 0.785397 0 0 0.382683 0.92388 0 0 1 0 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+304 270 1 3314.92 2938.2 0.785397 0 0 0.382683 0.92388 0 0 1 0 1 "Metadata/Terrain/Doodads/Tools/marker4.ao" "Metadata/MiscellaneousObjects/BossArenaBlocker" 0
+207 184 1 2254.07 2000.46 -3.07178 0 0 0.999391 -0.0348995 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarkerMain" 0
+183 252 1 1998.63 2749.04 0.798631 0 0 0.388788 0.921327 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+230 261 1 2506.04 2844.27 0.605169 0 0 0.297988 0.95457 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+261 204 1 2844.18 2225.63 -2.54162 0 0 0.955341 -0.295507 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+249 182 1 2715.22 1985 -2.82665 0 0 0.987627 -0.156823 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+187 179 1 2041.77 1950.51 0.0449178 0 0 0.022457 0.999748 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Construct_01.ao" "Metadata/MiscellaneousObjects/BossLeaguePrecursorBeacon" 0
+-1
+-1
+-1
+0
+"hide_teleports" 127 143 290 290 "Metadata/MiscellaneousObjects/SectorDisableInstantTeleports" "" 0
+"no_movement_skills" 292 141 297 280 "" "" 0
+"no_movement_skills" 136 292 281 297 "" "" 0
+"no_critters" 144 139 300 301 "" "" 0
+"boss_sector" 142 147 283 298 "" "" 0
+"boss_sector" 283 147 297 284 "" "" 0
+"no_movement_skills" 281 286 285 297 "" "" 0
+"no_movement_skills" 287 280 297 284 "" "" 0
+"no_movement_skills" 281 286 291 290 "" "" 0
+"no_movement_skills" 287 280 291 290 "" "" 0
+"boss_sector" 283 284 290 291 "" "" 0
+"boss_sector" 297 240 306 277 "" "" 0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/checkpoint_cnr_01.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+"checkpoint"
+1 1
+k 10 10 4 4 0 0 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+4 0 0
+0 0 0
+0 0 0
+184 111 0 ""
+127 55 0 ""
+112 25 0 ""
+-1
+102 46 0 ""
+173 132 0 ""
+-1
+-1
+-1
+157 86 5.49779 "checkpoint"
+-1
+-1
+""
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 3 1 3 1 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+168 70 0 2.73786 -0.145896 0.0286382 0.970368 0.190473 1 0 1 168.438 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+79 138 0 2.54113 0.165053 0.0561486 0.940386 0.292026 0 0 1 179.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+181 78 0 -3.02916 -0.00949406 0.160112 0.985322 -0.0584342 1 0 1 142.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+156 125 0 -0.147953 -0.148058 0.0114727 -0.0764029 0.985956 1 0 0 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+75 152 0 1.97113 -0.0663527 0.0437514 0.832208 0.548738 0 0 1 154.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+110 86 0 0.271787 0.214845 0.032315 0.145164 0.965259 1 0 1 142.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+156 165 0 -0.925415 0.0624957 0.0167499 -0.446171 0.892606 0 0 1 187.188 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+128 108 0 -3.14158 0.03263 -0.0310844 0.998984 -0.0010213 1 0 1 180 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+91 86 0 -1.0284 0.0691583 0.0602737 -0.488312 0.867834 0 0 0 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+74 72 0 -0.603484 0.0652806 0.0237015 -0.296252 0.952581 0 0 1 207.5 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+146 92 1 1593.39 1009.19 0.576742 0 0 0.284391 0.958708 0 0 1 93.75 1 "Metadata/Terrain/Doodads/Checkpoints/VaalCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+148 100 0 -0 0 0 0 1 1 0 1 108.75 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/MausoleumStatue_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+138 91 0 1.3172 0 0 0.612012 0.790848 1 0 1 128.75 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/MausoleumStatue_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/checkpoint_st_01.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+"checkpoint"
+1 1
+k 10 10 4 0 4 0 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+0 0 0
+4 0 0
+0 0 0
+105 73 0 ""
+185 107 0 ""
+196 171 0 ""
+140 124 0 ""
+173 196 0 ""
+129 33 0 ""
+-1
+94 65 0 ""
+204 155 0 ""
+-1
+-1
+-1
+102 114 2.38419e-06 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 3 3 3 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+170 76 0 -1.04299 -0.083885 0.221173 -0.476212 0.846917 0 0 1 179.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+72 127 0 -0.861119 -0.186745 -0.0540061 -0.414551 0.88902 1 0 1 137.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+182 61 0 -2.0594 -0.209795 0.161882 -0.822155 0.503827 1 0 1 147.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+162 63 0 0.956166 -0.172844 0.0620349 0.456267 0.870688 0 0 1 172.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+76 56 0 -2.85438 -0.124871 -0.0175034 0.982413 -0.137716 0 0 1 142.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+40 98 0 -0.105806 -0.00190289 0.0358403 -0.0528446 0.997958 0 0 1 257.188 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+38 73 0 0.0120548 -0.0413031 0.000244141 0.00602241 0.999129 0 0 1 185 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+48 130 0 -0.238021 0.009709 -0.00128028 -0.118747 0.992876 0 0 1 185 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+67 138 0 -2.42889 0.0944819 0.111033 0.929546 -0.338658 1 0 1 237.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+64 119 0 -2.52905 0.100085 0.10601 0.945781 -0.290247 1 0 1 177.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+88 115 1 961.817 1252.33 1.62394 0 0 0.725644 0.68807 0 0 1 98.75 1 "Metadata/Terrain/Doodads/Checkpoints/VaalCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/checkpoint_tri_01.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+"checkpoint"
+1 1
+k 10 10 4 0 4 4 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+0 0 0
+4 0 0
+4 0 0
+64 72 4.71239 ""
+39 147 0 ""
+108 191 0 ""
+118 44 0 ""
+44 25 0 ""
+24 101 0 ""
+43 200 0 ""
+-1
+105 160 1.5708 ""
+-1
+-1
+-1
+54 107 6.28318 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+93 97 0 -0.551314 0.190682 -0.0578271 -0.284391 0.937773 0 0 1 155 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+92 114 0 -1.22626 -0.0318281 -0.17433 -0.553198 0.813983 0 0 1 175 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+122 141 0 2.4916 -0.0947212 0.133019 0.937296 0.307912 0 0 1 173.125 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+102 136 0 -2.05509 0.128352 0.100307 -0.849191 0.502333 1 0 1 137.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+120 110 0 2.52316e-05 0.0363546 -0.0196192 -0.000701241 0.999146 0 0 1 215 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+123 86 0 0.0658981 -0.0229148 -0.000742525 0.0329687 0.999193 0 0 1 165 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+147 81 0 -0.409434 0.0956486 -0.0432034 -0.207324 0.972626 0 0 1 165.312 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+156 68 0 -1.10832 0.0589232 -0.00238584 -0.526689 0.84801 0 0 1 288.75 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveEdge01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+162 56 0 -1.0418 0 0 -0.497663 0.86737 0 0 1 176.875 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardEdgeStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+124 77 0 -0 0 0 0 1 0 0 1 106.562 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardEdgeStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+69 107 1 753.064 1163.68 -1.62393 0 -0 -0.72564 0.688075 1 0 1 98.75 1 "Metadata/Terrain/Doodads/Checkpoints/VaalCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/entrance_01.arm
+version 36
+5
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_bridge_virtual.et"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 1
+"entrance"
+1 0
+k 19 10 5 0 5 5 57 57 30 30 57 57 30 30 1 1 1 1 0 0 0 0 0 0
+5 0 0
+0 0 0
+0 0 0
+0 0 0
+5 0 0
+5 0 0
+32 102 0 ""
+106 38 0 ""
+44 184 0 ""
+67 132 0 ""
+102 98 0 ""
+287 126 0 "killzone=8"
+-1
+-1
+-1
+-1
+298 121 4.98263 "default"
+297 97 4.71239 "checkpoint"
+-1
+-1
+""
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 3 3 3 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n n k 6 3 0 2 2 0 18 18 4 9 13 18 9 9 1 1 3 1 0 0 0 0 0 0 n n n n n k 3 6 0 0 0 4 9 9 18 18 9 9 4 13 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 0 0 0 0 n n k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 3 1 3 1 0 0 0 0 0 0 n n k 6 3 2 2 2 2 4 18 4 9 13 18 4 9 1 3 1 3 0 0 0 0 0 0 n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n n n n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n n n n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n
+344 111 0 -2.18232 0 0 0.887163 -0.461456 0 0 1 91.25 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+385 108 0 3.61454e-06 0.00012207 -0.0147987 0 0.999891 0 0 1 172.5 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveEdge01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+361 136 1 3930.87 1483.16 1.53892 0 0 0.695749 0.718285 1 0 1 177.812 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+386 153 1 4201.21 1665.83 0.0874451 0.239438 0.266456 0.108248 0.927336 1 0 1 154.688 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+344 154 1 3746.08 1675.14 2.90377 -0.16647 0.0188032 0.979639 0.110642 0 0 1 212.812 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+381 127 1 4145.4 1386.88 2.54352 0 0 0.955621 0.294599 1 0 1 195 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+367 141 1 3998.72 1538.62 1.2906 0 0 0.601437 0.79892 0 0 1 212.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+358 150 1 3895.94 1640.93 2.83961 0.154677 -0.0637147 0.976499 0.135887 0 0 1 205 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+353 158 1 3843.9 1723.76 -1.77899 0 0 -0.776754 0.629804 0 0 1 75 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/CryptTomb03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+355 168 1 3867.85 1828.66 1.51974 0 0 0.688828 0.724925 1 0 1 450 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/CryptTomb01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+292 154 0 1.36804 0.164185 -0.124086 0.619622 0.757439 1 0 1 124.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/CryptTomb02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+411 162 1 4469.42 1770.15 2.00852 0 0 0.843764 0.536714 1 0 1 207.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/ExquisiteTomb01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+407 171 1 4426.58 1858.77 -1.21543 0 0 -0.570992 0.820956 0 0 1 410.938 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/StoneCoffin_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+392 120 1 4261.54 1305.06 -0.971708 0 0 -0.466964 0.884276 0 0 1 194.062 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_09.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+408 136 1 4443.59 1484.35 -1.85205 0 0 -0.799237 0.601016 1 0 1 132.812 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+391 95 1 4259.34 1042.87 2.42859 0 0 0.937124 0.348997 0 0 1 60 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/CryptTomb01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+415 89 1 4516 975.468 2.94594 0 0 0.995219 0.0976688 1 0 1 172.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/CryptTomb02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+380 50 1 4134.35 544.51 1.76904 0 0 0.773611 0.633661 0 0 1 172.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/CryptTomb03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+376 68 1 4090.88 741.97 1.73913 0 0 0.764048 0.645159 0 0 1 180 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/CryptTomb04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+320 37 1 3481.06 405.351 0.0620245 0 0 0.0310073 0.999519 1 0 1 187.812 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/DoubleTomb_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+391 96 1 4252.32 1051.16 1.36255 0 0 0.629784 0.77677 0 0 1 180 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/DoubleTomb_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+373 58 1 4058.92 639.799 -1.18588 0 0 -0.558801 0.829302 1 0 1 180 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+368 100 1 4006.78 1091.48 1.56225 0 0 0.704077 0.710124 1 0 1 148.75 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+313 52 1 3402.25 567.565 -1.5721 0 0 -0.707567 0.706646 0 0 1 180 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+385 85 1 4187.97 925.357 1.49825 0 0 0.680997 0.732286 1 0 1 180 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+404 90 1 4393.44 985.56 2.95463 0 0 0.995634 0.0933428 1 0 1 180 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+357 92 1 3885.48 1006.33 -1.56635 0.115624 -0.116139 -0.695993 0.699097 1 0 1 160 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+244 67 1 2659.96 738.191 1.30031 0 0 0.605308 0.795991 1 0 1 195.625 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+390 59 1 4245.91 649.034 -0.323756 0 0 -0.161172 0.986926 1 0 1 180 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_09.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+329 22 1 3586.1 239.524 2.97345 0 0 0.996468 0.0839734 0 0 1 172.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+315 20 1 3427.57 218.051 0.410412 0 0 0.203769 0.979019 1 0 1 203.438 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_12.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+391 148 1 4260.09 1612.97 2.38609 0 0 0.929497 0.36883 0 0 1 210 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+416 150 1 4526.18 1638.94 2.4183 0 0 0.935315 0.353816 1 0 1 210 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+179 114 0 -0.982004 0.154199 0.497264 -0.25274 0.81552 0 0 1 193.438 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_11.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+209 108 1 2272.84 1184.47 2.14809 0.152655 0.146735 0.853539 0.476064 0 0 1 248.438 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_11.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+211 99 1 2296.17 1081.03 2.55062 -0.120203 0.13951 0.943933 0.274005 1 0 1 142.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+149 29 1 1620.33 320.487 0.745643 -0.117893 -0.047225 0.36884 0.920776 0 0 1 135 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/CryptTomb01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+142 69 1 1552.95 760.385 2.87312 0 0 0.991004 0.133832 1 0 1 97.1875 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/CryptTomb02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+151 110 0 -1.86707 0.156969 -0.116204 -0.78825 0.58354 1 0 1 145 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/CryptTomb03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+228 189 1 2478.39 2059.73 1.0774 -0.0297862 -0.327417 0.445561 0.832698 0 0 1 160 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/CryptTomb04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+150 48 1 1637.42 530.476 -2.76076 -0.110178 0.0989595 0.969196 -0.196791 1 0 1 120 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+220 208 1 2392.09 2263.86 0.596243 -0.0436044 0.109044 0.285199 0.951246 1 0 1 173.75 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+111 161 1 1209.32 1752.39 2.99869 -0.00408525 -0.056709 0.995802 0.0717342 0 0 1 170 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+160 51 1 1741.42 558.724 0.185315 0 0 0.0925248 0.99571 1 0 1 170 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+203 216 1 2214.4 2351.22 -1.05617 0.105552 -0.0624962 -0.505632 0.853984 0 0 1 140 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+163 31 1 1772.5 346.074 1.97593 0.0733951 -0.0480866 0.833234 0.545914 1 0 1 165.625 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+142 41 1 1549.39 447.163 -1.13706 0.0886167 -0.000772015 -0.53931 0.837431 1 0 1 120 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_09.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+102 169 1 1109.05 1847.13 2.15086 0.0881432 -0.0470964 0.877576 0.468906 0 0 1 172.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+92 161 1 1004.3 1758.16 0.77607 0.0448595 -0.112107 0.368797 0.921633 1 0 1 163.438 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_12.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+288 26 0 -3.04962 -0.0259628 -0.0179539 0.998467 -0.0454666 0 0 1 175 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+328 167 0 -1.62162 0.0183223 -0.00553643 -0.724815 0.688678 0 0 1 175 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+292 171 0 -1.91034 0.0884314 0.0700692 -0.813192 0.570954 0 0 1 200 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+244 193 0 -0.706541 0.0942474 -0.0165539 -0.34813 0.93255 0 0 1 205 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+227 42 0 -0.602225 0.0224623 0.0366254 -0.295434 0.954396 0 0 1 190 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+328 156 0 -0.615528 -0.0196298 0.0617559 -0.302292 0.95101 0 0 1 140 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardEdgeStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+258 184 0 1.13391 0.0249896 -0.0521109 0.534903 0.842935 0 0 1 215 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Cieszyn01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+95 157 0 -0.515528 0 0 -0.254919 0.966962 0 0 1 114.375 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardEdgeStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+245 98 0 -0.53835 0 0 -0.265936 0.963991 0 0 1 90.9375 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeCluster_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+133 58 0 -0.0721954 0.000272958 -0.00386791 -0.0360901 0.999341 1 0 1 98.75 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeCluster_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+317 122 0 -1.56762 0 0 -0.705982 0.70823 0 0 0 1 "Metadata/Effects/Spells/portal/portal2.ao" "Metadata/MiscellaneousObjects/MapReturnPortal" 0
+318 100 0 -1.51764 0 0 -0.688065 0.725649 0 0 1 93.75 1 "Metadata/Terrain/Doodads/Checkpoints/VaalCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+189 176 1 2059.52 1919.47 -2.3562 0 0 0.923881 -0.382681 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+164 159 1 1793.44 1736.96 -2.3562 0 0 0.923881 -0.382681 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+217 153 1 2367.27 1671.62 -2.3562 0 0 0.923881 -0.382681 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/fill_swamp_01.arm
+version 35
+1
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+10 1
+1 1
+""
+0 0
+k 10 10 0 0 0 0 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+107 171 0 -6.67711e-06 -0.0229083 0.0468524 -0.0010781 0.998639 0 0 1 138.75 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset07.ao" "Metadata/MiscellaneousObjects/Doodad"
+171 77 0 0.503619 -0.0292887 0.0212613 0.24856 0.96794 1 0 1 181.563 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad"
+57 49 0 1.57065 0 0 0.707056 0.707158 0 0 1 131.563 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeCluster_02.ao" "Metadata/MiscellaneousObjects/Doodad"
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/forced_rare_01.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+"no_boss"
+1 1
+k 19 19 0 4 0 0 57 57 57 57 57 57 57 57 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+4 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+254 255 2.35619 "rare"
+400 308 0 ""
+351 316 0 ""
+-1
+-1
+-1
+-1
+331 329 9.53674e-07 "checkpoint2"
+-1
+-1
+""
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 6 3 2 2 2 2 4 18 4 9 13 18 4 9 3 1 3 1 0 0 0 0 0 0 n n n n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n n n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n n n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 6 3 2 2 0 0 4 18 4 9 18 18 9 9 1 3 1 1 0 0 0 0 0 0 n n n n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+158 140 0 0.802851 0 0 0.390731 0.920505 0 0 0 1 "Metadata/Terrain/Doodads/Tools/invisible_blocker.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+305 329 0 0.309636 0 0 0.1542 0.98804 1 0 1 95.9375 1 "Metadata/Terrain/Doodads/Desert/Gates/DeadTrees/Ruinedtree_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+341 142 0 1.5219 0 0 0.689611 0.72418 0 0 1 115.938 1 "Metadata/Terrain/Doodads/Desert/Gates/DeadTrees/Ruinedtree_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+285 373 0 -0.719314 0 0 -0.351953 0.936018 1 0 1 115.938 1 "Metadata/Terrain/Doodads/Desert/Gates/DeadTrees/Ruinedtree_set.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+327 288 0 -1.42994 0 0 -0.655595 0.755113 1 0 1 115.938 1 "Metadata/Terrain/Doodads/Desert/Gates/DeadTrees/Ruinedtree_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+357 286 0 -1.38848 -0.126451 0.00932524 -0.640842 0.757129 0 0 1 135.938 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/ExquisiteTomb03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+311 71 0 -0.523365 -0.0443161 0.0315272 -0.259728 0.964149 0 0 1 186.25 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+367 223 0 -1.4633 -0.0636353 0.0155149 -0.668152 0.741136 0 0 1 230 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+249 363 0 -1.57159 0.00587982 0.0606344 -0.704782 0.706804 0 0 1 200 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+315 330 0 1.62397 0 0 0.725654 0.68806 0 0 1 93.75 1 "Metadata/Terrain/Doodads/Checkpoints/VaalCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 1 checkpoint_number=2
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/forced_rare_02.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+"rare2"
+1 1
+k 10 10 4 4 4 4 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+4 0 0
+4 0 0
+4 0 0
+123 25 0 ""
+180 96 0 ""
+98 172 0 ""
+120 102 0 "rare"
+37 47 0 ""
+39 185 0 ""
+-1
+181 127 0 ""
+-1
+-1
+-1
+101 107 1.5708 "checkpoint3"
+-1
+-1
+""
+n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 3 3 3 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 3 3 3 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+179 145 0 -1.38223 0.0597115 -0.0342411 -0.637089 0.767711 0 0 1 86.5625 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+185 132 0 -1.79884 0.0655029 -0.0211527 -0.782079 0.619366 0 0 1 86.5625 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+114 111 0 -0 0 0 0 1 0 0 1 -34.06 1 "Metadata/Effects/Environment/act2/vfx/flies/smlfly_less.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+68 98 0 -2.61819 0.129009 0.229422 -0.936206 0.232896 1 0 1 144.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+163 70 0 1.51258 -0.132707 -0.0122387 0.686545 0.714769 0 0 1 142.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+75 130 0 -2.06155 0.0324312 0.193032 -0.834204 0.515549 0 0 1 127.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+70 116 0 1.93191 0.0674085 0.0965622 0.814263 0.568426 1 0 1 176.25 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+180 160 0 -2.86369 0.027672 0.134021 -0.981213 0.135992 1 0 1 147.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+160 166 0 -0.301732 0.0993418 -0.0153997 -0.152406 0.983192 1 0 1 134.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+86 108 0 1.5708 0 0 0.707107 0.707107 0 0 1 101.562 1 "Metadata/Terrain/Doodads/Checkpoints/VaalCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 1 checkpoint_number=3
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/mission_all_01.arm
+version 36
+6
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/edge_SandMud.et"
+"missiontile"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+2 2
+"mission"
+1 1
+k 19 19 6 6 6 6 57 57 57 57 57 57 57 57 1 1 1 1 0 0 0 0 0 0
+6 0 0
+6 0 0
+6 0 0
+6 0 0
+6 0 0
+6 0 0
+6 0 0
+6 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 3 3 3 1 0 0 0 0 0 0 n n k 3 3 0 4 4 0 9 9 4 9 4 9 9 9 3 3 0 3 0 0 0 0 0 0 n n k 3 3 0 4 0 4 9 9 4 9 9 9 4 9 3 3 0 0 0 0 0 0 0 0 n n k 3 3 0 0 4 4 9 9 9 9 4 9 4 9 3 3 3 0 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 0 n n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 3 0 0 3 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 5 0 n n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 0 3 3 0 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 3 3 3 0 0 0 0 0 0 n n k 3 3 4 4 0 0 4 9 4 9 9 9 9 9 3 0 3 3 0 0 0 0 0 0 n n k 3 3 0 4 0 4 9 9 4 9 9 9 4 9 0 0 3 3 0 0 0 0 0 0 n n k 3 3 4 0 0 4 4 9 9 9 9 9 4 9 0 3 3 3 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 3 3 3 3 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 3 3 3 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 3 3 3 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 0 n n k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 1 3 1 3 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/rooms_all_01.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+""
+0 1
+k 10 10 4 4 4 4 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+4 0 0
+4 0 0
+4 0 0
+110 174 0 ""
+172 102 0 ""
+108 62 0 ""
+47 35 0 ""
+35 78 0 ""
+51 126 0 ""
+92 118 0 ""
+150 47 0 ""
+193 35 0 ""
+201 138 0 ""
+169 194 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 3 3 3 3 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 3 3 3 3 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 3 3 3 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 3 3 3 3 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+64 169 0 0.93844 0.0887787 0.045544 0.454171 0.885309 1 0 1 137.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+62 189 0 -2.3632 -0.0149435 -0.106917 -0.918735 0.379831 1 0 1 119.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+44 174 0 2.50354 0.00693978 -0.259523 0.91076 0.321117 1 0 1 160 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/rooms_all_02.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+""
+0 1
+k 10 10 4 4 4 4 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+4 0 0
+4 0 0
+4 0 0
+123 25 0 ""
+180 96 0 ""
+114 191 0 ""
+133 103 0 ""
+37 47 0 ""
+76 60 0 ""
+134 148 0 ""
+43 198 0 ""
+95 115 0 ""
+56 167 0 ""
+77 25 0 ""
+-1
+181 127 0 ""
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 3 3 3 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 3 3 3 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+179 145 0 -1.38223 0.0597115 -0.0342411 -0.637089 0.767711 0 0 1 86.5625 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+185 132 0 -1.79884 0.0655029 -0.0211527 -0.782079 0.619366 0 0 1 86.5625 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+114 111 0 -0 0 0 0 1 0 0 1 -34.06 1 "Metadata/Effects/Environment/act2/vfx/flies/smlfly_less.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+68 98 0 -2.61819 0.129009 0.229422 -0.936206 0.232896 1 0 1 144.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+163 70 0 1.51258 -0.132707 -0.0122387 0.686545 0.714769 0 0 1 142.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+75 130 0 -2.06155 0.0324312 0.193032 -0.834204 0.515549 0 0 1 127.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+70 116 0 1.93191 0.0674085 0.0965622 0.814263 0.568426 1 0 1 176.25 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+180 160 0 -2.86369 0.027672 0.134021 -0.981213 0.135992 1 0 1 147.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+160 166 0 -0.301732 0.0993418 -0.0153997 -0.152406 0.983192 1 0 1 134.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/rooms_cnr_01.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+""
+0 1
+k 10 10 4 4 0 0 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+4 0 0
+0 0 0
+0 0 0
+192 84 0 ""
+154 41 0 ""
+104 42 0 ""
+125 97 0 ""
+170 122 0 ""
+198 35 0 ""
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 3 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 6 6 2 2 0 0 4 18 13 18 18 18 18 18 1 3 1 1 0 0 0 0 0 0 n n n n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+90 83 0 0.692037 0 0 0.339155 0.940731 0 0 0 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_set.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+100 86 0 -1.03055 0 0 -0.492776 0.870156 0 0 1 90.9375 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_set.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+120 44 0 -0 0 0 0 1 0 0 1 -174.06 1 "Metadata/Effects/Environment/act2/vfx/flies/smlfly_less.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+95 91 0 -0 0 0 0 1 0 0 1 -69.06 1 "Metadata/Effects/Environment/act2/vfx/flies/smlfly_less.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+110 102 0 -0.604355 0.215539 0.139961 -0.270571 0.927764 1 0 1 147.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+99 105 0 -0.500577 0.161585 -0.0434359 -0.255937 0.952103 1 0 1 137.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+156 165 0 -2.39266 -0.0603146 0.14777 -0.913979 0.373053 1 0 1 181 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+148 143 0 2.41962 -0.0718906 -0.179787 0.910948 0.364256 1 0 1 144.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+76 91 0 2.5357 -0.290538 0.0767208 0.922174 0.243509 0 0 1 152.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+144 155 0 2.6333 0.0145735 0.174556 0.95042 0.256943 0 0 1 148.438 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/rooms_cnr_02.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+""
+0 1
+k 10 10 4 4 0 0 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+4 0 0
+0 0 0
+0 0 0
+190 111 0 ""
+122 171 0 ""
+121 112 0 ""
+109 52 0 ""
+139 38 0 ""
+191 38 0 ""
+198 72 0 ""
+161 127 0 ""
+101 184 0 ""
+-1
+121 144 0 ""
+95 141 0 ""
+132 83 0 ""
+-1
+-1
+-1
+-1
+-1
+""
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 3 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 3 3 3 3 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 3 1 1 3 0 0 0 0 0 0 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+81 166 0 -2.78251 -0.151926 0.0716877 -0.968641 0.183068 1 0 1 149.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+82 81 0 -0.545261 -0.14898 0.0434371 -0.276516 0.948397 0 0 1 139.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+87 95 0 -2.04045 0 0 -0.852226 0.523174 1 0 0 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+79 145 0 1.25636 0.0602281 0.0438965 0.587356 0.80589 0 0 1 124.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+171 149 0 2.75253 -0.0536765 -0.241687 0.945823 0.21006 0 0 1 184.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+68 158 0 1.37831 0 0 0.635886 0.771783 0 0 1 161.875 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+87 141 0 1.28896 0 0 0.600782 0.799413 0 0 1 115.938 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeRow_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+78 90 0 2.03455 -0.0024353 0.0776358 0.84673 0.526322 1 0 1 132.188 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Cieszyn_Clean_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/rooms_cnr_03.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+""
+0 1
+k 10 10 4 4 0 0 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+4 0 0
+0 0 0
+0 0 0
+184 111 0 ""
+127 55 0 ""
+112 25 0 ""
+155 85 0 ""
+-1
+102 46 0 ""
+141 81 0 ""
+173 132 0 ""
+-1
+-1
+-1
+-1
+-1
+""
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 3 1 3 1 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+168 70 0 2.73786 -0.145896 0.0286382 0.970368 0.190473 1 0 1 168.438 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+79 138 0 2.54113 0.165053 0.0561486 0.940386 0.292026 0 0 1 179.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+181 78 0 -3.02916 0.00949406 -0.160112 -0.985322 0.0584342 1 0 1 142.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+156 125 0 -0.147953 -0.148058 0.0114727 -0.0764029 0.985956 1 0 0 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+75 152 0 1.97113 -0.0663527 0.0437514 0.832208 0.548738 0 0 1 154.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+110 86 0 0.271787 0.214845 0.032315 0.145164 0.965259 1 0 1 142.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+156 165 0 -0.925415 0.0624957 0.0167499 -0.446171 0.892606 0 0 1 187.188 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+128 108 0 -1.20213e-05 -0.0310843 0.0326298 -0.00102131 0.998984 0 0 1 180 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+91 86 0 -1.0284 0.0691583 0.0602737 -0.488312 0.867834 0 0 0 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+74 72 0 -0.603484 0.0652806 0.0237015 -0.296252 0.952581 0 0 1 207.5 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/rooms_end_01.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+""
+0 1
+k 10 10 4 0 0 0 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+0 0 0
+0 0 0
+0 0 0
+95 47 0 ""
+129 28 0 ""
+-1
+139 58 5.6702 ""
+-1
+93 59 0.612984 ""
+-1
+-1
+-1
+-1
+""
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+116 143 0 -1.25032 0.00836249 -0.132098 -0.573598 0.808372 0 0 1 224.063 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+130 120 0 1.37276 0 0 0.63374 0.773546 1 0 1 210 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+114 72 0 2.75059 0.0387867 -0.0814083 0.977331 0.191553 0 0 1 138.125 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+106 81 0 -0.984428 0.0980497 0.19349 -0.441258 0.870769 1 0 1 144.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+131 80 0 -2.36778 0 0 -0.92608 0.377327 1 0 1 127.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+115 105 0 -3.14159 0 0 1 0 1 0 1 192.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+131 100 0 -0.685142 0 0 -0.33591 0.941894 0 0 1 155 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+57 51 0 1.50359 -0.00038602 0.0301276 0.682309 0.730443 0 0 1 180 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+171 61 0 0.65119 -0.00995528 -0.0743214 0.317969 0.945131 1 0 1 170 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Graveyard_MausoleumTombs_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/rooms_end_02.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+""
+0 1
+k 10 10 4 0 0 0 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+0 0 0
+0 0 0
+0 0 0
+103 51 0 ""
+167 56 0 ""
+148 24 0 ""
+198 38 0 ""
+-1
+194 64 0.372031 ""
+-1
+111 68 0.612984 ""
+-1
+-1
+-1
+-1
+""
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 3 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+176 70 0 -1.84181 0.0396886 -0.0015489 -0.795969 0.604033 0 0 1 176.25 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+186 80 0 1.47079 -0.181944 0.204686 0.638966 0.718834 0 0 1 119.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+120 105 0 -1.54444 -0.00111211 0.0820199 -0.692956 0.716298 0 0 1 207.188 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+151 108 0 -1.53587 -0.00150003 0.0861616 -0.689389 0.719247 0 0 1 167.188 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+90 104 0 -1.53587 -0.00150003 0.0861616 -0.689389 0.719247 0 0 1 245 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+182 99 0 -0.264122 0.139637 -0.0184476 -0.135357 0.980734 1 0 1 190 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+74 80 0 -0.766163 -0.00828101 0.0889032 -0.370251 0.924631 0 0 1 176.562 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/rooms_str_01.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+""
+0 1
+k 10 10 4 0 4 0 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+0 0 0
+4 0 0
+0 0 0
+105 73 0 ""
+105 117 0 ""
+185 107 0 ""
+196 171 0 ""
+140 124 0 ""
+173 196 0 ""
+129 33 0 ""
+-1
+94 65 0 ""
+204 155 0 ""
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 3 3 3 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+170 76 0 -1.04299 -0.083885 0.221173 -0.476212 0.846917 0 0 1 179.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+72 127 0 -0.861119 -0.186745 -0.0540061 -0.414551 0.88902 1 0 1 137.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+182 61 0 -2.0594 -0.209795 0.161882 -0.822155 0.503827 1 0 1 147.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+162 63 0 0.956166 -0.172844 0.0620349 0.456267 0.870688 0 0 1 172.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+76 56 0 -2.85438 0.124871 0.0175034 -0.982413 0.137716 0 0 1 142.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+40 98 0 -0.105806 -0.00190289 0.0358403 -0.0528446 0.997958 0 0 1 257.188 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+38 73 0 0.0120548 -0.0413031 0.000244141 0.00602241 0.999128 0 0 1 185 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+48 130 0 -0.238021 0.009709 -0.00128028 -0.118747 0.992876 0 0 1 185 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+67 138 0 -2.42889 -0.0944819 -0.111033 -0.929546 0.338658 1 0 1 237.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+64 119 0 -2.52905 -0.100085 -0.10601 -0.945781 0.290247 1 0 1 177.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/rooms_str_02.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+""
+0 1
+k 10 10 4 0 4 0 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+0 0 0
+4 0 0
+0 0 0
+57 107 0 ""
+69 182 0 ""
+115 62 0 ""
+120 192 0 ""
+77 150 0 ""
+22 156 0 ""
+29 97 0 ""
+115 28 0 ""
+-1
+36 178 0 ""
+83 87 0 ""
+-1
+-1
+-1
+-1
+-1
+""
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 1 k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 1 3 1 3 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n n n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+88 139 0 1.52654 -0.0170776 -0.135212 0.678328 0.722009 1 0 1 142.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+65 54 0 -2.7687 0.161056 -0.105387 -0.961731 0.195008 0 0 1 134.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+109 147 0 -0.208116 -0.12137 0.0130552 -0.106154 0.986828 1 0 1 132.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+56 72 0 -1.60491 -0.152528 0.122901 -0.707566 0.678956 1 0 1 142.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+124 82 0 3.12911 0.0204175 -0.144154 0.989339 0.00332963 1 0 1 155 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+134 75 0 -0.685142 0 0 -0.33591 0.941894 0 0 1 139.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/rooms_tri_01.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+""
+0 1
+k 10 10 4 0 4 4 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+0 0 0
+4 0 0
+4 0 0
+64 72 4.71239 ""
+39 147 0 ""
+108 191 0 ""
+118 44 0 ""
+44 25 0 ""
+24 101 0 ""
+73 141 0 ""
+43 200 0 ""
+-1
+105 160 1.5708 ""
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+93 97 0 -0.551314 0.190682 -0.0578271 -0.284391 0.937773 0 0 1 155 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+92 114 0 -1.22626 -0.0318281 -0.17433 -0.553198 0.813983 0 0 1 175 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+122 141 0 2.4916 -0.0947212 0.133019 0.937296 0.307912 0 0 1 173.125 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+102 136 0 -2.05509 0.128352 0.100307 -0.849191 0.502333 1 0 1 137.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+120 110 0 2.52316e-05 0.0363546 -0.0196192 -0.000701241 0.999146 0 0 1 215 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+123 86 0 0.0658981 -0.0229148 -0.000742525 0.0329687 0.999193 0 0 1 165 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Building_Mausoleum_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+147 81 0 -0.409434 0.0956486 -0.0432034 -0.207324 0.972626 0 0 1 165.312 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+156 68 0 -1.10832 0.0589232 -0.00238584 -0.526689 0.84801 0 0 1 288.75 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveEdge01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+162 56 0 -1.0418 0 0 -0.497663 0.86737 0 0 1 176.875 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardEdgeStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+124 77 0 -0 0 0 0 1 0 0 1 106.562 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardEdgeStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/rooms_tri_02.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+""
+0 1
+k 10 10 4 0 4 4 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+0 0 0
+4 0 0
+4 0 0
+107 108 0 ""
+185 48 4.71239 ""
+40 115 0 ""
+153 71 0 ""
+35 44 0 ""
+176 178 0 ""
+-1
+146 109 5.29141 ""
+148 93 4.92289 ""
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n n n n
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 3 3 0 0 0 0 0 2 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 3 n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 3 3 3 3 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 3 3 1 3 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 3 3 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 3 3 3 3 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 1 3 3 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 3 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+148 65 0 -0 0 0 0 1 0 0 1 -49.06 1 "Metadata/Effects/Environment/act2/vfx/flies/smlfly_less.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+158 105 0 0.198032 0.214393 -0.021297 0.0965332 0.971732 0 0 1 142.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+189 100 0 1.08676 0 0 0.517031 0.855967 0 0 1 215.313 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+175 122 0 -2.50885 0 0 -0.950371 0.311119 1 0 1 176.563 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+166 93 0 2.3744 -0.065986 -0.156734 0.908224 0.382373 1 0 1 147.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+182 86 1 1980.61 939.42 -3.00481 -0.00351681 0.162246 -0.984271 0.0698176 0 0 1 135.938 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/DoubleTomb_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+167 81 1 1824.82 886.987 2.11498 0.0262678 -0.103109 0.864768 0.49077 0 0 1 119.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/CryptBrazier_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+172 144 0 2.21854 -0.0288956 0.0771161 0.892022 0.444426 1 0 1 124.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BurialBog/Rooms/Sand/something_interesting.arm
+version 36
+4
+"Metadata/Terrain/Jungle/JungleExterior/Water/jungle_water.gt"
+"Metadata/Terrain/Jungle/JungleExterior/SandToWater/sand_water.et"
+"Metadata/Terrain/Jungle/JungleExterior/Sand/SandMud.gt"
+"Metadata/Terrain/Dungeon/rooms.et"
+10 1
+1 1
+"special1"
+1 1
+k 10 10 4 4 4 4 30 30 30 30 30 30 30 30 1 1 1 1 0 0 0 0 0 0
+4 0 0
+4 0 0
+4 0 0
+4 0 0
+118 42 0 ""
+68 123 0 ""
+162 123 0 ""
+39 103 0 ""
+85 75 0 ""
+105 193 0 ""
+198 108 0 ""
+-1
+113 158 0 ""
+63 110 0 ""
+162 103 0 ""
+-1
+-1
+-1
+-1
+-1
+""
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 2 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 2 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 1 1 3 1 0 0 0 0 0 1 k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 1 3 1 3 0 0 0 0 0 0 n n k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 3 1 3 1 0 0 0 0 0 0 n n k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 3 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 1 k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 3 1 3 1 0 0 0 0 0 0 n n k 3 3 2 2 2 2 4 9 4 9 4 9 4 9 1 3 1 3 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n
+n n n n n n n n n n
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 3 1 1 0 0 0 0 0 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 3 1 1 1 0 0 0 0 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 n n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 1 1 1 1 0 0 0 0 0 0
+164 101 0 -2.74621 0 0 -0.980523 0.196404 0 0 1 93.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+170 112 0 0.0672777 0 0 0.0336325 0.999434 0 0 1 93.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+59 103 0 -2.86906 0 0 -0.99073 0.135846 0 0 1 58.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonLean_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+63 91 0 1.81908 0 0 0.789222 0.614108 0 0 1 58.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonLean_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+152 155 0 1.2262 0 0 0.575407 0.817867 0 0 1 93.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+139 180 0 -0.463031 0 0 -0.229453 0.97332 0 0 1 93.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+121 198 0 0.0669141 0 0 0.0334508 0.99944 1 0 1 58.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonLean_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+102 189 0 1.64775 0 0 0.733785 0.679382 0 0 1 58.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonLean_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+90 179 0 -1.08813 0 0 -0.51762 0.855611 1 0 1 88.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+103 74 0 0.972951 0.0304158 -0.0577892 0.464754 0.883028 0 0 1 98.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+132 81 0 -1.81437 0 0 -0.787773 0.615966 1 0 1 103.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+116 55 0 0.735829 0 0 0.35967 0.93308 0 0 1 58.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonLean_set.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+84 111 0 0.251886 0.0129251 -0.109873 0.121985 0.986347 0 0 1 123.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+85 102 0 0.76255 0 0 0.372104 0.928191 0 0 1 118.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+56 121 0 -0.483525 0 0 -0.239414 0.970918 1 0 1 93.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+107 154 0 2.49423 0 0 0.948071 0.318059 0 0 1 113.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+149 160 0 0.710409 0 0 0.347782 0.937575 1 0 1 103.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+115 165 0 -2.17497 0 0 -0.88546 0.464716 1 0 1 93.75 1 "Metadata/Terrain/Doodads/Desert/TraitorsPassage/SkeletonCave_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+91 167 0 -0 0 0 0 1 0 0 1 85.9375 1 "Metadata/Effects/Environment/act2/vfx/flies/midfly_less.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+113 111 0 3.07025e-06 -0.0114225 -0.0212332 0.000244141 0.999709 0 0 1 175 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+162 174 0 0.00609374 0.0368001 -0.0411478 0.00152466 0.998474 0 0 0 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveAsset07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+113 147 0 -3.14021 -0.00340049 -0.0278545 -0.999606 0.00059802 0 0 1 142.188 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Toszek01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+81 113 0 -1.25503 0 0 -0.587133 0.809491 1 0 1 122.188 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Ustron01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+112 83 0 0.172219 0.0522203 0.00453307 0.0863489 0.994885 1 0 1 122.188 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Ustron02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+147 111 0 1.52757 0.101914 0.0873853 0.68668 0.714456 1 0 1 132.188 1 "Metadata/Terrain/Doodads/Woods/Graveyard/Ustron01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+114 112 0 -0 0 0 0 1 0 0 1 -220 1 "Metadata/Terrain/Doodads/Woods/Graveyard/SosnGrave06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+109 86 0 -0.140035 0 0 -0.0699602 0.99755 1 0 0 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeRow_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+91 134 0 -2.17989 0 0 -0.886601 0.462535 1 0 0 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeRow_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+173 75 0 0.712632 -0.0423125 0.00650075 0.348845 0.936202 0 0 1 120 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeCluster_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+182 158 0 -0.0732488 0.0924825 0.00338951 -0.036459 0.995041 1 0 1 150 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeCluster_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+143 185 0 1.17125 0.00720111 -0.0524577 0.550784 0.832967 0 0 1 135 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardTreeCluster_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+80 47 0 2.09104 0.00355474 0.013637 0.865049 0.501489 0 0 1 122.188 1 "Metadata/Terrain/Doodads/Woods/Graveyard/GraveyardCluster_05.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+90 44 1 986.515 483.534 0.209408 -0.154441 0.0686919 0.0945406 0.981067 0 0 1 111.563 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+62 70 0 1.18053 -0.0573543 0.0863287 0.550397 0.828445 0 0 1 162.188 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+65 169 0 -2.47428 -0.0506465 -0.0174757 -0.94395 0.325711 1 0 1 189.688 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_12.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+50 164 0 0.416166 -0.00622199 -0.115728 0.203182 0.972258 1 0 1 181.563 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_11.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+71 177 0 0.973916 -0.0281085 0.0538027 0.465553 0.882936 1 0 0 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_09.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+43 155 0 2.32736 -0.0588685 -0.0731589 0.912755 0.397568 0 0 1 155 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+77 187 0 -1.69433 -0.142855 0.126214 -0.735666 0.649968 0 0 1 144.375 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/TombStack_07.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+163 54 0 -2.08666 0.0484272 -0.123785 -0.852017 0.506359 0 0 1 146.875 1 "Metadata/Terrain/Doodads/Woods/GraveyardDungeons/SingleTomb_04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+

@@ -1,0 +1,103 @@
+=== environments
+1109 files the area loaded, 1 of them tilesets
+--- loaded .tsi Metadata/Terrain/Maps/IceCave/master.tsi
+
+=== .env Metadata/EnvironmentSettings/Maps/IceCave.env  (the area's own: its WorldAreas row's Environments row)
+{
+  "directional_light": {
+    "multiplier": 0.0
+  },
+  "player_light": {
+    "colour": [
+      0.45201,
+      0.47821,
+      0.4936
+    ],
+    "intensity": 3.17255
+  },
+  "environment_mapping": {
+    "diffuse_cube": "Art/2DArt/Cubemaps/studio_small_06_G5_singlelight charcoal_diffuse.dds",
+    "specular_cube": "Art/2DArt/Cubemaps/studio_small_06_G5_singlelight charcoal_specular.dds",
+    "direct_light_env_ratio": 0.0,
+    "env_brightness": 0.3,
+    "gi_additional_env_light": 0.0,
+    "hor_angle": 0.83775,
+    "vert_angle": 0.52359
+  },
+  "screenspace_fog": {
+    "ssf_color": [
+      0.34465,
+      0.52451,
+      0.59367
+    ],
+    "ssf_color_alpha": 0.05,
+    "ssf_layer_count": 8.0,
+    "ssf_thickness": 45.0,
+    "ssf_turbulence": 40.0,
+    "ssf_disperse_radius": 3000.0,
+    "ssf_feathering": 0.89999
+  },
+  "area": {
+    "dust_color": [
+      0.4995,
+      0.48232,
+      0.42519
+    ],
+    "ground_scale": 0.004,
+    "player_environment_ao": "Metadata/Effects/weather_attachments/G4_4_1/weather_attachment_inside.ao",
+    "wind_intensity": 0.0
+  },
+  "clouds": {
+    "clouds_intensity": 0.0
+  },
+  "water": {
+    "flow_wait_init": true
+  },
+  "camera": {
+    "far_plane": 5500.0,
+    "near_plane": 200.0,
+    "exposure": 1.0
+  },
+  "post_transform": {
+    "texture": "Metadata/EnvironmentSettings/Maps/FrozenFalls.env.post.dds"
+  },
+  "audio": {
+    "env_bank_name": "General_Environment.bank",
+    "env_event_name": "/Environment/4.0/Part1/Interlude/P3/P3_4/P3_4_Howling_Caves.env",
+    "music": "FourMap_IceCave",
+    "ambient_sound": "event:/Sound Effects/Ambient/4.0/Part1/Interlude/P3/P3_4/P3_4_HowlingCaves",
+    "footstep_materials": [
+      {
+        "material": "Art/Models/Terrain/Islands/Tiles/CoralDungeon/Textures/G_CRL_FlatStone01Mcfc.mat",
+        "audio_id": "SloppyStone"
+      },
+      {
+        "material": "Art\\Models\\Terrain\\Islands\\Tiles\\SirenCave\\Textures/G_SRN_FloodedRimstone01.mat",
+        "audio_id": "SloppyStone"
+      },
+      {
+        "material": "Art\\Models\\Terrain\\Islands\\Tiles\\SirenCave\\Textures/G_SRN_FloodedRimstone02.mat",
+        "audio_id": "SloppyStone"
+      },
+      {
+        "material": "Art\\Models\\Terrain\\Islands\\Tiles\\SirenCave\\Textures/G_SRN_FloodedRimstone03.mat",
+        "audio_id": "SloppyStone"
+      },
+      {
+        "material": "Art\\Models\\Terrain\\Islands\\Tiles\\SirenCave\\Textures/G_SRN_FloodedRimstoneDrained01.mat",
+        "audio_id": "SloppyStone"
+      },
+      {
+        "material": "Art\\Models\\Terrain\\Islands\\Tiles\\SirenCave\\Textures/G_SRN_FloodedRimstoneDrained02.mat",
+        "audio_id": "SloppyStone"
+      }
+    ],
+    "audio_environment_ao": "Metadata/Terrain/Tools/AudioTools/Interlude/P3/P3_4/P3_4_Scatterer.ao"
+  },
+  "global_illumination": {
+    "thickness_angle": 50.0,
+    "gi_multiplier": 6.0
+  }
+}
+diffuse_cube Art/2DArt/Cubemaps/studio_small_06_G5_singlelight charcoal_diffuse.dds: 32x32 · 6 levels · pixel format flags 0x4 · fourCC DX10 · DXGI format 95 (BC6H_UF16) · cube x1
+specular_cube Art/2DArt/Cubemaps/studio_small_06_G5_singlelight charcoal_specular.dds: 512x512 · 10 levels · pixel format flags 0x4 · fourCC DX10 · DXGI format 95 (BC6H_UF16) · cube x1

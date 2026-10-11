@@ -1,0 +1,199 @@
+=== environments
+1409 files the area loaded, 0 of them tilesets
+
+=== .env Metadata/EnvironmentSettings/Maps/BurialBog.env  (the area's own: its WorldAreas row's Environments row)
+{
+  "directional_light": {
+    "shadows_enabled": true,
+    "colour": [
+      0.15387,
+      0.19166,
+      0.23093
+    ],
+    "cam_extra_z": 1500.0,
+    "cam_min_offset": -550.0,
+    "cam_max_offset": 1000.0,
+    "multiplier": 5.0,
+    "penumbra_radius": 2.2,
+    "penumbra_dist": 0.1,
+    "desaturation": 0.0,
+    "phi": 2.04203,
+    "theta": 0.48868
+  },
+  "player_light": {
+    "colour": [
+      0.8277,
+      0.91061,
+      1.0
+    ]
+  },
+  "environment_mapping": {
+    "diffuse_cube": "Art/2DArt/Cubemaps/G3-1v3a_diffuse.dds",
+    "specular_cube": "Art/2DArt/Cubemaps/G3-1v3a_specular.dds",
+    "direct_light_env_ratio": 0.0,
+    "env_brightness": 1.0,
+    "gi_additional_env_light": 0.0,
+    "hor_angle": -1.41367
+  },
+  "screenspace_fog": {
+    "ssf_color": [
+      0.1541,
+      0.19043,
+      0.23093
+    ],
+    "ssf_color_alpha": 0.18298,
+    "ssf_layer_count": 6.0,
+    "ssf_thickness": 15.83199,
+    "ssf_turbulence": 50.0,
+    "ssf_disperse_radius": 1500.0,
+    "ssf_feathering": 0.3
+  },
+  "area": {
+    "dust_color": [
+      0.21152,
+      0.23075,
+      0.23098
+    ],
+    "ground_scale": 0.004,
+    "player_environment_ao": "Metadata/Effects/weather_attachments/Map_Burial_Bog/weather_attachment.ao",
+    "wind_direction_angle": 1.01229,
+    "wind_intensity": 10.0
+  },
+  "clouds": {
+    "clouds_scale": 0.171,
+    "clouds_intensity": 0.89999,
+    "clouds_midpoint": 0.72,
+    "clouds_sharpness": 0.76999,
+    "clouds_speed": 50.0,
+    "clouds_angle": 1.01229,
+    "clouds_fade_radius": 645.0,
+    "clouds_pre_fade": 0.34999,
+    "clouds_post_fade": 0.1
+  },
+  "water": {
+    "height_offset": 500.0
+  },
+  "camera": {
+    "far_plane": 4237.56787,
+    "near_plane": 200.0,
+    "exposure": 1.0
+  },
+  "post_transform": {
+    "texture": "Metadata/EnvironmentSettings/Gallows/3_1.env.post.dds"
+  },
+  "audio": {
+    "env_bank_name": "General_Environment.bank",
+    "env_event_name": "/Environment/Endgame/Maps/BurialBog/Map_BurialBog.env",
+    "music": "FourMap_BurialBog",
+    "ambient_sound": "Audio/Sound Effects/Ambient/4.0/Endgame/Maps/BurialBog/MapBurialBog",
+    "footstep_materials": [
+      {
+        "material": "Art/Textures/Environment/Woods/Canopy/Canopy_Woodc.mat",
+        "audio_id": "WoodSmallCreak"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Textures/Carver_Woodc.mat",
+        "audio_id": "WoodDeepCreak"
+      },
+      {
+        "material": "Art/Textures/Environment/Jungle/FoliageSet/FoliageBasketGrassc.mat",
+        "audio_id": "WetGrassLong"
+      },
+      {
+        "material": "Art/Textures/Environment/Jungle/FoliageSet/FoliageBullRushc.mat",
+        "audio_id": "WetGrassLong"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Textures/ForestFloorc.mat",
+        "audio_id": "Mulch"
+      },
+      {
+        "material": "Art/Models/Terrain/Woods/Tiles/Village/Textures/Ground/G_OGV_Mud01.mat",
+        "audio_id": "Mud"
+      },
+      {
+        "material": "Art/Models/Terrain/Woods/Tiles/Village/Textures/Ground/G_OGV_Mud02.mat",
+        "audio_id": "Mud2"
+      },
+      {
+        "material": "Art/Models/Terrain/Woods/Tiles/Village/Textures/Ground/G_OGV_Mud03.mat",
+        "audio_id": "Mud"
+      },
+      {
+        "material": "Art/Models/Terrain/Woods/Tiles/Village/Textures/Ground/G_OGV_Puddles01.mat",
+        "audio_id": "Mud2"
+      },
+      {
+        "material": "Art/Models/Terrain/Woods/Tiles/Village/Textures/Ground/G_OGV_Puddles02.mat",
+        "audio_id": "Mud"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Sand/Textures/G_SandsweptMarshGrassyPuddles02.mat",
+        "audio_id": "Mud"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Sand/Textures/G_SandsweptMarshGrassyPuddles03.mat",
+        "audio_id": "Mud"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Sand/Textures/G_SandsweptMarshGrassyPuddles04.mat",
+        "audio_id": "Mud"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Sand/Textures/G_SandsweptMarshMuddySides01.mat",
+        "audio_id": "Mud"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Sand/Textures/G_SandsweptMarshSand01.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Sand/Textures/G_SandsweptMarshSand02.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Sand/Textures/G_SandsweptMarshSandGrassy01.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Water/Features_SandsweptMarsh/Textures/G_SandsweptMarshSandMcf02c.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Sand/Textures/G_SandsweptMarshSandMuddy01.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Sand/Textures/G_SandsweptMarshSandMuddy02.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Sand/Textures/G_SandsweptMarshSandMuddyGrassy01.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Models/Terrain/Foliage/Jungle/Textures/MarshGrass01c.mat",
+        "audio_id": "Mud"
+      },
+      {
+        "material": "Art/Models/Terrain/Foliage/Jungle/Textures/MarshGrass02c.mat",
+        "audio_id": "Mud2"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Water/Features_SandsweptMarsh/Textures/SandEdgec.mat",
+        "audio_id": "SandWhite"
+      },
+      {
+        "material": "Art/Models/Terrain/Jungle/Tiles/Jungle/Water/Features_SandsweptMarsh/Textures/SandEdgeFadec.mat",
+        "audio_id": "SandWhite"
+      }
+    ],
+    "audio_environment_ao": "Metadata/Terrain/Tools/AudioTools/Endgame/Maps/BurialBog/Map_BurialBogScatterer.ao"
+  },
+  "global_illumination": {
+    "thickness_angle": 5.0,
+    "gi_multiplier": 2.0
+  }
+}
+diffuse_cube Art/2DArt/Cubemaps/G3-1v3a_diffuse.dds: 32x32 · 6 levels · pixel format flags 0x4 · fourCC DX10 · DXGI format 95 (BC6H_UF16) · cube x1
+specular_cube Art/2DArt/Cubemaps/G3-1v3a_specular.dds: 512x512 · 10 levels · pixel format flags 0x4 · fourCC DX10 · DXGI format 95 (BC6H_UF16) · cube x1

@@ -1,0 +1,38 @@
+capture  2026-10-11 08:03:53 local, PoEformance v0.1.179 · 5dc98b8
+area     Burial Bog (MapBurialBog), act 10, level 70, hash 0x666B907A, state InGame
+light    Metadata/EnvironmentSettings/Maps/BurialBog.env
+screen   game client at 0, 0, 3440 x 1440
+player   world 7081.141 5123.365 -1.887, terrain height 85.938, level 96
+         grid cell 651, 471, tile 28, 20
+         the grid's height there 85.938, the tile's level -0
+tile     Metadata/Terrain/Jungle/JungleExterior/SandToWater/Sand_ForcedBlank.tdt, laid 0, piece 0, 0
+camera   1.105 1.983 0.49 0.467 -1.105 1.983 0.49 0.467 0 -2.462 0.789 0.751 -2162.717 -23832.29 -3964.67 -3577.55
+terrain  1725 x 2346 cells, 75 x 102 tiles
+
+=== rooms around the player
+  here   boss_01  at tile 19, 10, 19 x 19, turned 90  (Metadata/Terrain/Maps/BurialBog/Rooms/Sand/boss_01.arm)
+
+=== what this capture holds
+  game.png  3440 x 1440, the game alone, the overlay hidden for 141 ms
+  overlay.png  3440 x 1440, the game with the overlay, as the key went down
+  entities.txt  8 entities, nearest first
+  loaded-files.txt  1409 files
+  environments.txt  the area's environment (Metadata/EnvironmentSettings/Maps/BurialBog.env) and those of 1 rooms
+  room-files.txt  25 room files the area may lay - the loaded list's and every room of the sets its files and the install's masters name
+  tile-identities.txt  43 tile files laid in the area, each as a room's slot asks about it - tab-separated, or why it did not read
+  slot-candidates.txt  25 rooms of the area's set against 61 tiles its tilesets list - 1 master, lists metadata/terrain/maps/burialbog/tiles.tst
+  tileset-lists.txt  1 tile list of 1 master, 61 tile lines - each list whole: an optional weight, the tile, then the words after it
+  rooms.txt  1 rooms within 3 tiles, their doodads' lights and the pieces attached to them, and the file of each room the player stands in
+  rooms-arranged.txt  not written: the rooms stand by their doodads - see rooms-placed.txt
+  doodads.txt  doodads: 5610 entities stand where the rooms name a doodad, on 4 paths - sleeping map 5643 of 5643 walked, awake 409, 6052 with a path, read in 423 ms
+  rooms-placed.txt  rooms: 9 placed by their doodads at 81 places, 16 with no place
+  room-pick.txt  not written: nothing there when the key went down
+  routes.txt  not written: nothing there when the key went down
+  scene-light.txt  not written: nothing there when the key went down
+  model-probe.txt  not written: nothing there when the key went down
+  dissector.txt  not written: nothing there when the key went down
+  atlas-log.txt  not written: nothing there when the key went down
+  memory.rec  1266 KB: the overlay's own reads for 90 reader ticks and one pass reading the world with every switch on, the loaded files, both entity maps with every named entity's model, every monster's mods, the raw bytes of the roots, one hop beyond them and the components around you from nothing - replay with --replay; memory.txt says what the pass read where
+  monsters.txt  written by the pass inside the recording - memory.txt says what it holds
+  every part of the catalogue was on
+  2026-10-11 08-03-53 Burial Bog.zip  beside this folder: every file here, packed to send

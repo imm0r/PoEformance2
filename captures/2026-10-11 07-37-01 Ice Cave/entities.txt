@@ -1,0 +1,13 @@
+11 entities, 8 of them remembered rather than listed this read; distance and position in world units
+distance	kind	id	address	x	y	z	terrain	bounds z	remembered	path	name
+0	Player	760	0x55F0AE66400	10301.18	19839.88	162.175	250	87.466	no	Metadata/Characters/Int/IntFourb	Sorceress
+1798.218	Object	37	0x55F0A5F9600	8918.479	18690.22	-25.389	156.25	181.639	no	Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals	
+2322.681	Object	24	0x55F0A5F4D80	8722.826	18135.87	-91.256	0	91.256	no	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame_Boss	Checkpoint
+5574.747	WorldItem	1074	0x55E5F17AD00	12940.22	14929.35	-1.778	0	1.778	yes	Metadata/MiscellaneousObjects/WorldItem	
+5609.285	WorldItem	1081	0x55E5F17DA00	13070.65	14961.96	-0.999	0	0.629	yes	Metadata/MiscellaneousObjects/WorldItem	
+5872.89	WorldItem	1215	0x55E88292200	7538.043	14657.61	-6.361	0	6.361	yes	Metadata/MiscellaneousObjects/WorldItem	
+17851.46	Object	13	0x55E33642F80	3918.478	3168.478	-91.256	0	91.256	yes	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame	Checkpoint
+22354.75	WorldItem	1109	0x55E56F88E00	0	0	0	0	0	yes	Metadata/MiscellaneousObjects/WorldItem	
+22354.75	WorldItem	1219	0x55E632E7900	0	0	0	0	0	yes	Metadata/MiscellaneousObjects/WorldItem	
+22354.75	WorldItem	1339	0x55F0AC4E500	0	0	0	250	0	yes	Metadata/MiscellaneousObjects/WorldItem	
+22354.75	WorldItem	1220	0x55E632E4C00	0	0	0	0	0	yes	Metadata/MiscellaneousObjects/WorldItem	

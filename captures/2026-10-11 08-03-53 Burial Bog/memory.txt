@@ -1,0 +1,2443 @@
+the pass reads the world with every switch on, the loaded files, both entity maps with every named entity's model, every monster's mods, the raw bytes of the roots, one hop beyond them and the components around you
+
+=== a fresh world read, every switch on: 140 ms
+state InGame, in game yes, area MapBurialBog hash 0x666B907A
+environment Metadata/EnvironmentSettings/Maps/BurialBog.env
+316 entities read
+  Object 308
+  Effect 5
+  WorldItem 2
+  Player 1
+terrain 1725 x 2346 cells, 75 x 102 tiles, 229 tile rooms, heights read, tiles read
+
+=== the area's loaded files: 927 files for area 41, 141 ms
+
+=== both entity maps, every named entity's path, position and model: 578 ms
+sleeping map 5673 of 5673 walked, awake 342, 6015 with a path, 5990 with a position
+
+=== every monster's mods, buffs and targetable byte, and the marked places beside them: 16 ms
+monsters.txt: 0 monsters among 316 entities, read fresh inside the recording with every switch on, nearest the player first; distance and position in world units
+
+=== raw: the roots, one hop from them, the components around the player: 94 ms
+chain: state InGame, GameState 0x55E56EC1D00, InGameState 0x55E56E51010, AreaInstance 0x55E2B5E5800, WorldData 0x55E56DB0A00, UiRoot 0x55E85746010, PlayerEntity 0x55E4F434100
+root GameState at 0x55E56EC1D00: 8192 of 8192 bytes
+root InGameState at 0x55E56E51010: 8192 of 8192 bytes
+root AreaInstance at 0x55E2B5E5800: 8192 of 8192 bytes
+root WorldData at 0x55E56DB0A00: 8192 of 8192 bytes
+root UiRoot at 0x55E85746010: 8192 of 8192 bytes
+root PlayerEntity at 0x55E4F434100: 8192 of 8192 bytes
+  GameState+0x0 -> 0x7FF7BDB84F88: 2048 bytes
+  GameState+0x10 -> 0x55E351E3550: 2048 bytes
+  GameState+0x18 -> 0x55E351E3560: 2048 bytes
+  GameState+0x20 -> 0x55E351E3580: 2048 bytes
+  GameState+0x28 -> 0x55E351E30D0: 2048 bytes
+  GameState+0x30 -> 0x55E351E30E0: 2048 bytes
+  GameState+0x38 -> 0x55E351E3100: 2048 bytes
+  GameState+0x50 -> 0x55E56E17010: 2048 bytes
+  GameState+0x58 -> 0x55E56E17000: 2048 bytes
+  GameState+0x80 -> 0x55E99662010: 2048 bytes
+  GameState+0x88 -> 0x55E99662000: 2048 bytes
+  GameState+0x98 -> 0x55E56E51000: 2048 bytes
+  GameState+0xA0 -> 0x55E56E10010: 2048 bytes
+  GameState+0xA8 -> 0x55E56E10000: 2048 bytes
+  GameState+0xB0 -> 0x55E56DB0410: 2048 bytes
+  GameState+0xB8 -> 0x55E56DB0400: 2048 bytes
+  GameState+0xC0 -> 0x55E99661010: 2048 bytes
+  GameState+0xC8 -> 0x55E99661000: 2048 bytes
+  GameState+0xD0 -> 0x55E7084C510: 2048 bytes
+  GameState+0xD8 -> 0x55E7084C500: 2048 bytes
+  GameState+0xE0 -> 0x55E7084CF10: 2048 bytes
+  GameState+0xE8 -> 0x55E7084CF00: 2048 bytes
+  GameState+0xF0 -> 0x55E56F52010: 2048 bytes
+  GameState+0xF8 -> 0x55E56F52000: 2048 bytes
+  GameState+0x100 -> 0x55E56E1A010: 2048 bytes
+  GameState+0x108 -> 0x55E56E1A000: 2048 bytes
+  GameState+0x110 -> 0x55E99669010: 2048 bytes
+  GameState+0x118 -> 0x55E99669000: 2048 bytes
+  GameState+0x120 -> 0x55E56D20530: 2048 bytes
+  GameState+0x128 -> 0x55F0B518A40: 2048 bytes
+  GameState+0x180 -> 0x55E56ECD100: 2048 bytes
+  GameState+0x198 -> 0x55E998956C8: 2048 bytes
+  GameState+0x240 -> 0x55E998956F0: 2048 bytes
+  GameState+0x2E8 -> 0x55E703DB0A4: 2048 bytes
+  GameState+0x2F8 -> 0x55E4F521400: 2048 bytes
+  GameState+0x300 -> 0x55E56ECC080: 2048 bytes
+  GameState+0x340 -> 0x8CEF3FE700: 2048 bytes
+  GameState+0x348 -> 0x8CEF3FF010: 2048 bytes
+  GameState+0x358 -> 0x55ED5BF9808: 2048 bytes
+  GameState+0x368 -> 0x55E2A4B8400: 2048 bytes
+  GameState+0x370 -> 0x55ED3EC3400: 2048 bytes
+  GameState+0x378 -> 0x55E2A9B7490: 2048 bytes
+  GameState+0x388 -> 0x8CEF3FE7A0: 2048 bytes
+  GameState+0x390 -> 0x55ED3EC3418: 2048 bytes
+  GameState+0x398 -> 0x8CEF3FE778: 2048 bytes
+  GameState+0x3A0 -> 0x7FF7BBDFE341: 2048 bytes
+  GameState+0x3B0 -> 0x55E999B6F24: 2048 bytes
+  GameState+0x3C0 -> 0x7FF7BBC4C331: 2048 bytes
+  GameState+0x3D0 -> 0x55E2A996C98: 2048 bytes
+  GameState+0x3F8 -> 0x8CEF3FE790: 2048 bytes
+  GameState+0x400 -> 0x7FF7BBC39756: 2048 bytes
+  GameState+0x408 -> 0x55E2A3F1F50: 2048 bytes
+  GameState+0x420 -> 0x55F51423BA0: 2048 bytes
+  GameState+0x430 -> 0x55E3FDD1060: 2048 bytes
+  GameState+0x480 -> 0x55E56ECAB80: 2048 bytes
+  GameState+0x498 -> 0x55E998997C8: 2048 bytes
+  GameState+0x540 -> 0x55E998997F0: 2048 bytes
+  GameState+0x600 -> 0x55E56EC3E00: 2048 bytes
+  GameState+0x780 -> 0x55E56EC9C80: 2048 bytes
+  GameState+0x7D8 -> 0x55E937B8D68: 2048 bytes
+  GameState+0x7F0 -> 0x55ED8EC9800: 2048 bytes
+  GameState+0x808 -> 0x8CEF3FE8E0: 2048 bytes
+  GameState+0x810 -> 0x55ED8EC9818: 2048 bytes
+  GameState+0x818 -> 0x8CEF3FE8B8: 2048 bytes
+  GameState+0x830 -> 0x55E5787BE14: 2048 bytes
+  GameState+0x848 -> 0x8CEF3FE900: 2048 bytes
+  GameState+0x850 -> 0x55E2A996BF8: 2048 bytes
+  GameState+0x878 -> 0x8CEF3FE8D0: 2048 bytes
+  GameState+0x8A0 -> 0x55F513B9B60: 2048 bytes
+  GameState+0x8B0 -> 0x55E382D3260: 2048 bytes
+  GameState+0x900 -> 0x55E56ECF680: 2048 bytes
+  GameState+0x918 -> 0x55E880FA5C8: 2048 bytes
+  GameState+0x9C0 -> 0x55E880FA5F0: 2048 bytes
+  GameState+0xA80 -> 0x55E56EC4880: 2048 bytes
+  GameState+0xC00 -> 0x55E56ECF380: 2048 bytes
+  GameState+0xD80 -> 0x55E56ECA880: 2048 bytes
+  GameState+0xEE8 -> 0x55E703D2AE4: 2048 bytes
+  GameState+0xF00 -> 0x55E56EC2180: 2048 bytes
+  GameState+0xF18 -> 0x55E99898A0C: 2048 bytes
+  GameState+0xFC0 -> 0x55E99898A34: 2048 bytes
+  GameState+0x1068 -> 0x55E99898A64: 2048 bytes
+  GameState+0x1080 -> 0x55E56ECBA80: 2048 bytes
+  GameState+0x10C8 -> 0x8CEF3FE688: 2048 bytes
+  GameState+0x10D0 -> 0x8CEF3FE698: 2048 bytes
+  GameState+0x10D8 -> 0x55ED5BF9888: 2048 bytes
+  GameState+0x10F0 -> 0x55E7AECD6C0: 2048 bytes
+  GameState+0x10F8 -> 0x55E2A9B81B0: 2048 bytes
+  GameState+0x1108 -> 0x8CEF3FE7D0: 2048 bytes
+  GameState+0x1110 -> 0x55E7AECD6D8: 2048 bytes
+  GameState+0x1118 -> 0x8CEF3FE7A8: 2048 bytes
+  GameState+0x1130 -> 0x55E57963D04: 2048 bytes
+  GameState+0x1148 -> 0x8CEF3FE788: 2048 bytes
+  GameState+0x1178 -> 0x8CEF3FE7C0: 2048 bytes
+  GameState+0x11A0 -> 0x55F51450CE0: 2048 bytes
+  GameState+0x11B0 -> 0x55E3B9D2060: 2048 bytes
+  GameState+0x1200 -> 0x55E56ECCF80: 2048 bytes
+  GameState+0x1218 -> 0x55E99894908: 2048 bytes
+  GameState+0x12C0 -> 0x55E99894930: 2048 bytes
+  GameState+0x1368 -> 0x55E99894964: 2048 bytes
+  GameState+0x1380 -> 0x55E56ECDA00: 2048 bytes
+  GameState+0x13D8 -> 0x55ED6B06B88: 2048 bytes
+  GameState+0x13F0 -> 0x55ED8ECA5C0: 2048 bytes
+  GameState+0x13F8 -> 0x55E2A9B5A50: 2048 bytes
+  GameState+0x1410 -> 0x55ED8ECA5D8: 2048 bytes
+  GameState+0x1430 -> 0x55E57EEDF64: 2048 bytes
+  GameState+0x1450 -> 0x55E2A996AB8: 2048 bytes
+  GameState+0x14A0 -> 0x55F51463520: 2048 bytes
+  GameState+0x14B0 -> 0x55E3B0C0260: 2048 bytes
+  GameState+0x1500 -> 0x55E56ECC680: 2048 bytes
+  GameState+0x1680 -> 0x55E56EC3800: 2048 bytes
+  GameState+0x1698 -> 0x55E998947CC: 2048 bytes
+  GameState+0x1740 -> 0x55E998947F4: 2048 bytes
+  GameState+0x17E8 -> 0x55E99894824: 2048 bytes
+  GameState+0x1800 -> 0x55E56ECB600: 2048 bytes
+  GameState+0x1818 -> 0x55E880F78C8: 2048 bytes
+  GameState+0x18C0 -> 0x55E880F78F0: 2048 bytes
+  GameState+0x1B00 -> 0x55E56ECB000: 2048 bytes
+  GameState+0x1CB8 -> 0x55E4F1A4810: 2048 bytes
+  GameState+0x1CC0 -> 0x55E61F22068: 2048 bytes
+  GameState+0x1CC8 -> 0x55E60E0A500: 2048 bytes
+  GameState+0x1D20 -> 0x55E33F8E810: 2048 bytes
+  GameState+0x1D28 -> 0x55E6769A868: 2048 bytes
+  GameState+0x1D30 -> 0x55E98505B00: 2048 bytes
+  GameState+0x1D90 -> 0x55E70209868: 2048 bytes
+  GameState+0x1D98 -> 0x55F603CDA00: 2048 bytes
+  GameState+0x1E00 -> 0x55E56ECA100: 2048 bytes
+  GameState+0x1E48 -> 0x8CEF3FE7B0: 2048 bytes
+  GameState+0x1E50 -> 0x55ED46F5BD0: 2048 bytes
+  GameState+0x1E58 -> 0x55E937B9428: 2048 bytes
+  GameState+0x1E70 -> 0x55ED3D30700: 2048 bytes
+  GameState+0x1E78 -> 0x55E2A9B4D30: 2048 bytes
+  GameState+0x1E88 -> 0x8CEF3FE7F0: 2048 bytes
+  GameState+0x1E90 -> 0x55ED3D30718: 2048 bytes
+  GameState+0x1E98 -> 0x8CEF3FE7C8: 2048 bytes
+  GameState+0x1EE0 -> 0x7FF7BD7D10AF: 2048 bytes
+  GameState+0x1EF8 -> 0x8CEF3FE7E0: 2048 bytes
+  GameState+0x1F20 -> 0x55F51481750: 2048 bytes
+  GameState+0x1F30 -> 0x55E3681FA60: 2048 bytes
+  GameState+0x1F80 -> 0x55E56EC4280: 2048 bytes
+  InGameState+0x0 -> 0x7FF7BDD79ED0: 2048 bytes
+  InGameState+0x10 -> 0x55E56E51028: 2048 bytes
+  InGameState+0x30 -> 0x55E56E40000: 2048 bytes
+  InGameState+0x50 -> 0x55E56D60000: 2048 bytes
+  InGameState+0x90 -> 0x55E56E510A8: 2048 bytes
+  InGameState+0x110 -> 0x55E56E51128: 2048 bytes
+  InGameState+0x150 -> 0x55E56DC0000: 2048 bytes
+  InGameState+0x190 -> 0x55E56E511A8: 2048 bytes
+  InGameState+0x218 -> 0x55E56E51230: 2048 bytes
+  InGameState+0x2A0 -> 0x7FF7BDD79D38: 2048 bytes
+  InGameState+0x2A8 -> 0x7FF7BDD79D40: 2048 bytes
+  InGameState+0x2B0 -> 0x7FF7BDD79C68: 2048 bytes
+  InGameState+0x2B8 -> 0x7FF7BDD7A110: 2048 bytes
+  InGameState+0x2C0 -> 0x7FF7BDD79B50: 2048 bytes
+  InGameState+0x2C8 -> 0x7FF7BDD79DC8: 2048 bytes
+  InGameState+0x2D0 -> 0x55E56E512F0: 2048 bytes
+  InGameState+0x2E8 -> 0x55ED93F6000: 2048 bytes
+  InGameState+0x2F8 -> 0x55EF537F110: 2048 bytes
+  InGameState+0x300 -> 0x55ED8B74D00: 2048 bytes
+  InGameState+0x308 -> 0x55ED8B77500: 2048 bytes
+  InGameState+0x360 -> 0x55E56E54100: 2048 bytes
+  InGameState+0x378 -> 0x55E56E51390: 2048 bytes
+  InGameState+0x380 -> 0x7FF7BDBB17E8: 2048 bytes
+  InGameState+0x388 -> 0x55E7AF06710: 2048 bytes
+  InGameState+0x390 -> 0x7FF7BBA528B0: 2048 bytes
+  InGameState+0x3A0 -> 0x55E360315D0: 2048 bytes
+  InGameState+0x3F0 -> 0x55E7039AD00: 2048 bytes
+  InGameState+0x410 -> 0x55E56D201A0: 2048 bytes
+  InGameState+0x418 -> 0x7FF7BF323D10: 2048 bytes
+  InGameState+0x4C0 -> 0x55F8C03B100: 2048 bytes
+  InGameState+0x4C8 -> 0x55E56E514F0: 2048 bytes
+  InGameState+0x4D0 -> 0x55E56E51500: 2048 bytes
+  InGameState+0x4E0 -> 0x55E57987010: 2048 bytes
+  InGameState+0x4E8 -> 0x55E57980010: 2048 bytes
+  InGameState+0x510 -> 0x55E2BF9B6D0: 2048 bytes
+  InGameState+0x518 -> 0x55E56D20100: 2048 bytes
+  InGameState+0x540 -> 0x55E56D20310: 2048 bytes
+  InGameState+0x580 -> 0x55E42CDA3F0: 2048 bytes
+  InGameState+0x588 -> 0x55E42091650: 2048 bytes
+  InGameState+0x5A0 -> 0x55E56E417F0: 2048 bytes
+  InGameState+0x5D8 -> 0x55F349FAE00: 2048 bytes
+  InGameState+0x5E8 -> 0x55E56E51610: 2048 bytes
+  InGameState+0x5F8 -> 0x55E56E51612: 2048 bytes
+  InGameState+0x618 -> 0x55E34D12070: 2048 bytes
+  InGameState+0x628 -> 0x55E34D12078: 2048 bytes
+  InGameState+0x630 -> 0x55E4E254730: 2048 bytes
+  InGameState+0x640 -> 0x55E4E254738: 2048 bytes
+  InGameState+0x650 -> 0x55E70858520: 2048 bytes
+  InGameState+0x698 -> 0x55E2A9773C0: 2048 bytes
+  InGameState+0x6A0 -> 0x55E2A977400: 2048 bytes
+  InGameState+0x700 -> 0x55E442D4492: 2048 bytes
+  InGameState+0x708 -> 0x55E3E0502D0: 2048 bytes
+  InGameState+0x710 -> 0x55E56E03AE0: 2048 bytes
+  InGameState+0x718 -> 0x55E442D4942: 2048 bytes
+  InGameState+0x728 -> 0x55E56E03B1C: 2048 bytes
+  InGameState+0x750 -> 0x55ED1B749BC: 2048 bytes
+  InGameState+0x7F0 -> 0x55E48508BCD: 2048 bytes
+  InGameState+0x890 -> 0x55E8B7E24F1: 2048 bytes
+  InGameState+0x8C0 -> 0x55E70850000: 2048 bytes
+  InGameState+0x930 -> 0x55EDCD754BE: 2048 bytes
+  InGameState+0x9D0 -> 0x55EE0D75B0A: 2048 bytes
+  InGameState+0xA70 -> 0x55EA1494F13: 2048 bytes
+  InGameState+0xB10 -> 0x55EFDB30564: 2048 bytes
+  InGameState+0xBB0 -> 0x55EF0455D50: 2048 bytes
+  InGameState+0xC50 -> 0x55E80A90391: 2048 bytes
+  InGameState+0xCF0 -> 0x55E7E3F0260: 2048 bytes
+  InGameState+0xD68 -> 0x55EE9310950: 2048 bytes
+  InGameState+0xDF0 -> 0x55E56D89DC0: 2048 bytes
+  InGameState+0xE10 -> 0x55E5731E540: 2048 bytes
+  InGameState+0xE30 -> 0x55E56E465D0: 2048 bytes
+  InGameState+0xE50 -> 0x55E5731E720: 2048 bytes
+  InGameState+0xE70 -> 0x55E5731E600: 2048 bytes
+  InGameState+0xE90 -> 0x55E5731E660: 2048 bytes
+  InGameState+0xEB0 -> 0x55E5731E6C0: 2048 bytes
+  InGameState+0xED0 -> 0x55E5731E7E0: 2048 bytes
+  InGameState+0xEF0 -> 0x55E56E46560: 2048 bytes
+  InGameState+0xF10 -> 0x55E5731E780: 2048 bytes
+  InGameState+0xF30 -> 0x55E5731E900: 2048 bytes
+  InGameState+0xF50 -> 0x55E56DC8020: 2048 bytes
+  InGameState+0xF70 -> 0x55E56DC8070: 2048 bytes
+  InGameState+0xF90 -> 0x55E5731E840: 2048 bytes
+  InGameState+0xFB0 -> 0x55E5731E8A0: 2048 bytes
+  InGameState+0xFD0 -> 0x55E5731C7A0: 2048 bytes
+  InGameState+0xFF0 -> 0x55E98933FA0: 2048 bytes
+  InGameState+0x1010 -> 0x55E56DC80C0: 2048 bytes
+  InGameState+0x1030 -> 0x55E56E464F0: 2048 bytes
+  InGameState+0x1050 -> 0x55E98934000: 2048 bytes
+  InGameState+0x1070 -> 0x55E98934060: 2048 bytes
+  InGameState+0x1090 -> 0x55E989340C0: 2048 bytes
+  InGameState+0x10B0 -> 0x55E98934120: 2048 bytes
+  InGameState+0x10D0 -> 0x55E98934180: 2048 bytes
+  InGameState+0x10F0 -> 0x55E56D89E60: 2048 bytes
+  InGameState+0x1110 -> 0x55E98934240: 2048 bytes
+  InGameState+0x1130 -> 0x55E56E46480: 2048 bytes
+  InGameState+0x1150 -> 0x55E56D89F00: 2048 bytes
+  InGameState+0x1170 -> 0x55E56D57680: 2048 bytes
+  InGameState+0x1190 -> 0x55E56D89FA0: 2048 bytes
+  InGameState+0x11B0 -> 0x55E56D8A040: 2048 bytes
+  InGameState+0x11D0 -> 0x55E56D8A0E0: 2048 bytes
+  InGameState+0x11F0 -> 0x55E56D8A180: 2048 bytes
+  InGameState+0x1210 -> 0x55E56EA4540: 2048 bytes
+  InGameState+0x1230 -> 0x55E56D8A220: 2048 bytes
+  InGameState+0x1250 -> 0x55E56D8A2C0: 2048 bytes
+  InGameState+0x1270 -> 0x55E56D57700: 2048 bytes
+  InGameState+0x1290 -> 0x55E56D57780: 2048 bytes
+  InGameState+0x12B0 -> 0x55E56D8A360: 2048 bytes
+  InGameState+0x12D0 -> 0x55E56D57800: 2048 bytes
+  InGameState+0x1330 -> 0x55E98930000: 2048 bytes
+  InGameState+0x13D0 -> 0x55E98940000: 2048 bytes
+  InGameState+0x14F0 -> 0x55E57315AE0: 2048 bytes
+  InGameState+0x1510 -> 0x55E57315B40: 2048 bytes
+  InGameState+0x1530 -> 0x55E56E45140: 2048 bytes
+  InGameState+0x1550 -> 0x55E57315BA0: 2048 bytes
+  InGameState+0x1570 -> 0x55E57315C00: 2048 bytes
+  InGameState+0x1590 -> 0x55E57315C60: 2048 bytes
+  InGameState+0x15B0 -> 0x55E57315CC0: 2048 bytes
+  InGameState+0x15D0 -> 0x55E57315D20: 2048 bytes
+  InGameState+0x15F0 -> 0x55E56E451B0: 2048 bytes
+  InGameState+0x1610 -> 0x55E57315D80: 2048 bytes
+  InGameState+0x1630 -> 0x55E57315DE0: 2048 bytes
+  InGameState+0x1650 -> 0x55E56DC4E70: 2048 bytes
+  InGameState+0x1670 -> 0x55E56DC4EC0: 2048 bytes
+  InGameState+0x1690 -> 0x55E57315E40: 2048 bytes
+  InGameState+0x16B0 -> 0x55E57315EA0: 2048 bytes
+  InGameState+0x16D0 -> 0x55E573155A0: 2048 bytes
+  InGameState+0x16F0 -> 0x55E57315F00: 2048 bytes
+  InGameState+0x1710 -> 0x55E56DC4F10: 2048 bytes
+  InGameState+0x1730 -> 0x55E56E45220: 2048 bytes
+  InGameState+0x1750 -> 0x55E57315F60: 2048 bytes
+  InGameState+0x1770 -> 0x55E57315FC0: 2048 bytes
+  InGameState+0x1790 -> 0x55E57316020: 2048 bytes
+  InGameState+0x17B0 -> 0x55E57316080: 2048 bytes
+  InGameState+0x17D0 -> 0x55E573160E0: 2048 bytes
+  InGameState+0x17F0 -> 0x55E57316140: 2048 bytes
+  InGameState+0x1810 -> 0x55E573161A0: 2048 bytes
+  InGameState+0x1830 -> 0x55E56E45290: 2048 bytes
+  InGameState+0x1850 -> 0x55E57316200: 2048 bytes
+  InGameState+0x1870 -> 0x55E56DC4F60: 2048 bytes
+  InGameState+0x1890 -> 0x55E57316260: 2048 bytes
+  InGameState+0x18B0 -> 0x55E573162C0: 2048 bytes
+  InGameState+0x18D0 -> 0x55E57316320: 2048 bytes
+  InGameState+0x18F0 -> 0x55E57316380: 2048 bytes
+  InGameState+0x1910 -> 0x55E56E45300: 2048 bytes
+  InGameState+0x1930 -> 0x55E573163E0: 2048 bytes
+  InGameState+0x1950 -> 0x55E57316440: 2048 bytes
+  InGameState+0x1970 -> 0x55E56DC4FB0: 2048 bytes
+  InGameState+0x1990 -> 0x55E56DC4A60: 2048 bytes
+  InGameState+0x19B0 -> 0x55E573164A0: 2048 bytes
+  InGameState+0x19D0 -> 0x55E56DC4A10: 2048 bytes
+  InGameState+0x19F0 -> 0x55E56DC49C0: 2048 bytes
+  InGameState+0x1A10 -> 0x55E56DC4970: 2048 bytes
+  InGameState+0x1A30 -> 0x55E57316500: 2048 bytes
+  InGameState+0x1A50 -> 0x55E56DC4920: 2048 bytes
+  InGameState+0x1A70 -> 0x55E57316560: 2048 bytes
+  InGameState+0x1A90 -> 0x55E56DC48D0: 2048 bytes
+  InGameState+0x1AB0 -> 0x55E56DC5000: 2048 bytes
+  InGameState+0x1AD0 -> 0x55E56D3B7C0: 2048 bytes
+  InGameState+0x1AF0 -> 0x55E56E45370: 2048 bytes
+  InGameState+0x1B10 -> 0x55E56E453E0: 2048 bytes
+  InGameState+0x1B30 -> 0x55E56E45450: 2048 bytes
+  InGameState+0x1BF0 -> 0x55E5731F020: 2048 bytes
+  InGameState+0x1C10 -> 0x55E5731F080: 2048 bytes
+  InGameState+0x1C30 -> 0x55E56E46D40: 2048 bytes
+  InGameState+0x1C50 -> 0x55E5731F0E0: 2048 bytes
+  InGameState+0x1C70 -> 0x55E5731F140: 2048 bytes
+  InGameState+0x1C90 -> 0x55E5731F1A0: 2048 bytes
+  InGameState+0x1CB0 -> 0x55E5731F200: 2048 bytes
+  InGameState+0x1CD0 -> 0x55E5731F260: 2048 bytes
+  InGameState+0x1CF0 -> 0x55E56E46DB0: 2048 bytes
+  InGameState+0x1D10 -> 0x55E5731F2C0: 2048 bytes
+  InGameState+0x1D30 -> 0x55E5731F320: 2048 bytes
+  InGameState+0x1D50 -> 0x55E56DC6BD0: 2048 bytes
+  InGameState+0x1D70 -> 0x55E56DC6B80: 2048 bytes
+  InGameState+0x1D90 -> 0x55E5731F380: 2048 bytes
+  InGameState+0x1DB0 -> 0x55E5731F3E0: 2048 bytes
+  InGameState+0x1DD0 -> 0x55E5731F440: 2048 bytes
+  InGameState+0x1DF0 -> 0x55E5731F4A0: 2048 bytes
+  InGameState+0x1E10 -> 0x55E56DC6B30: 2048 bytes
+  InGameState+0x1E30 -> 0x55E56E46E20: 2048 bytes
+  InGameState+0x1E50 -> 0x55E5731F500: 2048 bytes
+  InGameState+0x1E70 -> 0x55E5731F560: 2048 bytes
+  InGameState+0x1E90 -> 0x55E5731F5C0: 2048 bytes
+  InGameState+0x1EB0 -> 0x55E5731F620: 2048 bytes
+  InGameState+0x1ED0 -> 0x55E5731F680: 2048 bytes
+  InGameState+0x1EF0 -> 0x55E5731F6E0: 2048 bytes
+  InGameState+0x1F10 -> 0x55E5731F740: 2048 bytes
+  InGameState+0x1F30 -> 0x55E56E46E90: 2048 bytes
+  InGameState+0x1F50 -> 0x55E5731F7A0: 2048 bytes
+  InGameState+0x1F70 -> 0x55E56DC6FE0: 2048 bytes
+  InGameState+0x1F90 -> 0x55E5731F800: 2048 bytes
+  InGameState+0x1FB0 -> 0x55E5731F860: 2048 bytes
+  InGameState+0x1FD0 -> 0x55E5731F8C0: 2048 bytes
+  InGameState+0x1FF0 -> 0x55E5731F920: 2048 bytes
+  AreaInstance+0x0 -> 0x7FF7BDFACF18: 2048 bytes
+  AreaInstance+0x8 -> 0x55F34E1E150: 2048 bytes
+  AreaInstance+0x10 -> 0x55F34E1E1A8: 2048 bytes
+  AreaInstance+0x18 -> 0x55F34E1E200: 2048 bytes
+  AreaInstance+0x30 -> 0x55E30BA7A80: 2048 bytes
+  AreaInstance+0x70 -> 0x55E2A41BBD8: 2048 bytes
+  AreaInstance+0x78 -> 0x55E2B4F6780: 2048 bytes
+  AreaInstance+0x88 -> 0x55E2B4F6850: 2048 bytes
+  AreaInstance+0x98 -> 0x55E42CFA0D0: 2048 bytes
+  AreaInstance+0xF8 -> 0x55E2A41A638: 2048 bytes
+  AreaInstance+0x100 -> 0x55E2A41A63C: 2048 bytes
+  AreaInstance+0x128 -> 0x7FF7BDBE17C0: 2048 bytes
+  AreaInstance+0x130 -> 0x55F0B308800: 2048 bytes
+  AreaInstance+0x138 -> 0x55F0B308CB0: 2048 bytes
+  AreaInstance+0x150 -> 0x55F0A019280: 2048 bytes
+  AreaInstance+0x158 -> 0x55F0A0192D0: 2048 bytes
+  AreaInstance+0x1B8 -> 0x55E3493D830: 2048 bytes
+  AreaInstance+0x1C0 -> 0x55E3493D820: 2048 bytes
+  AreaInstance+0x1E0 -> 0x55F6261D520: 2048 bytes
+  AreaInstance+0x1E8 -> 0x55F6261C580: 2048 bytes
+  AreaInstance+0x250 -> 0x7FF7BDAF51D8: 2048 bytes
+  AreaInstance+0x258 -> 0x7FF7BDCF06A0: 2048 bytes
+  AreaInstance+0x260 -> 0x7FF7BDCF1A60: 2048 bytes
+  AreaInstance+0x270 -> 0x55E2B5E5A78: 2048 bytes
+  AreaInstance+0x288 -> 0x55F3542BA10: 2048 bytes
+  AreaInstance+0x2A0 -> 0x55F3542C2D0: 2048 bytes
+  AreaInstance+0x2B8 -> 0x55F35429990: 2048 bytes
+  AreaInstance+0x2D0 -> 0x55F0A2F1D50: 2048 bytes
+  AreaInstance+0x2E8 -> 0x55F0A2F5E50: 2048 bytes
+  AreaInstance+0x300 -> 0x55F3542CA50: 2048 bytes
+  AreaInstance+0x318 -> 0x55F0A2F2250: 2048 bytes
+  AreaInstance+0x330 -> 0x55F0A2FD8D0: 2048 bytes
+  AreaInstance+0x348 -> 0x55F0A2F7390: 2048 bytes
+  AreaInstance+0x360 -> 0x55F0A2FE190: 2048 bytes
+  AreaInstance+0x378 -> 0x55E2B5E5B80: 2048 bytes
+  AreaInstance+0x390 -> 0x55F0A2F4050: 2048 bytes
+  AreaInstance+0x3A8 -> 0x55F0A2F8150: 2048 bytes
+  AreaInstance+0x3C0 -> 0x55E2B5E5BC8: 2048 bytes
+  AreaInstance+0x3D8 -> 0x55F0A2F5590: 2048 bytes
+  AreaInstance+0x3F0 -> 0x55F0A2FAF90: 2048 bytes
+  AreaInstance+0x408 -> 0x55F0A2FDF10: 2048 bytes
+  AreaInstance+0x420 -> 0x55F0A2FC250: 2048 bytes
+  AreaInstance+0x438 -> 0x55F0A2FEF50: 2048 bytes
+  AreaInstance+0x450 -> 0x55F0A2F1C10: 2048 bytes
+  AreaInstance+0x468 -> 0x55F0A2FA810: 2048 bytes
+  AreaInstance+0x480 -> 0x55F0A2F9E10: 2048 bytes
+  AreaInstance+0x498 -> 0x55F0A2F6D50: 2048 bytes
+  AreaInstance+0x4A8 -> 0x55E3A071010: 2048 bytes
+  AreaInstance+0x4C0 -> 0x55E7B145A50: 2048 bytes
+  AreaInstance+0x4C8 -> 0x55E7B145AE8: 2048 bytes
+  AreaInstance+0x4F0 -> 0x55F8E72C2F0: 2048 bytes
+  AreaInstance+0x4F8 -> 0x55F8E72C304: 2048 bytes
+  AreaInstance+0x508 -> 0x55E2A416DB0: 2048 bytes
+  AreaInstance+0x518 -> 0x55E2A416DB8: 2048 bytes
+  AreaInstance+0x520 -> 0x55E2B5E5D38: 2048 bytes
+  AreaInstance+0x530 -> 0x55E2B5E5D98: 2048 bytes
+  AreaInstance+0x5B0 -> 0x55F880F4000: 2048 bytes
+  AreaInstance+0x5B8 -> 0x55E2B5E5DD0: 2048 bytes
+  AreaInstance+0x5C0 -> 0x55E2B5E5DD8: 2048 bytes
+  AreaInstance+0x5C8 -> 0x55E2B5E5DE0: 2048 bytes
+  AreaInstance+0x5E0 -> 0x55E2B5E5DF8: 2048 bytes
+  AreaInstance+0x5E8 -> 0x55E2B5E5E00: 2048 bytes
+  AreaInstance+0x5F0 -> 0x55E2B5E5E08: 2048 bytes
+  AreaInstance+0x608 -> 0x55E2B5E5E20: 2048 bytes
+  AreaInstance+0x610 -> 0x55E2B5E5E24: 2048 bytes
+  AreaInstance+0x618 -> 0x55E2B5E5E28: 2048 bytes
+  AreaInstance+0x630 -> 0x55E2B5E5E48: 2048 bytes
+  AreaInstance+0x638 -> 0x55E2B5E5E4C: 2048 bytes
+  AreaInstance+0x640 -> 0x55E2B5E5E50: 2048 bytes
+  AreaInstance+0x688 -> 0x55F0B13F6E0: 2048 bytes
+  AreaInstance+0x690 -> 0x55E30856EC0: 2048 bytes
+  AreaInstance+0x6B0 -> 0x55F35AE4600: 2048 bytes
+  AreaInstance+0x6C0 -> 0x55F35AE4C98: 2048 bytes
+  AreaInstance+0x6D0 -> 0x7FF7BE1182A8: 2048 bytes
+  AreaInstance+0x6D8 -> 0x55E2B5E5A58: 2048 bytes
+  AreaInstance+0x6E0 -> 0x7FF7BE118288: 2048 bytes
+  AreaInstance+0x6F0 -> 0x55E34930440: 2048 bytes
+  AreaInstance+0x700 -> 0x55E3493F290: 2048 bytes
+  AreaInstance+0x710 -> 0x55E57E51200: 2048 bytes
+  AreaInstance+0x720 -> 0x55E57E513F8: 2048 bytes
+  AreaInstance+0x728 -> 0x55F341ABA10: 2048 bytes
+  AreaInstance+0x730 -> 0x55F341ABA40: 2048 bytes
+  AreaInstance+0x740 -> 0x55E2AB8C060: 2048 bytes
+  AreaInstance+0x748 -> 0x55E2AB8C080: 2048 bytes
+  AreaInstance+0x758 -> 0x55E30BA4570: 2048 bytes
+  AreaInstance+0x760 -> 0x55E30BA4578: 2048 bytes
+  AreaInstance+0x770 -> 0x55E30BAE2B0: 2048 bytes
+  AreaInstance+0x778 -> 0x55E30BAE2B8: 2048 bytes
+  AreaInstance+0x788 -> 0x55E33657DF0: 2048 bytes
+  AreaInstance+0x7C8 -> 0x55E30387700: 2048 bytes
+  AreaInstance+0x7D8 -> 0x55E30387720: 2048 bytes
+  AreaInstance+0x800 -> 0x55F0A01CB70: 2048 bytes
+  AreaInstance+0x808 -> 0x55F0A01CBA8: 2048 bytes
+  AreaInstance+0x880 -> 0x7FF7BDFAE718: 2048 bytes
+  AreaInstance+0x890 -> 0x7FF7BDCF3C40: 2048 bytes
+  AreaInstance+0x898 -> 0x7FF7BDCF1008: 2048 bytes
+  AreaInstance+0x8A0 -> 0x7FF7BDCF6438: 2048 bytes
+  AreaInstance+0x8B0 -> 0x55E88489300: 2048 bytes
+  AreaInstance+0x8B8 -> 0x55E88489340: 2048 bytes
+  AreaInstance+0x8D0 -> 0x7FF7BDF95B10: 2048 bytes
+  AreaInstance+0x8F8 -> 0x55F8E830010: 2048 bytes
+  AreaInstance+0x900 -> 0x55F8E898980: 2048 bytes
+  AreaInstance+0x920 -> 0x55F428FC010: 2048 bytes
+  AreaInstance+0x928 -> 0x55F42901BCC: 2048 bytes
+  AreaInstance+0x938 -> 0x55F8E72A430: 2048 bytes
+  AreaInstance+0x940 -> 0x55F8E72A450: 2048 bytes
+  AreaInstance+0x9A0 -> 0x55F794C0010: 2048 bytes
+  AreaInstance+0x9A8 -> 0x55F796AE4A6: 2048 bytes
+  AreaInstance+0x9B8 -> 0x55F4A980010: 2048 bytes
+  AreaInstance+0x9C0 -> 0x55F4AB6E4A6: 2048 bytes
+  AreaInstance+0x9D0 -> 0x55F38740010: 2048 bytes
+  AreaInstance+0x9D8 -> 0x55F3892E4A6: 2048 bytes
+  AreaInstance+0x9E8 -> 0x55F4B370010: 2048 bytes
+  AreaInstance+0x9F0 -> 0x55F4B55E4A6: 2048 bytes
+  AreaInstance+0xA70 -> 0x55E2B5E6288: 2048 bytes
+  AreaInstance+0xA78 -> 0x55E2B5E6378: 2048 bytes
+  AreaInstance+0xA80 -> 0x55E2B5E6648: 2048 bytes
+  AreaInstance+0xE48 -> 0x7FF7BDF97140: 2048 bytes
+  AreaInstance+0xE50 -> 0x7FF7BDF95E60: 2048 bytes
+  AreaInstance+0xE58 -> 0x7FF7BDF97188: 2048 bytes
+  AreaInstance+0xE60 -> 0x55F22E0CA10: 2048 bytes
+  AreaInstance+0xE68 -> 0x55F22E0D3A0: 2048 bytes
+  AreaInstance+0xEA0 -> 0x55E349318C0: 2048 bytes
+  AreaInstance+0xED8 -> 0x55E34930AB0: 2048 bytes
+  AreaInstance+0xF08 -> 0x55F63440010: 2048 bytes
+  AreaInstance+0xF10 -> 0x55F6344F4B0: 2048 bytes
+  AreaInstance+0xF70 -> 0x55F22E0D410: 2048 bytes
+  AreaInstance+0xF78 -> 0x55F22E0DC30: 2048 bytes
+  AreaInstance+0xF80 -> 0x55F22E0DCE0: 2048 bytes
+  AreaInstance+0xF88 -> 0x55F3A2E0010: 2048 bytes
+  AreaInstance+0xFB0 -> 0x55F3A34DC82: 2048 bytes
+  AreaInstance+0xFC0 -> 0x55E7AF5C840: 2048 bytes
+  AreaInstance+0xFC8 -> 0x55F43034CC0: 2048 bytes
+  AreaInstance+0xFD0 -> 0x55E37933110: 2048 bytes
+  AreaInstance+0xFD8 -> 0x55E37933538: 2048 bytes
+  AreaInstance+0xFF0 -> 0x55E315D44C0: 2048 bytes
+  AreaInstance+0x1008 -> 0x55E34932ED0: 2048 bytes
+  AreaInstance+0x1018 -> 0x55F0AAA4C80: 2048 bytes
+  AreaInstance+0x1020 -> 0x55F0AAA4D00: 2048 bytes
+  AreaInstance+0x1048 -> 0x55E2B5E6860: 2048 bytes
+  AreaInstance+0x1058 -> 0x55E2B5E6870: 2048 bytes
+  AreaInstance+0x1078 -> 0x55E2B5E6890: 2048 bytes
+  AreaInstance+0x1088 -> 0x55E2B5E68A0: 2048 bytes
+  AreaInstance+0x1158 -> 0x55F40A13250: 2048 bytes
+  AreaInstance+0x1160 -> 0x55F40A13278: 2048 bytes
+  AreaInstance+0x11E8 -> 0x7FF7BDDB05C0: 2048 bytes
+  AreaInstance+0x11F8 -> 0x55E2A620500: 2048 bytes
+  AreaInstance+0x1210 -> 0x55E3376F000: 2048 bytes
+  AreaInstance+0x1220 -> 0x55E3376FED0: 304 bytes
+  AreaInstance+0x1260 -> 0x55E302E1B00: 2048 bytes
+  AreaInstance+0x1268 -> 0x55E302E0E80: 2048 bytes
+  AreaInstance+0x1270 -> 0x55E3674A000: 2048 bytes
+  AreaInstance+0x1288 -> 0x55E37D6DB8E: 2048 bytes
+  AreaInstance+0x1290 -> 0x55E4DFF3D90: 2048 bytes
+  AreaInstance+0x15B8 -> 0x55F3F666000: 2048 bytes
+  AreaInstance+0x15C0 -> 0x55F3F666FA0: 2048 bytes
+  AreaInstance+0x15E0 -> 0x55F3F660000: 2048 bytes
+  AreaInstance+0x15E8 -> 0x55F3F660FA0: 2048 bytes
+  AreaInstance+0x1608 -> 0x55F3F663000: 2048 bytes
+  AreaInstance+0x1610 -> 0x55F3F663FA0: 2048 bytes
+  AreaInstance+0x1630 -> 0x55F3F66F000: 2048 bytes
+  AreaInstance+0x1638 -> 0x55F3F66FFA0: 2048 bytes
+  AreaInstance+0x1668 -> 0x55E2B5E6E80: 2048 bytes
+  AreaInstance+0x1678 -> 0x55E2B5E6FC0: 2048 bytes
+  AreaInstance+0x1810 -> 0x55E33F87010: 2048 bytes
+  AreaInstance+0x1820 -> 0x55E2B5E7010: 2048 bytes
+  AreaInstance+0x1830 -> 0x7FF7BE18DA18: 2048 bytes
+  AreaInstance+0x1838 -> 0x55F357A4380: 2048 bytes
+  AreaInstance+0x1840 -> 0x55E2F5133B0: 2048 bytes
+  AreaInstance+0x1888 -> 0x55F357A6600: 2048 bytes
+  AreaInstance+0x1890 -> 0x55E2F513070: 2048 bytes
+  AreaInstance+0x18D8 -> 0x55F357A3EC0: 2048 bytes
+  AreaInstance+0x18E0 -> 0x55E2F513C90: 2048 bytes
+  AreaInstance+0x1928 -> 0x55F357AE300: 2048 bytes
+  AreaInstance+0x1930 -> 0x55E2F514010: 2048 bytes
+  AreaInstance+0x1978 -> 0x55F357A42C0: 2048 bytes
+  AreaInstance+0x19C8 -> 0x55F357AC400: 2048 bytes
+  AreaInstance+0x19D0 -> 0x55E2F5134D0: 2048 bytes
+  AreaInstance+0x1A18 -> 0x55F357AAE40: 2048 bytes
+  AreaInstance+0x1A68 -> 0x55F357A3F40: 2048 bytes
+  AreaInstance+0x1AB8 -> 0x55F357A0300: 2048 bytes
+  AreaInstance+0x1B08 -> 0x55F357AAC00: 2048 bytes
+  AreaInstance+0x1B58 -> 0x55F357AFB80: 2048 bytes
+  AreaInstance+0x1B60 -> 0x55E2F1A8F70: 2048 bytes
+  AreaInstance+0x1B70 -> 0x55E3493CB00: 2048 bytes
+  AreaInstance+0x1B78 -> 0x55E3493CB28: 2048 bytes
+  AreaInstance+0x1B80 -> 0x55E3493CB30: 2048 bytes
+  AreaInstance+0x1BA8 -> 0x55F357A14C0: 2048 bytes
+  AreaInstance+0x1BB0 -> 0x55E2F1A81D0: 2048 bytes
+  AreaInstance+0x1BC0 -> 0x55E30BAB0C0: 2048 bytes
+  AreaInstance+0x1BC8 -> 0x55E30BAB0D8: 2048 bytes
+  AreaInstance+0x1BF8 -> 0x55F357AD2C0: 2048 bytes
+  AreaInstance+0x1C00 -> 0x55E2F1A9C10: 2048 bytes
+  AreaInstance+0x1C10 -> 0x55E3493ABE0: 2048 bytes
+  AreaInstance+0x1C18 -> 0x55E3493AC08: 2048 bytes
+  AreaInstance+0x1C20 -> 0x55E3493AC10: 2048 bytes
+  WorldData+0x8 -> 0x55E56DB0A10: 2048 bytes
+  WorldData+0x50 -> 0x55E56D30000: 2048 bytes
+  WorldData+0xA0 -> 0x7FF7BDD96FC0: 2048 bytes
+  WorldData+0x580 -> 0x55E56D40000: 2048 bytes
+  WorldData+0x618 -> 0x55E56E70810: 2048 bytes
+  WorldData+0x628 -> 0x55E56E70824: 2048 bytes
+  WorldData+0x638 -> 0x55E56E70838: 2048 bytes
+  WorldData+0x648 -> 0x55E56E7084C: 2048 bytes
+  WorldData+0x658 -> 0x55E56E70860: 2048 bytes
+  WorldData+0x668 -> 0x55E56E70874: 2048 bytes
+  WorldData+0x678 -> 0x55E56E70888: 2048 bytes
+  WorldData+0x688 -> 0x55E56E7089C: 2048 bytes
+  WorldData+0x698 -> 0x55E56E708B0: 2048 bytes
+  WorldData+0x6A8 -> 0x55E56E708C4: 2048 bytes
+  WorldData+0x6B8 -> 0x55E56E708D8: 2048 bytes
+  WorldData+0x6C8 -> 0x55E56E708EC: 2048 bytes
+  WorldData+0x6D8 -> 0x55E56E70900: 2048 bytes
+  WorldData+0x6E8 -> 0x55E56E70914: 2048 bytes
+  WorldData+0x6F8 -> 0x55E56E70928: 2048 bytes
+  WorldData+0x708 -> 0x55E56E7093C: 2048 bytes
+  WorldData+0x718 -> 0x55E56E70950: 2048 bytes
+  WorldData+0x728 -> 0x55E56E70964: 2048 bytes
+  WorldData+0x738 -> 0x55E56E70978: 2048 bytes
+  WorldData+0x748 -> 0x55E56E7098C: 2048 bytes
+  WorldData+0x758 -> 0x55E56E709A0: 2048 bytes
+  WorldData+0x768 -> 0x55E56E709B4: 2048 bytes
+  WorldData+0x778 -> 0x55E56E709C8: 2048 bytes
+  WorldData+0x788 -> 0x55E56E709DC: 2048 bytes
+  WorldData+0x798 -> 0x55E56E709F0: 2048 bytes
+  WorldData+0x7A8 -> 0x55E56E70A04: 2048 bytes
+  WorldData+0x7B8 -> 0x55E56E70A18: 2048 bytes
+  WorldData+0x7C8 -> 0x55E56E70A2C: 2048 bytes
+  WorldData+0x7D8 -> 0x55E56E70A40: 2048 bytes
+  WorldData+0x7E8 -> 0x55E56E70A54: 2048 bytes
+  WorldData+0x7F8 -> 0x55E56E70A68: 2048 bytes
+  WorldData+0x808 -> 0x55E56E70A7C: 2048 bytes
+  WorldData+0x818 -> 0x55E56E70A90: 2048 bytes
+  WorldData+0x828 -> 0x55E56E70AA4: 2048 bytes
+  WorldData+0x838 -> 0x55E56E70AB8: 2048 bytes
+  WorldData+0x848 -> 0x55E56E70ACC: 2048 bytes
+  WorldData+0x858 -> 0x55E56E70AE0: 2048 bytes
+  WorldData+0x868 -> 0x55E56E70AF4: 2048 bytes
+  WorldData+0x878 -> 0x55E56E70B08: 2048 bytes
+  WorldData+0x888 -> 0x55E56E70B1C: 2048 bytes
+  WorldData+0x898 -> 0x55E56E70B30: 2048 bytes
+  WorldData+0x8A8 -> 0x55E56E70B44: 2048 bytes
+  WorldData+0x8B8 -> 0x55E56E70B58: 2048 bytes
+  WorldData+0x8C8 -> 0x55E56E70B6C: 2048 bytes
+  WorldData+0x8D8 -> 0x55E56E70B80: 2048 bytes
+  WorldData+0x8E8 -> 0x55E56E70B94: 2048 bytes
+  WorldData+0x8F8 -> 0x55E56E70BA8: 2048 bytes
+  WorldData+0x908 -> 0x55E56E70BBC: 2048 bytes
+  WorldData+0x918 -> 0x55E56E70BD0: 2048 bytes
+  WorldData+0x928 -> 0x55E56E70BE4: 2048 bytes
+  WorldData+0x938 -> 0x55E56E70BF8: 2048 bytes
+  WorldData+0x948 -> 0x55E56E70C0C: 2048 bytes
+  WorldData+0x958 -> 0x55E56E70C20: 2048 bytes
+  WorldData+0x968 -> 0x55E56E70C34: 2048 bytes
+  WorldData+0x978 -> 0x55E56E70C48: 2048 bytes
+  WorldData+0x988 -> 0x55E56E70C5C: 2048 bytes
+  WorldData+0x998 -> 0x55E56E70C70: 2048 bytes
+  WorldData+0x9A8 -> 0x55E56E70C84: 2048 bytes
+  WorldData+0x9B8 -> 0x55E56E70C98: 2048 bytes
+  WorldData+0x9C8 -> 0x55E56E70CAC: 2048 bytes
+  WorldData+0x9D8 -> 0x55E56E70CC0: 2048 bytes
+  WorldData+0x9E8 -> 0x55E56E70CD4: 2048 bytes
+  WorldData+0x9F8 -> 0x55E56E70CE8: 2048 bytes
+  WorldData+0xA08 -> 0x55E56E70CFC: 2048 bytes
+  WorldData+0xA18 -> 0x55E56E70D10: 2048 bytes
+  WorldData+0xA28 -> 0x55E56E70D24: 2048 bytes
+  WorldData+0xA38 -> 0x55E56E70D38: 2048 bytes
+  WorldData+0xA48 -> 0x55E56E70D4C: 2048 bytes
+  WorldData+0xA58 -> 0x55E56E70D60: 2048 bytes
+  WorldData+0xA68 -> 0x55E56E70D74: 2048 bytes
+  WorldData+0xA78 -> 0x55E56E70D88: 2048 bytes
+  WorldData+0xA88 -> 0x55E56E70D9C: 2048 bytes
+  WorldData+0xA98 -> 0x55E56E70DB0: 2048 bytes
+  WorldData+0xAA8 -> 0x55E56E70DC4: 2048 bytes
+  WorldData+0xAB8 -> 0x55E56E70DD8: 2048 bytes
+  WorldData+0xAC8 -> 0x55E56E70DEC: 2048 bytes
+  WorldData+0xAD8 -> 0x55E56E70E00: 2048 bytes
+  WorldData+0xAE8 -> 0x55E56E70E14: 2048 bytes
+  WorldData+0xAF8 -> 0x55E56E70E28: 2048 bytes
+  WorldData+0xB08 -> 0x55E56E70E3C: 2048 bytes
+  WorldData+0xB18 -> 0x55E56E70E50: 2048 bytes
+  WorldData+0xB28 -> 0x55E56E70E64: 2048 bytes
+  WorldData+0xB38 -> 0x55E56E70E78: 2048 bytes
+  WorldData+0xB48 -> 0x55E56E70E8C: 2048 bytes
+  WorldData+0xB58 -> 0x55E56E70EA0: 2048 bytes
+  WorldData+0xB68 -> 0x55E56E70EB4: 2048 bytes
+  WorldData+0xB78 -> 0x55E56E70EC8: 2048 bytes
+  WorldData+0xB88 -> 0x55E56E70EDC: 2048 bytes
+  WorldData+0xB98 -> 0x55E56E70EF0: 2048 bytes
+  WorldData+0xBA8 -> 0x55E56E70F04: 2048 bytes
+  WorldData+0xBB8 -> 0x55E56E70F18: 2048 bytes
+  WorldData+0xBC8 -> 0x55E56E70F2C: 2048 bytes
+  WorldData+0xC20 -> 0x55E89FF451A: 2048 bytes
+  WorldData+0xC38 -> 0x55E89FF4570: 2048 bytes
+  WorldData+0xC50 -> 0x55E89FF45C6: 2048 bytes
+  WorldData+0xC68 -> 0x55E89FF461C: 2048 bytes
+  WorldData+0xC80 -> 0x55E89FF4672: 2048 bytes
+  WorldData+0xC98 -> 0x55E89FF471E: 2048 bytes
+  WorldData+0xCB0 -> 0x55E89FF4774: 2048 bytes
+  WorldData+0xCC8 -> 0x55E89FF4B26: 2048 bytes
+  WorldData+0xCE0 -> 0x55E89FF4B7C: 2048 bytes
+  WorldData+0xCF8 -> 0x55E89FF5234: 2048 bytes
+  WorldData+0xD10 -> 0x55E89FF528A: 2048 bytes
+  WorldData+0xD28 -> 0x55E89FF52E0: 2048 bytes
+  WorldData+0xD40 -> 0x55E89FF5336: 2048 bytes
+  WorldData+0xD58 -> 0x55E89FF538C: 2048 bytes
+  WorldData+0xD70 -> 0x55E89FF53E2: 2048 bytes
+  WorldData+0xD78 -> 0x55E3A28484B: 2048 bytes
+  WorldData+0xD80 -> 0x55E3B605D90: 2048 bytes
+  WorldData+0xD88 -> 0x55E89FF42C0: 2048 bytes
+  WorldData+0xDA0 -> 0x55E89FF4316: 2048 bytes
+  WorldData+0xDA8 -> 0x55E3A284886: 2048 bytes
+  WorldData+0xDB8 -> 0x55E89FF4010: 2048 bytes
+  WorldData+0xDD0 -> 0x55E89FF4066: 2048 bytes
+  WorldData+0xDE8 -> 0x55E89FF40BC: 2048 bytes
+  WorldData+0xDF0 -> 0x55E3A2848C1: 2048 bytes
+  WorldData+0xE00 -> 0x55E89FF4112: 2048 bytes
+  WorldData+0xE18 -> 0x55E89FF4168: 2048 bytes
+  WorldData+0xE30 -> 0x55E89FF41BE: 2048 bytes
+  WorldData+0xE38 -> 0x55E3A2848FC: 2048 bytes
+  WorldData+0xE48 -> 0x55E89FF4214: 2048 bytes
+  WorldData+0xE60 -> 0x55E89FF426A: 2048 bytes
+  WorldData+0xE78 -> 0x55E89FF46C8: 2048 bytes
+  WorldData+0xE80 -> 0x55E3A284937: 2048 bytes
+  WorldData+0xE90 -> 0x55E89FF446E: 2048 bytes
+  WorldData+0xEA8 -> 0x55E89FF4820: 2048 bytes
+  WorldData+0xEB0 -> 0x55E3A284972: 2048 bytes
+  WorldData+0xEC0 -> 0x55E89FF4A24: 2048 bytes
+  WorldData+0xEC8 -> 0x55E3A2849AD: 2048 bytes
+  WorldData+0xED8 -> 0x55E89FF4A7A: 2048 bytes
+  WorldData+0xEE0 -> 0x55E3A2849E8: 2048 bytes
+  WorldData+0xEF0 -> 0x55E89FF436C: 2048 bytes
+  WorldData+0xEF8 -> 0x55E3A284A23: 2048 bytes
+  WorldData+0xF08 -> 0x55E89FF43C2: 2048 bytes
+  WorldData+0xF20 -> 0x55E89FF4418: 2048 bytes
+  WorldData+0xF28 -> 0x55E3A284A5E: 2048 bytes
+  WorldData+0xF38 -> 0x55E89FF44C4: 2048 bytes
+  WorldData+0xF50 -> 0x55E89FF47CA: 2048 bytes
+  WorldData+0xF68 -> 0x55E89FF4AD0: 2048 bytes
+  WorldData+0xF70 -> 0x55E3A284A99: 2048 bytes
+  WorldData+0xF80 -> 0x55E89FF4876: 2048 bytes
+  WorldData+0xF98 -> 0x55E89FF48CC: 2048 bytes
+  WorldData+0xFB0 -> 0x55E89FF4922: 2048 bytes
+  WorldData+0xFC8 -> 0x55E89FF4978: 2048 bytes
+  WorldData+0xFE0 -> 0x55E89FF49CE: 2048 bytes
+  WorldData+0xFF8 -> 0x55E89FF4FDA: 2048 bytes
+  WorldData+0x1010 -> 0x55E89FF5030: 2048 bytes
+  WorldData+0x1028 -> 0x55E89FF5086: 2048 bytes
+  WorldData+0x1040 -> 0x55E89FF50DC: 2048 bytes
+  WorldData+0x1058 -> 0x55E89FF5132: 2048 bytes
+  WorldData+0x1070 -> 0x55E89FF5188: 2048 bytes
+  WorldData+0x1078 -> 0x55E3A284B4A: 2048 bytes
+  WorldData+0x1088 -> 0x55E89FF4BD2: 2048 bytes
+  WorldData+0x10A0 -> 0x55E89FF4C28: 2048 bytes
+  WorldData+0x10B8 -> 0x55E89FF4C7E: 2048 bytes
+  WorldData+0x10C0 -> 0x55E3A284B85: 2048 bytes
+  WorldData+0x10D0 -> 0x55E89FF4CD4: 2048 bytes
+  WorldData+0x10E8 -> 0x55E89FF4D2A: 2048 bytes
+  WorldData+0x1100 -> 0x55E89FF4D80: 2048 bytes
+  WorldData+0x1108 -> 0x55E3A284D5D: 2048 bytes
+  WorldData+0x1118 -> 0x55E89FF51DE: 2048 bytes
+  WorldData+0x1120 -> 0x55E3A285A45: 2048 bytes
+  WorldData+0x1130 -> 0x55E89FF4DD6: 2048 bytes
+  WorldData+0x1148 -> 0x55E89FF4E2C: 2048 bytes
+  WorldData+0x1160 -> 0x55E89FF4E82: 2048 bytes
+  WorldData+0x1168 -> 0x55E3A285A80: 2048 bytes
+  WorldData+0x1178 -> 0x55E89FF4ED8: 2048 bytes
+  WorldData+0x1190 -> 0x55E89FF4F2E: 2048 bytes
+  WorldData+0x11A8 -> 0x55E89FF4F84: 2048 bytes
+  WorldData+0x1210 -> 0x55E56D1B3A0: 2048 bytes
+  WorldData+0x1250 -> 0x55E56D39540: 2048 bytes
+  WorldData+0x1280 -> 0x55E56D1B3C0: 2048 bytes
+  WorldData+0x12C0 -> 0x55E56DC3CF0: 2048 bytes
+  WorldData+0x12F0 -> 0x55E56D1B3E0: 2048 bytes
+  WorldData+0x1330 -> 0x55E56DC34D0: 2048 bytes
+  WorldData+0x1360 -> 0x55E56D1B400: 2048 bytes
+  WorldData+0x1380 -> 0x55E70392B40: 2048 bytes
+  WorldData+0x13A0 -> 0x55E56DC35C0: 2048 bytes
+  WorldData+0x13D0 -> 0x55E56D1B420: 2048 bytes
+  WorldData+0x13F0 -> 0x55E56D1B440: 2048 bytes
+  WorldData+0x1410 -> 0x55E56DC3610: 2048 bytes
+  WorldData+0x1440 -> 0x55E56D1B460: 2048 bytes
+  WorldData+0x1480 -> 0x55E56D39580: 2048 bytes
+  WorldData+0x14B0 -> 0x55E56D1B480: 2048 bytes
+  WorldData+0x14F0 -> 0x55E56DC3430: 2048 bytes
+  WorldData+0x1520 -> 0x55E56D1B4A0: 2048 bytes
+  WorldData+0x1560 -> 0x55E56DC2CB0: 2048 bytes
+  WorldData+0x1590 -> 0x55E56D1B4C0: 2048 bytes
+  WorldData+0x15B0 -> 0x55E70392B70: 2048 bytes
+  WorldData+0x15D0 -> 0x55E57311640: 2048 bytes
+  WorldData+0x1600 -> 0x55E56D1B4E0: 2048 bytes
+  WorldData+0x1620 -> 0x55E70392BA0: 2048 bytes
+  WorldData+0x1640 -> 0x55E573116A0: 2048 bytes
+  WorldData+0x1670 -> 0x55E56D1B500: 2048 bytes
+  WorldData+0x1690 -> 0x55E56D1B520: 2048 bytes
+  WorldData+0x16B0 -> 0x55E56D395C0: 2048 bytes
+  WorldData+0x16E0 -> 0x55E56D1B540: 2048 bytes
+  WorldData+0x1700 -> 0x55E70392BD0: 2048 bytes
+  WorldData+0x1720 -> 0x55E57311700: 2048 bytes
+  WorldData+0x1810 -> 0x55E56D1DE20: 2048 bytes
+  WorldData+0x1850 -> 0x55E56D3B600: 2048 bytes
+  WorldData+0x1880 -> 0x55E56D1DE40: 2048 bytes
+  WorldData+0x18C0 -> 0x55E56DC46F0: 2048 bytes
+  WorldData+0x18F0 -> 0x55E56D1DE60: 2048 bytes
+  WorldData+0x1930 -> 0x55E56DC4740: 2048 bytes
+  WorldData+0x1960 -> 0x55E56D1DE80: 2048 bytes
+  WorldData+0x1980 -> 0x55E703971F0: 2048 bytes
+  WorldData+0x19A0 -> 0x55E56DC4790: 2048 bytes
+  WorldData+0x19D0 -> 0x55E56D1DEA0: 2048 bytes
+  WorldData+0x19F0 -> 0x55E56D1DEC0: 2048 bytes
+  WorldData+0x1A10 -> 0x55E56DC47E0: 2048 bytes
+  WorldData+0x1A40 -> 0x55E56D1DEE0: 2048 bytes
+  WorldData+0x1A80 -> 0x55E56D3B640: 2048 bytes
+  WorldData+0x1AB0 -> 0x55E56D1DF00: 2048 bytes
+  WorldData+0x1AF0 -> 0x55E56DC4830: 2048 bytes
+  WorldData+0x1B20 -> 0x55E56D1DF20: 2048 bytes
+  WorldData+0x1B60 -> 0x55E56DC4880: 2048 bytes
+  WorldData+0x1B90 -> 0x55E56D1DF40: 2048 bytes
+  WorldData+0x1BB0 -> 0x55E70397220: 2048 bytes
+  WorldData+0x1BD0 -> 0x55E573153C0: 2048 bytes
+  WorldData+0x1C00 -> 0x55E56D1DF60: 2048 bytes
+  WorldData+0x1C20 -> 0x55E70397250: 2048 bytes
+  WorldData+0x1C40 -> 0x55E57315420: 2048 bytes
+  WorldData+0x1C70 -> 0x55E56D1DF80: 2048 bytes
+  WorldData+0x1C90 -> 0x55E56D1DFA0: 2048 bytes
+  WorldData+0x1CB0 -> 0x55E56D3B680: 2048 bytes
+  WorldData+0x1CE0 -> 0x55E56D1DFC0: 2048 bytes
+  WorldData+0x1D00 -> 0x55E70397280: 2048 bytes
+  WorldData+0x1D20 -> 0x55E57315480: 2048 bytes
+  WorldData+0x1E00 -> 0x55E56DBE800: 2048 bytes
+  WorldData+0x1E38 -> 0x7FF7BBF403FC: 2048 bytes
+  WorldData+0x1E40 -> 0x55E575D3480: 2048 bytes
+  UiRoot+0x0 -> 0x7FF7BDD77CB0: 2048 bytes
+  UiRoot+0x10 -> 0x55E82F5D810: 2048 bytes
+  UiRoot+0x18 -> 0x55E82F5DBF0: 2048 bytes
+  UiRoot+0x20 -> 0x55E82F5DD08: 2048 bytes
+  UiRoot+0x28 -> 0x55E374E0330: 2048 bytes
+  UiRoot+0x30 -> 0x55E374E1230: 2048 bytes
+  UiRoot+0x38 -> 0x55E7064C910: 2048 bytes
+  UiRoot+0x40 -> 0x55E37860650: 2048 bytes
+  UiRoot+0x48 -> 0x55E82F5DE10: 2048 bytes
+  UiRoot+0x50 -> 0x55E82F5E1F0: 2048 bytes
+  UiRoot+0x58 -> 0x55E82F5E308: 2048 bytes
+  UiRoot+0xB8 -> 0x55E7064AF30: 2048 bytes
+  UiRoot+0x228 -> 0x7FF7BDB90768: 2048 bytes
+  UiRoot+0x230 -> 0x7FF7BDB8FAD0: 2048 bytes
+  UiRoot+0x238 -> 0x7FF7BDAF5038: 2048 bytes
+  UiRoot+0x2C8 -> 0x7FF7BDD777F8: 2048 bytes
+  UiRoot+0x2D0 -> 0x7FF7BDD79298: 2048 bytes
+  UiRoot+0x2D8 -> 0x7FF7BDD793F0: 2048 bytes
+  UiRoot+0x2E0 -> 0x7FF7BDD79558: 2048 bytes
+  UiRoot+0x2E8 -> 0x7FF7BDD79A38: 2048 bytes
+  UiRoot+0x2F0 -> 0x7FF7BDD79780: 2048 bytes
+  UiRoot+0x2F8 -> 0x7FF7BDD77A98: 2048 bytes
+  UiRoot+0x310 -> 0x55F3499A000: 2048 bytes
+  UiRoot+0x330 -> 0x55E85746358: 2048 bytes
+  UiRoot+0x338 -> 0x55E85746368: 2048 bytes
+  UiRoot+0x340 -> 0x55E85746378: 2048 bytes
+  UiRoot+0x348 -> 0x55E36030800: 2048 bytes
+  UiRoot+0x350 -> 0x55E360304E0: 2048 bytes
+  UiRoot+0x370 -> 0x55E7AD6AC90: 2048 bytes
+  UiRoot+0x380 -> 0x55E34329010: 2048 bytes
+  UiRoot+0x388 -> 0x55E3432B010: 2048 bytes
+  UiRoot+0x3A8 -> 0x55ED9245390: 2048 bytes
+  UiRoot+0x3B8 -> 0x55E70659AF0: 2048 bytes
+  UiRoot+0x3C0 -> 0x55E7068E830: 2048 bytes
+  UiRoot+0x3C8 -> 0x55ED8BC2810: 2048 bytes
+  UiRoot+0x3D0 -> 0x55ED8BC1C10: 2048 bytes
+  UiRoot+0x3D8 -> 0x55E379F69C0: 2048 bytes
+  UiRoot+0x3E0 -> 0x55E379EB700: 2048 bytes
+  UiRoot+0x3E8 -> 0x55E379EBF20: 2048 bytes
+  UiRoot+0x3F0 -> 0x55E37A1E380: 2048 bytes
+  UiRoot+0x3F8 -> 0x55ED8B73410: 2048 bytes
+  UiRoot+0x400 -> 0x55ED92AB810: 2048 bytes
+  UiRoot+0x408 -> 0x55E37A1DF70: 2048 bytes
+  UiRoot+0x410 -> 0x55E379E3910: 2048 bytes
+  UiRoot+0x428 -> 0x55E37A19650: 2048 bytes
+  UiRoot+0x430 -> 0x55E82051F10: 2048 bytes
+  UiRoot+0x438 -> 0x55E374E7530: 2048 bytes
+  UiRoot+0x440 -> 0x55ED8BCA610: 2048 bytes
+  UiRoot+0x458 -> 0x55ED8B71B10: 2048 bytes
+  UiRoot+0x460 -> 0x55ED8B78E10: 2048 bytes
+  UiRoot+0x468 -> 0x55ED8B7F710: 2048 bytes
+  UiRoot+0x470 -> 0x55ED8B7D910: 2048 bytes
+  UiRoot+0x478 -> 0x55ED8B7B610: 2048 bytes
+  UiRoot+0x480 -> 0x55ED8B7A210: 2048 bytes
+  UiRoot+0x488 -> 0x55ED8B79D10: 2048 bytes
+  UiRoot+0x490 -> 0x55ED8B79310: 2048 bytes
+  UiRoot+0x498 -> 0x55ED8B7D410: 2048 bytes
+  UiRoot+0x4A0 -> 0x55ED8B7CF10: 2048 bytes
+  UiRoot+0x4A8 -> 0x55ED8B7C010: 2048 bytes
+  UiRoot+0x4B0 -> 0x55ED8B7C510: 2048 bytes
+  UiRoot+0x4B8 -> 0x55ED8B7A710: 2048 bytes
+  UiRoot+0x4C0 -> 0x55ED8B7AC10: 2048 bytes
+  UiRoot+0x4C8 -> 0x55ED8B7CA10: 2048 bytes
+  UiRoot+0x4D0 -> 0x55ED8B7BB10: 2048 bytes
+  UiRoot+0x4D8 -> 0x55ED8B7B110: 2048 bytes
+  UiRoot+0x4E0 -> 0x55ED8B79810: 2048 bytes
+  UiRoot+0x4E8 -> 0x55ED8B7DE10: 2048 bytes
+  UiRoot+0x500 -> 0x55E7B6A0030: 2048 bytes
+  UiRoot+0x508 -> 0x55E7B6A1430: 2048 bytes
+  UiRoot+0x510 -> 0x55E85746538: 2048 bytes
+  UiRoot+0x518 -> 0x55E85746548: 2048 bytes
+  UiRoot+0x528 -> 0x55E36030610: 2048 bytes
+  UiRoot+0x530 -> 0x55E36030760: 2048 bytes
+  UiRoot+0x548 -> 0x55E7B6A0A30: 2048 bytes
+  UiRoot+0x560 -> 0x55E7B6A0F30: 2048 bytes
+  UiRoot+0x570 -> 0x55EF53C1C10: 2048 bytes
+  UiRoot+0x578 -> 0x55E37E90010: 2048 bytes
+  UiRoot+0x580 -> 0x55E37A19240: 2048 bytes
+  UiRoot+0x590 -> 0x55E7AB6E310: 2048 bytes
+  UiRoot+0x598 -> 0x55E3786B4E0: 2048 bytes
+  UiRoot+0x5A0 -> 0x55E706A8070: 2048 bytes
+  UiRoot+0x5B0 -> 0x55EF42B7970: 2048 bytes
+  UiRoot+0x5B8 -> 0x55E70659DD0: 2048 bytes
+  UiRoot+0x5C0 -> 0x55E2AC8B230: 2048 bytes
+  UiRoot+0x5C8 -> 0x55E37860960: 2048 bytes
+  UiRoot+0x5D0 -> 0x55E37860C70: 2048 bytes
+  UiRoot+0x5D8 -> 0x55ED3184A10: 2048 bytes
+  UiRoot+0x5E0 -> 0x55E37533730: 2048 bytes
+  UiRoot+0x5E8 -> 0x55ED9244D70: 2048 bytes
+  UiRoot+0x5F0 -> 0x55ED9245080: 2048 bytes
+  UiRoot+0x5F8 -> 0x55E374E1E30: 2048 bytes
+  UiRoot+0x600 -> 0x55ED8BCBE10: 2048 bytes
+  UiRoot+0x608 -> 0x55ED8BCC410: 2048 bytes
+  UiRoot+0x610 -> 0x55ED8BCFA10: 2048 bytes
+  UiRoot+0x618 -> 0x55E8335C210: 2048 bytes
+  UiRoot+0x620 -> 0x55E8335C810: 2048 bytes
+  UiRoot+0x628 -> 0x55ED9BF4A10: 2048 bytes
+  UiRoot+0x630 -> 0x55E7BCD5010: 2048 bytes
+  UiRoot+0x638 -> 0x55E37A28E20: 2048 bytes
+  UiRoot+0x640 -> 0x55E37506A30: 2048 bytes
+  UiRoot+0x648 -> 0x55E37506D30: 2048 bytes
+  UiRoot+0x650 -> 0x55E37A1EBA0: 2048 bytes
+  UiRoot+0x658 -> 0x55E37A1EFB0: 2048 bytes
+  UiRoot+0x660 -> 0x55F0A589810: 2048 bytes
+  UiRoot+0x668 -> 0x55F0A589E40: 2048 bytes
+  UiRoot+0x670 -> 0x55F0A58A0E0: 2048 bytes
+  UiRoot+0x680 -> 0x55ED99B1030: 2048 bytes
+  UiRoot+0x698 -> 0x55EF5276000: 2048 bytes
+  UiRoot+0x6A0 -> 0x55EF52766E0: 2048 bytes
+  UiRoot+0x6A8 -> 0x55EF52767E0: 2048 bytes
+  UiRoot+0x6E8 -> 0x55E7AFE4410: 2048 bytes
+  UiRoot+0x6F8 -> 0x55E7BC9F210: 2048 bytes
+  UiRoot+0x700 -> 0x55ED9690910: 2048 bytes
+  UiRoot+0x708 -> 0x55ED9694010: 2048 bytes
+  UiRoot+0x710 -> 0x55E7BC92F10: 2048 bytes
+  UiRoot+0x718 -> 0x55E37CDBC10: 2048 bytes
+  UiRoot+0x720 -> 0x55E37CDB510: 2048 bytes
+  UiRoot+0x728 -> 0x55E7BC5AF10: 2048 bytes
+  UiRoot+0x730 -> 0x55E8462E210: 2048 bytes
+  UiRoot+0x738 -> 0x55ED96E4E10: 2048 bytes
+  UiRoot+0x740 -> 0x55ED9290810: 2048 bytes
+  UiRoot+0x748 -> 0x55E82F16410: 2048 bytes
+  UiRoot+0x750 -> 0x55E7BC93910: 2048 bytes
+  UiRoot+0x758 -> 0x55ED9C10B10: 2048 bytes
+  UiRoot+0x760 -> 0x55E7BB3B810: 2048 bytes
+  UiRoot+0x768 -> 0x55E82E5E810: 2048 bytes
+  UiRoot+0x770 -> 0x55E37CD1410: 2048 bytes
+  UiRoot+0x778 -> 0x55ED9AC8E10: 2048 bytes
+  UiRoot+0x780 -> 0x55ED99B2480: 2048 bytes
+  UiRoot+0x788 -> 0x55ED99B7DE0: 2048 bytes
+  UiRoot+0x790 -> 0x55ED99BAA90: 2048 bytes
+  UiRoot+0x798 -> 0x55ED99BD330: 2048 bytes
+  UiRoot+0x7A0 -> 0x55ED99BDB50: 2048 bytes
+  UiRoot+0x7A8 -> 0x55ED99BCB10: 2048 bytes
+  UiRoot+0x7B0 -> 0x55ED3927210: 2048 bytes
+  UiRoot+0x7B8 -> 0x55E37868A00: 2048 bytes
+  UiRoot+0x7C8 -> 0x55E7AF01310: 2048 bytes
+  UiRoot+0x7D0 -> 0x55E37868D10: 2048 bytes
+  UiRoot+0x7D8 -> 0x55E37A1F3C0: 2048 bytes
+  UiRoot+0x7E8 -> 0x55E706A9D30: 2048 bytes
+  UiRoot+0x7F0 -> 0x55EF421D0F0: 2048 bytes
+  UiRoot+0x800 -> 0x55ED8ED5500: 2048 bytes
+  UiRoot+0x810 -> 0x55E82056F10: 2048 bytes
+  UiRoot+0x818 -> 0x55E82057310: 2048 bytes
+  UiRoot+0x848 -> 0x55E37A29230: 2048 bytes
+  UiRoot+0x850 -> 0x55ED95F2A10: 2048 bytes
+  UiRoot+0x858 -> 0x55E8300E360: 2048 bytes
+  UiRoot+0x860 -> 0x55ED99D40D0: 2048 bytes
+  UiRoot+0x868 -> 0x55E82F5E410: 2048 bytes
+  UiRoot+0x870 -> 0x55E83312010: 2048 bytes
+  UiRoot+0x878 -> 0x55E82FFF7C0: 2048 bytes
+  UiRoot+0x880 -> 0x55E82FFFBD0: 2048 bytes
+  UiRoot+0x888 -> 0x55E83000800: 2048 bytes
+  UiRoot+0x890 -> 0x55ED99D2870: 2048 bytes
+  UiRoot+0x898 -> 0x55ED99D2050: 2048 bytes
+  UiRoot+0x8A0 -> 0x55ED923B760: 2048 bytes
+  UiRoot+0x8A8 -> 0x55ED99D2460: 2048 bytes
+  UiRoot+0x8B0 -> 0x55ED99D1C40: 2048 bytes
+  UiRoot+0x8B8 -> 0x55ED99D3CC0: 2048 bytes
+  UiRoot+0x8C0 -> 0x55ED99EDF30: 2048 bytes
+  UiRoot+0x8C8 -> 0x55ED99EE340: 2048 bytes
+  UiRoot+0x8D0 -> 0x55ED99EE750: 2048 bytes
+  UiRoot+0x8D8 -> 0x55E8301D720: 2048 bytes
+  UiRoot+0x8E0 -> 0x55ED99EEB60: 2048 bytes
+  UiRoot+0x8E8 -> 0x55E832C0B10: 2048 bytes
+  UiRoot+0x8F0 -> 0x55E37AF8C30: 2048 bytes
+  UiRoot+0x8F8 -> 0x55E82F59610: 2048 bytes
+  UiRoot+0x900 -> 0x55E37AF9050: 2048 bytes
+  UiRoot+0x908 -> 0x55E3752E630: 2048 bytes
+  UiRoot+0x910 -> 0x55E82FF9E60: 2048 bytes
+  UiRoot+0x918 -> 0x55ED9973D20: 2048 bytes
+  UiRoot+0x920 -> 0x55ED9973910: 2048 bytes
+  UiRoot+0x928 -> 0x55ED9696D10: 2048 bytes
+  UiRoot+0x930 -> 0x55E83000C10: 2048 bytes
+  UiRoot+0x938 -> 0x55E83004900: 2048 bytes
+  UiRoot+0x940 -> 0x55E830034B0: 2048 bytes
+  UiRoot+0x948 -> 0x55E830179B0: 2048 bytes
+  UiRoot+0x950 -> 0x55E820C2C10: 2048 bytes
+  UiRoot+0x958 -> 0x55E8301CAF0: 2048 bytes
+  UiRoot+0x960 -> 0x55E8301D310: 2048 bytes
+  UiRoot+0x968 -> 0x55E8335E610: 2048 bytes
+  UiRoot+0x970 -> 0x55E82ED4A10: 2048 bytes
+  UiRoot+0x978 -> 0x55E37A20400: 2048 bytes
+  UiRoot+0x980 -> 0x55E37A2BEE0: 2048 bytes
+  UiRoot+0x988 -> 0x55E7B8220B0: 2048 bytes
+  UiRoot+0x990 -> 0x55E7B8224C0: 2048 bytes
+  UiRoot+0x998 -> 0x55E7B822CE0: 2048 bytes
+  UiRoot+0x9A0 -> 0x55ED9167A10: 2048 bytes
+  UiRoot+0x9A8 -> 0x55ED8F3C010: 2048 bytes
+  UiRoot+0x9B0 -> 0x55E706BBF90: 2048 bytes
+  UiRoot+0x9B8 -> 0x55E379E0030: 2048 bytes
+  UiRoot+0x9C0 -> 0x55E374E0930: 2048 bytes
+  UiRoot+0x9C8 -> 0x55E379E0440: 2048 bytes
+  UiRoot+0x9D0 -> 0x55E379E1890: 2048 bytes
+  UiRoot+0x9D8 -> 0x55E379E0850: 2048 bytes
+  UiRoot+0x9E0 -> 0x55E379E1CA0: 2048 bytes
+  UiRoot+0x9E8 -> 0x55E37A26170: 2048 bytes
+  UiRoot+0x9F0 -> 0x55E37A25D60: 2048 bytes
+  UiRoot+0x9F8 -> 0x55E37A271B0: 2048 bytes
+  UiRoot+0xA00 -> 0x55E82050610: 2048 bytes
+  UiRoot+0xA08 -> 0x55E8300C2E0: 2048 bytes
+  UiRoot+0xA10 -> 0x55E8300C6F0: 2048 bytes
+  UiRoot+0xA18 -> 0x55E83011420: 2048 bytes
+  UiRoot+0xA28 -> 0x55E8300FFD0: 2048 bytes
+  UiRoot+0xA30 -> 0x55E83011010: 2048 bytes
+  UiRoot+0xA38 -> 0x55E8335E010: 2048 bytes
+  UiRoot+0xA40 -> 0x55E82055B10: 2048 bytes
+  UiRoot+0xA48 -> 0x55E82FFB2B0: 2048 bytes
+  UiRoot+0xA50 -> 0x55E83012460: 2048 bytes
+  UiRoot+0xA58 -> 0x55E830134A0: 2048 bytes
+  UiRoot+0xA60 -> 0x55ED9693110: 2048 bytes
+  UiRoot+0xA68 -> 0x55EF4216690: 2048 bytes
+  UiRoot+0xA70 -> 0x55E82055610: 2048 bytes
+  UiRoot+0xA78 -> 0x55E83016D80: 2048 bytes
+  UiRoot+0xA80 -> 0x55E830175A0: 2048 bytes
+  UiRoot+0xA88 -> 0x55E83004D10: 2048 bytes
+  UiRoot+0xA90 -> 0x55E830B7E10: 2048 bytes
+  UiRoot+0xA98 -> 0x55E7B7D6530: 2048 bytes
+  UiRoot+0xAA0 -> 0x55EF4C1C030: 2048 bytes
+  UiRoot+0xAA8 -> 0x55E7B7D5630: 2048 bytes
+  UiRoot+0xAB0 -> 0x55E83358C10: 2048 bytes
+  UiRoot+0xAB8 -> 0x55EF4C1D230: 2048 bytes
+  UiRoot+0xAC0 -> 0x55E83005530: 2048 bytes
+  UiRoot+0xAC8 -> 0x55E83005940: 2048 bytes
+  UiRoot+0xAD0 -> 0x55E37A1D340: 2048 bytes
+  UiRoot+0xAD8 -> 0x55E706A9A50: 2048 bytes
+  UiRoot+0xAE0 -> 0x55E37A1DB60: 2048 bytes
+  UiRoot+0xAF0 -> 0x55ED2DEEB40: 2048 bytes
+  UiRoot+0xB08 -> 0x55ED2DE8CC0: 2048 bytes
+  UiRoot+0xB20 -> 0x55E8301DF40: 2048 bytes
+  UiRoot+0xB28 -> 0x55ED99EF380: 2048 bytes
+  UiRoot+0xB30 -> 0x55ED99EFFB0: 2048 bytes
+  UiRoot+0xB38 -> 0x55E37A29E60: 2048 bytes
+  UiRoot+0xB40 -> 0x55EF455A230: 2048 bytes
+  UiRoot+0xB48 -> 0x55ED9248DC0: 2048 bytes
+  UiRoot+0xB58 -> 0x55ED8ED0AC0: 2048 bytes
+  UiRoot+0xB68 -> 0x55ED8FEB1F0: 2048 bytes
+  UiRoot+0xB70 -> 0x55ED8FEB270: 2048 bytes
+  UiRoot+0xB90 -> 0x55E82052910: 2048 bytes
+  UiRoot+0xB98 -> 0x55E82053D10: 2048 bytes
+  UiRoot+0xBA8 -> 0x55E706A7D90: 2048 bytes
+  UiRoot+0xBB8 -> 0x55E37A1F7D0: 2048 bytes
+  UiRoot+0xBC0 -> 0x55E37869C60: 2048 bytes
+  UiRoot+0xBC8 -> 0x55E37869020: 2048 bytes
+  UiRoot+0xBD0 -> 0x55E37A1FFF0: 2048 bytes
+  UiRoot+0xBD8 -> 0x55E3786A8A0: 2048 bytes
+  UiRoot+0xBE0 -> 0x55E3786C740: 2048 bytes
+  UiRoot+0xBE8 -> 0x55E37A24910: 2048 bytes
+  UiRoot+0xBF0 -> 0x55E37A21440: 2048 bytes
+  UiRoot+0xBF8 -> 0x55E37A25130: 2048 bytes
+  UiRoot+0xC00 -> 0x55E83005120: 2048 bytes
+  UiRoot+0xC08 -> 0x55E37A19A60: 2048 bytes
+  UiRoot+0xC10 -> 0x55ED3498E10: 2048 bytes
+  UiRoot+0xC18 -> 0x55ED349B210: 2048 bytes
+  UiRoot+0xC20 -> 0x55E37860F80: 2048 bytes
+  UiRoot+0xC28 -> 0x55E37A1BAE0: 2048 bytes
+  UiRoot+0xC30 -> 0x55E37A1CF30: 2048 bytes
+  UiRoot+0xC38 -> 0x55E37861290: 2048 bytes
+  UiRoot+0xC40 -> 0x55E8300CF10: 2048 bytes
+  UiRoot+0xC48 -> 0x55EF421CE10: 2048 bytes
+  UiRoot+0xC50 -> 0x55EF4938330: 2048 bytes
+  UiRoot+0xC60 -> 0x7FF7BDBED948: 2048 bytes
+  UiRoot+0xC68 -> 0x55F0AA14010: 2048 bytes
+  UiRoot+0xC70 -> 0x55F0AA16A90: 2048 bytes
+  UiRoot+0xC78 -> 0x55F0AA18408: 2048 bytes
+  UiRoot+0xC80 -> 0x55E328B7B00: 2048 bytes
+  UiRoot+0xC88 -> 0x55E328B7B10: 2048 bytes
+  UiRoot+0xC90 -> 0x55E328B7B20: 2048 bytes
+  UiRoot+0xC98 -> 0x55E328B7B30: 2048 bytes
+  UiRoot+0xCA0 -> 0x55E328B7B40: 2048 bytes
+  UiRoot+0xCA8 -> 0x55E328B7B50: 2048 bytes
+  UiRoot+0xCB0 -> 0x55E328B7B60: 2048 bytes
+  UiRoot+0xCB8 -> 0x55E328B7B70: 2048 bytes
+  UiRoot+0xCC0 -> 0x55E328B7B80: 2048 bytes
+  UiRoot+0xCC8 -> 0x55E328B7B90: 2048 bytes
+  UiRoot+0xCD0 -> 0x55E328B7BA0: 2048 bytes
+  UiRoot+0xCD8 -> 0x55E328B7BB0: 2048 bytes
+  UiRoot+0xCE0 -> 0x55E328B7BC0: 2048 bytes
+  UiRoot+0xCE8 -> 0x55E328B7BD0: 2048 bytes
+  UiRoot+0xCF0 -> 0x55E328B7BE0: 2048 bytes
+  UiRoot+0xCF8 -> 0x55E328B7BF0: 2048 bytes
+  UiRoot+0xD00 -> 0x55E85746D28: 2048 bytes
+  UiRoot+0xD10 -> 0x55E85746DA8: 2048 bytes
+  UiRoot+0xDA0 -> 0x55ED2FB55B0: 2048 bytes
+  UiRoot+0xDE8 -> 0x55ED2FB9660: 2048 bytes
+  UiRoot+0xE20 -> 0x55E7BC12730: 2048 bytes
+  UiRoot+0xE28 -> 0x55E7BC145F0: 2048 bytes
+  UiRoot+0xE30 -> 0x55E2B4BBB50: 2048 bytes
+  UiRoot+0xE38 -> 0x55E2B4BBB58: 2048 bytes
+  UiRoot+0xE48 -> 0x55E2B4BE830: 2048 bytes
+  UiRoot+0xE50 -> 0x55E2B4BE838: 2048 bytes
+  UiRoot+0xE68 -> 0x55ED8EC4150: 2048 bytes
+  UiRoot+0xE78 -> 0x55E56DD2AD0: 2048 bytes
+  UiRoot+0xE90 -> 0x55F0B139370: 2048 bytes
+  UiRoot+0xEA8 -> 0x55F0B13BCB0: 2048 bytes
+  UiRoot+0xEB0 -> 0x55E82F11010: 2048 bytes
+  UiRoot+0xEB8 -> 0x55ED99EDB20: 2048 bytes
+  UiRoot+0xFF0 -> 0x7FF7BDDA2CD0: 2048 bytes
+  UiRoot+0x1018 -> 0x55E85747040: 2048 bytes
+  UiRoot+0x1020 -> 0x55E85747060: 2048 bytes
+  UiRoot+0x1028 -> 0x55E85747140: 2048 bytes
+  UiRoot+0x1130 -> 0x55E85747158: 2048 bytes
+  UiRoot+0x1138 -> 0x55E85747178: 2048 bytes
+  UiRoot+0x1140 -> 0x55E85747258: 2048 bytes
+  UiRoot+0x1248 -> 0x55E85747270: 2048 bytes
+  UiRoot+0x1250 -> 0x55E857472B0: 2048 bytes
+  UiRoot+0x1258 -> 0x55E85747670: 2048 bytes
+  UiRoot+0x1660 -> 0x55E85747688: 2048 bytes
+  UiRoot+0x1668 -> 0x55E8574769C: 2048 bytes
+  UiRoot+0x1670 -> 0x55E85747888: 2048 bytes
+  UiRoot+0x1880 -> 0x55E857478A8: 2048 bytes
+  UiRoot+0x1888 -> 0x55E857478D8: 2048 bytes
+  UiRoot+0x1890 -> 0x55E85747CA8: 2048 bytes
+  UiRoot+0x1C98 -> 0x55E85747CC0: 2048 bytes
+  UiRoot+0x1CA0 -> 0x55E85747CCC: 2048 bytes
+  UiRoot+0x1CA8 -> 0x55E85747EC0: 2048 bytes
+  UiRoot+0x1EB8 -> 0x55E855AF630: 2048 bytes
+  UiRoot+0x1EC0 -> 0x55E855AF680: 2048 bytes
+  UiRoot+0x1EC8 -> 0x55E855AF690: 2048 bytes
+  UiRoot+0x1ED0 -> 0x55E85747EF8: 2048 bytes
+  UiRoot+0x1ED8 -> 0x55E85747EFA: 2048 bytes
+  UiRoot+0x1EE0 -> 0x55E85747F18: 2048 bytes
+  PlayerEntity+0x0 -> 0x7FF7BE0EB838: 2048 bytes
+  PlayerEntity+0x8 -> 0x55E40016650: 2048 bytes
+  PlayerEntity+0x10 -> 0x55E33655D20: 2048 bytes
+  PlayerEntity+0x18 -> 0x55E33655D88: 2048 bytes
+  PlayerEntity+0x28 -> 0x7FF7BE0EB7F8: 2048 bytes
+  PlayerEntity+0x30 -> 0x55E3365EF50: 2048 bytes
+  PlayerEntity+0x38 -> 0x55E3365EFA8: 2048 bytes
+  PlayerEntity+0x58 -> 0x55E33B9B900: 2048 bytes
+  PlayerEntity+0x60 -> 0x55E33B9B930: 2048 bytes
+  PlayerEntity+0x68 -> 0x55E33B9B990: 2048 bytes
+  PlayerEntity+0x98 -> 0x55F4ADCCA10: 2048 bytes
+  PlayerEntity+0xB0 -> 0x55F341A8300: 2048 bytes
+  PlayerEntity+0xB8 -> 0x55F341A8340: 2048 bytes
+  PlayerEntity+0x108 -> 0x55E33093810: 2048 bytes
+  PlayerEntity+0x118 -> 0x55E2B64D210: 2048 bytes
+  PlayerEntity+0x120 -> 0x7FF7BCA96110: 2048 bytes
+  PlayerEntity+0x130 -> 0x55F0B139540: 2048 bytes
+  PlayerEntity+0x138 -> 0x7FF7BDB8D1B0: 2048 bytes
+  PlayerEntity+0x140 -> 0x55E2B64E410: 2048 bytes
+  PlayerEntity+0x158 -> 0x55F0B13DE80: 2048 bytes
+  PlayerEntity+0x188 -> 0x55E4F434290: 2048 bytes
+  PlayerEntity+0x208 -> 0x55E4F434310: 2048 bytes
+  PlayerEntity+0x280 -> 0x55E4F437080: 2048 bytes
+  PlayerEntity+0x780 -> 0x55E4F43BE00: 2048 bytes
+  PlayerEntity+0xA00 -> 0x55E4F43B400: 2048 bytes
+  PlayerEntity+0xA78 -> 0x55E33F8A000: 2048 bytes
+  PlayerEntity+0xA98 -> 0x55F7539DA00: 2048 bytes
+  PlayerEntity+0xB08 -> 0x55E4F434C10: 2048 bytes
+  PlayerEntity+0xB18 -> 0x55E3098B3C0: 2048 bytes
+  PlayerEntity+0xB20 -> 0x7FF7BCC727F0: 2048 bytes
+  PlayerEntity+0xB28 -> 0x7FF7BDAF5300: 2048 bytes
+  PlayerEntity+0xB30 -> 0x55E3098F2C0: 2048 bytes
+  PlayerEntity+0xB88 -> 0x55E4F434C90: 2048 bytes
+  PlayerEntity+0xC08 -> 0x55E4F434D10: 2048 bytes
+  PlayerEntity+0xC80 -> 0x55E4F43EB00: 2048 bytes
+  PlayerEntity+0xF00 -> 0x55E4F43B900: 2048 bytes
+  PlayerEntity+0x1180 -> 0x55E47240A94: 2048 bytes
+  PlayerEntity+0x1188 -> 0x55E40012050: 2048 bytes
+  PlayerEntity+0x1198 -> 0x55E2FA5B97E: 2048 bytes
+  PlayerEntity+0x11A0 -> 0x55E2EA42CD0: 2048 bytes
+  PlayerEntity+0x11F8 -> 0x55E472480D8: 2048 bytes
+  PlayerEntity+0x1210 -> 0x55E2F88721A: 2048 bytes
+  PlayerEntity+0x1270 -> 0x55E47249DD8: 2048 bytes
+  PlayerEntity+0x1288 -> 0x55E2FA679B8: 2048 bytes
+  PlayerEntity+0x12E8 -> 0x55E472599C8: 2048 bytes
+  PlayerEntity+0x1300 -> 0x55E2FA827B3: 2048 bytes
+  PlayerEntity+0x1360 -> 0x55E472475F8: 2048 bytes
+  PlayerEntity+0x1378 -> 0x55E2FA64213: 2048 bytes
+  PlayerEntity+0x1400 -> 0x55E4F437300: 2048 bytes
+  PlayerEntity+0x1680 -> 0x55E4F433E80: 2048 bytes
+  PlayerEntity+0x1890 -> 0x55E4F43F230: 2048 bytes
+  PlayerEntity+0x1900 -> 0x55E4F43DE80: 2048 bytes
+  PlayerEntity+0x1B80 -> 0x55E4F43B180: 2048 bytes
+  PlayerEntity+0x1C18 -> 0x55F7539EF40: 2048 bytes
+  PlayerEntity+0x1C88 -> 0x55E4F435D90: 2048 bytes
+  PlayerEntity+0x1C98 -> 0x55E309882C0: 2048 bytes
+  PlayerEntity+0x1CB0 -> 0x55E3098F640: 2048 bytes
+  PlayerEntity+0x1D08 -> 0x55E4F435E10: 2048 bytes
+  PlayerEntity+0x1D88 -> 0x55E4F435E90: 2048 bytes
+  PlayerEntity+0x1E00 -> 0x55E4F43DC00: 2048 bytes
+entities: 247 within 2500 world units, nearest first
+entity 0x55E4F434100 id 2949 Metadata/Characters/Int/IntFourb at 7081.1 5123.4 -1.9: 1024 bytes, details 0x55E40016650 1024 bytes
+  Actor 0x55E356EA1B0: 1024 bytes
+  Animated 0x55F70C6F130: 1024 bytes
+  BuffOrbs 0x55E34240B80: 1024 bytes
+  Buffs 0x55E5EF5ECC0: 1024 bytes
+  Inventories 0x55E33C72420: 1024 bytes
+  Life 0x55F0A6EEB50: 1024 bytes
+  Pathfinding 0x55F608F5A30: 1024 bytes
+  Player 0x55E4E6B3670: 1024 bytes
+  PlayerClass 0x55E3526EEB0: 1024 bytes
+  Positioned 0x55F4ADCCA10: 1024 bytes
+  Render 0x55F8EC9E610: 1024 bytes
+  Stats 0x55F4C255CC0: 1024 bytes
+  Targetable 0x55E33862570: 1024 bytes
+entity 0x55E302E1B00 id 3221231412 Metadata/Effects/PermanentEffect at 7081.1 5123.4 85.9: 1024 bytes, details 0x55E3E052E90 1024 bytes
+  Animated 0x55E3152AF30: 1024 bytes
+  BaseEvents 0x55F18C09810: 1024 bytes
+  Positioned 0x55F354AB2D0: 1024 bytes
+  Render 0x55EDC9E3980: 1024 bytes
+entity 0x55E302E0E80 id 3221231413 Metadata/Effects/PermanentEffect at 7081.1 5123.4 85.9: 1024 bytes, details 0x55E3E052E90 1024 bytes
+  Animated 0x55E31544C30: 1024 bytes
+  BaseEvents 0x55F18C08610: 1024 bytes
+  Positioned 0x55F354A28B0: 1024 bytes
+  Render 0x55EDC9DDCB0: 1024 bytes
+entity 0x55F71DBE900 id 3221225584 Metadata/MiscellaneousObjects/Doodad at 7005.4 4994.6 29: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A32230: 1024 bytes
+  BaseEvents 0x55EAAEFAB80: 1024 bytes
+  Positioned 0x55F753B3350: 1024 bytes
+  Render 0x55EAD9CB850: 1024 bytes
+entity 0x55F71DBF800 id 3221225580 Metadata/MiscellaneousObjects/Doodad at 7135.9 4983.7 71.7: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A364B0: 1024 bytes
+  BaseEvents 0x55EAAEFDB20: 1024 bytes
+  Positioned 0x55F753B5330: 1024 bytes
+  Render 0x55EAD9A0350: 1024 bytes
+entity 0x55F71DB6980 id 3221225586 Metadata/MiscellaneousObjects/Doodad at 7070.7 4896.7 68.3: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A2F830: 1024 bytes
+  BaseEvents 0x55EAAEF48E0: 1024 bytes
+  Positioned 0x55F753B28B0: 1024 bytes
+  Render 0x55EAD9C7A70: 1024 bytes
+entity 0x55F71DBA300 id 3221225583 Metadata/MiscellaneousObjects/Doodad at 7005.4 4907.6 22.3: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A32CB0: 1024 bytes
+  BaseEvents 0x55EAAEF8F60: 1024 bytes
+  Positioned 0x55F753B38A0: 1024 bytes
+  Render 0x55EAD9BB470: 1024 bytes
+entity 0x55F71DBD780 id 3221225585 Metadata/MiscellaneousObjects/Doodad at 7114.1 4864.1 -82.4: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A310B0: 1024 bytes
+  BaseEvents 0x55EAAEFD820: 1024 bytes
+  Positioned 0x55F753B2E00: 1024 bytes
+  Render 0x55EAD9AEE70: 1024 bytes
+entity 0x55F71DB2100 id 3221225578 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7212 4875 -6: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F35A38430: 1024 bytes
+  BaseEvents 0x55EAAEFD3D0: 1024 bytes
+  Positioned 0x55F753B6320: 1024 bytes
+  Render 0x55EADA1D810: 1024 bytes
+entity 0x55F71DBB700 id 3221225579 Metadata/MiscellaneousObjects/Doodad at 7114.1 4831.5 71.4: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A372B0: 1024 bytes
+  BaseEvents 0x55EAAEF90B0: 1024 bytes
+  Positioned 0x55F753B5880: 1024 bytes
+  Render 0x55EADAD5320: 1024 bytes
+entity 0x55F71DB1480 id 3221225587 Metadata/MiscellaneousObjects/Doodad at 7233.7 4842.4 75.2: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F750FB530: 1024 bytes
+  BaseEvents 0x55EAAEF9C20: 1024 bytes
+  Positioned 0x55F753B2360: 1024 bytes
+  Render 0x55EAD9FBDC0: 1024 bytes
+entity 0x55F71DB5300 id 3221225582 Metadata/MiscellaneousObjects/Doodad at 7016.3 4788 45.6: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A33030: 1024 bytes
+  BaseEvents 0x55EAAEFBB70: 1024 bytes
+  Positioned 0x55F753B3DF0: 1024 bytes
+  Render 0x55EADA7DCC0: 1024 bytes
+entity 0x55F0B587680 id 2923 Metadata/Effects/Microtransactions/Town_Portals/RustKingPortal/RustKingPortal at 6983.7 5483.7 -73.1: 1024 bytes, details 0x55F334FC1D0 1024 bytes
+  Animated 0x55F70C725B0: 1024 bytes
+  BaseEvents 0x55F5BB2D9F0: 1024 bytes
+  ControlZone 0x55E30C3C230: 1024 bytes
+  InteractionAction 0x55E31952030: 1024 bytes
+  MinimapIcon 0x55E3323BB40: 1024 bytes
+  Portal 0x55E2AB22570: 1024 bytes
+  Positioned 0x55F4ADD1F10: 1024 bytes
+  Render 0x55F8ECA42E0: 1024 bytes
+  StateMachine 0x55E4E617DB0: 1024 bytes
+  Targetable 0x55E338621B0: 1024 bytes
+  Transitionable 0x55E5F3563B0: 1024 bytes
+entity 0x55F71DB9180 id 3221225581 Metadata/MiscellaneousObjects/Doodad at 7190.2 4744.6 80: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A34530: 1024 bytes
+  BaseEvents 0x55EAAEF7C10: 1024 bytes
+  Positioned 0x55F753B4DE0: 1024 bytes
+  Render 0x55EAD9C9330: 1024 bytes
+entity 0x55F70C3A080 id 3221227985 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 7125 5625 110.2: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F62359DB0: 1024 bytes
+  BaseEvents 0x55F8BF4C540: 1024 bytes
+  Positioned 0x55F389816C0: 1024 bytes
+  Render 0x55F998CFF80: 1024 bytes
+entity 0x55F637C7280 id 3221226165 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7201.1 5635.9 59.4: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34ECD230: 1024 bytes
+  BaseEvents 0x55EA8AC9250: 1024 bytes
+  Positioned 0x55F71F04AE0: 1024 bytes
+  Render 0x55EADA8ED00: 1024 bytes
+entity 0x55F237B4800 id 3221226049 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6994.6 5701.1 75: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F9A4B6CB0: 1024 bytes
+  BaseEvents 0x55EA8AC7480: 1024 bytes
+  Positioned 0x55F354BF6E0: 1024 bytes
+  Render 0x55EAD9AD5B0: 1024 bytes
+entity 0x55E7A3BB900 id 3221225562 Metadata/MiscellaneousObjects/Doodad at 7059.8 5788 -113.6: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A302B0: 1024 bytes
+  BaseEvents 0x55EAAEFB420: 1024 bytes
+  Positioned 0x55F753BC810: 1024 bytes
+  Render 0x55EADAD5F80: 1024 bytes
+entity 0x55E4F439380 id 2918 Metadata/MiscellaneousObjects/WorldItem at 7320.7 4472.8 72.7: 1024 bytes, details 0x55E3E052AD0 1024 bytes
+  Animated 0x55F70C6FF30: 1024 bytes
+  BaseEvents 0x55F5BB2D7B0: 1024 bytes
+  InteractionAction 0x55E31854F30: 1024 bytes
+  Positioned 0x55F4ADCDF50: 1024 bytes
+  Render 0x55F8EC9FED0: 1024 bytes
+  Targetable 0x55E33861710: 1024 bytes
+  WorldItem 0x55F35935030: 1024 bytes
+entity 0x55E7A3B6900 id 3221225563 Metadata/MiscellaneousObjects/Doodad at 6744.6 5733.7 62.8: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A2FF30: 1024 bytes
+  BaseEvents 0x55EAAEFA7F0: 1024 bytes
+  Positioned 0x55F753BC2C0: 1024 bytes
+  Render 0x55EADA60050: 1024 bytes
+entity 0x55F4AEEA800 id 3221226400 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6820.7 5777.2 137.5: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79767730: 1024 bytes
+  BaseEvents 0x55F18C01E00: 1024 bytes
+  Positioned 0x55F9A5B8BA0: 1024 bytes
+  Render 0x55F79953360: 1024 bytes
+entity 0x55F395EFB80 id 3221227829 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 6375 4875 110.2: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F5B1BFBB0: 1024 bytes
+  BaseEvents 0x55F8BF4E280: 1024 bytes
+  Positioned 0x55F3894DA00: 1024 bytes
+  Render 0x55F9990C4C0: 1024 bytes
+entity 0x55F70C39B80 id 3221227984 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6950.8 5901.2 13.8: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62359A30: 1024 bytes
+  BaseEvents 0x55F8BF4C570: 1024 bytes
+  Positioned 0x55F38981170: 1024 bytes
+  Render 0x55F998D05B0: 1024 bytes
+entity 0x55F7094CA80 id 3221226229 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6298.9 5266.3 82.8: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EDD530: 1024 bytes
+  BaseEvents 0x55F18C026A0: 1024 bytes
+  Positioned 0x55F71EE7210: 1024 bytes
+  Render 0x55EADA8F330: 1024 bytes
+entity 0x55E338F8900 id 149 Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals at 6570.7 5755.4 -72.3: 1024 bytes, details 0x55F19AEAD90 1024 bytes
+  Animated 0x55F70C780B0: 1024 bytes
+  BaseEvents 0x55F5BB2DED0: 1024 bytes
+  Positioned 0x55F4ADDA930: 1024 bytes
+  Render 0x55F8ECAE3C0: 1024 bytes
+  Transitionable 0x55E5F354E70: 1024 bytes
+entity 0x55E4F438C00 id 2907 Metadata/MiscellaneousObjects/WorldItem at 7505.4 4429.3 76: 1024 bytes, details 0x55E3E052AD0 1024 bytes
+  Animated 0x55F70C70630: 1024 bytes
+  BaseEvents 0x55F5BB2D810: 1024 bytes
+  InteractionAction 0x55E31854EB0: 1024 bytes
+  Positioned 0x55F4ADCE9F0: 1024 bytes
+  Render 0x55F8ECA0B30: 1024 bytes
+  Targetable 0x55E338624D0: 1024 bytes
+  WorldItem 0x55F35935100: 1024 bytes
+entity 0x55E7A3B6180 id 3221225554 Metadata/MiscellaneousObjects/Doodad at 7864.1 4864.1 -143.1: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A325B0: 1024 bytes
+  BaseEvents 0x55EAAEFD310: 1024 bytes
+  Positioned 0x55F753BFD30: 1024 bytes
+  Render 0x55EADA278F0: 1024 bytes
+entity 0x55E7A3B0500 id 3221225564 Metadata/MiscellaneousObjects/Doodad at 7472.8 5853.3 154.2: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A2FBB0: 1024 bytes
+  BaseEvents 0x55EAAEF42E0: 1024 bytes
+  Positioned 0x55F753BBD70: 1024 bytes
+  Render 0x55EADA5FA20: 1024 bytes
+entity 0x55F39720680 id 3221227831 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 7875 4875 110.2: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F5B1C02B0: 1024 bytes
+  BaseEvents 0x55F8BF4E220: 1024 bytes
+  Positioned 0x55F3894E4A0: 1024 bytes
+  Render 0x55F9990B860: 1024 bytes
+entity 0x55F70DB2480 id 3221226106 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7918.5 5157.6 67.2: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55E31534CB0: 1024 bytes
+  BaseEvents 0x55EA8AC1C60: 1024 bytes
+  Positioned 0x55F71ED28B0: 1024 bytes
+  Render 0x55EAD98C7C0: 1024 bytes
+entity 0x55E7A3B2D00 id 3221225555 Metadata/MiscellaneousObjects/Doodad at 6255.4 4896.7 -71.8: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A31EB0: 1024 bytes
+  BaseEvents 0x55EAAEF8000: 1024 bytes
+  Positioned 0x55F753BF290: 1024 bytes
+  Render 0x55EAD9CBE80: 1024 bytes
+entity 0x55F70C39680 id 3221227982 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 6375 5625 106.3: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F62359330: 1024 bytes
+  BaseEvents 0x55F8BF4C5D0: 1024 bytes
+  Positioned 0x55F389806D0: 1024 bytes
+  Render 0x55F998D1210: 1024 bytes
+entity 0x55F0B58B000 id 148 Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals at 6266.3 5462 -72.3: 1024 bytes, details 0x55F19AEAD90 1024 bytes
+  Animated 0x55F70C710B0: 1024 bytes
+  BaseEvents 0x55F5BB2D8D0: 1024 bytes
+  Positioned 0x55F4ADCFF30: 1024 bytes
+  Render 0x55F8ECA1DC0: 1024 bytes
+  Transitionable 0x55E5F352530: 1024 bytes
+entity 0x55F5A8F8E00 id 3221226355 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6179.3 5135.9 160.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EC2DB0: 1024 bytes
+  BaseEvents 0x55F18C01590: 1024 bytes
+  Positioned 0x55F71EBBA20: 1024 bytes
+  Render 0x55EADA149C0: 1024 bytes
+entity 0x55F70DB4500 id 3221226084 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7646.7 5831.5 184.4: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55E31540630: 1024 bytes
+  BaseEvents 0x55EA8AC1960: 1024 bytes
+  Positioned 0x55F354BFC30: 1024 bytes
+  Render 0x55EADAC5570: 1024 bytes
+entity 0x55F71DBD280 id 3221225568 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7896.7 5559.8 -3.4: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F35A43330: 1024 bytes
+  BaseEvents 0x55EAAEFB150: 1024 bytes
+  Positioned 0x55F753BA2E0: 1024 bytes
+  Render 0x55EADA26030: 1024 bytes
+entity 0x55ED3880E00 id 3221226112 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7994.6 5288 114.1: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55E315273B0: 1024 bytes
+  BaseEvents 0x55EA8AC8500: 1024 bytes
+  Positioned 0x55F71ED5DD0: 1024 bytes
+  Render 0x55EAD9E8230: 1024 bytes
+entity 0x55F70C3A800 id 3221227987 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 7875 5625 110.9: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F6235A4B0: 1024 bytes
+  BaseEvents 0x55F8BF4C4E0: 1024 bytes
+  Positioned 0x55F38982160: 1024 bytes
+  Render 0x55F998CF320: 1024 bytes
+entity 0x55F4AEE7880 id 3221226404 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7885.9 4625 59.4: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79763830: 1024 bytes
+  BaseEvents 0x55F18C02970: 1024 bytes
+  Positioned 0x55F9A5BA0E0: 1024 bytes
+  Render 0x55F7993E540: 1024 bytes
+entity 0x55F7094AF00 id 3221226221 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8059.8 5005.4 160.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EDB930: 1024 bytes
+  BaseEvents 0x55F18C02520: 1024 bytes
+  Positioned 0x55F71EEB720: 1024 bytes
+  Render 0x55EADA15620: 1024 bytes
+entity 0x55F5B1F8A00 id 3221227691 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 7125 4125 110.2: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F5B1A18B0: 1024 bytes
+  BaseEvents 0x55F8BF57AC0: 1024 bytes
+  Positioned 0x55F42BF4CE0: 1024 bytes
+  Render 0x55F99941AA0: 1024 bytes
+entity 0x55F4387F580 id 3221228102 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6875 6125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62373730: 1024 bytes
+  BaseEvents 0x55F6263EAE0: 1024 bytes
+  Positioned 0x55F227C3450: 1024 bytes
+  Render 0x55F998A2B90: 1024 bytes
+entity 0x55F637C4080 id 3221226139 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6255.4 4516.3 114.1: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55E3152FC30: 1024 bytes
+  BaseEvents 0x55EA8AC0370: 1024 bytes
+  Positioned 0x55F71EB5A80: 1024 bytes
+  Render 0x55EADAE2BB0: 1024 bytes
+entity 0x55F38130C80 id 3221226292 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8103.3 4918.5 176.6: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EEBFB0: 1024 bytes
+  BaseEvents 0x55F18C009C0: 1024 bytes
+  Positioned 0x55F71EE0D20: 1024 bytes
+  Render 0x55EAD9B2C50: 1024 bytes
+entity 0x55E37CBDA00 id 3221226417 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7385.9 4125 59.4: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79794830: 1024 bytes
+  BaseEvents 0x55F18C02BE0: 1024 bytes
+  Positioned 0x55F9A5BE5F0: 1024 bytes
+  Render 0x55F79879E00: 1024 bytes
+entity 0x55F62822F00 id 3221226523 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6038 4940.2 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79777A30: 1024 bytes
+  BaseEvents 0x55F18C03FC0: 1024 bytes
+  Positioned 0x55F4B734FE0: 1024 bytes
+  Render 0x55F7984B150: 1024 bytes
+entity 0x55F39720180 id 3221227830 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8151.2 5049.2 48.3: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1BFF30: 1024 bytes
+  BaseEvents 0x55F8BF4E250: 1024 bytes
+  Positioned 0x55F3894DF50: 1024 bytes
+  Render 0x55F9990BE90: 1024 bytes
+entity 0x55ED3886580 id 3221226121 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7929.3 5798.9 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55E31546830: 1024 bytes
+  BaseEvents 0x55EA8ABF080: 1024 bytes
+  Positioned 0x55F71ED2360: 1024 bytes
+  Render 0x55EAD9AB090: 1024 bytes
+entity 0x55F71DBC880 id 3221225577 Metadata/MiscellaneousObjects/Doodad at 8168.5 5244.6 -28.2: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A39CB0: 1024 bytes
+  BaseEvents 0x55EAAEF41F0: 1024 bytes
+  Positioned 0x55F753B6DC0: 1024 bytes
+  Render 0x55EADA1F700: 1024 bytes
+entity 0x55F70C3A300 id 3221227986 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8092.8 5546.6 -7.5: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6235A130: 1024 bytes
+  BaseEvents 0x55F8BF4C510: 1024 bytes
+  Positioned 0x55F38981C10: 1024 bytes
+  Render 0x55F998CF950: 1024 bytes
+entity 0x55F70C39180 id 3221227981 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6670.5 6163 55: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62358FB0: 1024 bytes
+  BaseEvents 0x55F8BF4C600: 1024 bytes
+  Positioned 0x55F38980180: 1024 bytes
+  Render 0x55F998D1840: 1024 bytes
+entity 0x55E7A3B9D80 id 3221225551 Metadata/MiscellaneousObjects/Doodad at 6777.2 4038 -84.6: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A33730: 1024 bytes
+  BaseEvents 0x55EAAEFA820: 1024 bytes
+  Positioned 0x55F753C17C0: 1024 bytes
+  Render 0x55EAD9A91A0: 1024 bytes
+entity 0x55F71DB0D00 id 3221225575 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6320.7 4288 -120.4: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F35A3B530: 1024 bytes
+  BaseEvents 0x55EAAEFCCB0: 1024 bytes
+  Positioned 0x55F753B7860: 1024 bytes
+  Render 0x55EADA22250: 1024 bytes
+entity 0x55F5A8F2A00 id 3221226332 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8222.8 4983.7 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EF4BB0: 1024 bytes
+  BaseEvents 0x55F18C01140: 1024 bytes
+  Positioned 0x55F71ECE3A0: 1024 bytes
+  Render 0x55EADACB240: 1024 bytes
+entity 0x55F8E755B00 id 3221226560 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7157.6 3962 145.3: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F797887B0: 1024 bytes
+  BaseEvents 0x55F18C047A0: 1024 bytes
+  Positioned 0x55F4B741470: 1024 bytes
+  Render 0x55F7989B850: 1024 bytes
+entity 0x55F637C4580 id 3221226160 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8081.5 5744.6 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EC81B0: 1024 bytes
+  BaseEvents 0x55EA8ABE810: 1024 bytes
+  Positioned 0x55F71EB2560: 1024 bytes
+  Render 0x55EADA97520: 1024 bytes
+entity 0x55E7A3B0C80 id 3221225549 Metadata/MiscellaneousObjects/Doodad at 6364.1 6059.8 -0.1: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A33E30: 1024 bytes
+  BaseEvents 0x55EAAEF9C80: 1024 bytes
+  Positioned 0x55F753C2260: 1024 bytes
+  Render 0x55EADA81470: 1024 bytes
+entity 0x55E7A3BAC80 id 3221225553 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7135.9 3940.2 21.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F35A32930: 1024 bytes
+  BaseEvents 0x55EAAEFC7A0: 1024 bytes
+  Positioned 0x55F753C07D0: 1024 bytes
+  Render 0x55EADA19A30: 1024 bytes
+entity 0x55F3813F780 id 3221226307 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8244.6 4885.9 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EEF430: 1024 bytes
+  BaseEvents 0x55F18C00C90: 1024 bytes
+  Positioned 0x55F71ED0380: 1024 bytes
+  Render 0x55EADAC1160: 1024 bytes
+entity 0x55ED8EEF200 id 3221226599 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8114.1 4516.3 184.4: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79785330: 1024 bytes
+  BaseEvents 0x55F18C04FE0: 1024 bytes
+  Positioned 0x55F4B74E3A0: 1024 bytes
+  Render 0x55F79841CD0: 1024 bytes
+entity 0x55F3972F680 id 3221227923 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5875 5125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1D44B0: 1024 bytes
+  BaseEvents 0x55F8BF4D0E0: 1024 bytes
+  Positioned 0x55F3896CD60: 1024 bytes
+  Render 0x55F998E7F20: 1024 bytes
+entity 0x55F237B6B00 id 3221226047 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7907.6 4244.6 114.1: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F9A4B73B0: 1024 bytes
+  BaseEvents 0x55EA8AC8CE0: 1024 bytes
+  Positioned 0x55F354C06D0: 1024 bytes
+  Render 0x55EADADE170: 1024 bytes
+entity 0x55E7A3BC080 id 3221225556 Metadata/MiscellaneousObjects/Doodad at 7494.6 3972.8 -121.4: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A31B30: 1024 bytes
+  BaseEvents 0x55EAAEFD790: 1024 bytes
+  Positioned 0x55F753BED40: 1024 bytes
+  Render 0x55EADAB95A0: 1024 bytes
+entity 0x55F5B1F8280 id 3221227689 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 6375 4125 98.4: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F5B1A11B0: 1024 bytes
+  BaseEvents 0x55F8BF57A60: 1024 bytes
+  Positioned 0x55F42BF4240: 1024 bytes
+  Render 0x55F99942700: 1024 bytes
+entity 0x55F39727E80 id 3221227877 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5875 4875 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1CA3B0: 1024 bytes
+  BaseEvents 0x55F8BF4D980: 1024 bytes
+  Positioned 0x55F3895D900: 1024 bytes
+  Render 0x55F998F9BC0: 1024 bytes
+entity 0x55F70314A00 id 3221226664 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7233.7 3896.7 176.6: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F4AB80E30: 1024 bytes
+  BaseEvents 0x55F18C05F10: 1024 bytes
+  Positioned 0x55F4B763CF0: 1024 bytes
+  Render 0x55EDCA87900: 1024 bytes
+entity 0x55F3813EB00 id 3221226299 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5994.6 4483.7 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EED830: 1024 bytes
+  BaseEvents 0x55F18C00B10: 1024 bytes
+  Positioned 0x55F71EDE7F0: 1024 bytes
+  Render 0x55EADAB2010: 1024 bytes
+entity 0x55E7A3BE880 id 3221225544 Metadata/MiscellaneousObjects/Doodad at 7972.8 4222.8 203.1: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A35330: 1024 bytes
+  BaseEvents 0x55EAAEFC290: 1024 bytes
+  Positioned 0x55F753C3CF0: 1024 bytes
+  Render 0x55EADA7B7A0: 1024 bytes
+entity 0x55F43895D80 id 3221228138 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6875 6375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6237B530: 1024 bytes
+  BaseEvents 0x55F6263F1A0: 1024 bytes
+  Positioned 0x55F227CF390: 1024 bytes
+  Render 0x55F99894CD0: 1024 bytes
+entity 0x55F5B1F9680 id 3221227694 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 7875 4125 110.9: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F5B1A2330: 1024 bytes
+  BaseEvents 0x55F8BF57B50: 1024 bytes
+  Positioned 0x55F42BF5CD0: 1024 bytes
+  Render 0x55F99940810: 1024 bytes
+entity 0x55F4387FD00 id 3221228104 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7375 6375 106.3: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62373E30: 1024 bytes
+  BaseEvents 0x55F6263EB40: 1024 bytes
+  Positioned 0x55F227C3EF0: 1024 bytes
+  Render 0x55F998A1F30: 1024 bytes
+entity 0x55F5B1F9180 id 3221227693 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8022.2 4246.2 6.7: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1A1FB0: 1024 bytes
+  BaseEvents 0x55F8BF57B20: 1024 bytes
+  Positioned 0x55F42BF5780: 1024 bytes
+  Render 0x55F99940E40: 1024 bytes
+entity 0x55F5B1F8500 id 3221227690 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7299.2 3848.8 -7.7: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1A1530: 1024 bytes
+  BaseEvents 0x55F8BF57A90: 1024 bytes
+  Positioned 0x55F42BF4790: 1024 bytes
+  Render 0x55F999420D0: 1024 bytes
+entity 0x55F3972F900 id 3221227924 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8375 5125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1D4830: 1024 bytes
+  BaseEvents 0x55F8BF4D0B0: 1024 bytes
+  Positioned 0x55F3896D2B0: 1024 bytes
+  Render 0x55F998E78F0: 1024 bytes
+entity 0x55F70DB2200 id 3221226073 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8244.6 5690.2 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F9A4B18B0: 1024 bytes
+  BaseEvents 0x55EA8AC9430: 1024 bytes
+  Positioned 0x55F35486520: 1024 bytes
+  Render 0x55EADA35DE0: 1024 bytes
+entity 0x55F5A8F6B00 id 3221226346 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7853.3 4081.5 153.1: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34ED37B0: 1024 bytes
+  BaseEvents 0x55F18C013E0: 1024 bytes
+  Positioned 0x55F71EE1D10: 1024 bytes
+  Render 0x55EAD9D5930: 1024 bytes
+entity 0x55F395EF900 id 3221227828 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5875 4625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1BF830: 1024 bytes
+  BaseEvents 0x55F8BF4E2B0: 1024 bytes
+  Positioned 0x55F3894D4B0: 1024 bytes
+  Render 0x55F9990CAF0: 1024 bytes
+entity 0x55E7A3BFA00 id 3221225550 Metadata/MiscellaneousObjects/Doodad at 8233.7 4505.4 -34.2: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A33AB0: 1024 bytes
+  BaseEvents 0x55EAAEF8FC0: 1024 bytes
+  Positioned 0x55F753C1D10: 1024 bytes
+  Render 0x55EADAAFAF0: 1024 bytes
+entity 0x55F39728100 id 3221227878 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8375 4875 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1CA730: 1024 bytes
+  BaseEvents 0x55F8BF4D950: 1024 bytes
+  Positioned 0x55F3895DE50: 1024 bytes
+  Render 0x55F998F9590: 1024 bytes
+entity 0x55F70C3AA80 id 3221227988 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8375 5375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6235A830: 1024 bytes
+  BaseEvents 0x55F8BF4C4B0: 1024 bytes
+  Positioned 0x55F389826B0: 1024 bytes
+  Render 0x55F998CECF0: 1024 bytes
+entity 0x55F4AEE8000 id 3221226380 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7896.7 4070.7 168.8: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EE3030: 1024 bytes
+  BaseEvents 0x55F18C01A40: 1024 bytes
+  Positioned 0x55F9A5B2160: 1024 bytes
+  Render 0x55F799B4470: 1024 bytes
+entity 0x55E7A3B9B00 id 3221225545 Metadata/MiscellaneousObjects/Doodad at 5918.5 5820.7 -187.9: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A34FB0: 1024 bytes
+  BaseEvents 0x55EAAEF9560: 1024 bytes
+  Positioned 0x55F753C37A0: 1024 bytes
+  Render 0x55EADA1FD30: 1024 bytes
+entity 0x55E7A3BA500 id 3221225546 Metadata/MiscellaneousObjects/Doodad at 6125 4157.6 -88.9: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A34C30: 1024 bytes
+  BaseEvents 0x55EAAEFAF70: 1024 bytes
+  Positioned 0x55F753C3250: 1024 bytes
+  Render 0x55EADA2FAE0: 1024 bytes
+entity 0x55F71DB5800 id 3221225572 Metadata/MiscellaneousObjects/Doodad at 6548.9 3864.1 -69.7: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A3F430: 1024 bytes
+  BaseEvents 0x55EAAEF9D40: 1024 bytes
+  Positioned 0x55F753B8850: 1024 bytes
+  Render 0x55EADA234E0: 1024 bytes
+entity 0x55E7A3B7D00 id 3221225566 Metadata/MiscellaneousObjects/Doodad at 7070.7 6494.6 20.3: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A47230: 1024 bytes
+  BaseEvents 0x55EAAEFCB60: 1024 bytes
+  Positioned 0x55F753BB2D0: 1024 bytes
+  Render 0x55EADA2DBF0: 1024 bytes
+entity 0x55F71DBEE00 id 3221225573 Metadata/MiscellaneousObjects/Doodad at 6277.2 4005.4 -196.8: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A3DF30: 1024 bytes
+  BaseEvents 0x55EAAEFC110: 1024 bytes
+  Positioned 0x55F753B8300: 1024 bytes
+  Render 0x55EADA22EB0: 1024 bytes
+entity 0x55F70C37B00 id 3221227975 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5747.9 5474.6 58.8: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62357AB0: 1024 bytes
+  BaseEvents 0x55F8BF4C720: 1024 bytes
+  Positioned 0x55F3897E1A0: 1024 bytes
+  Render 0x55F998D3D60: 1024 bytes
+entity 0x55F39720900 id 3221227832 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8375 4625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1C0630: 1024 bytes
+  BaseEvents 0x55F8BF4E1F0: 1024 bytes
+  Positioned 0x55F3894E9F0: 1024 bytes
+  Render 0x55F9990B230: 1024 bytes
+entity 0x55F43875300 id 3221228041 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8375 5625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F623661B0: 1024 bytes
+  BaseEvents 0x55F8BF4F7E0: 1024 bytes
+  Positioned 0x55F38994040: 1024 bytes
+  Render 0x55F998BA500: 1024 bytes
+entity 0x55F237B2000 id 3221226050 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5951.1 4309.8 160.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F9A4B6930: 1024 bytes
+  BaseEvents 0x55EA8AC2080: 1024 bytes
+  Positioned 0x55F354A9840: 1024 bytes
+  Render 0x55EADA15C50: 1024 bytes
+entity 0x55E7A3B6E00 id 3221225547 Metadata/MiscellaneousObjects/Doodad at 7951.1 6212 -160.9: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A348B0: 1024 bytes
+  BaseEvents 0x55EAAEFB900: 1024 bytes
+  Positioned 0x55F753C2D00: 1024 bytes
+  Render 0x55EADACFC80: 1024 bytes
+entity 0x55F71DB5F80 id 3221225569 Metadata/MiscellaneousObjects/Doodad at 7907.6 3983.7 31.5: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A42C30: 1024 bytes
+  BaseEvents 0x55EAAEFB2A0: 1024 bytes
+  Positioned 0x55F753B9D90: 1024 bytes
+  Render 0x55EADA25A00: 1024 bytes
+entity 0x55F5B1F8C80 id 3221227692 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7796.6 3907.2 -26.1: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1A1C30: 1024 bytes
+  BaseEvents 0x55F8BF57AF0: 1024 bytes
+  Positioned 0x55F42BF5230: 1024 bytes
+  Render 0x55F99941470: 1024 bytes
+entity 0x55E338F7500 id 147 Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame_Boss at 5907.6 5929.3 -26.4: 1024 bytes, details 0x55E3E0520D0 1024 bytes
+  Animated 0x55F70C77D30: 1024 bytes
+  BaseEvents 0x55F5BB2DEA0: 1024 bytes
+  ControlZone 0x55E30C3C330: 1024 bytes
+  InteractionAction 0x55E319520B0: 1024 bytes
+  MinimapIcon 0x55E3323BBB0: 1024 bytes
+  Positioned 0x55F4ADDA3E0: 1024 bytes
+  Preload 0x55E4EA57D40: 1024 bytes
+  Render 0x55F8ECADD90: 1024 bytes
+  StateMachine 0x55E4E618620: 1024 bytes
+  Targetable 0x55E4E8C5A70: 1024 bytes
+entity 0x55F71DB9680 id 3221225574 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6331.5 3907.6 -215.2: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F35A3D4B0: 1024 bytes
+  BaseEvents 0x55EAAEFCFB0: 1024 bytes
+  Positioned 0x55F753B7DB0: 1024 bytes
+  Render 0x55EADA22880: 1024 bytes
+entity 0x55F70C39900 id 3221227983 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 6375 6375 110.2: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F623596B0: 1024 bytes
+  BaseEvents 0x55F8BF4C5A0: 1024 bytes
+  Positioned 0x55F38980C20: 1024 bytes
+  Render 0x55F998D0BE0: 1024 bytes
+entity 0x55E7A3BFC80 id 3221225552 Metadata/MiscellaneousObjects/Doodad at 6385.9 6385.9 65: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A333B0: 1024 bytes
+  BaseEvents 0x55EAAEFDBB0: 1024 bytes
+  Positioned 0x55F753C0D20: 1024 bytes
+  Render 0x55EAD9A4D90: 1024 bytes
+entity 0x55F5A6C9F80 id 3221226477 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5635.9 5288 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79769A30: 1024 bytes
+  BaseEvents 0x55F18C03720: 1024 bytes
+  Positioned 0x55F9A580F20: 1024 bytes
+  Render 0x55F79863720: 1024 bytes
+entity 0x55F3972F400 id 3221227922 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5625 5125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1D4130: 1024 bytes
+  BaseEvents 0x55F8BF4D110: 1024 bytes
+  Positioned 0x55F3896C810: 1024 bytes
+  Render 0x55F998E8550: 1024 bytes
+entity 0x55F39727C00 id 3221227876 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5625 4875 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1CA030: 1024 bytes
+  BaseEvents 0x55F8BF4D9B0: 1024 bytes
+  Positioned 0x55F3895D3B0: 1024 bytes
+  Render 0x55F998FA1F0: 1024 bytes
+entity 0x55F6282AC00 id 3221226524 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5831.5 4331.5 184.4: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79777DB0: 1024 bytes
+  BaseEvents 0x55F18C03FF0: 1024 bytes
+  Positioned 0x55F4B735530: 1024 bytes
+  Render 0x55F7984AB20: 1024 bytes
+entity 0x55F395E6D00 id 3221227776 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8375 4375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1B4230: 1024 bytes
+  BaseEvents 0x55F8BF4EC70: 1024 bytes
+  Positioned 0x55F42C11070: 1024 bytes
+  Render 0x55F99920CB0: 1024 bytes
+entity 0x55F4387A580 id 3221228073 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8375 5875 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6236D1B0: 1024 bytes
+  BaseEvents 0x55F6263E570: 1024 bytes
+  Positioned 0x55F227B9A40: 1024 bytes
+  Render 0x55F998ADF00: 1024 bytes
+entity 0x55F5B1F0F80 id 3221227646 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7125 3625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6333FB30: 1024 bytes
+  BaseEvents 0x55F8BF57250: 1024 bytes
+  Positioned 0x55F42BE5DD0: 1024 bytes
+  Render 0x55F99953110: 1024 bytes
+entity 0x55F4387F800 id 3221228103 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7626.7 6520.6 -12: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62373AB0: 1024 bytes
+  BaseEvents 0x55F6263EB10: 1024 bytes
+  Positioned 0x55F227C39A0: 1024 bytes
+  Render 0x55F998A2560: 1024 bytes
+entity 0x55F5B1F0D00 id 3221227645 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6875 3625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6333F7B0: 1024 bytes
+  BaseEvents 0x55F8BF57220: 1024 bytes
+  Positioned 0x55F42BE5880: 1024 bytes
+  Render 0x55F99953740: 1024 bytes
+entity 0x55F70944380 id 3221226249 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6559.8 3701.1 160.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EE1B30: 1024 bytes
+  BaseEvents 0x55F18C001B0: 1024 bytes
+  Positioned 0x55F71ECD900: 1024 bytes
+  Render 0x55EADA4DD80: 1024 bytes
+entity 0x55F4389A100 id 3221228165 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6875 6625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F623813B0: 1024 bytes
+  BaseEvents 0x55F6263F6B0: 1024 bytes
+  Positioned 0x55F227D8300: 1024 bytes
+  Render 0x55F9988A5C0: 1024 bytes
+entity 0x55F70949D80 id 3221226243 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6407.6 3755.4 67.2: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EE0630: 1024 bytes
+  BaseEvents 0x55F18C00090: 1024 bytes
+  Positioned 0x55F71ED4340: 1024 bytes
+  Render 0x55EADA32630: 1024 bytes
+entity 0x55F5B1F1200 id 3221227647 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7375 3625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6333FEB0: 1024 bytes
+  BaseEvents 0x55F8BF57280: 1024 bytes
+  Positioned 0x55F42BE6320: 1024 bytes
+  Render 0x55F99952AE0: 1024 bytes
+entity 0x55F71DBAF80 id 3221225567 Metadata/MiscellaneousObjects/Doodad at 5548.9 5212 -46.6: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A444B0: 1024 bytes
+  BaseEvents 0x55EAAEFDF40: 1024 bytes
+  Positioned 0x55F753BAD80: 1024 bytes
+  Render 0x55EADA2D5C0: 1024 bytes
+entity 0x55F395EF680 id 3221227827 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5625 4625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1BF4B0: 1024 bytes
+  BaseEvents 0x55F8BF4E2E0: 1024 bytes
+  Positioned 0x55F3894CF60: 1024 bytes
+  Render 0x55F9990D120: 1024 bytes
+entity 0x55F70C38780 id 3221227978 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 5625 5625 110.9: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F62358530: 1024 bytes
+  BaseEvents 0x55F8BF4C690: 1024 bytes
+  Positioned 0x55F3897F190: 1024 bytes
+  Render 0x55F998D2AD0: 1024 bytes
+entity 0x55F3972FB80 id 3221227925 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8625 5125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1D4BB0: 1024 bytes
+  BaseEvents 0x55F8BF4D080: 1024 bytes
+  Positioned 0x55F3896D800: 1024 bytes
+  Render 0x55F998E72C0: 1024 bytes
+entity 0x55F637C7A00 id 3221226156 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6429.3 6527.2 82.8: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34ECABB0: 1024 bytes
+  BaseEvents 0x55EA8AC4240: 1024 bytes
+  Positioned 0x55F71EBCF60: 1024 bytes
+  Render 0x55EADAA2890: 1024 bytes
+entity 0x55F237B6380 id 3221226034 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8146.7 3994.6 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F9A4BA130: 1024 bytes
+  BaseEvents 0x55EA8AC3970: 1024 bytes
+  Positioned 0x55F354A6DC0: 1024 bytes
+  Render 0x55EADA064D0: 1024 bytes
+entity 0x55F39728380 id 3221227879 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8625 4875 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1CAAB0: 1024 bytes
+  BaseEvents 0x55F8BF4D920: 1024 bytes
+  Positioned 0x55F3895E3A0: 1024 bytes
+  Render 0x55F998F8F60: 1024 bytes
+entity 0x55F70C3AD00 id 3221227989 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8625 5375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6235ABB0: 1024 bytes
+  BaseEvents 0x55F8BF4C480: 1024 bytes
+  Positioned 0x55F38982C00: 1024 bytes
+  Render 0x55F998CE6C0: 1024 bytes
+entity 0x55F237BDE00 id 3221226035 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8005.4 3853.3 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F9A4B9DB0: 1024 bytes
+  BaseEvents 0x55EA8AC8830: 1024 bytes
+  Positioned 0x55F354A5330: 1024 bytes
+  Render 0x55EADA0ECF0: 1024 bytes
+entity 0x55F237BF980 id 3221226043 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6451.1 3679.3 82.8: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F9A4B81B0: 1024 bytes
+  BaseEvents 0x55EA8AC6130: 1024 bytes
+  Positioned 0x55F354B27B0: 1024 bytes
+  Render 0x55EADAD27D0: 1024 bytes
+entity 0x55F70C38C80 id 3221227980 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6651.6 6643.9 74.6: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62358C30: 1024 bytes
+  BaseEvents 0x55F8BF4C630: 1024 bytes
+  Positioned 0x55F3897FC30: 1024 bytes
+  Render 0x55F998D1E70: 1024 bytes
+entity 0x55F5B1F7600 id 3221227686 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5703.4 4342.8 36.1: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1A0730: 1024 bytes
+  BaseEvents 0x55F8BF579D0: 1024 bytes
+  Positioned 0x55F42BF3250: 1024 bytes
+  Render 0x55F99943990: 1024 bytes
+entity 0x55F5B1F1480 id 3221227648 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7625 3625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F63340230: 1024 bytes
+  BaseEvents 0x55F8BF572B0: 1024 bytes
+  Positioned 0x55F42BE6870: 1024 bytes
+  Render 0x55F999524B0: 1024 bytes
+entity 0x55F70C38000 id 3221227976 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5576.2 5651.9 47.6: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62357E30: 1024 bytes
+  BaseEvents 0x55F8BF4C6F0: 1024 bytes
+  Positioned 0x55F3897E6F0: 1024 bytes
+  Render 0x55F998D3730: 1024 bytes
+entity 0x55F43890100 id 3221228105 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7873.3 6520.6 65.5: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F623741B0: 1024 bytes
+  BaseEvents 0x55F6263EB70: 1024 bytes
+  Positioned 0x55F227C4440: 1024 bytes
+  Render 0x55F998A1900: 1024 bytes
+entity 0x55F39720B80 id 3221227833 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8625 4625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1C09B0: 1024 bytes
+  BaseEvents 0x55F8BF4E1C0: 1024 bytes
+  Positioned 0x55F3894EF40: 1024 bytes
+  Render 0x55F9990AC00: 1024 bytes
+entity 0x55F43875580 id 3221228042 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8625 5625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62366530: 1024 bytes
+  BaseEvents 0x55F8BF4F750: 1024 bytes
+  Positioned 0x55F38994590: 1024 bytes
+  Render 0x55F998B9ED0: 1024 bytes
+entity 0x55F5A6C5480 id 3221226481 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8092.4 3853.3 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F7976ABB0: 1024 bytes
+  BaseEvents 0x55F18C037E0: 1024 bytes
+  Positioned 0x55F9A57F9E0: 1024 bytes
+  Render 0x55F79861E60: 1024 bytes
+entity 0x55F5A8FCC80 id 3221226343 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7983.7 3766.3 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EF7230: 1024 bytes
+  BaseEvents 0x55F18C01350: 1024 bytes
+  Positioned 0x55F71ED4DE0: 1024 bytes
+  Render 0x55EADA0F950: 1024 bytes
+entity 0x55F43890600 id 3221228106 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8125 6375 106.3: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62374530: 1024 bytes
+  BaseEvents 0x55F6263EBA0: 1024 bytes
+  Positioned 0x55F227C4990: 1024 bytes
+  Render 0x55F998A12D0: 1024 bytes
+entity 0x55E84BF4900 id 3221226276 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5527.2 5625 160.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EE87B0: 1024 bytes
+  BaseEvents 0x55F18C006C0: 1024 bytes
+  Positioned 0x55F71EE6220: 1024 bytes
+  Render 0x55EADA187A0: 1024 bytes
+entity 0x55F5B1FFA80 id 3221227733 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8375 4125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1AABB0: 1024 bytes
+  BaseEvents 0x55F8BF4F480: 1024 bytes
+  Positioned 0x55F42C02C00: 1024 bytes
+  Render 0x55F999316C0: 1024 bytes
+entity 0x55E7A3B3E80 id 3221225561 Metadata/MiscellaneousObjects/Doodad at 5842.4 4038 59.5: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A30630: 1024 bytes
+  BaseEvents 0x55EAAEFBBA0: 1024 bytes
+  Positioned 0x55F753BCD60: 1024 bytes
+  Render 0x55EADADB620: 1024 bytes
+entity 0x55E7A3B1680 id 3221225560 Metadata/MiscellaneousObjects/Doodad at 5875 3983.7 -126.5: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A309B0: 1024 bytes
+  BaseEvents 0x55EAAEF3440: 1024 bytes
+  Positioned 0x55F753BD2B0: 1024 bytes
+  Render 0x55EAD9EFDF0: 1024 bytes
+entity 0x55F5A8FCA00 id 3221226339 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5570.7 5853.3 75: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EF6430: 1024 bytes
+  BaseEvents 0x55F18C01290: 1024 bytes
+  Positioned 0x55F71EF8650: 1024 bytes
+  Render 0x55EADA0A8E0: 1024 bytes
+entity 0x55F634AA980 id 3221226622 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5418.5 5353.3 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F7976A4B0: 1024 bytes
+  BaseEvents 0x55F18C054C0: 1024 bytes
+  Positioned 0x55F4B755DD0: 1024 bytes
+  Render 0x55F79834440: 1024 bytes
+entity 0x55F38138480 id 3221226304 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6483.7 3538 145.3: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EEE9B0: 1024 bytes
+  BaseEvents 0x55F18C00C00: 1024 bytes
+  Positioned 0x55F71ED1370: 1024 bytes
+  Render 0x55EADA3C710: 1024 bytes
+entity 0x55F5B1F1700 id 3221227649 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7875 3625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F633405B0: 1024 bytes
+  BaseEvents 0x55F8BF572E0: 1024 bytes
+  Positioned 0x55F42BE6DC0: 1024 bytes
+  Render 0x55F99951E80: 1024 bytes
+entity 0x55F7094F280 id 3221226216 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8114.1 3777.2 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EDA7B0: 1024 bytes
+  BaseEvents 0x55F18C02430: 1024 bytes
+  Positioned 0x55F71EEEC40: 1024 bytes
+  Render 0x55EAD9FD680: 1024 bytes
+entity 0x55F4AEEE400 id 3221226403 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6559.8 3505.4 192.2: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F7978F430: 1024 bytes
+  BaseEvents 0x55F18C02940: 1024 bytes
+  Positioned 0x55F9A5B9B90: 1024 bytes
+  Render 0x55F7987A430: 1024 bytes
+entity 0x55F38135C80 id 3221226286 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7483.7 6777.2 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EEAAB0: 1024 bytes
+  BaseEvents 0x55F18C008A0: 1024 bytes
+  Positioned 0x55F71EE4790: 1024 bytes
+  Render 0x55EAD9A8540: 1024 bytes
+entity 0x55F3972F180 id 3221227921 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5375 5125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1D3DB0: 1024 bytes
+  BaseEvents 0x55F8BF4D140: 1024 bytes
+  Positioned 0x55F3896C2C0: 1024 bytes
+  Render 0x55F998E8B80: 1024 bytes
+entity 0x55E7A3B6680 id 3221225548 Metadata/MiscellaneousObjects/Doodad at 5440.2 5603.3 -98.5: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A341B0: 1024 bytes
+  BaseEvents 0x55EAAEFD250: 1024 bytes
+  Positioned 0x55F753C27B0: 1024 bytes
+  Render 0x55EADA7B170: 1024 bytes
+entity 0x55F395E6F80 id 3221227777 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8625 4375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1B45B0: 1024 bytes
+  BaseEvents 0x55F8BF4EC40: 1024 bytes
+  Positioned 0x55F42C115C0: 1024 bytes
+  Render 0x55F99920680: 1024 bytes
+entity 0x55F4387A800 id 3221228074 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8625 5875 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6236D530: 1024 bytes
+  BaseEvents 0x55F6263E5A0: 1024 bytes
+  Positioned 0x55F227B9F90: 1024 bytes
+  Render 0x55F998AD8D0: 1024 bytes
+entity 0x55F6204F080 id 3221227574 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6522.2 3496.2 13.1: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6332FF30: 1024 bytes
+  BaseEvents 0x55F8BF564D0: 1024 bytes
+  Positioned 0x55F42BCDF50: 1024 bytes
+  Render 0x55F9996EE90: 1024 bytes
+entity 0x55F39727980 id 3221227875 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5375 4875 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1C9CB0: 1024 bytes
+  BaseEvents 0x55F8BF4D9E0: 1024 bytes
+  Positioned 0x55F3895CE60: 1024 bytes
+  Render 0x55F998FA820: 1024 bytes
+entity 0x55F5A6C9D00 id 3221226485 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6962 6864.1 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F7976D5B0: 1024 bytes
+  BaseEvents 0x55F18C038A0: 1024 bytes
+  Positioned 0x55F9A582460: 1024 bytes
+  Render 0x55F7985ECE0: 1024 bytes
+entity 0x55ED9120D80 id 3221227611 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7125 3375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F633380B0: 1024 bytes
+  BaseEvents 0x55F8BF56BC0: 1024 bytes
+  Positioned 0x55F42BDA3E0: 1024 bytes
+  Render 0x55F999609A0: 1024 bytes
+entity 0x55F71BDC380 id 3221227610 Metadata/MiscellaneousObjects/DoodadNoBlocking at 6875 3375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F63337D30: 1024 bytes
+  BaseEvents 0x55F8BF56B90: 1024 bytes
+  Positioned 0x55F42BD9E90: 1024 bytes
+  Render 0x55F99960FD0: 1024 bytes
+entity 0x55F5B1F8000 id 3221227688 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 5625 4125 110.9: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F5B1A0E30: 1024 bytes
+  BaseEvents 0x55F8BF57A30: 1024 bytes
+  Positioned 0x55F42BF3CF0: 1024 bytes
+  Render 0x55F99942D30: 1024 bytes
+entity 0x55E37CB2100 id 3221226418 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7222.8 6885.9 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F797959B0: 1024 bytes
+  BaseEvents 0x55F18C02C10: 1024 bytes
+  Positioned 0x55F9A5BEB40: 1024 bytes
+  Render 0x55F798797D0: 1024 bytes
+entity 0x55ED9126F00 id 3221227612 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7375 3375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F63338430: 1024 bytes
+  BaseEvents 0x55F8BF56BF0: 1024 bytes
+  Positioned 0x55F42BDA930: 1024 bytes
+  Render 0x55F99960370: 1024 bytes
+entity 0x55F395EF400 id 3221227826 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5375 4625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1BF130: 1024 bytes
+  BaseEvents 0x55F8BF4E310: 1024 bytes
+  Positioned 0x55F3894CA10: 1024 bytes
+  Render 0x55F9990D750: 1024 bytes
+entity 0x55F70318880 id 3221226653 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5320.7 5375 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F35AD67B0: 1024 bytes
+  BaseEvents 0x55F18C05CD0: 1024 bytes
+  Positioned 0x55F4B760280: 1024 bytes
+  Render 0x55EDC95C3E0: 1024 bytes
+entity 0x55F8E75A880 id 3221226555 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5570.7 4179.3 184.4: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79786130: 1024 bytes
+  BaseEvents 0x55F18C046B0: 1024 bytes
+  Positioned 0x55F4B73F9E0: 1024 bytes
+  Render 0x55F7989F630: 1024 bytes
+entity 0x55F8EEA0680 id 3221228200 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7046.6 6907.2 16: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B670E30: 1024 bytes
+  BaseEvents 0x55F6263FD40: 1024 bytes
+  Positioned 0x55F227E3CF0: 1024 bytes
+  Render 0x55F9987CD30: 1024 bytes
+entity 0x55F71DB9E00 id 3221225570 Metadata/MiscellaneousObjects/Doodad at 6733.7 3364.1 60.2: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A40CB0: 1024 bytes
+  BaseEvents 0x55EAAEFBED0: 1024 bytes
+  Positioned 0x55F753B92F0: 1024 bytes
+  Render 0x55EADA24140: 1024 bytes
+entity 0x55F70C30080 id 3221227926 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8875 5125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1D4F30: 1024 bytes
+  BaseEvents 0x55F8BF4D050: 1024 bytes
+  Positioned 0x55F3896DD50: 1024 bytes
+  Render 0x55F998E6C90: 1024 bytes
+entity 0x55E37CB7D80 id 3221226412 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7233.7 6918.5 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79790230: 1024 bytes
+  BaseEvents 0x55F18C02AF0: 1024 bytes
+  Positioned 0x55F9A5BCB60: 1024 bytes
+  Render 0x55F79883280: 1024 bytes
+entity 0x55E7A3B4380 id 3221225565 Metadata/MiscellaneousObjects/Doodad at 8722.8 5885.9 -23.5: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A47CB0: 1024 bytes
+  BaseEvents 0x55EAAEF9F50: 1024 bytes
+  Positioned 0x55F753BB820: 1024 bytes
+  Render 0x55EAD9DA9A0: 1024 bytes
+entity 0x55F70C3AF80 id 3221227990 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8875 5375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6235AF30: 1024 bytes
+  BaseEvents 0x55F8BF4C450: 1024 bytes
+  Positioned 0x55F38983150: 1024 bytes
+  Render 0x55F998CE090: 1024 bytes
+entity 0x55F5B1F1980 id 3221227650 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8125 3625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F63340930: 1024 bytes
+  BaseEvents 0x55F8BF57310: 1024 bytes
+  Positioned 0x55F42BE7310: 1024 bytes
+  Render 0x55F99951850: 1024 bytes
+entity 0x55F395E7200 id 3221227778 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8873.3 4770.6 41.3: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1B4930: 1024 bytes
+  BaseEvents 0x55F8BF4EC10: 1024 bytes
+  Positioned 0x55F42C11B10: 1024 bytes
+  Render 0x55F99920050: 1024 bytes
+entity 0x55ED912AB00 id 3221227613 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7625 3375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F633387B0: 1024 bytes
+  BaseEvents 0x55F8BF56C20: 1024 bytes
+  Positioned 0x55F42BDAE80: 1024 bytes
+  Render 0x55F9995FD40: 1024 bytes
+entity 0x55F8EEA1300 id 3221228203 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7625 6875 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B6718B0: 1024 bytes
+  BaseEvents 0x55F6263FDD0: 1024 bytes
+  Positioned 0x55F227E4CE0: 1024 bytes
+  Render 0x55F9987BAA0: 1024 bytes
+entity 0x55F5B1FFD00 id 3221227734 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8625 4125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1AAF30: 1024 bytes
+  BaseEvents 0x55F8BF4F450: 1024 bytes
+  Positioned 0x55F42C03150: 1024 bytes
+  Render 0x55F99931090: 1024 bytes
+entity 0x55F43890880 id 3221228107 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8625 6125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F623748B0: 1024 bytes
+  BaseEvents 0x55F6263EBD0: 1024 bytes
+  Positioned 0x55F227C4EE0: 1024 bytes
+  Render 0x55F998A0CA0: 1024 bytes
+entity 0x55E7A3BBB80 id 3221225557 Metadata/MiscellaneousObjects/Doodad at 6201.1 3494.6 -121.6: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A317B0: 1024 bytes
+  BaseEvents 0x55EAAEFC410: 1024 bytes
+  Positioned 0x55F753BE2A0: 1024 bytes
+  Render 0x55EADA86B10: 1024 bytes
+entity 0x55F43875800 id 3221228043 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8875 5625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F623668B0: 1024 bytes
+  BaseEvents 0x55F8BF4F840: 1024 bytes
+  Positioned 0x55F38994AE0: 1024 bytes
+  Render 0x55F998B98A0: 1024 bytes
+entity 0x55ED9129200 id 3221227616 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8373.3 3770.6 43.3: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F63339230: 1024 bytes
+  BaseEvents 0x55F8BF56CB0: 1024 bytes
+  Positioned 0x55F42BDBE70: 1024 bytes
+  Render 0x55F9995EAB0: 1024 bytes
+entity 0x55F62043000 id 3221227575 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 6375 3375 110.9: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F633302B0: 1024 bytes
+  BaseEvents 0x55F8BF56500: 1024 bytes
+  Positioned 0x55F42BCE4A0: 1024 bytes
+  Render 0x55F9996E860: 1024 bytes
+entity 0x55ED3395D00 id 3221226591 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5548.9 4005.4 137.5: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79782CB0: 1024 bytes
+  BaseEvents 0x55F18C04E30: 1024 bytes
+  Positioned 0x55F4B74B920: 1024 bytes
+  Render 0x55F798942C0: 1024 bytes
+entity 0x55F70C38500 id 3221227977 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 5625 6375 110.2: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F623581B0: 1024 bytes
+  BaseEvents 0x55F8BF4C6C0: 1024 bytes
+  Positioned 0x55F3897EC40: 1024 bytes
+  Render 0x55F998D3100: 1024 bytes
+entity 0x55ED912DF80 id 3221227614 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7875 3375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F63338B30: 1024 bytes
+  BaseEvents 0x55F8BF56C50: 1024 bytes
+  Positioned 0x55F42BDB3D0: 1024 bytes
+  Render 0x55F9995F710: 1024 bytes
+entity 0x55F8EEA1580 id 3221228204 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7875 6875 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B671C30: 1024 bytes
+  BaseEvents 0x55F6263FE00: 1024 bytes
+  Positioned 0x55F227E5230: 1024 bytes
+  Render 0x55F9987B470: 1024 bytes
+entity 0x55F71DB1C00 id 3221225571 Metadata/MiscellaneousObjects/Doodad at 5396.7 4179.3 -32.5: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A40930: 1024 bytes
+  BaseEvents 0x55EAAEFA5E0: 1024 bytes
+  Positioned 0x55F753B8DA0: 1024 bytes
+  Render 0x55EADA23B10: 1024 bytes
+entity 0x55F4387AA80 id 3221228075 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8875 5875 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6236D8B0: 1024 bytes
+  BaseEvents 0x55F6263E5D0: 1024 bytes
+  Positioned 0x55F227BA4E0: 1024 bytes
+  Render 0x55F998AD2A0: 1024 bytes
+entity 0x55F5B1F7B00 id 3221227687 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5477.8 4003.8 20.8: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1A0AB0: 1024 bytes
+  BaseEvents 0x55F8BF57A00: 1024 bytes
+  Positioned 0x55F42BF37A0: 1024 bytes
+  Render 0x55F99943360: 1024 bytes
+entity 0x55F3972EF00 id 3221227920 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5125 5125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1D3A30: 1024 bytes
+  BaseEvents 0x55F8BF4D170: 1024 bytes
+  Positioned 0x55F3896BD70: 1024 bytes
+  Render 0x55F998E91B0: 1024 bytes
+entity 0x55F70C37880 id 3221227974 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5125 5375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62357730: 1024 bytes
+  BaseEvents 0x55F8BF4C750: 1024 bytes
+  Positioned 0x55F3897DC50: 1024 bytes
+  Render 0x55F998D4390: 1024 bytes
+entity 0x55F70DBC200 id 3221226082 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7016.3 7103.3 106.3: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55E31529DB0: 1024 bytes
+  BaseEvents 0x55EA8AC2680: 1024 bytes
+  Positioned 0x55F354B4CE0: 1024 bytes
+  Render 0x55EADA4C4C0: 1024 bytes
+entity 0x55F5A6CEF80 id 3221226474 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5516.3 3907.6 129.7: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F797688B0: 1024 bytes
+  BaseEvents 0x55F18C03690: 1024 bytes
+  Positioned 0x55F9A570030: 1024 bytes
+  Render 0x55F798649B0: 1024 bytes
+entity 0x55F70945A00 id 3221226212 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5288 5972.8 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34ED99B0: 1024 bytes
+  BaseEvents 0x55F18C02370: 1024 bytes
+  Positioned 0x55F71EF0180: 1024 bytes
+  Render 0x55EAD9CD740: 1024 bytes
+entity 0x55F4AEED000 id 3221226371 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5603.3 6451.1 59.4: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EC49B0: 1024 bytes
+  BaseEvents 0x55F18C01890: 1024 bytes
+  Positioned 0x55F9A5AF190: 1024 bytes
+  Render 0x55F79893660: 1024 bytes
+entity 0x55F43896000 id 3221228139 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8625 6375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6237B8B0: 1024 bytes
+  BaseEvents 0x55F6263F1D0: 1024 bytes
+  Positioned 0x55F227CF8E0: 1024 bytes
+  Render 0x55F998946A0: 1024 bytes
+entity 0x55F63DC3300 id 3221226544 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5277.2 5962 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F7977CAB0: 1024 bytes
+  BaseEvents 0x55F18C04440: 1024 bytes
+  Positioned 0x55F4B73BF70: 1024 bytes
+  Render 0x55F798C1CE0: 1024 bytes
+entity 0x55E7A3B7800 id 3221225558 Metadata/MiscellaneousObjects/Doodad at 5951.1 3472.8 -176.5: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A31430: 1024 bytes
+  BaseEvents 0x55EAAEF9950: 1024 bytes
+  Positioned 0x55F753BDD50: 1024 bytes
+  Render 0x55EAD9AC320: 1024 bytes
+entity 0x55F8EEA1080 id 3221228202 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 7125 7125 110.9: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F5B671530: 1024 bytes
+  BaseEvents 0x55F6263FDA0: 1024 bytes
+  Positioned 0x55F227E4790: 1024 bytes
+  Render 0x55F9987C0D0: 1024 bytes
+entity 0x55E7A3B3700 id 3221225559 Metadata/MiscellaneousObjects/Doodad at 5744.6 3625 -124.9: 1024 bytes, details 0x55E3E0516D0 1024 bytes
+  Animated 0x55F35A30D30: 1024 bytes
+  BaseEvents 0x55EAAEFC710: 1024 bytes
+  Positioned 0x55F753BD800: 1024 bytes
+  Render 0x55EAD9A34D0: 1024 bytes
+entity 0x55F43875080 id 3221228040 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5125 5625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62365E30: 1024 bytes
+  BaseEvents 0x55F8BF4F7B0: 1024 bytes
+  Positioned 0x55F38993AF0: 1024 bytes
+  Render 0x55F998BAB30: 1024 bytes
+entity 0x55ED912BF00 id 3221227615 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8125 3375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F63338EB0: 1024 bytes
+  BaseEvents 0x55F8BF56C80: 1024 bytes
+  Positioned 0x55F42BDB920: 1024 bytes
+  Render 0x55F9995F0E0: 1024 bytes
+entity 0x55F8EEA1800 id 3221228205 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8125 6875 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B671FB0: 1024 bytes
+  BaseEvents 0x55F6263FE30: 1024 bytes
+  Positioned 0x55F227E5780: 1024 bytes
+  Render 0x55F9987AE40: 1024 bytes
+entity 0x55F70C30300 id 3221227927 Metadata/MiscellaneousObjects/DoodadNoBlocking at 9125 5125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1D52B0: 1024 bytes
+  BaseEvents 0x55F8BF4D020: 1024 bytes
+  Positioned 0x55F3896E2A0: 1024 bytes
+  Render 0x55F998E6660: 1024 bytes
+entity 0x55F395E0180 id 3221227735 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8875 4125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1AB2B0: 1024 bytes
+  BaseEvents 0x55F8BF4F420: 1024 bytes
+  Positioned 0x55F42C036A0: 1024 bytes
+  Render 0x55F99930A60: 1024 bytes
+entity 0x55F43890B00 id 3221228108 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8875 6125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62374C30: 1024 bytes
+  BaseEvents 0x55F6263EC00: 1024 bytes
+  Positioned 0x55F227C5430: 1024 bytes
+  Render 0x55F998A0670: 1024 bytes
+entity 0x55F70319280 id 3221226641 Metadata/MiscellaneousObjects/DoodadNoBlocking at 9114.1 5516.3 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79797930: 1024 bytes
+  BaseEvents 0x55F18C059D0: 1024 bytes
+  Positioned 0x55F4B75C2C0: 1024 bytes
+  Render 0x55EDCA48870: 1024 bytes
+entity 0x55F8EEA8B00 id 3221228244 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7625 7125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B67A830: 1024 bytes
+  BaseEvents 0x55F62640580: 1024 bytes
+  Positioned 0x55F227F26B0: 1024 bytes
+  Render 0x55F9986BCF0: 1024 bytes
+entity 0x55E7A621000 id 3221226583 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5527.2 3744.6 98.4: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F797809B0: 1024 bytes
+  BaseEvents 0x55F18C04C80: 1024 bytes
+  Positioned 0x55F4B748EA0: 1024 bytes
+  Render 0x55F798CB160: 1024 bytes
+entity 0x55F70946B80 id 3221226223 Metadata/MiscellaneousObjects/DoodadNoBlocking at 9005.4 5907.6 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EDC030: 1024 bytes
+  BaseEvents 0x55F18C02580: 1024 bytes
+  Positioned 0x55F71EEAC80: 1024 bytes
+  Render 0x55EADAEB3D0: 1024 bytes
+entity 0x55F395E7700 id 3221227779 Metadata/MiscellaneousObjects/DoodadNoBlocking at 9125 4625 106.3: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1B4CB0: 1024 bytes
+  BaseEvents 0x55F8BF4EBE0: 1024 bytes
+  Positioned 0x55F42C12060: 1024 bytes
+  Render 0x55F9991FA20: 1024 bytes
+entity 0x55F637C4800 id 3221226144 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7462 7201.1 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34ECCEB0: 1024 bytes
+  BaseEvents 0x55EA8AC83B0: 1024 bytes
+  Positioned 0x55F71ED9D90: 1024 bytes
+  Render 0x55EADAE0690: 1024 bytes
+entity 0x55F5A8F4800 id 3221226327 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7462 7201.1 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EF3A30: 1024 bytes
+  BaseEvents 0x55F18C01050: 1024 bytes
+  Positioned 0x55F71EBDF50: 1024 bytes
+  Render 0x55EADAC0B30: 1024 bytes
+entity 0x55F8EEA0400 id 3221228199 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 6375 7125 102.3: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F5B670AB0: 1024 bytes
+  BaseEvents 0x55F6263FD10: 1024 bytes
+  Positioned 0x55F227E37A0: 1024 bytes
+  Render 0x55F9987D360: 1024 bytes
+entity 0x55F70946680 id 3221226215 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5527.2 3668.5 98.4: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EDA430: 1024 bytes
+  BaseEvents 0x55F18C02400: 1024 bytes
+  Positioned 0x55F71EEF190: 1024 bytes
+  Render 0x55EADA09020: 1024 bytes
+entity 0x55F8EEA0B80 id 3221228201 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7272.2 7246.2 -38.8: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B6711B0: 1024 bytes
+  BaseEvents 0x55F6263FD70: 1024 bytes
+  Positioned 0x55F227E4240: 1024 bytes
+  Render 0x55F9987C700: 1024 bytes
+entity 0x55F70948C00 id 3221226233 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7157.6 7266.3 106.3: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EDE330: 1024 bytes
+  BaseEvents 0x55F18C02760: 1024 bytes
+  Positioned 0x55F71EDC810: 1024 bytes
+  Render 0x55EADA631D0: 1024 bytes
+entity 0x55ED9121500 id 3221227617 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8625 3625 106.3: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F633395B0: 1024 bytes
+  BaseEvents 0x55F8BF56CE0: 1024 bytes
+  Positioned 0x55F42BDC3C0: 1024 bytes
+  Render 0x55F9995E480: 1024 bytes
+entity 0x55F8EEA8D80 id 3221228245 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7875 7125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B67ABB0: 1024 bytes
+  BaseEvents 0x55F626405B0: 1024 bytes
+  Positioned 0x55F227F2C00: 1024 bytes
+  Render 0x55F9986B6C0: 1024 bytes
+entity 0x55F4389A380 id 3221228166 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8625 6625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62381730: 1024 bytes
+  BaseEvents 0x55F6263F6E0: 1024 bytes
+  Positioned 0x55F227D8850: 1024 bytes
+  Render 0x55F99889F90: 1024 bytes
+entity 0x55F8E755380 id 3221226557 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5962 3277.2 106.3: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79786830: 1024 bytes
+  BaseEvents 0x55F18C04710: 1024 bytes
+  Positioned 0x55F4B740480: 1024 bytes
+  Render 0x55F7989B220: 1024 bytes
+entity 0x55F8EEA1A80 id 3221228206 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8375 6875 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B672330: 1024 bytes
+  BaseEvents 0x55F6263FE60: 1024 bytes
+  Positioned 0x55F227E5CD0: 1024 bytes
+  Render 0x55F9987A810: 1024 bytes
+entity 0x55F70C38A00 id 3221227979 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5318 6405.2 60.8: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F623588B0: 1024 bytes
+  BaseEvents 0x55F8BF4C660: 1024 bytes
+  Positioned 0x55F3897F6E0: 1024 bytes
+  Render 0x55F998D24A0: 1024 bytes
+entity 0x55F43896280 id 3221228140 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8875 6375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6237BC30: 1024 bytes
+  BaseEvents 0x55F6263F200: 1024 bytes
+  Positioned 0x55F227CFE30: 1024 bytes
+  Render 0x55F99894070: 1024 bytes
+entity 0x55ED3882200 id 3221226124 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7201.1 7309.8 114.1: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55E31544FB0: 1024 bytes
+  BaseEvents 0x55EA8AC0940: 1024 bytes
+  Positioned 0x55F71EED700: 1024 bytes
+  Render 0x55EAD9E50B0: 1024 bytes
+entity 0x55F395E6580 id 3221227774 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5020.6 4373.3 45.7: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1B3B30: 1024 bytes
+  BaseEvents 0x55F8BF4ECD0: 1024 bytes
+  Positioned 0x55F42C105D0: 1024 bytes
+  Render 0x55F99921910: 1024 bytes
+entity 0x55F5B1FF800 id 3221227732 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5125 4125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1AA830: 1024 bytes
+  BaseEvents 0x55F8BF4F4B0: 1024 bytes
+  Positioned 0x55F42C026B0: 1024 bytes
+  Render 0x55F99931CF0: 1024 bytes
+entity 0x55F3972EC80 id 3221227919 Metadata/MiscellaneousObjects/DoodadNoBlocking at 4875 5125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1D36B0: 1024 bytes
+  BaseEvents 0x55F8BF4D1A0: 1024 bytes
+  Positioned 0x55F3896B820: 1024 bytes
+  Render 0x55F998E97E0: 1024 bytes
+entity 0x55F62827F00 id 3221226520 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7462 7309.8 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F79776C30: 1024 bytes
+  BaseEvents 0x55F18C03F30: 1024 bytes
+  Positioned 0x55F4B733FF0: 1024 bytes
+  Render 0x55F7984CA10: 1024 bytes
+entity 0x55F70C37600 id 3221227973 Metadata/MiscellaneousObjects/DoodadNoBlocking at 4875 5375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F623573B0: 1024 bytes
+  BaseEvents 0x55F8BF4C780: 1024 bytes
+  Positioned 0x55F3897D700: 1024 bytes
+  Render 0x55F998D49C0: 1024 bytes
+entity 0x55F3813E600 id 3221226284 Metadata/MiscellaneousObjects/DoodadNoBlocking at 9266.3 5538 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EEA3B0: 1024 bytes
+  BaseEvents 0x55F18C00840: 1024 bytes
+  Positioned 0x55F71EE5230: 1024 bytes
+  Render 0x55EADA5B610: 1024 bytes
+entity 0x55F8EEA9000 id 3221228246 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8125 7125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B67AF30: 1024 bytes
+  BaseEvents 0x55F626405E0: 1024 bytes
+  Positioned 0x55F227F3150: 1024 bytes
+  Render 0x55F9986B090: 1024 bytes
+entity 0x55F395E6A80 id 3221227775 Metadata/MiscellaneousObjects/DoodadNoBlocking at 4875 4625 106.3: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1B3EB0: 1024 bytes
+  BaseEvents 0x55F8BF4ECA0: 1024 bytes
+  Positioned 0x55F42C10B20: 1024 bytes
+  Render 0x55F999212E0: 1024 bytes
+entity 0x55F43874E00 id 3221228039 Metadata/MiscellaneousObjects/DoodadNoBlocking at 4875 5625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62365AB0: 1024 bytes
+  BaseEvents 0x55F8BF4F780: 1024 bytes
+  Positioned 0x55F389935A0: 1024 bytes
+  Render 0x55F998BB160: 1024 bytes
+entity 0x55F395E0400 id 3221227736 Metadata/MiscellaneousObjects/DoodadNoBlocking at 9125 4125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1AB630: 1024 bytes
+  BaseEvents 0x55F8BF4F3F0: 1024 bytes
+  Positioned 0x55F42C03BF0: 1024 bytes
+  Render 0x55F99930430: 1024 bytes
+entity 0x55F6204CB00 id 3221227572 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 5625 3375 110.9: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F6332F830: 1024 bytes
+  BaseEvents 0x55F8BF56470: 1024 bytes
+  Positioned 0x55F42BCD4B0: 1024 bytes
+  Render 0x55F9996FAF0: 1024 bytes
+entity 0x55F70C30580 id 3221227928 Metadata/MiscellaneousObjects/DoodadNoBlocking at 9375 5125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1D5630: 1024 bytes
+  BaseEvents 0x55F8BF4CFF0: 1024 bytes
+  Positioned 0x55F3896E7F0: 1024 bytes
+  Render 0x55F998E6030: 1024 bytes
+entity 0x55F8EEACE80 id 3221228271 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7625 7375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B6806B0: 1024 bytes
+  BaseEvents 0x55F62640A90: 1024 bytes
+  Positioned 0x55F227FB620: 1024 bytes
+  Render 0x55F998615E0: 1024 bytes
+entity 0x55F637C5C00 id 3221226166 Metadata/MiscellaneousObjects/DoodadNoBlocking at 9027.2 6396.7 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34ED3EB0: 1024 bytes
+  BaseEvents 0x55EA8AC9040: 1024 bytes
+  Positioned 0x55F71F04590: 1024 bytes
+  Render 0x55EADA8E6D0: 1024 bytes
+entity 0x55F8EEA1D00 id 3221228207 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8625 6875 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B6726B0: 1024 bytes
+  BaseEvents 0x55F6263FE90: 1024 bytes
+  Positioned 0x55F227E6220: 1024 bytes
+  Render 0x55F9987A1E0: 1024 bytes
+entity 0x55F4389A600 id 3221228167 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8875 6625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62381AB0: 1024 bytes
+  BaseEvents 0x55F6263F710: 1024 bytes
+  Positioned 0x55F227D8DA0: 1024 bytes
+  Render 0x55F99889960: 1024 bytes
+entity 0x55F63DC6C80 id 3221226546 Metadata/MiscellaneousObjects/DoodadNoBlocking at 9418.5 5277.2 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F7977D1B0: 1024 bytes
+  BaseEvents 0x55F18C044A0: 1024 bytes
+  Positioned 0x55F4B73CA10: 1024 bytes
+  Render 0x55F798C1080: 1024 bytes
+entity 0x55F70C3B700 id 3221227992 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 9375 5625 110.9: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F6235B630: 1024 bytes
+  BaseEvents 0x55F8BF4C3F0: 1024 bytes
+  Positioned 0x55F38983BF0: 1024 bytes
+  Render 0x55F998CD430: 1024 bytes
+entity 0x55F42736F80 id 3221227570 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5407.2 3453.4 71.5: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6332F130: 1024 bytes
+  BaseEvents 0x55F8BF56410: 1024 bytes
+  Positioned 0x55F42BCCA10: 1024 bytes
+  Render 0x55F99970750: 1024 bytes
+entity 0x55F38139600 id 3221226289 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7157.6 7494.6 67.2: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F34EEB530: 1024 bytes
+  BaseEvents 0x55F18C00930: 1024 bytes
+  Positioned 0x55F71EE37A0: 1024 bytes
+  Render 0x55EAD9883B0: 1024 bytes
+entity 0x55F71BDDF00 id 3221227608 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5126.7 3770.6 -25.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F63337630: 1024 bytes
+  BaseEvents 0x55F8BF56B30: 1024 bytes
+  Positioned 0x55F42BD93F0: 1024 bytes
+  Render 0x55F99961C30: 1024 bytes
+entity 0x55E7B590900 id 3221226065 Metadata/MiscellaneousObjects/DoodadNoBlocking at 9440.2 5429.3 200: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F9A4B34B0: 1024 bytes
+  BaseEvents 0x55EA8AC1480: 1024 bytes
+  Positioned 0x55F3549AE80: 1024 bytes
+  Render 0x55EADA96EF0: 1024 bytes
+entity 0x55F8EEA9280 id 3221228247 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8375 7125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B67B2B0: 1024 bytes
+  BaseEvents 0x55F62640610: 1024 bytes
+  Positioned 0x55F227F36A0: 1024 bytes
+  Render 0x55F9986AA60: 1024 bytes
+entity 0x55F43890D80 id 3221228109 Metadata/MiscellaneousObjects/DoodadNoBlocking at 9157.2 6296.6 -9.4: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62374FB0: 1024 bytes
+  BaseEvents 0x55F6263EC30: 1024 bytes
+  Positioned 0x55F227C5980: 1024 bytes
+  Render 0x55F998A0040: 1024 bytes
+entity 0x55F8EEAD100 id 3221228272 Metadata/MiscellaneousObjects/DoodadNoBlocking at 7875 7375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B680A30: 1024 bytes
+  BaseEvents 0x55F62640AC0: 1024 bytes
+  Positioned 0x55F227FBB70: 1024 bytes
+  Render 0x55F99860FB0: 1024 bytes
+entity 0x55F70C3B200 id 3221227991 Metadata/MiscellaneousObjects/DoodadNoBlocking at 9453.4 5407.2 49.5: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6235B2B0: 1024 bytes
+  BaseEvents 0x55F8BF4C420: 1024 bytes
+  Positioned 0x55F389836A0: 1024 bytes
+  Render 0x55F998CDA60: 1024 bytes
+entity 0x55F5B1F9900 id 3221227695 Metadata/MiscellaneousObjects/DoodadNoBlocking at 9125 3875 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1A26B0: 1024 bytes
+  BaseEvents 0x55F8BF57B80: 1024 bytes
+  Positioned 0x55F42BF6220: 1024 bytes
+  Render 0x55F999401E0: 1024 bytes
+entity 0x55F5B1FF580 id 3221227731 Metadata/MiscellaneousObjects/DoodadNoBlocking at 4875 4125 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B1AA4B0: 1024 bytes
+  BaseEvents 0x55F8BF4F4E0: 1024 bytes
+  Positioned 0x55F42C02160: 1024 bytes
+  Render 0x55F99932320: 1024 bytes
+entity 0x55F4387A300 id 3221228072 Metadata/MiscellaneousObjects/DoodadNoBlocking at 4875 6125 106.3: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F6236CE30: 1024 bytes
+  BaseEvents 0x55F6263E540: 1024 bytes
+  Positioned 0x55F227B94F0: 1024 bytes
+  Render 0x55F998AE530: 1024 bytes
+entity 0x55F43899E80 id 3221228164 Metadata/MiscellaneousObjects/DoodadNoBlocking at 5125 6625 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F62381030: 1024 bytes
+  BaseEvents 0x55F6263F680: 1024 bytes
+  Positioned 0x55F227D7DB0: 1024 bytes
+  Render 0x55F9988ABF0: 1024 bytes
+entity 0x55F8EEA0180 id 3221228198 Metadata/MiscellaneousObjects/Doodad_Distant_4 at 5625 7125 102.3: 1024 bytes, details 0x55EAB906A10 1024 bytes
+  Animated 0x55F5B670730: 1024 bytes
+  BaseEvents 0x55F6263FCE0: 1024 bytes
+  Positioned 0x55F227E3250: 1024 bytes
+  Render 0x55F9987D990: 1024 bytes
+entity 0x55F8EEAD380 id 3221228273 Metadata/MiscellaneousObjects/DoodadNoBlocking at 8125 7375 110.9: 1024 bytes, details 0x55E3E053890 1024 bytes
+  Animated 0x55F5B680DB0: 1024 bytes
+  BaseEvents 0x55F62640AF0: 1024 bytes
+  Positioned 0x55F227FC0C0: 1024 bytes
+  Render 0x55F99860980: 1024 bytes
+3 942 704 bytes read in all
+
+the whole pass took 969 ms

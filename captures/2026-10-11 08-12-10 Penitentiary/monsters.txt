@@ -1,0 +1,8 @@
+0 monsters among 157 entities, read fresh inside the recording with every switch on, nearest the player first; distance and position in world units
+mods are the game's own ids off ObjectMagicProperties, named where its Mods table names them; buffs carry their clocks; targetable is the game's own byte
+a marked place within 100 of a monster is listed under it - an essence prison stands on its monster and carries the icon the monster does not
+
+
+=== 1 marked places - every entity the game gives a map icon, nearest the player first
+distance	icon	present	id	address	x	y	z	path	name
+208.8	Portal	yes	1907	0x55E30D1BA80	3288	9766.3	333.1	Metadata/Effects/Microtransactions/Town_Portals/RustKingPortal/RustKingPortal	Canal Hideout

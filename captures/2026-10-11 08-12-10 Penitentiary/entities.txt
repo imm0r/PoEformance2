@@ -1,0 +1,7 @@
+5 entities, 0 of them remembered rather than listed this read; distance and position in world units
+distance	kind	id	address	x	y	z	terrain	bounds z	remembered	path	name
+0	Player	1908	0x55E3239AE00	3421.683	9622.064	411.749	499.573	87.466	no	Metadata/Characters/Int/IntFourb	Sorceress
+742.309	Effect	135	0x55E4F5BE700	3701.087	10309.78	263.674	468.75	158.201	no	Metadata/Monsters/GuillotineExecutioner/Objects/StageBlocking	
+885.793	Npc	279	0x55E4F5B3080	3733.696	10451.09	147.511	242.188	94.676	no	Metadata/NPC/Four_Act1/ExecutedMaleNPC	Eamon
+1562.693	Object	119	0x55E3239F400	3385.869	8059.782	287.111	468.75	181.639	no	Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals	
+10212.35	WorldItem	1755	0x55F0AE69D80	0	0	0	500	0	no	Metadata/MiscellaneousObjects/WorldItem	

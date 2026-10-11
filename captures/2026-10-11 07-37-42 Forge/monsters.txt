@@ -1,0 +1,83 @@
+18 monsters among 238 entities, read fresh inside the recording with every switch on, nearest the player first; distance and position in world units
+mods are the game's own ids off ObjectMagicProperties, named where its Mods table names them; buffs carry their clocks; targetable is the game's own byte
+a marked place within 100 of a monster is listed under it - an essence prison stands on its monster and carries the icon the monster does not
+
+### 2618.4  Normal Risen Rattler  (Metadata/Monsters/Skeletons/Basic/GraveSkeletonOneHandSword__@70)  id 540  at 0x55E2BE69E00
+  position 14912.4 10798 -93.9   life 11148/11148 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: MonsterNecromancerRaisable
+  buffs: (none)
+### 2646.5  Normal Molten Imp  (Metadata/Monsters/HarpyMonster/MagmaHarpy/MagmaHarpy@70)  id 686  at 0x55F0AE30A80
+  position 13009.2 9387.1 -138   life 13935/13935 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: (none readable on its ObjectMagicProperties)
+  buffs: (none)
+### 2678.4  Normal Molten Imp  (Metadata/Monsters/HarpyMonster/MagmaHarpy/MagmaHarpy@70)  id 687  at 0x55F0AE31C00
+  position 13007.6 9454.7 -172.5   life 13935/13935 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: (none readable on its ObjectMagicProperties)
+  buffs: (none)
+### 2725  Normal Molten Imp  (Metadata/Monsters/HarpyMonster/MagmaHarpy/MagmaHarpy@70)  id 689  at 0x55F0AE34400
+  position 12864.1 9255.4 -172.5   life 13935/13935 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: (none readable on its ObjectMagicProperties)
+  buffs: (none)
+### 2730.2  Normal Death Knight  (Metadata/Monsters/Knight/DeathKnightNecropolis@70)  id 539  at 0x55E2BE62380
+  position 15027.2 10929.4 -115.9   life 22296/22296 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: (none readable on its ObjectMagicProperties)
+  buffs: (none)
+### 2739.9  Rare Goliath  (Metadata/Monsters/TwoheadedTitan/TwoHeadedTitan_@70)  id 403  at 0x55E2BE66700
+  position 15983.7 10896.7 -198   life 222960/222960 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: MonsterRare, MonsterRare1, MonsterRare2, MonsterRare3, MonsterRare4, MonsterRare5, MonsterRare6, MonsterRare7, MonsterRare8, MonsterRare9, MonsterRare10, MonsterRare11, MonsterRare12, MonsterRare13, MonsterRare14, MonsterRare15, MonsterRare16, MonsterTemporalAura1 "TBD", MonsterLifeRegenerationRatePercentage1 "of the Hydra", MonsterShroudWalker1 "Shrouded", EndgameRareMonsterVisuals
+  buffs: archnemesis_time_bubble (permanent) x1, visual_archnemesis_mod_display_buff (permanent) x1, monster_rare_effect_buff (permanent) x1
+### 2794.2  Normal Risen Rattler  (Metadata/Monsters/Skeletons/Basic/GraveSkeletonOneHandSwordShield@70)  id 541  at 0x55E2BE67600
+  position 14911.2 10976.4 -99.6   life 11148/11148 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: MonsterNecromancerRaisable, MonsterAttackBlock30Bypass10
+  buffs: (none)
+### 2929.5  Normal Molten Imp  (Metadata/Monsters/HarpyMonster/MagmaHarpy/MagmaHarpy@70)  id 688  at 0x55F0AE35300
+  position 12689.7 9368.6 -172.5   life 13935/13935 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: (none readable on its ObjectMagicProperties)
+  buffs: (none)
+### 3070.6  Normal Bloodrite Priest  (Metadata/Monsters/BloodCultistDrones/BloodBatherMage@70)  id 725  at 0x55E2BE65300
+  position 17005.4 10831.5 32.8   life 15161/15161 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: (none readable on its ObjectMagicProperties)
+  buffs: (none)
+### 3135.9  Normal Bloodrite Guard  (Metadata/Monsters/BloodBathers/BloodBatherMace/BloodBatherMace@70)  id 728  at 0x55E4F116680
+  position 17120.3 10835.4 17.3   life 17836/17836 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: (none readable on its ObjectMagicProperties)
+  buffs: (none)
+### 3169.6  Normal Bloodrite Guard  (Metadata/Monsters/BloodBathers/BloodBatherSpear/BloodBatherSpear@70)  id 726  at 0x55E2BE68A00
+  position 17070.7 10907.6 30.5   life 12262/12262 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: (none readable on its ObjectMagicProperties)
+  buffs: (none)
+### 3232.4  Normal Bloodrite Guard  (Metadata/Monsters/BloodBathers/BloodBatherSpear/BloodBatherSpear@70)  id 727  at 0x55E2BE65F80
+  position 17048.9 10994.6 33.3   life 12262/12262 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: (none readable on its ObjectMagicProperties)
+  buffs: (none)
+### 3506.8  Normal Azak Mauler  (Metadata/Monsters/VaalSavage/VaalSavageGiant@70)  id 409  at 0x55E4F11F280
+  position 17637.9 10910.9 2.9   life 25083/25083 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: (none readable on its ObjectMagicProperties)
+  buffs: (none)
+### 3646.6  Magic Bloodrite Guard  (Metadata/Monsters/BloodBathers/BloodBatherSpear/BloodBatherSpear@70)  id 690  at 0x55E2BE64400
+  position 13016.3 10994.6 -94.5   life 30410/30410 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: MonsterMagic, MonsterMagic1, MonsterMagic2, MonsterMagic3, MonsterMagic4, MonsterMagic5, MonsterMagic6, MonsterMagic7, MonsterMagic8, MonsterMagic9, MonsterMagic10, MonsterMagic11, MonsterMagic12, MonsterMagic13, MonsterMagic14, MonsterStunResilience1 "of Stone Skin"
+  buffs: visual_archnemesis_mod_display_buff (permanent) x1, monster_magic_effect_buff (permanent) x1
+### 3690.4  Normal Gilded Cobra  (Metadata/Monsters/SkeletonSnake@70)  id 537  at 0x55E4F116900
+  position 18059.8 10766.3 6.8   life 21627/21627 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: RareMonsterPack, MonsterMinionsTakeLifeInsteadMinions1, MonsterExtraEnergyShield1 "of Buffering"
+  buffs: visual_display_buff_not_hidden (permanent) x1, visual_archnemesis_mod_display_buff (permanent) x1
+### 3712.5  Magic Bloodrite Guard  (Metadata/Monsters/BloodBathers/BloodBatherMace/BloodBatherMace@70)  id 693  at 0x55E2BE68500
+  position 12788 10875 -117.9   life 44233/44233 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: MonsterMagic, MonsterMagic1, MonsterMagic2, MonsterMagic3, MonsterMagic4, MonsterMagic5, MonsterMagic6, MonsterMagic7, MonsterMagic8, MonsterMagic9, MonsterMagic10, MonsterMagic11, MonsterMagic12, MonsterMagic13, MonsterMagic14, MonsterStunResilience1 "of Stone Skin"
+  buffs: visual_archnemesis_mod_display_buff (permanent) x1, monster_magic_effect_buff (permanent) x1
+### 3722  Magic Bloodrite Guard  (Metadata/Monsters/BloodBathers/BloodBatherSpear/BloodBatherSpear@70)  id 692  at 0x55E2BE68F00
+  position 12668.5 10766.3 -96.3   life 30410/30410 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: MonsterMagic, MonsterMagic1, MonsterMagic2, MonsterMagic3, MonsterMagic4, MonsterMagic5, MonsterMagic6, MonsterMagic7, MonsterMagic8, MonsterMagic9, MonsterMagic10, MonsterMagic11, MonsterMagic12, MonsterMagic13, MonsterMagic14, MonsterStunResilience1 "of Stone Skin"
+  buffs: visual_archnemesis_mod_display_buff (permanent) x1, monster_magic_effect_buff (permanent) x1
+### 3864.7  Magic Bloodrite Guard  (Metadata/Monsters/BloodBathers/BloodBatherSpear/BloodBatherSpear@70)  id 691  at 0x55E2BE62B00
+  position 12689.5 10991.6 -96.3   life 30410/30410 (100%)   targetable yes   hidden no   friendly no   effect no
+  mods: MonsterMagic, MonsterMagic1, MonsterMagic2, MonsterMagic3, MonsterMagic4, MonsterMagic5, MonsterMagic6, MonsterMagic7, MonsterMagic8, MonsterMagic9, MonsterMagic10, MonsterMagic11, MonsterMagic12, MonsterMagic13, MonsterMagic14, MonsterStunResilience1 "of Stone Skin"
+  buffs: visual_archnemesis_mod_display_buff (permanent) x1, monster_magic_effect_buff (permanent) x1
+
+=== 4 marked places - every entity the game gives a map icon, nearest the player first
+distance	icon	present	id	address	x	y	z	path	name
+271.7	Portal	yes	768	0x55E3364DE80	15385.9	7951.1	333.1	Metadata/Effects/Microtransactions/Town_Portals/RustKingPortal/RustKingPortal	Canal Hideout
+1592.3	CheckpointNotActive	yes	138	0x55E3364F000	14146.7	9222.8	-114	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame	Checkpoint
+1863.9	AfflictionInitiator	unread	770	0x55E2BE6A580	13929.4	9385.9	-245	Metadata/Terrain/Gallows/Leagues/Delirium/Objects/DeliriumInitiator	
+2001.9	NPC	no	771	0x55E2BE62D80	13733.7	9353.3	-94.3	Metadata/NPC/League/Affliction/ElderMadoxMapIntro	Elder Madox

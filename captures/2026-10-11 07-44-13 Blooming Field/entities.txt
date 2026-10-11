@@ -1,0 +1,10 @@
+8 entities, 0 of them remembered rather than listed this read; distance and position in world units
+distance	kind	id	address	x	y	z	terrain	bounds z	remembered	path	name
+0	Player	494	0x55F0BF97A80	8201.087	4809.783	-337.825	-250	87.466	no	Metadata/Characters/Int/IntFourb	Sorceress
+481.338	Object	21	0x55F0BF9AA00	8407.608	5244.565	-340.72	-245	90.72	no	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame	Checkpoint
+2170.922	Chest	126	0x55F0BF99600	9646.739	6429.348	-293.117	-250	43.117	no	Metadata/Chests/EzomyteStatueGreen4	Figurine
+2191.585	Chest	123	0x55F0BF98200	9701.087	6407.608	-291.367	-250	41.367	no	Metadata/Chests/EzomyteStatueGreen2	Figurine
+2205.986	Chest	124	0x55F0BF92F80	9744.565	6385.87	-309.804	-250	59.804	no	Metadata/Chests/EzomyteStatueGreen7	Figurine
+2262.985	Chest	122	0x55E31872A00	9635.869	6559.783	-281.717	-250	31.717	no	Metadata/Chests/EzomyteStatueGreen1	Figurine
+2264.889	Chest	125	0x55E31872780	9690.217	6516.304	-293.117	-250	43.117	no	Metadata/Chests/EzomyteStatueGreen4	Figurine
+7122.817	Monster	145	0x55E31871D80	13972.83	8983.695	-535.867	-382.813	153.055	no	Metadata/Monsters/CrowBell/CrowBellBossMap_@70	The Black Crow

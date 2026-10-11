@@ -1,0 +1,10 @@
+8 entities, 0 of them remembered rather than listed this read; distance and position in world units
+distance	kind	id	address	x	y	z	terrain	bounds z	remembered	path	name
+0	Player	2949	0x55E4F434100	7081.141	5123.365	-1.887	85.938	87.466	no	Metadata/Characters/Int/IntFourb	Sorceress
+693.229	WorldItem	2918	0x55E4F439380	7320.652	4472.826	72.666	85.938	13.272	no	Metadata/MiscellaneousObjects/WorldItem	
+812.472	Object	149	0x55E338F8900	6570.652	5755.435	-72.264	109.375	181.639	no	Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals	
+813.44	WorldItem	2907	0x55E4F438C00	7505.435	4429.348	75.961	85.938	9.977	no	Metadata/MiscellaneousObjects/WorldItem	
+882.385	Object	148	0x55F0B58B000	6266.304	5461.957	-72.264	109.375	181.639	no	Metadata/MiscellaneousObjects/BossForceFieldDoorVisuals	
+1423.652	Object	147	0x55E338F7500	5907.608	5929.348	-26.366	93.75	119.711	no	Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame_Boss	Checkpoint
+3497.425	Effect	2047	0x55E338F8E00	9211.956	7896.739	72.896	73.563	28.666	no	Metadata/Monsters/Pirates/objects/BarrelForPickup	
+3529.022	Effect	2046	0x55E338F2500	9277.174	7885.87	72.896	73.563	28.666	no	Metadata/Monsters/Pirates/objects/BarrelForPickup	

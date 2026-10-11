@@ -1,0 +1,854 @@
+43 rooms of the area's set against 76 tiles its tilesets list - 1 master, lists Metadata/Terrain/Maps/IceCave/tiles.tst
+Each kind of slot once with the tiles alike to it by the search's rule (SlotWants): the size either way round, the tag where the slot names one, every edge and ground type the slot names among the tile's. One tile alike settles the kind by the files; several is the generator's choice.
+
+summary: 1 of 43 rooms settled by the files alone (every kind of slot one tile) · arena rooms 0 of 2 · slots settled 3649 of 6276 · tiles that did not read 0
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Fills/insidewall_gapfill_1.arm  -  81 slots of 1 kinds · one tile answers 1 kinds (81 slots), several 0, none 0 · settled by the files alone
+  81 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/Cc_01.arm  -  67 slots of 9 kinds · one tile answers 3 kinds (46 slots), several 6, none 0
+  38 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  6 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  7 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  2 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  5 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  3 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  3 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/cc_02.arm  -  55 slots of 12 kinds · one tile answers 2 kinds (36 slots), several 10, none 0
+  34 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  3 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  2 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  1 slot 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 3 tiles: abysswall_CcLarge_01, abysswall_CcLarge_02, abysswall_CcLarge_03
+  1 slot 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  1 slot 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/Cc_03.arm  -  48 slots of 7 kinds · one tile answers 1 kinds (33 slots), several 6, none 0
+  33 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  3 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  4 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: thickwall_CcMed_01, thickwall_CcMed_02, thickwall_CcMed_03
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/end_01.arm  -  65 slots of 12 kinds · one tile answers 3 kinds (51 slots), several 9, none 0
+  47 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  3 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  3 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  1 slot 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  3 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  1 slot 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 3 tiles: abysswall_CcLarge_01, abysswall_CcLarge_02, abysswall_CcLarge_03
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/end_02.arm  -  78 slots of 13 kinds · one tile answers 5 kinds (53 slots), several 8, none 0
+  38 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  3 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  2 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  7 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  1 slot 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  4 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  3 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  8 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  7 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/end_03.arm  -  71 slots of 15 kinds · one tile answers 7 kinds (40 slots), several 8, none 0
+  27 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  1 slot 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  2 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  10 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  6 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  2 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  13 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  1 slot 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  1 slot (big) 2x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: abysswall_StLarge_01
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/end_04.arm  -  69 slots of 15 kinds · one tile answers 6 kinds (41 slots), several 9, none 0
+  32 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  2 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  1 slot 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  11 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  3 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  1 slot 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  8 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  1 slot 1x1 edges [cavern_abyss_edge, cavern_abyss_edge, cavern_abyss_wall, cavern_abyss_wall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_doubleconvex_v01_02
+  3 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/St_01.arm  -  73 slots of 15 kinds · one tile answers 5 kinds (49 slots), several 10, none 0
+  37 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  5 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  5 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: thickwall_CcMed_01, thickwall_CcMed_02, thickwall_CcMed_03
+  3 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  3 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  3 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  3 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  2 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  3 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/st_02.arm  -  52 slots of 6 kinds · one tile answers 1 kinds (29 slots), several 5, none 0
+  29 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  7 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  10 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  3 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/st_03.arm  -  56 slots of 12 kinds · one tile answers 2 kinds (36 slots), several 10, none 0
+  35 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  5 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  3 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: thickwall_CcMed_01, thickwall_CcMed_02, thickwall_CcMed_03
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/St_04.arm  -  52 slots of 14 kinds · one tile answers 2 kinds (32 slots), several 12, none 0
+  31 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  5 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  3 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  2 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: thickwall_CcMed_01, thickwall_CcMed_02, thickwall_CcMed_03
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  1 slot 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 3 tiles: abysswall_CcLarge_01, abysswall_CcLarge_02, abysswall_CcLarge_03
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/St_05.arm  -  55 slots of 11 kinds · one tile answers 3 kinds (39 slots), several 8, none 0
+  37 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  3 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  4 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 3 tiles: abysswall_CcLarge_01, abysswall_CcLarge_02, abysswall_CcLarge_03
+  1 slot 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/tri_01.arm  -  58 slots of 11 kinds · one tile answers 2 kinds (26 slots), several 9, none 0
+  25 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  10 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  7 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  5 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  4 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  1 slot 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/tri_02.arm  -  63 slots of 11 kinds · one tile answers 4 kinds (38 slots), several 7, none 0
+  25 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  8 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  7 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  6 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  6 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  3 slots 1x1 edges [cavern_abyss_wall, cavern_abyss_wall, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_doubleconvex_v01_01
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/tri_03.arm  -  55 slots of 14 kinds · one tile answers 3 kinds (31 slots), several 11, none 0
+  28 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  8 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  2 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_BendLarge_01, abysswall_BendLarge_02, abysswall_BendLarge_03
+  3 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  1 slot 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/Tri_04.arm  -  56 slots of 14 kinds · one tile answers 4 kinds (34 slots), several 10, none 0
+  29 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: thickwall_CcMed_01, thickwall_CcMed_02, thickwall_CcMed_03
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  2 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  2 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  1 slot 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/X_01.arm  -  54 slots of 10 kinds · one tile answers 3 kinds (26 slots), several 7, none 0
+  23 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  9 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  5 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  9 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/x_02.arm  -  56 slots of 11 kinds · one tile answers 4 kinds (28 slots), several 7, none 0
+  23 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  2 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  9 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  7 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  1 slot 1x1 edges [cavern_abyss_edge, cavern_abyss_edge, cavern_abyss_wall, cavern_abyss_wall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_doubleconvex_v01_02
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  3 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  2 slots (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/x_03.arm  -  60 slots of 11 kinds · one tile answers 3 kinds (26 slots), several 8, none 0
+  24 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  12 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  9 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot 1x1 edges [cavern_thickwall, cavern_thickwall, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 1 tile: Combo_01_01
+  3 slots (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  5 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  1 slot 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path/X_04.arm  -  50 slots of 14 kinds · one tile answers 4 kinds (25 slots), several 10, none 0
+  2 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  3 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  5 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  8 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  21 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  1 slot 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  1 slot 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/1open_01.arm  -  191 slots of 18 kinds · one tile answers 6 kinds (87 slots), several 11, none 1
+  79 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  2 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  3 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  7 slots (big) 3x3 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 0 tiles
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  9 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  6 slots (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 3 tiles: abysswall_CcLarge_01, abysswall_CcLarge_02, abysswall_CcLarge_03
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  67 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  3 slots (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_BendLarge_01, abysswall_BendLarge_02, abysswall_BendLarge_03
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  3 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  2 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_CvLarge_01, abysswall_CvLarge_02, abysswall_CvLarge_03
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/2open_corner_01.arm  -  233 slots of 25 kinds · one tile answers 9 kinds (113 slots), several 16, none 0
+  65 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  5 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  9 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  4 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  20 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_BendLarge_01, abysswall_BendLarge_02, abysswall_BendLarge_03
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  13 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 3 tiles: abysswall_CcLarge_01, abysswall_CcLarge_02, abysswall_CcLarge_03
+  59 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  26 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  1 slot 1x1 edges [cavern_abyss_edge, cavern_abyss_edge, cavern_abyss_wall, cavern_abyss_wall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_doubleconvex_v01_02
+  6 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  4 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  2 slots (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  3 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  3 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  1 slot 1x1 edges [cavern_abyss_wall, cavern_abyss_wall, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_doubleconvex_v01_01
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  1 slot 1x1 edges [cavern_abyss_wall, cavern_abyss_wall, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abyss_doubleconcave_v01_01
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/2open_corner_02.arm  -  230 slots of 20 kinds · one tile answers 5 kinds (139 slots), several 15, none 0
+  103 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  3 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  6 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  3 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  21 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  9 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  6 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  37 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  19 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  1 slot 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  3 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  5 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 3 tiles: abysswall_CcLarge_01, abysswall_CcLarge_02, abysswall_CcLarge_03
+  4 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_BendLarge_01, abysswall_BendLarge_02, abysswall_BendLarge_03
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/2open_corner_03.arm  -  246 slots of 19 kinds · one tile answers 7 kinds (140 slots), several 12, none 0
+  98 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  6 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  13 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  17 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  15 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  53 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  4 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  7 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  9 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  7 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  2 slots 1x1 edges [cavern_abyss_wall, cavern_abyss_wall, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_doubleconvex_v01_01
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  2 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 3 tiles: abysswall_CcLarge_01, abysswall_CcLarge_02, abysswall_CcLarge_03
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/3open_corner_01.arm  -  242 slots of 21 kinds · one tile answers 7 kinds (145 slots), several 14, none 0
+  122 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  7 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  10 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  11 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  4 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  6 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  47 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  7 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot (big) 7x1 bridge edges [-, -, cavern_abyss_edge_virtual, cavern_abyss_edge_virtual] grounds [-, -, -, -] -> 1 tile: rickety_bridge_st_01
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  1 slot 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  6 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  8 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 3 tiles: abysswall_CcLarge_01, abysswall_CcLarge_02, abysswall_CcLarge_03
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_CvLarge_01, abysswall_CvLarge_02, abysswall_CvLarge_03
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_BendLarge_01, abysswall_BendLarge_02, abysswall_BendLarge_03
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/3open_corner_02.arm  -  255 slots of 18 kinds · one tile answers 6 kinds (120 slots), several 12, none 0
+  80 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  7 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  9 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  14 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  2 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  7 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  5 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  1 slot 1x1 edges [cavern_abyss_wall, cavern_abyss_wall, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abyss_doubleconcave_v01_01
+  3 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  20 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  22 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  4 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  75 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_BendLarge_01, abysswall_BendLarge_02, abysswall_BendLarge_03
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/3open_corner_03.arm  -  214 slots of 23 kinds · one tile answers 6 kinds (107 slots), several 17, none 0
+  74 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  10 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  9 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  7 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  15 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  4 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  25 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  9 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  16 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  5 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  11 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  12 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  4 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: thickwall_CcMed_01, thickwall_CcMed_02, thickwall_CcMed_03
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/4open_diagonal_01.arm  -  203 slots of 22 kinds · one tile answers 6 kinds (114 slots), several 16, none 0
+  83 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  9 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  14 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  8 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  8 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  10 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  5 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_BendLarge_01, abysswall_BendLarge_02, abysswall_BendLarge_03
+  15 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  5 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  4 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 3 tiles: abysswall_CcLarge_01, abysswall_CcLarge_02, abysswall_CcLarge_03
+  7 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  11 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  7 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: thickwall_CcMed_01, thickwall_CcMed_02, thickwall_CcMed_03
+  4 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  3 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/4open_side_01.arm  -  217 slots of 22 kinds · one tile answers 7 kinds (128 slots), several 15, none 0
+  94 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  8 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  10 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  6 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  4 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  14 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  6 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  27 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  3 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  6 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  3 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  8 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  1 slot 1x1 edges [cavern_thickwall, cavern_thickwall, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 1 tile: Combo_01_01
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_BendLarge_01, abysswall_BendLarge_02, abysswall_BendLarge_03
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  5 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  13 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/4open_side_02.arm  -  206 slots of 22 kinds · one tile answers 8 kinds (118 slots), several 14, none 0
+  76 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  7 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  13 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  6 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  18 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  13 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  3 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  3 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  7 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  22 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  17 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  5 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  3 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  3 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: thickwall_CcMed_01, thickwall_CcMed_02, thickwall_CcMed_03
+  1 slot (big) 3x3 edges [-, -, -, wildcard_double] grounds [-, -, -, -] -> 1 tile: CenterHoleLarge_01
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  1 slot 1x1 edges [cavern_abyss_wall, cavern_abyss_wall, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_doubleconvex_v01_01
+  1 slot 1x1 edges [cavern_abyss_edge, cavern_abyss_edge, cavern_abyss_wall, cavern_abyss_wall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_doubleconvex_v01_02
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/4open_side_03.arm  -  220 slots of 19 kinds · one tile answers 6 kinds (100 slots), several 13, none 0
+  68 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  8 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  14 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  10 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  4 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  4 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  4 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  8 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  10 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  3 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  21 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  39 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  5 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  6 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  12 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/6open_corner_01.arm  -  198 slots of 20 kinds · one tile answers 7 kinds (79 slots), several 13, none 0
+  39 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  8 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  20 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  11 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  15 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  3 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  11 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  31 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  11 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  12 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  10 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  8 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  3 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  1 slot 1x1 edges [cavern_abyss_edge, cavern_abyss_edge, cavern_abyss_wall, cavern_abyss_wall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_doubleconvex_v01_02
+  7 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_BendLarge_01, abysswall_BendLarge_02, abysswall_BendLarge_03
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/6open_corner_02.arm  -  184 slots of 22 kinds · one tile answers 6 kinds (66 slots), several 16, none 0
+  31 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  6 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  16 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  7 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  21 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  9 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  13 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  32 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  4 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  5 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  7 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  7 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  3 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  11 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_BendLarge_01, abysswall_BendLarge_02, abysswall_BendLarge_03
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/6open_corner_03.arm  -  185 slots of 21 kinds · one tile answers 6 kinds (64 slots), several 15, none 0
+  45 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  10 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  14 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 3 tiles: abysswall_CcLarge_01, abysswall_CcLarge_02, abysswall_CcLarge_03
+  15 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  7 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  5 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  31 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  3 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  5 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  5 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  3 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  4 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  10 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  12 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  6 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  3 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/8open_01.arm  -  180 slots of 22 kinds · one tile answers 8 kinds (71 slots), several 14, none 0
+  33 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  17 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  22 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  9 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  9 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  6 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  5 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  6 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  6 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  9 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  3 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  9 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  1 slot (big) 1x7 bridge edges [-, -, cavern_abyss_edge_virtual, cavern_abyss_edge_virtual] grounds [-, -, -, -] -> 1 tile: rickety_bridge_st_01
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_BendLarge_01, abysswall_BendLarge_02, abysswall_BendLarge_03
+  19 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  16 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  1 slot 1x1 edges [cavern_abyss_wall, cavern_abyss_wall, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_doubleconvex_v01_01
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Path_2x2/8open_02.arm  -  162 slots of 22 kinds · one tile answers 8 kinds (51 slots), several 14, none 0
+  33 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  15 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  22 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 3 tiles: abysswall_CcLarge_01, abysswall_CcLarge_02, abysswall_CcLarge_03
+  8 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  6 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  6 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot 1x1 edges [cavern_thickwall, cavern_thickwall, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 1 tile: Combo_01_01
+  13 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  4 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  12 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  4 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  5 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  8 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  8 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot (big) 1x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: abysswall_StLarge_01
+  4 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  4 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  2 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Unique/bossman.arm  (arena)  -  416 slots of 20 kinds · one tile answers 7 kinds (369 slots), several 13, none 0
+  359 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  3 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  3 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_BendLarge_01, abysswall_BendLarge_02, abysswall_BendLarge_03
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  12 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  8 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  3 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  7 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot (big) 12x12 boss edges [-, cavern_thickwall, cavern_thickwall, wildcard] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cave_Bossroom
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: thickwall_CcMed_01, thickwall_CcMed_02, thickwall_CcMed_03
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Unique/entrance1.arm  -  222 slots of 17 kinds · one tile answers 5 kinds (131 slots), several 12, none 0
+  122 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  5 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  4 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  2 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  29 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  20 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  26 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  1 slot 1x1 edges [cavern_thickwall, cavern_thickwall, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 1 tile: Combo_01_01
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Unique/mission_01.arm  -  51 slots of 11 kinds · one tile answers 3 kinds (26 slots), several 7, none 1
+  23 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  9 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  5 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  6 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  1 slot (big) 3x3 missiontile edges [-, -, -, -] grounds [-, -, -, -] -> 0 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  2 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Unique/mission_02.arm  -  163 slots of 23 kinds · one tile answers 8 kinds (51 slots), several 14, none 1
+  33 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  15 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  22 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 3 tiles: abysswall_CcLarge_01, abysswall_CcLarge_02, abysswall_CcLarge_03
+  8 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  6 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  6 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot 1x1 edges [cavern_thickwall, cavern_thickwall, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 1 tile: Combo_01_01
+  13 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  4 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 3 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_BendLarge_01
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  12 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  4 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  5 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  8 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  8 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot (big) 1x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: abysswall_StLarge_01
+  4 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  1 slot (big) 3x3 missiontile edges [-, -, -, -] grounds [-, -, -, -] -> 0 tiles
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  4 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  2 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Unique/no_boss.arm  (arena)  -  556 slots of 20 kinds · one tile answers 6 kinds (508 slots), several 14, none 0
+  499 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  3 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  3 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_BendLarge_01, abysswall_BendLarge_02, abysswall_BendLarge_03
+  1 slot 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  12 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  8 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  3 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  1 slot 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  2 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  2 slots (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+  2 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  7 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 4 tiles: thickwall_CcLarge_01, thickwall_CcLarge_02, thickwall_CcLarge_03, thickwall_CcLarge_04
+  1 slot (big) 2x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 11 tiles
+  1 slot (big) 1x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: thickwall_CcMed_01, thickwall_CcMed_02, thickwall_CcMed_03
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+
+##### Metadata/Terrain/Maps/IceCave/Rooms/Unique/rare_01.arm  -  228 slots of 20 kinds · one tile answers 8 kinds (122 slots), several 12, none 0
+  63 slots 1x1 edges [-, -, -, -] grounds [black_inside_wall, black_inside_wall, black_inside_wall, black_inside_wall] -> 1 tile: Cavepassage_blacknessNoFog_v01_01_feature
+  9 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, black_inside_wall] -> 3 tiles: Concave_01_02, Concave_01_03, Concave_01_01
+  12 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 8 tiles
+  6 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, -, black_inside_wall, cavern_abyss] -> 3 tiles: mine_abysswall_concave_v01_02, mine_abysswall_concave_v01_03, mine_abysswall_straight_v01_02
+  18 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_01
+  4 slots (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 13 tiles
+  5 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: mine_abyss_concave_convex_v01_01, mine_abyss_concave_v01_01, mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  17 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abysswall_doubleconvex_v01_01, mine_abysswall_straight_v01_01
+  26 slots 1x1 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_convex_v01_01
+  4 slots 1x1 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, -, black_inside_wall] -> 12 tiles
+  5 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_straight_v01_02
+  39 slots 1x1 edges [-, -, -, -] grounds [cavern_abyss, cavern_abyss, cavern_abyss, cavern_abyss] -> 2 tiles: mine_abyss_fill_v01_01, mine_abyss_fill_v01_02
+  7 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, cavern_abyss, cavern_abyss] -> 4 tiles: mine_abyss_convex_v01_01, mine_abyss_doubleconvex_v01_01, mine_abyss_straight_v01_01, mine_abysswall_doubleconvex_v01_02
+  5 slots 1x1 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, cavern_abyss, cavern_abyss, cavern_abyss] -> 1 tile: mine_abyss_convex_v01_01
+  3 slots 1x1 edges [-, cavern_abyss_edge, cavern_abyss_wall, cavern_thickwall] grounds [-, black_inside_wall, black_inside_wall, cavern_abyss] -> 1 tile: mine_abysswall_concave_v01_02
+  1 slot (big) 1x7 bridge edges [-, -, cavern_abyss_edge_virtual, cavern_abyss_edge_virtual] grounds [-, -, -, -] -> 1 tile: rickety_bridge_st_01
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 3 tiles: abysswall_BendLarge_01, abysswall_BendLarge_02, abysswall_BendLarge_03
+  1 slot 1x1 edges [cavern_abyss_wall, cavern_abyss_wall, cavern_abyss_wall, cavern_abyss_wall] grounds [black_inside_wall, black_inside_wall, cavern_abyss, cavern_abyss] -> 1 tile: mine_abysswall_doubleconvex_v01_01
+  1 slot (big) 2x2 edges [-, -, cavern_thickwall, cavern_thickwall] grounds [-, -, black_inside_wall, black_inside_wall] -> 9 tiles
+  1 slot (big) 2x2 edges [-, -, cavern_abyss_edge, cavern_abyss_edge] grounds [-, -, -, cavern_abyss] -> 6 tiles: abyss_BendLarge_02, abyss_BendLarge_03, abyss_CcLarge_01, abyss_CcLarge_02, abyss_CcLarge_03, abyss_BendLarge_01
+
+##### the tilesets' tiles, each as a room's slot asks about it - tab-separated, or why it did not read (76)
+path	width	height	tag	edge down	edge right	edge up	edge left	ground down-left	ground down-right	ground up-right	ground up-left
+Metadata/Terrain/Desert/CavePath/Blank_01_01.tdt	1	1									
+Metadata/Terrain/Desert/CavePath/Forced_Blank_01_01.tdt	1	1	forced_blank								
+Metadata/Terrain/Desert/CavePath/Forced_Blank_01_02.tdt	1	1	forcedblank								
+Metadata/Terrain/Desert/CavePath/Features/Cavepassage_blacknessNoFog_v01_01_feature.tdt	1	1	black_inside_wall_nofog					Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Blank_impassable.tdt	1	1						Metadata/Terrain/impassable_ground.gt	Metadata/Terrain/impassable_ground.gt	Metadata/Terrain/impassable_ground.gt	Metadata/Terrain/impassable_ground.gt
+Metadata/Terrain/Interlude/Part3/P3_4/Cave_Bossroom.tdt	12	12	boss	Metadata/Terrain/wildcard.et		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Entrance_01.tdt	9	6	cove_entrance			Metadata/Terrain/Desert/CavePath/cavern_corridor_virtual.et		Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/rickety_bridge_st_01.tdt	7	1	bridge	Metadata/Terrain/Desert/CavePath/cavern_abyss_edge_virtual.et		Metadata/Terrain/Desert/CavePath/cavern_abyss_edge_virtual.et					
+Metadata/Terrain/Desert/Quarry/Features/CenterHoleLarge_01.tdt	3	3			Metadata/Terrain/wildcard_double.et						
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/Concave_01_02.tdt	1	1		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/Concave_01_03.tdt	1	1		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/Convex_01_01.tdt	1	1			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/trims1.gt		Metadata/Terrain/black_inside_wall.gt	
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/Convex_01_02.tdt	1	1			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/trims1.gt	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/trims1.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/Convex_01_03.tdt	1	1			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/trims1.gt	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/trims1.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/Straight_01_01.tdt	1	1			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/Straight_01_02.tdt	1	1			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/Straight_01_03.tdt	1	1			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_BendLarge_01.tdt	2	2			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt		Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_BendLarge_02.tdt	2	2			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt		Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_BendLarge_03.tdt	2	2			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt		Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_BendLarge_04.tdt	2	2			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt		Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_BendLarge_05.tdt	2	2			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt		Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_CcLarge_01.tdt	2	2		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_CcLarge_02.tdt	2	2		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_CcLarge_03.tdt	2	2		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_CcLarge_04.tdt	2	2		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_CcMed_01.tdt	2	1		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_CcMed_02.tdt	2	1		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_CcMed_03.tdt	2	1		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_CvExtend_01.tdt	2	2				Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et				Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_CvLarge_01.tdt	2	2				Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt		Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_CvLarge_02.tdt	2	2				Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt		Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_CvLarge_03.tdt	2	2				Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt		Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_CvMed_01.tdt	2	1				Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt		Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_CvMed_02.tdt	2	1				Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt		Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_CvMed_03.tdt	2	1				Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt		Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_StLarge_01.tdt	2	1			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_StLarge_02.tdt	2	1			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_StLarge_03.tdt	2	1			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_StLarge_04.tdt	2	1			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/thickwall_StLarge_05.tdt	2	1			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/Combo_01_01.tdt	1	1		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/trims1.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/ThickWall/Concave_01_01.tdt	1	1		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et			Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abyss_BendLarge_02.tdt	2	2			Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et		Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt		
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abyss_BendLarge_03.tdt	2	2			Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et		Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt		
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abyss_CcLarge_01.tdt	2	2		Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et			Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt			
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abyss_CcLarge_02.tdt	2	2		Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et			Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt			
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abyss_CcLarge_03.tdt	2	2		Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et			Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt			
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abyss_StLarge_01.tdt	2	1			Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et		Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt		
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abysswall_BendLarge_01.tdt	2	2			Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et		Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abysswall_BendLarge_02.tdt	2	2			Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et		Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abysswall_BendLarge_03.tdt	2	2			Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et		Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abysswall_CcLarge_01.tdt	2	2		Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et			Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abysswall_CcLarge_02.tdt	2	2		Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et			Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abysswall_CcLarge_03.tdt	2	2		Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et			Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abysswall_CvLarge_01.tdt	2	2				Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abysswall_CvLarge_02.tdt	2	2				Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abysswall_CvLarge_03.tdt	2	2				Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abysswall_StLarge_01.tdt	2	1			Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et		Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abyss_concave_convex_v01_01.tdt	1	1		Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/trims1.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/trims1.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abyss_concave_v01_01.tdt	1	1		Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et				Metadata/Terrain/Desert/CavePath/cavern_abyss.gt		
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abyss_convex_v01_01.tdt	1	1				Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abyss_doubleconcave_v01_01.tdt	1	1		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abyss_doubleconvex_v01_01.tdt	1	1		Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt		Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abyss_fill_v01_01.tdt	1	1						Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abyss_fill_v01_02.tdt	1	1						Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abyss_straight_v01_01.tdt	1	1			Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et		Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt		
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abysswall_concave_v01_01.tdt	1	1		Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et			Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abysswall_concave_v01_02.tdt	1	1		Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et		Metadata/Terrain/Desert/CavePath/cavern_thickwall.et		Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abysswall_concave_v01_03.tdt	1	1		Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et			Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt	
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abysswall_convex_v01_01.tdt	1	1				Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abysswall_doubleconvex_v01_01.tdt	1	1		Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abysswall_doubleconvex_v01_02.tdt	1	1		Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt		Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abysswall_straight_v01_01.tdt	1	1			Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et		Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt	Metadata/Terrain/black_inside_wall.gt
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/mine_abysswall_straight_v01_02.tdt	1	1			Metadata/Terrain/Desert/CavePath/cavern_abyss_wall.et	Metadata/Terrain/Desert/CavePath/cavern_thickwall.et	Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/black_inside_wall.gt	
+Metadata/Terrain/Gallows/Act4_Interlude/Part3/P3_4/Tiles/Abyss/abyss_BendLarge_01.tdt	2	2			Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et		Metadata/Terrain/Desert/CavePath/cavern_abyss_edge.et	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt	Metadata/Terrain/Desert/CavePath/cavern_abyss.gt		

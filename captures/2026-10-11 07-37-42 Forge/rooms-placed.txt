@@ -1,0 +1,343 @@
+rooms: 8 placed by their doodads at 32 places, 42 with no place
+Cnr_01: no place - its doodad lines name no stub - by its tiles, none of 64 candidates on its 3x3 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, TitanEdge, TitanEdge, TitanEdge] slot's tile has every big slot alike; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+Cnr_02: no place - its doodad lines name no stub - by its tiles, every one of the 8 places its tiles found stands on a room placed by its doodads; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+End_01: no place - its doodad lines name no stub - by its tiles, every one of the 20 places its tiles found stands on a room placed by its doodads; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+End_02: no place - its doodad lines name no stub - by its tiles, every one of the 20 places its tiles found stands on a room placed by its doodads; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+Open_01: no place - its doodad lines name no stub - by its tiles, none of 8 candidates on its 3x3 edges [TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] slot's tile has every big slot alike; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+St_01: no place - its doodad lines name no stub - by its tiles, every one of the 16 places its tiles found stands on a room placed by its doodads; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+Tri_01: no place - only 2 of its doodads stand in the area - fewer than 3 say nothing - by its tiles, every one of the 16 places its tiles found stands on a room placed by its doodads; 2 of its 2 doodad lines stand in the area, 2 of them props, 0 told by their model
+2open_01: no place - only 2 of its doodads stand in the area - fewer than 3 say nothing - by its tiles, none of 8 candidates on its 3x3 edges [TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] slot's tile has every big slot alike; 2 of its 2 doodad lines stand in the area, 2 of them props, 0 told by their model
+2open_02: 4 places, 6 of 6 doodads told by their model - tile 58, 64, as written: 6 of 6 doodads within a tile (6 of 6 props), off 8 on average, tiles not scored; tile 70, 52, turned 270, mirrored: 6 of 6 doodads within a tile (6 of 6 props), off 8 on average, tiles not scored; tile 58, 61, turned 180: 4 of 6 doodads within a tile (4 of 6 props), off 8 on average, tiles not scored; tile 67, 52, turned 90: 4 of 6 doodads within a tile (4 of 6 props), off 8 on average, tiles not scored; yielded tile 64, 37, turned 180 (5 of 6, 5 of 6 props, tiles not scored) to 2open_05; yielded tile 64, 40, as written (5 of 6, 5 of 6 props, tiles not scored) to 2open_05; yielded tile 25, 70, turned 90 (5 of 6, 5 of 6 props, tiles not scored) to 2open_05; yielded tile 28, 70, turned 270 (5 of 6, 5 of 6 props, tiles not scored) to 2open_05; yielded tile 55, 28, turned 90 (4 of 6, 4 of 6 props, tiles not scored) to entrance_01; yielded tile 37, 34, turned 90 (4 of 6, 4 of 6 props, tiles not scored) to 2open_06; yielded tile 40, 34, turned 270 (4 of 6, 4 of 6 props, tiles not scored) to 2open_06; yielded tile 61, 40, as written (4 of 6, 4 of 6 props, tiles not scored) to 2open_05; yielded tile 67, 40, turned 180 (4 of 6, 4 of 6 props, tiles not scored) to 2open_05; yielded tile 64, 43, turned 270 (4 of 6, 4 of 6 props, tiles not scored) to 2open_05; yielded tile 52, 61, turned 180 (4 of 6, 4 of 6 props, tiles not scored) to checkpoint_02; yielded tile 52, 64, as written (4 of 6, 4 of 6 props, tiles not scored) to checkpoint_02; yielded tile 28, 67, turned 90 (4 of 6, 4 of 6 props, tiles not scored) to 2open_05; yielded tile 31, 70, turned 180 (4 of 6, 4 of 6 props, tiles not scored) to 2open_05; yielded tile 28, 73, turned 270 (4 of 6, 4 of 6 props, tiles not scored) to 2open_05
+2open_03: 8 places, 4 of 4 doodads told by their model - tile 43, 73, turned 90: 4 of 4 doodads within a tile (4 of 4 props), off 8 on average, tiles not scored; tile 46, 73, turned 180: 4 of 4 doodads within a tile (4 of 4 props), off 8 on average, tiles not scored; tile 43, 76, as written: 4 of 4 doodads within a tile (4 of 4 props), off 8 on average, tiles not scored; tile 46, 76, turned 270: 4 of 4 doodads within a tile (4 of 4 props), off 8 on average, tiles not scored; tile 43, 88, turned 90: 4 of 4 doodads within a tile (4 of 4 props), off 8 on average, tiles not scored; tile 46, 88, turned 180: 4 of 4 doodads within a tile (4 of 4 props), off 8 on average, tiles not scored; tile 43, 91, as written: 4 of 4 doodads within a tile (4 of 4 props), off 8 on average, tiles not scored; tile 46, 91, turned 270: 4 of 4 doodads within a tile (4 of 4 props), off 8 on average, tiles not scored; yielded tile 61, 37, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 64, 37, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 67, 37, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 61, 40, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 64, 40, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 67, 40, turned 270 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 46, 61, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to checkpoint_02; yielded tile 49, 61, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to checkpoint_02; yielded tile 46, 64, as written (4 of 4, 4 of 4 props, tiles not scored) to checkpoint_02; yielded tile 49, 64, turned 270 (4 of 4, 4 of 4 props, tiles not scored) to checkpoint_02; yielded tile 25, 67, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 28, 67, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 25, 70, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 28, 70, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 25, 73, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 28, 73, turned 270 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 52, 28, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to entrance_01; yielded tile 55, 28, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to entrance_01; yielded tile 52, 31, as written (3 of 4, 3 of 4 props, tiles not scored) to entrance_01; yielded tile 55, 31, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to entrance_01; yielded tile 61, 43, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 64, 43, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 67, 43, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 67, 49, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 70, 49, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 67, 52, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 70, 52, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 73, 52, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 67, 55, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 70, 55, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 73, 55, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 55, 61, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 58, 61, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 61, 61, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 55, 64, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 58, 64, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 61, 64, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 31, 67, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 58, 67, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 61, 67, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 31, 70, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 31, 73, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05
+2open_04: no place - every place it found stands on another room's doodads; 7 of its 7 doodad lines stand in the area, 7 of them props, 7 told by their model - yielded tile 64, 40, as written (6 of 7, 6 of 7 props, tiles not scored) to 2open_05; yielded tile 28, 70, as written (6 of 7, 6 of 7 props, tiles not scored) to 2open_05; yielded tile 64, 37, as written (5 of 7, 5 of 7 props, tiles not scored) to 2open_05; yielded tile 70, 52, turned 90 (5 of 7, 5 of 7 props, tiles not scored) to 2open_02; yielded tile 58, 64, turned 90 (5 of 7, 5 of 7 props, tiles not scored) to 2open_02; yielded tile 25, 70, as written (5 of 7, 5 of 7 props, tiles not scored) to 2open_05
+2open_05: 8 places, 7 of 7 doodads told by their model - tile 64, 40, turned 180: 7 of 7 doodads within a tile (7 of 7 props), off 8 on average, tiles not scored; tile 28, 70, turned 90: 7 of 7 doodads within a tile (7 of 7 props), off 8 on average, tiles not scored; tile 64, 37, as written: 6 of 7 doodads within a tile (6 of 7 props), off 8 on average, tiles not scored; tile 25, 70, turned 270: 6 of 7 doodads within a tile (6 of 7 props), off 8 on average, tiles not scored; tile 61, 40, turned 270: 5 of 7 doodads within a tile (5 of 7 props), off 8 on average, tiles not scored; tile 67, 40, turned 90: 5 of 7 doodads within a tile (5 of 7 props), off 8 on average, tiles not scored; tile 28, 67, as written: 5 of 7 doodads within a tile (5 of 7 props), off 8 on average, tiles not scored; tile 28, 73, turned 180: 5 of 7 doodads within a tile (5 of 7 props), off 8 on average, tiles not scored; yielded tile 67, 52, turned 270 (5 of 7, 5 of 7 props, tiles not scored) to 2open_02; yielded tile 70, 52, as written (5 of 7, 5 of 7 props, tiles not scored) to 2open_02; yielded tile 58, 61, as written (5 of 7, 5 of 7 props, tiles not scored) to 2open_02; yielded tile 58, 64, turned 270 (5 of 7, 5 of 7 props, tiles not scored) to 2open_02
+2open_06: 2 places, 4 of 4 doodads told by their model - tile 37, 34, turned 270: 4 of 4 doodads within a tile (4 of 4 props), off 8 on average, tiles not scored; tile 40, 34, turned 90: 4 of 4 doodads within a tile (4 of 4 props), off 8 on average, tiles not scored; yielded tile 64, 37, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 64, 40, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 67, 52, turned 270 (4 of 4, 4 of 4 props, tiles not scored) to 2open_02; yielded tile 70, 52, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to 2open_02; yielded tile 52, 61, as written (4 of 4, 4 of 4 props, tiles not scored) to checkpoint_02; yielded tile 58, 61, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_02; yielded tile 52, 64, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to checkpoint_02; yielded tile 58, 64, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to 2open_02; yielded tile 25, 70, turned 270 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 28, 70, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 52, 28, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to entrance_01; yielded tile 55, 28, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to entrance_01; yielded tile 61, 40, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 67, 40, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 73, 52, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 28, 67, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 58, 67, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 28, 73, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05
+2open_07: no place - every place it found stands on another room's doodads; 6 of its 6 doodad lines stand in the area, 6 of them props, 6 told by their model - yielded tile 64, 37, turned 180 (6 of 6, 6 of 6 props, tiles not scored) to 2open_05; yielded tile 64, 40, as written (6 of 6, 6 of 6 props, tiles not scored) to 2open_05; yielded tile 25, 70, turned 90 (6 of 6, 6 of 6 props, tiles not scored) to 2open_05; yielded tile 28, 70, turned 270 (6 of 6, 6 of 6 props, tiles not scored) to 2open_05; yielded tile 61, 40, turned 90 (5 of 6, 5 of 6 props, tiles not scored) to 2open_05; yielded tile 67, 40, turned 270 (5 of 6, 5 of 6 props, tiles not scored) to 2open_05; yielded tile 67, 52, turned 90 (5 of 6, 5 of 6 props, tiles not scored) to 2open_02; yielded tile 70, 52, turned 270 (5 of 6, 5 of 6 props, tiles not scored) to 2open_02; yielded tile 58, 61, turned 180 (5 of 6, 5 of 6 props, tiles not scored) to 2open_02; yielded tile 58, 64, as written (5 of 6, 5 of 6 props, tiles not scored) to 2open_02; yielded tile 28, 67, turned 180 (5 of 6, 5 of 6 props, tiles not scored) to 2open_05; yielded tile 28, 73, as written (5 of 6, 5 of 6 props, tiles not scored) to 2open_05; yielded tile 52, 28, turned 90 (4 of 6, 4 of 6 props, tiles not scored) to entrance_01; yielded tile 55, 28, turned 270 (4 of 6, 4 of 6 props, tiles not scored) to entrance_01; yielded tile 37, 34, turned 90 (4 of 6, 4 of 6 props, tiles not scored) to 2open_06; yielded tile 40, 34, turned 270 (4 of 6, 4 of 6 props, tiles not scored) to 2open_06; yielded tile 61, 37, turned 90 (4 of 6, 4 of 6 props, tiles not scored) to 2open_05; yielded tile 67, 37, turned 180 (4 of 6, 4 of 6 props, tiles not scored) to 2open_05; yielded tile 64, 43, as written (4 of 6, 4 of 6 props, tiles not scored) to 2open_05; yielded tile 73, 52, turned 270 (4 of 6, 4 of 6 props, tiles not scored) to 2open_02; yielded tile 70, 55, as written (4 of 6, 4 of 6 props, tiles not scored) to 2open_02; yielded tile 46, 61, turned 90 (4 of 6, 4 of 6 props, tiles not scored) to checkpoint_02; yielded tile 49, 61, turned 180 (4 of 6, 4 of 6 props, tiles not scored) to checkpoint_02; yielded tile 52, 61, turned 180 (4 of 6, 4 of 6 props, tiles not scored) to checkpoint_02; yielded tile 46, 64, as written (4 of 6, 4 of 6 props, tiles not scored) to checkpoint_02; yielded tile 49, 64, as written (4 of 6, 4 of 6 props, tiles not scored) to checkpoint_02; yielded tile 52, 64, as written (4 of 6, 4 of 6 props, tiles not scored) to checkpoint_02; yielded tile 61, 64, turned 270 (4 of 6, 4 of 6 props, tiles not scored) to 2open_02; yielded tile 25, 67, turned 90 (4 of 6, 4 of 6 props, tiles not scored) to 2open_05; yielded tile 58, 67, as written (4 of 6, 4 of 6 props, tiles not scored) to 2open_02; yielded tile 31, 70, turned 270 (4 of 6, 4 of 6 props, tiles not scored) to 2open_05; yielded tile 25, 73, as written (4 of 6, 4 of 6 props, tiles not scored) to 2open_05; yielded tile 43, 73, turned 90 (4 of 6, 4 of 6 props, tiles not scored) to 2open_03; yielded tile 46, 73, turned 180 (4 of 6, 4 of 6 props, tiles not scored) to 2open_03; yielded tile 43, 76, as written (4 of 6, 4 of 6 props, tiles not scored) to 2open_03; yielded tile 46, 76, as written (4 of 6, 4 of 6 props, tiles not scored) to 2open_03; yielded tile 43, 88, turned 90 (4 of 6, 4 of 6 props, tiles not scored) to 2open_03; yielded tile 46, 88, turned 180 (4 of 6, 4 of 6 props, tiles not scored) to 2open_03; yielded tile 43, 91, as written (4 of 6, 4 of 6 props, tiles not scored) to 2open_03; yielded tile 46, 91, as written (4 of 6, 4 of 6 props, tiles not scored) to 2open_03
+2open_08: no place - its doodad lines name no stub - by its tiles, none of 106 candidates on its 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] slot's tile has every big slot alike; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+2open_09: no place - its doodad lines name no stub - by its tiles, none of 156 candidates on its 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] slot's tile has every big slot alike; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+2open_10: no place - its doodad lines name no stub - by its tiles, none of 8 candidates on its 9x9 edges [TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge] grounds [-, abyss, abyss, TitanEdge] slot's tile has every big slot alike; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+2open_11: no place - its doodad lines name no stub - by its tiles, none of 16 candidates on its 3x3 edges [TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] slot's tile has every big slot alike; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+3open_01: no place - every place it found stands on another room's doodads; 7 of its 7 doodad lines stand in the area, 7 of them props, 7 told by their model - yielded tile 46, 61, turned 90, mirrored (6 of 7, 6 of 7 props, tiles not scored) to checkpoint_02; yielded tile 49, 61, turned 180, mirrored (6 of 7, 6 of 7 props, tiles not scored) to checkpoint_02; yielded tile 46, 64, turned 90 (6 of 7, 6 of 7 props, tiles not scored) to checkpoint_02; yielded tile 49, 64, as written (6 of 7, 6 of 7 props, tiles not scored) to checkpoint_02
+3open_02: no place - only 2 of its doodads stand in the area - fewer than 3 say nothing - by its tiles, none of 88 candidates on its 3x3 stair edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] slot's tile has every big slot alike; 2 of its 2 doodad lines stand in the area, 2 of them props, 0 told by their model
+3open_03: no place - every place it found stands on another room's doodads; 7 of its 7 doodad lines stand in the area, 7 of them props, 7 told by their model - yielded tile 64, 37, turned 270 (6 of 7, 6 of 7 props, tiles not scored) to 2open_05; yielded tile 64, 40, turned 90 (6 of 7, 6 of 7 props, tiles not scored) to 2open_05; yielded tile 70, 52, as written (6 of 7, 6 of 7 props, tiles not scored) to 2open_02; yielded tile 58, 64, turned 270, mirrored (6 of 7, 6 of 7 props, tiles not scored) to 2open_02; yielded tile 25, 70, turned 180 (6 of 7, 6 of 7 props, tiles not scored) to 2open_05; yielded tile 28, 70, as written (6 of 7, 6 of 7 props, tiles not scored) to 2open_05; yielded tile 61, 40, turned 180 (5 of 7, 5 of 7 props, tiles not scored) to 2open_05; yielded tile 67, 40, as written (5 of 7, 5 of 7 props, tiles not scored) to 2open_05; yielded tile 67, 52, turned 180 (5 of 7, 5 of 7 props, tiles not scored) to 2open_02; yielded tile 58, 61, turned 270 (5 of 7, 5 of 7 props, tiles not scored) to 2open_02; yielded tile 28, 67, as written (5 of 7, 5 of 7 props, tiles not scored) to 2open_05; yielded tile 28, 73, turned 90 (5 of 7, 5 of 7 props, tiles not scored) to 2open_05
+3open_04: no place - its doodad lines name no stub - by its tiles, none of 56 candidates on its 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] slot's tile has every big slot alike; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+3open_05: no place - its doodad lines name no stub - by its tiles, none of 154 candidates on its 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] slot's tile has every big slot alike; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+3open_06: no place - its doodad lines name no stub - by its tiles, none of 16 candidates on its 3x3 edges [TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] slot's tile has every big slot alike; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+3open_07: no place - its doodad lines name no stub - by its tiles, none of 108 candidates on its 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] slot's tile has every big slot alike; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+3open_08: no place - its doodad lines name no stub - by its tiles, none of 8 candidates on its 3x3 edges [TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] slot's tile has every big slot alike; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+3open_09: no place - its doodad lines name no stub - by its tiles, none of 8 candidates on its 3x3 edges [TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] slot's tile has every big slot alike; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+3open_10: no place - every place it found stands on another room's doodads; 4 of its 4 doodad lines stand in the area, 4 of them props, 4 told by their model - yielded tile 61, 37, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 64, 37, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 67, 37, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 61, 40, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 64, 40, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 67, 40, turned 270 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 46, 61, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to checkpoint_02; yielded tile 49, 61, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to checkpoint_02; yielded tile 46, 64, as written (4 of 4, 4 of 4 props, tiles not scored) to checkpoint_02; yielded tile 49, 64, turned 270 (4 of 4, 4 of 4 props, tiles not scored) to checkpoint_02; yielded tile 25, 67, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 28, 67, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 25, 70, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 28, 70, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 25, 73, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 28, 73, turned 270 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 43, 73, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 46, 73, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 43, 76, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 46, 76, turned 270 (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 43, 88, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 46, 88, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 43, 91, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 46, 91, turned 270 (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 52, 28, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to entrance_01; yielded tile 55, 28, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to entrance_01; yielded tile 52, 31, as written (3 of 4, 3 of 4 props, tiles not scored) to entrance_01; yielded tile 55, 31, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to entrance_01; yielded tile 61, 43, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 64, 43, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 67, 43, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 67, 49, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 70, 49, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 67, 52, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 70, 52, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 73, 52, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 67, 55, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 70, 55, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 73, 55, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 55, 61, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 58, 61, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 61, 61, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 55, 64, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 58, 64, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 61, 64, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 31, 67, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 58, 67, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 61, 67, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 31, 70, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 31, 73, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05
+3open_11: no place - only 2 of its doodads stand in the area - fewer than 3 say nothing - by its tiles, its 6x3 StatueBack edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] slot's tile is laid nowhere in the area; 2 of its 2 doodad lines stand in the area, 2 of them props, 0 told by their model
+3open_12: no place - its doodad lines name no stub - by its tiles, none of 16 candidates on its 3x3 edges [TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] slot's tile has every big slot alike; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+3open_13: no place - every place it found stands on another room's doodads; 4 of its 4 doodad lines stand in the area, 4 of them props, 4 told by their model - yielded tile 61, 37, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 64, 37, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 67, 37, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 61, 40, turned 270 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 64, 40, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 67, 40, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 46, 61, as written (4 of 4, 4 of 4 props, tiles not scored) to checkpoint_02; yielded tile 49, 61, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to checkpoint_02; yielded tile 46, 64, turned 270 (4 of 4, 4 of 4 props, tiles not scored) to checkpoint_02; yielded tile 49, 64, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to checkpoint_02; yielded tile 25, 67, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 28, 67, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 25, 70, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 28, 70, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 25, 73, turned 270 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 28, 73, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to 2open_05; yielded tile 43, 73, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 46, 73, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 43, 76, turned 270 (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 46, 76, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 43, 88, as written (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 46, 88, turned 90 (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 43, 91, turned 270 (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 46, 91, turned 180 (4 of 4, 4 of 4 props, tiles not scored) to 2open_03; yielded tile 52, 28, as written (3 of 4, 3 of 4 props, tiles not scored) to entrance_01; yielded tile 55, 28, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to entrance_01; yielded tile 52, 31, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to entrance_01; yielded tile 55, 31, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to entrance_01; yielded tile 61, 43, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 64, 43, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 67, 43, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 67, 49, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 70, 49, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 67, 52, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 70, 52, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 73, 52, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 67, 55, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 70, 55, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 73, 55, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 55, 61, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 58, 61, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 61, 61, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 55, 64, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 58, 64, as written (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 61, 64, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 31, 67, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 58, 67, turned 270 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 61, 67, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_02; yielded tile 31, 70, turned 90 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05; yielded tile 31, 73, turned 180 (3 of 4, 3 of 4 props, tiles not scored) to 2open_05
+3open_14: no place - its doodad lines name no stub - by its tiles, none of 16 candidates on its 3x3 edges [TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, TitanEdge, TitanEdge] slot's tile has every big slot alike; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+4open_01: no place - its doodad lines name no stub - by its tiles, its 9x9 edges [-, -, TitanAbyssEdge, TitanAbyssEdge] grounds [abyss, abyss, abyss, TitanEdge] slot's tile is laid nowhere in the area; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+8open_01: no place - no tile collects two thirds of its props - the most, 4 of 11 needed, at tile 40, 65, as written; 16 of its 25 doodad lines stand in the area, 16 of them props, 16 told by their model
+8open_02: no place - no tile collects two thirds of its props - the most, 8 of 28 needed, at tile 43, 100, as written, mirrored; 41 of its 67 doodad lines stand in the area, 41 of them props, 41 told by their model
+fill_abyss: no place - its doodad lines name no stub - by its tiles, the tiles alike to its 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] slot give 5992 places in the area over every way round, none on a tagged feature tile laid once, and no doodad of its picks one; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+fill_abyss_sink: no place - none of its doodads stands in the area - by its tiles, the tiles alike to its 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] slot give 5992 places in the area over every way round, none on a tagged feature tile laid once, and no doodad of its picks one; 0 of its 1 doodad lines stand in the area, 0 of them props, 0 told by their model
+fill_abyss_source: no place - none of its doodads stands in the area - by its tiles, the tiles alike to its 3x3 edges [-, -, -, -] grounds [abyss, abyss, abyss, abyss] slot give 5992 places in the area over every way round, none on a tagged feature tile laid once, and no doodad of its picks one; 0 of its 1 doodad lines stand in the area, 0 of them props, 0 told by their model
+fill_Deco_Stalagmites_03: no place - no tile collects two thirds of its props - the most, 5 of 6 needed, at tile 48, 109, turned 90; 9 of its 18 doodad lines stand in the area, 9 of them props, 9 told by their model
+fill_Deco_Stalagmites_04: 1 place, 16 of 16 doodads told by their model - tile 48, 108, turned 90: 16 of 16 doodads within a tile (16 of 16 props), off 8 on average, tiles not scored
+overlay_walkwaymid_st_02: no place - its doodad lines name no stub - by its tiles, its 3x6 StatueBack edges [-, -, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] slot's tile is laid nowhere in the area; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+boss_01: 1 place, 4 of 4 doodads told by their model - tile 64, 106, as written: 4 of 4 doodads within a tile (4 of 4 props), off 8 on average, tiles not scored
+checkpoint_01: no place - only 1 of its doodads stand in the area - fewer than 3 say nothing - by its tiles, its 6x6 FaceLift edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] slot's tile is laid nowhere in the area; 1 of its 1 doodad lines stand in the area, 0 of them props, 0 told by their model
+checkpoint_02: 4 places, 8 of 8 doodads told by their model - tile 46, 64, as written, mirrored: 7 of 8 doodads within a tile (7 of 7 props), off 8 on average, tiles not scored; tile 49, 61, turned 270: 6 of 8 doodads within a tile (6 of 7 props), off 16 on average, tiles not scored; tile 46, 61, turned 180: 6 of 8 doodads within a tile (6 of 7 props), off 58 on average, tiles not scored; tile 49, 64, turned 270, mirrored: 5 of 8 doodads within a tile (5 of 7 props), off 30 on average, tiles not scored
+checkpoint_03: no place - only 1 of its doodads stand in the area - fewer than 3 say nothing - by its tiles, its 6x6 edges [TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] slot's tile is laid nowhere in the area; 1 of its 1 doodad lines stand in the area, 0 of them props, 0 told by their model
+checkpoint_04: no place - only 1 of its doodads stand in the area - fewer than 3 say nothing - by its tiles, none of 154 candidates on its 3x3 edges [-, TitanAbyssEdge, TitanAbyssEdge, TitanWalkwayMid] grounds [abyss, abyss, abyss, TitanEdge] slot's tile has every big slot alike; 1 of its 1 doodad lines stand in the area, 0 of them props, 0 told by their model
+entrance_01: 4 places, 6 of 6 doodads told by their model - tile 52, 28, as written, mirrored: 6 of 6 doodads within a tile (5 of 5 props), off 8 on average, tiles not scored; tile 52, 25, turned 180: 4 of 6 doodads within a tile (4 of 5 props), off 8 on average, tiles not scored; tile 58, 25, turned 180, mirrored: 4 of 6 doodads within a tile (4 of 5 props), off 8 on average, tiles not scored; tile 58, 28, as written: 4 of 6 doodads within a tile (4 of 5 props), off 8 on average, tiles not scored; yielded tile 64, 37, turned 270 (4 of 6, 4 of 5 props, tiles not scored) to 2open_05; yielded tile 61, 40, turned 180 (4 of 6, 4 of 5 props, tiles not scored) to 2open_05; yielded tile 64, 40, turned 90 (4 of 6, 4 of 5 props, tiles not scored) to 2open_05; yielded tile 67, 40, turned 180, mirrored (4 of 6, 4 of 5 props, tiles not scored) to 2open_05; yielded tile 67, 52, turned 180 (4 of 6, 4 of 5 props, tiles not scored) to 2open_02; yielded tile 73, 52, as written (4 of 6, 4 of 5 props, tiles not scored) to 2open_02; yielded tile 49, 61, turned 90, mirrored (4 of 6, 4 of 5 props, tiles not scored) to checkpoint_02; yielded tile 52, 61, turned 90, mirrored (4 of 6, 4 of 5 props, tiles not scored) to checkpoint_02; yielded tile 58, 61, turned 270 (4 of 6, 4 of 5 props, tiles not scored) to 2open_02; yielded tile 49, 64, turned 90 (4 of 6, 4 of 5 props, tiles not scored) to checkpoint_02; yielded tile 52, 64, turned 270, mirrored (4 of 6, 4 of 5 props, tiles not scored) to checkpoint_02; yielded tile 28, 67, turned 90, mirrored (4 of 6, 4 of 5 props, tiles not scored) to 2open_05; yielded tile 58, 67, turned 270, mirrored (4 of 6, 4 of 5 props, tiles not scored) to 2open_02; yielded tile 25, 70, turned 180 (4 of 6, 4 of 5 props, tiles not scored) to 2open_05; yielded tile 28, 70, as written (4 of 6, 4 of 5 props, tiles not scored) to 2open_05; yielded tile 28, 73, turned 90 (4 of 6, 4 of 5 props, tiles not scored) to 2open_05
+forced_rare_01: no place - only 1 of its doodads stand in the area - fewer than 3 say nothing - by its tiles, none of 8 candidates on its 6x6 TitanHandBridge edges [-, TitanWalkwayMid, TitanWalkwayMid, TitanWalkwayMid] grounds [abyss, abyss, abyss, abyss] slot's tile has every big slot alike; 1 of its 1 doodad lines stand in the area, 0 of them props, 0 told by their model
+mission_01: no place - its doodad lines name no stub - by its tiles, its 3x3 missiontile edges [-, -, -, -] grounds [-, -, -, -] slot's tile is laid nowhere in the area; 0 of its 0 doodad lines stand in the area, 0 of them props, 0 told by their model
+noboss_01: no place - every place it found stands on another room's doodads; 5 of its 5 doodad lines stand in the area, 4 of them props, 5 told by their model - yielded tile 64, 106, as written (4 of 5, 4 of 4 props, tiles not scored) to boss_01
+
+=== the entities each place hit, by id, and the ones it yielded
+2open_02 tile 58, 64, as written: 6 entities - 3221225664 3221225668 3221225666 3221225665 3221225667 3221225669
+2open_02 tile 70, 52, turned 270, mirrored: 6 entities - 3221225648 3221225652 3221225650 3221225649 3221225651 3221225653
+2open_02 tile 58, 61, turned 180: 4 entities - 3221225664 3221225666 3221225665 3221225667
+2open_02 tile 67, 52, turned 90: 4 entities - 3221225648 3221225650 3221225649 3221225651
+2open_02 (yielded) tile 64, 37, turned 180: 5 entities - 3221225674 3221225670 3221225675 3221225671 3221225673
+2open_02 (yielded) tile 64, 40, as written: 5 entities - 3221225674 3221225670 3221225671 3221225673 3221225676
+2open_02 (yielded) tile 25, 70, turned 90: 5 entities - 3221225641 3221225644 3221225642 3221225646 3221225645
+2open_02 (yielded) tile 28, 70, turned 270: 5 entities - 3221225641 3221225644 3221225642 3221225645 3221225647
+2open_02 (yielded) tile 55, 28, turned 90: 4 entities - 3221225611 3221225609 3221225610 3221225613
+2open_02 (yielded) tile 37, 34, turned 90: 4 entities - 3221225639 3221225637 3221225638 3221225640
+2open_02 (yielded) tile 40, 34, turned 270: 4 entities - 3221225639 3221225637 3221225638 3221225640
+2open_02 (yielded) tile 61, 40, as written: 4 entities - 3221225672 3221225675 3221225671 3221225676
+2open_02 (yielded) tile 67, 40, turned 180: 4 entities - 3221225672 3221225675 3221225673 3221225676
+2open_02 (yielded) tile 64, 43, turned 270: 4 entities - 3221225672 3221225671 3221225673 3221225676
+2open_02 (yielded) tile 52, 61, turned 180: 4 entities - 3221225664 3221225634 3221225665 3221225635
+2open_02 (yielded) tile 52, 64, as written: 4 entities - 3221225664 3221225634 3221225665 3221225635
+2open_02 (yielded) tile 28, 67, turned 90: 4 entities - 3221225644 3221225646 3221225643 3221225647
+2open_02 (yielded) tile 31, 70, turned 180: 4 entities - 3221225644 3221225642 3221225643 3221225647
+2open_02 (yielded) tile 28, 73, turned 270: 4 entities - 3221225642 3221225646 3221225643 3221225647
+2open_03 tile 43, 73, turned 90: 4 entities - 3221225660 3221225662 3221225661 3221225663
+2open_03 tile 46, 73, turned 180: 4 entities - 3221225660 3221225662 3221225661 3221225663
+2open_03 tile 43, 76, as written: 4 entities - 3221225660 3221225662 3221225661 3221225663
+2open_03 tile 46, 76, turned 270: 4 entities - 3221225660 3221225662 3221225661 3221225663
+2open_03 tile 43, 88, turned 90: 4 entities - 3221225656 3221225658 3221225657 3221225659
+2open_03 tile 46, 88, turned 180: 4 entities - 3221225656 3221225658 3221225657 3221225659
+2open_03 tile 43, 91, as written: 4 entities - 3221225656 3221225658 3221225657 3221225659
+2open_03 tile 46, 91, turned 270: 4 entities - 3221225656 3221225658 3221225657 3221225659
+2open_03 (yielded) tile 61, 37, turned 90: 4 entities - 3221225670 3221225675 3221225671 3221225676
+2open_03 (yielded) tile 64, 37, turned 90: 4 entities - 3221225674 3221225675 3221225673 3221225676
+2open_03 (yielded) tile 67, 37, turned 180: 4 entities - 3221225674 3221225675 3221225673 3221225676
+2open_03 (yielded) tile 61, 40, as written: 4 entities - 3221225670 3221225675 3221225671 3221225676
+2open_03 (yielded) tile 64, 40, as written: 4 entities - 3221225674 3221225675 3221225673 3221225676
+2open_03 (yielded) tile 67, 40, turned 270: 4 entities - 3221225674 3221225675 3221225673 3221225676
+2open_03 (yielded) tile 46, 61, turned 90: 4 entities - 3221225634 3221225633 3221225636 3221225635
+2open_03 (yielded) tile 49, 61, turned 180: 4 entities - 3221225634 3221225633 3221225636 3221225635
+2open_03 (yielded) tile 46, 64, as written: 4 entities - 3221225634 3221225633 3221225636 3221225635
+2open_03 (yielded) tile 49, 64, turned 270: 4 entities - 3221225634 3221225633 3221225636 3221225635
+2open_03 (yielded) tile 25, 67, turned 90: 4 entities - 3221225644 3221225646 3221225645 3221225647
+2open_03 (yielded) tile 28, 67, turned 180: 4 entities - 3221225644 3221225646 3221225645 3221225647
+2open_03 (yielded) tile 25, 70, as written: 4 entities - 3221225644 3221225646 3221225645 3221225647
+2open_03 (yielded) tile 28, 70, turned 180: 4 entities - 3221225641 3221225642 3221225646 3221225647
+2open_03 (yielded) tile 25, 73, as written: 4 entities - 3221225641 3221225642 3221225646 3221225647
+2open_03 (yielded) tile 28, 73, turned 270: 4 entities - 3221225641 3221225642 3221225646 3221225647
+2open_03 (yielded) tile 52, 28, turned 90: 3 entities - 3221225609 3221225610 3221225613
+2open_03 (yielded) tile 55, 28, turned 180: 3 entities - 3221225609 3221225610 3221225613
+2open_03 (yielded) tile 52, 31, as written: 3 entities - 3221225609 3221225610 3221225613
+2open_03 (yielded) tile 55, 31, turned 270: 3 entities - 3221225609 3221225610 3221225613
+2open_03 (yielded) tile 61, 43, as written: 3 entities - 3221225672 3221225671 3221225676
+2open_03 (yielded) tile 64, 43, as written: 3 entities - 3221225672 3221225673 3221225676
+2open_03 (yielded) tile 67, 43, turned 270: 3 entities - 3221225672 3221225673 3221225676
+2open_03 (yielded) tile 67, 49, turned 90: 3 entities - 3221225648 3221225649 3221225653
+2open_03 (yielded) tile 70, 49, turned 180: 3 entities - 3221225648 3221225649 3221225653
+2open_03 (yielded) tile 67, 52, as written: 3 entities - 3221225648 3221225649 3221225653
+2open_03 (yielded) tile 70, 52, turned 90: 3 entities - 3221225652 3221225651 3221225653
+2open_03 (yielded) tile 73, 52, turned 180: 3 entities - 3221225652 3221225651 3221225653
+2open_03 (yielded) tile 67, 55, as written: 3 entities - 3221225650 3221225651 3221225653
+2open_03 (yielded) tile 70, 55, as written: 3 entities - 3221225652 3221225651 3221225653
+2open_03 (yielded) tile 73, 55, turned 270: 3 entities - 3221225652 3221225651 3221225653
+2open_03 (yielded) tile 55, 61, turned 90: 3 entities - 3221225664 3221225665 3221225669
+2open_03 (yielded) tile 58, 61, turned 90: 3 entities - 3221225666 3221225667 3221225669
+2open_03 (yielded) tile 61, 61, turned 180: 3 entities - 3221225666 3221225667 3221225669
+2open_03 (yielded) tile 55, 64, as written: 3 entities - 3221225664 3221225665 3221225669
+2open_03 (yielded) tile 58, 64, as written: 3 entities - 3221225666 3221225667 3221225669
+2open_03 (yielded) tile 61, 64, turned 180: 3 entities - 3221225668 3221225667 3221225669
+2open_03 (yielded) tile 31, 67, turned 180: 3 entities - 3221225644 3221225643 3221225647
+2open_03 (yielded) tile 58, 67, as written: 3 entities - 3221225668 3221225667 3221225669
+2open_03 (yielded) tile 61, 67, turned 270: 3 entities - 3221225668 3221225667 3221225669
+2open_03 (yielded) tile 31, 70, turned 180: 3 entities - 3221225642 3221225643 3221225647
+2open_03 (yielded) tile 31, 73, turned 270: 3 entities - 3221225642 3221225643 3221225647
+2open_04 (yielded) tile 64, 40, as written: 6 entities - 3221225674 3221225672 3221225675 3221225671 3221225673 3221225676
+2open_04 (yielded) tile 28, 70, as written: 6 entities - 3221225641 3221225644 3221225642 3221225646 3221225643 3221225647
+2open_04 (yielded) tile 64, 37, as written: 5 entities - 3221225674 3221225670 3221225675 3221225671 3221225676
+2open_04 (yielded) tile 70, 52, turned 90: 5 entities - 3221225648 3221225652 3221225649 3221225651 3221225653
+2open_04 (yielded) tile 58, 64, turned 90: 5 entities - 3221225664 3221225668 3221225665 3221225667 3221225669
+2open_04 (yielded) tile 25, 70, as written: 5 entities - 3221225641 3221225644 3221225646 3221225645 3221225647
+2open_05 tile 64, 40, turned 180: 7 entities - 3221225674 3221225670 3221225672 3221225675 3221225671 3221225673 3221225676
+2open_05 tile 28, 70, turned 90: 7 entities - 3221225641 3221225644 3221225642 3221225646 3221225643 3221225645 3221225647
+2open_05 tile 64, 37, as written: 6 entities - 3221225674 3221225670 3221225675 3221225671 3221225673 3221225676
+2open_05 tile 25, 70, turned 270: 6 entities - 3221225641 3221225644 3221225642 3221225646 3221225645 3221225647
+2open_05 tile 61, 40, turned 270: 5 entities - 3221225670 3221225672 3221225675 3221225671 3221225676
+2open_05 tile 67, 40, turned 90: 5 entities - 3221225674 3221225672 3221225675 3221225673 3221225676
+2open_05 tile 28, 67, as written: 5 entities - 3221225644 3221225646 3221225643 3221225645 3221225647
+2open_05 tile 28, 73, turned 180: 5 entities - 3221225641 3221225642 3221225646 3221225643 3221225647
+2open_05 (yielded) tile 67, 52, turned 270: 5 entities - 3221225648 3221225650 3221225649 3221225651 3221225653
+2open_05 (yielded) tile 70, 52, as written: 5 entities - 3221225652 3221225650 3221225649 3221225651 3221225653
+2open_05 (yielded) tile 58, 61, as written: 5 entities - 3221225664 3221225666 3221225665 3221225667 3221225669
+2open_05 (yielded) tile 58, 64, turned 270: 5 entities - 3221225668 3221225666 3221225665 3221225667 3221225669
+2open_06 tile 37, 34, turned 270: 4 entities - 3221225639 3221225637 3221225638 3221225640
+2open_06 tile 40, 34, turned 90: 4 entities - 3221225639 3221225637 3221225638 3221225640
+2open_06 (yielded) tile 64, 37, as written: 4 entities - 3221225674 3221225670 3221225671 3221225673
+2open_06 (yielded) tile 64, 40, turned 180: 4 entities - 3221225674 3221225670 3221225671 3221225673
+2open_06 (yielded) tile 67, 52, turned 270: 4 entities - 3221225648 3221225650 3221225649 3221225651
+2open_06 (yielded) tile 70, 52, turned 90: 4 entities - 3221225648 3221225650 3221225649 3221225651
+2open_06 (yielded) tile 52, 61, as written: 4 entities - 3221225664 3221225634 3221225665 3221225635
+2open_06 (yielded) tile 58, 61, as written: 4 entities - 3221225664 3221225666 3221225665 3221225667
+2open_06 (yielded) tile 52, 64, turned 180: 4 entities - 3221225664 3221225634 3221225665 3221225635
+2open_06 (yielded) tile 58, 64, turned 180: 4 entities - 3221225664 3221225666 3221225665 3221225667
+2open_06 (yielded) tile 25, 70, turned 270: 4 entities - 3221225641 3221225644 3221225642 3221225645
+2open_06 (yielded) tile 28, 70, turned 90: 4 entities - 3221225641 3221225644 3221225642 3221225645
+2open_06 (yielded) tile 52, 28, turned 270: 3 entities - 3221225611 3221225609 3221225613
+2open_06 (yielded) tile 55, 28, turned 90: 3 entities - 3221225611 3221225609 3221225613
+2open_06 (yielded) tile 61, 40, turned 270: 3 entities - 3221225670 3221225672 3221225675
+2open_06 (yielded) tile 67, 40, turned 90: 3 entities - 3221225674 3221225672 3221225675
+2open_06 (yielded) tile 73, 52, turned 90: 3 entities - 3221225652 3221225649 3221225651
+2open_06 (yielded) tile 28, 67, as written: 3 entities - 3221225646 3221225643 3221225645
+2open_06 (yielded) tile 58, 67, turned 180: 3 entities - 3221225668 3221225665 3221225667
+2open_06 (yielded) tile 28, 73, turned 180: 3 entities - 3221225641 3221225646 3221225643
+2open_07 (yielded) tile 64, 37, turned 180: 6 entities - 3221225674 3221225670 3221225675 3221225671 3221225673 3221225676
+2open_07 (yielded) tile 64, 40, as written: 6 entities - 3221225674 3221225670 3221225675 3221225671 3221225673 3221225676
+2open_07 (yielded) tile 25, 70, turned 90: 6 entities - 3221225641 3221225644 3221225642 3221225646 3221225645 3221225647
+2open_07 (yielded) tile 28, 70, turned 270: 6 entities - 3221225641 3221225644 3221225642 3221225646 3221225645 3221225647
+2open_07 (yielded) tile 61, 40, turned 90: 5 entities - 3221225670 3221225672 3221225675 3221225671 3221225676
+2open_07 (yielded) tile 67, 40, turned 270: 5 entities - 3221225674 3221225672 3221225675 3221225673 3221225676
+2open_07 (yielded) tile 67, 52, turned 90: 5 entities - 3221225648 3221225650 3221225649 3221225651 3221225653
+2open_07 (yielded) tile 70, 52, turned 270: 5 entities - 3221225648 3221225650 3221225649 3221225651 3221225653
+2open_07 (yielded) tile 58, 61, turned 180: 5 entities - 3221225664 3221225666 3221225665 3221225667 3221225669
+2open_07 (yielded) tile 58, 64, as written: 5 entities - 3221225664 3221225666 3221225665 3221225667 3221225669
+2open_07 (yielded) tile 28, 67, turned 180: 5 entities - 3221225644 3221225646 3221225643 3221225645 3221225647
+2open_07 (yielded) tile 28, 73, as written: 5 entities - 3221225641 3221225642 3221225646 3221225643 3221225647
+2open_07 (yielded) tile 52, 28, turned 90: 4 entities - 3221225611 3221225609 3221225610 3221225613
+2open_07 (yielded) tile 55, 28, turned 270: 4 entities - 3221225611 3221225609 3221225610 3221225613
+2open_07 (yielded) tile 37, 34, turned 90: 4 entities - 3221225639 3221225637 3221225638 3221225640
+2open_07 (yielded) tile 40, 34, turned 270: 4 entities - 3221225639 3221225637 3221225638 3221225640
+2open_07 (yielded) tile 61, 37, turned 90: 4 entities - 3221225670 3221225675 3221225671 3221225676
+2open_07 (yielded) tile 67, 37, turned 180: 4 entities - 3221225674 3221225675 3221225673 3221225676
+2open_07 (yielded) tile 64, 43, as written: 4 entities - 3221225672 3221225671 3221225673 3221225676
+2open_07 (yielded) tile 73, 52, turned 270: 4 entities - 3221225652 3221225649 3221225651 3221225653
+2open_07 (yielded) tile 70, 55, as written: 4 entities - 3221225652 3221225650 3221225651 3221225653
+2open_07 (yielded) tile 46, 61, turned 90: 4 entities - 3221225634 3221225633 3221225636 3221225635
+2open_07 (yielded) tile 49, 61, turned 180: 4 entities - 3221225634 3221225633 3221225636 3221225635
+2open_07 (yielded) tile 52, 61, turned 180: 4 entities - 3221225664 3221225634 3221225665 3221225635
+2open_07 (yielded) tile 46, 64, as written: 4 entities - 3221225634 3221225633 3221225636 3221225635
+2open_07 (yielded) tile 49, 64, as written: 4 entities - 3221225634 3221225633 3221225636 3221225635
+2open_07 (yielded) tile 52, 64, as written: 4 entities - 3221225664 3221225634 3221225665 3221225635
+2open_07 (yielded) tile 61, 64, turned 270: 4 entities - 3221225668 3221225666 3221225667 3221225669
+2open_07 (yielded) tile 25, 67, turned 90: 4 entities - 3221225644 3221225646 3221225645 3221225647
+2open_07 (yielded) tile 58, 67, as written: 4 entities - 3221225668 3221225665 3221225667 3221225669
+2open_07 (yielded) tile 31, 70, turned 270: 4 entities - 3221225644 3221225642 3221225643 3221225647
+2open_07 (yielded) tile 25, 73, as written: 4 entities - 3221225641 3221225642 3221225646 3221225647
+2open_07 (yielded) tile 43, 73, turned 90: 4 entities - 3221225660 3221225662 3221225661 3221225663
+2open_07 (yielded) tile 46, 73, turned 180: 4 entities - 3221225660 3221225662 3221225661 3221225663
+2open_07 (yielded) tile 43, 76, as written: 4 entities - 3221225660 3221225662 3221225661 3221225663
+2open_07 (yielded) tile 46, 76, as written: 4 entities - 3221225660 3221225662 3221225661 3221225663
+2open_07 (yielded) tile 43, 88, turned 90: 4 entities - 3221225656 3221225658 3221225657 3221225659
+2open_07 (yielded) tile 46, 88, turned 180: 4 entities - 3221225656 3221225658 3221225657 3221225659
+2open_07 (yielded) tile 43, 91, as written: 4 entities - 3221225656 3221225658 3221225657 3221225659
+2open_07 (yielded) tile 46, 91, as written: 4 entities - 3221225656 3221225658 3221225657 3221225659
+3open_01 (yielded) tile 46, 61, turned 90, mirrored: 6 entities - 3221225632 3221225634 3221225633 3221225636 3221225631 3221225635
+3open_01 (yielded) tile 49, 61, turned 180, mirrored: 6 entities - 3221225632 3221225634 3221225633 3221225636 3221225631 3221225635
+3open_01 (yielded) tile 46, 64, turned 90: 6 entities - 3221225632 3221225634 3221225633 3221225636 3221225631 3221225635
+3open_01 (yielded) tile 49, 64, as written: 6 entities - 3221225632 3221225634 3221225633 3221225636 3221225631 3221225635
+3open_03 (yielded) tile 64, 37, turned 270: 6 entities - 3221225674 3221225670 3221225675 3221225671 3221225673 3221225676
+3open_03 (yielded) tile 64, 40, turned 90: 6 entities - 3221225674 3221225670 3221225675 3221225671 3221225673 3221225676
+3open_03 (yielded) tile 70, 52, as written: 6 entities - 3221225648 3221225652 3221225650 3221225649 3221225651 3221225653
+3open_03 (yielded) tile 58, 64, turned 270, mirrored: 6 entities - 3221225664 3221225668 3221225666 3221225665 3221225667 3221225669
+3open_03 (yielded) tile 25, 70, turned 180: 6 entities - 3221225641 3221225644 3221225642 3221225646 3221225645 3221225647
+3open_03 (yielded) tile 28, 70, as written: 6 entities - 3221225641 3221225644 3221225642 3221225646 3221225645 3221225647
+3open_03 (yielded) tile 61, 40, turned 180: 5 entities - 3221225670 3221225672 3221225675 3221225671 3221225676
+3open_03 (yielded) tile 67, 40, as written: 5 entities - 3221225674 3221225672 3221225675 3221225673 3221225676
+3open_03 (yielded) tile 67, 52, turned 180: 5 entities - 3221225648 3221225650 3221225649 3221225651 3221225653
+3open_03 (yielded) tile 58, 61, turned 270: 5 entities - 3221225664 3221225666 3221225665 3221225667 3221225669
+3open_03 (yielded) tile 28, 67, as written: 5 entities - 3221225644 3221225646 3221225643 3221225645 3221225647
+3open_03 (yielded) tile 28, 73, turned 90: 5 entities - 3221225641 3221225642 3221225646 3221225643 3221225647
+3open_10 (yielded) tile 61, 37, turned 90: 4 entities - 3221225670 3221225675 3221225671 3221225676
+3open_10 (yielded) tile 64, 37, turned 90: 4 entities - 3221225674 3221225675 3221225673 3221225676
+3open_10 (yielded) tile 67, 37, turned 180: 4 entities - 3221225674 3221225675 3221225673 3221225676
+3open_10 (yielded) tile 61, 40, as written: 4 entities - 3221225670 3221225675 3221225671 3221225676
+3open_10 (yielded) tile 64, 40, as written: 4 entities - 3221225674 3221225675 3221225673 3221225676
+3open_10 (yielded) tile 67, 40, turned 270: 4 entities - 3221225674 3221225675 3221225673 3221225676
+3open_10 (yielded) tile 46, 61, turned 90: 4 entities - 3221225634 3221225633 3221225636 3221225635
+3open_10 (yielded) tile 49, 61, turned 180: 4 entities - 3221225634 3221225633 3221225636 3221225635
+3open_10 (yielded) tile 46, 64, as written: 4 entities - 3221225634 3221225633 3221225636 3221225635
+3open_10 (yielded) tile 49, 64, turned 270: 4 entities - 3221225634 3221225633 3221225636 3221225635
+3open_10 (yielded) tile 25, 67, turned 90: 4 entities - 3221225644 3221225646 3221225645 3221225647
+3open_10 (yielded) tile 28, 67, turned 180: 4 entities - 3221225644 3221225646 3221225645 3221225647
+3open_10 (yielded) tile 25, 70, as written: 4 entities - 3221225644 3221225646 3221225645 3221225647
+3open_10 (yielded) tile 28, 70, turned 180: 4 entities - 3221225641 3221225642 3221225646 3221225647
+3open_10 (yielded) tile 25, 73, as written: 4 entities - 3221225641 3221225642 3221225646 3221225647
+3open_10 (yielded) tile 28, 73, turned 270: 4 entities - 3221225641 3221225642 3221225646 3221225647
+3open_10 (yielded) tile 43, 73, turned 90: 4 entities - 3221225660 3221225662 3221225661 3221225663
+3open_10 (yielded) tile 46, 73, turned 180: 4 entities - 3221225660 3221225662 3221225661 3221225663
+3open_10 (yielded) tile 43, 76, as written: 4 entities - 3221225660 3221225662 3221225661 3221225663
+3open_10 (yielded) tile 46, 76, turned 270: 4 entities - 3221225660 3221225662 3221225661 3221225663
+3open_10 (yielded) tile 43, 88, turned 90: 4 entities - 3221225656 3221225658 3221225657 3221225659
+3open_10 (yielded) tile 46, 88, turned 180: 4 entities - 3221225656 3221225658 3221225657 3221225659
+3open_10 (yielded) tile 43, 91, as written: 4 entities - 3221225656 3221225658 3221225657 3221225659
+3open_10 (yielded) tile 46, 91, turned 270: 4 entities - 3221225656 3221225658 3221225657 3221225659
+3open_10 (yielded) tile 52, 28, turned 90: 3 entities - 3221225609 3221225610 3221225613
+3open_10 (yielded) tile 55, 28, turned 180: 3 entities - 3221225609 3221225610 3221225613
+3open_10 (yielded) tile 52, 31, as written: 3 entities - 3221225609 3221225610 3221225613
+3open_10 (yielded) tile 55, 31, turned 270: 3 entities - 3221225609 3221225610 3221225613
+3open_10 (yielded) tile 61, 43, as written: 3 entities - 3221225672 3221225671 3221225676
+3open_10 (yielded) tile 64, 43, as written: 3 entities - 3221225672 3221225673 3221225676
+3open_10 (yielded) tile 67, 43, turned 270: 3 entities - 3221225672 3221225673 3221225676
+3open_10 (yielded) tile 67, 49, turned 90: 3 entities - 3221225648 3221225649 3221225653
+3open_10 (yielded) tile 70, 49, turned 180: 3 entities - 3221225648 3221225649 3221225653
+3open_10 (yielded) tile 67, 52, as written: 3 entities - 3221225648 3221225649 3221225653
+3open_10 (yielded) tile 70, 52, turned 90: 3 entities - 3221225652 3221225651 3221225653
+3open_10 (yielded) tile 73, 52, turned 180: 3 entities - 3221225652 3221225651 3221225653
+3open_10 (yielded) tile 67, 55, as written: 3 entities - 3221225650 3221225651 3221225653
+3open_10 (yielded) tile 70, 55, as written: 3 entities - 3221225652 3221225651 3221225653
+3open_10 (yielded) tile 73, 55, turned 270: 3 entities - 3221225652 3221225651 3221225653
+3open_10 (yielded) tile 55, 61, turned 90: 3 entities - 3221225664 3221225665 3221225669
+3open_10 (yielded) tile 58, 61, turned 90: 3 entities - 3221225666 3221225667 3221225669
+3open_10 (yielded) tile 61, 61, turned 180: 3 entities - 3221225666 3221225667 3221225669
+3open_10 (yielded) tile 55, 64, as written: 3 entities - 3221225664 3221225665 3221225669
+3open_10 (yielded) tile 58, 64, as written: 3 entities - 3221225666 3221225667 3221225669
+3open_10 (yielded) tile 61, 64, turned 180: 3 entities - 3221225668 3221225667 3221225669
+3open_10 (yielded) tile 31, 67, turned 180: 3 entities - 3221225644 3221225643 3221225647
+3open_10 (yielded) tile 58, 67, as written: 3 entities - 3221225668 3221225667 3221225669
+3open_10 (yielded) tile 61, 67, turned 270: 3 entities - 3221225668 3221225667 3221225669
+3open_10 (yielded) tile 31, 70, turned 180: 3 entities - 3221225642 3221225643 3221225647
+3open_10 (yielded) tile 31, 73, turned 270: 3 entities - 3221225642 3221225643 3221225647
+3open_13 (yielded) tile 61, 37, as written: 4 entities - 3221225670 3221225675 3221225671 3221225676
+3open_13 (yielded) tile 64, 37, as written: 4 entities - 3221225674 3221225675 3221225673 3221225676
+3open_13 (yielded) tile 67, 37, turned 90: 4 entities - 3221225674 3221225675 3221225673 3221225676
+3open_13 (yielded) tile 61, 40, turned 270: 4 entities - 3221225670 3221225675 3221225671 3221225676
+3open_13 (yielded) tile 64, 40, turned 180: 4 entities - 3221225670 3221225675 3221225671 3221225676
+3open_13 (yielded) tile 67, 40, turned 180: 4 entities - 3221225674 3221225675 3221225673 3221225676
+3open_13 (yielded) tile 46, 61, as written: 4 entities - 3221225634 3221225633 3221225636 3221225635
+3open_13 (yielded) tile 49, 61, turned 90: 4 entities - 3221225634 3221225633 3221225636 3221225635
+3open_13 (yielded) tile 46, 64, turned 270: 4 entities - 3221225634 3221225633 3221225636 3221225635
+3open_13 (yielded) tile 49, 64, turned 180: 4 entities - 3221225634 3221225633 3221225636 3221225635
+3open_13 (yielded) tile 25, 67, as written: 4 entities - 3221225644 3221225646 3221225645 3221225647
+3open_13 (yielded) tile 28, 67, turned 90: 4 entities - 3221225644 3221225646 3221225645 3221225647
+3open_13 (yielded) tile 25, 70, as written: 4 entities - 3221225641 3221225642 3221225646 3221225647
+3open_13 (yielded) tile 28, 70, turned 90: 4 entities - 3221225641 3221225642 3221225646 3221225647
+3open_13 (yielded) tile 25, 73, turned 270: 4 entities - 3221225641 3221225642 3221225646 3221225647
+3open_13 (yielded) tile 28, 73, turned 180: 4 entities - 3221225641 3221225642 3221225646 3221225647
+3open_13 (yielded) tile 43, 73, as written: 4 entities - 3221225660 3221225662 3221225661 3221225663
+3open_13 (yielded) tile 46, 73, turned 90: 4 entities - 3221225660 3221225662 3221225661 3221225663
+3open_13 (yielded) tile 43, 76, turned 270: 4 entities - 3221225660 3221225662 3221225661 3221225663
+3open_13 (yielded) tile 46, 76, turned 180: 4 entities - 3221225660 3221225662 3221225661 3221225663
+3open_13 (yielded) tile 43, 88, as written: 4 entities - 3221225656 3221225658 3221225657 3221225659
+3open_13 (yielded) tile 46, 88, turned 90: 4 entities - 3221225656 3221225658 3221225657 3221225659
+3open_13 (yielded) tile 43, 91, turned 270: 4 entities - 3221225656 3221225658 3221225657 3221225659
+3open_13 (yielded) tile 46, 91, turned 180: 4 entities - 3221225656 3221225658 3221225657 3221225659
+3open_13 (yielded) tile 52, 28, as written: 3 entities - 3221225609 3221225610 3221225613
+3open_13 (yielded) tile 55, 28, turned 90: 3 entities - 3221225609 3221225610 3221225613
+3open_13 (yielded) tile 52, 31, turned 270: 3 entities - 3221225609 3221225610 3221225613
+3open_13 (yielded) tile 55, 31, turned 180: 3 entities - 3221225609 3221225610 3221225613
+3open_13 (yielded) tile 61, 43, turned 270: 3 entities - 3221225672 3221225671 3221225676
+3open_13 (yielded) tile 64, 43, turned 180: 3 entities - 3221225672 3221225671 3221225676
+3open_13 (yielded) tile 67, 43, turned 180: 3 entities - 3221225672 3221225673 3221225676
+3open_13 (yielded) tile 67, 49, as written: 3 entities - 3221225648 3221225649 3221225653
+3open_13 (yielded) tile 70, 49, turned 90: 3 entities - 3221225648 3221225649 3221225653
+3open_13 (yielded) tile 67, 52, as written: 3 entities - 3221225650 3221225651 3221225653
+3open_13 (yielded) tile 70, 52, as written: 3 entities - 3221225652 3221225651 3221225653
+3open_13 (yielded) tile 73, 52, turned 90: 3 entities - 3221225652 3221225651 3221225653
+3open_13 (yielded) tile 67, 55, turned 270: 3 entities - 3221225650 3221225651 3221225653
+3open_13 (yielded) tile 70, 55, turned 180: 3 entities - 3221225650 3221225651 3221225653
+3open_13 (yielded) tile 73, 55, turned 180: 3 entities - 3221225652 3221225651 3221225653
+3open_13 (yielded) tile 55, 61, as written: 3 entities - 3221225664 3221225665 3221225669
+3open_13 (yielded) tile 58, 61, as written: 3 entities - 3221225666 3221225667 3221225669
+3open_13 (yielded) tile 61, 61, turned 90: 3 entities - 3221225666 3221225667 3221225669
+3open_13 (yielded) tile 55, 64, turned 270: 3 entities - 3221225664 3221225665 3221225669
+3open_13 (yielded) tile 58, 64, as written: 3 entities - 3221225668 3221225667 3221225669
+3open_13 (yielded) tile 61, 64, turned 90: 3 entities - 3221225668 3221225667 3221225669
+3open_13 (yielded) tile 31, 67, turned 90: 3 entities - 3221225644 3221225643 3221225647
+3open_13 (yielded) tile 58, 67, turned 270: 3 entities - 3221225668 3221225667 3221225669
+3open_13 (yielded) tile 61, 67, turned 180: 3 entities - 3221225668 3221225667 3221225669
+3open_13 (yielded) tile 31, 70, turned 90: 3 entities - 3221225642 3221225643 3221225647
+3open_13 (yielded) tile 31, 73, turned 180: 3 entities - 3221225642 3221225643 3221225647
+fill_Deco_Stalagmites_04 tile 48, 108, turned 90: 16 entities - 3221225680 3221225688 3221225677 3221225684 3221225692 3221225678 3221225682 3221225686 3221225690 3221225679 3221225681 3221225683 3221225685 3221225687 3221225689 3221225691
+boss_01 tile 64, 106, as written: 4 entities - 3221225616 3221225618 3221225615 3221225617
+checkpoint_02 tile 46, 64, as written, mirrored: 7 entities - 3221225632 3221225634 3221225630 3221225633 3221225636 3221225631 3221225635
+checkpoint_02 tile 49, 61, turned 270: 6 entities - 3221225632 3221225634 3221225633 3221225636 3221225631 3221225635
+checkpoint_02 tile 46, 61, turned 180: 6 entities - 3221225632 3221225634 3221225633 3221225636 3221225631 3221225635
+checkpoint_02 tile 49, 64, turned 270, mirrored: 5 entities - 3221225634 3221225633 3221225636 3221225631 3221225635
+entrance_01 tile 52, 28, as written, mirrored: 6 entities - 138 3221225611 3221225609 3221225612 3221225610 3221225613
+entrance_01 tile 52, 25, turned 180: 4 entities - 3221225611 3221225609 3221225612 3221225610
+entrance_01 tile 58, 25, turned 180, mirrored: 4 entities - 3221225611 3221225609 3221225612 3221225610
+entrance_01 tile 58, 28, as written: 4 entities - 3221225611 3221225609 3221225612 3221225610
+entrance_01 (yielded) tile 64, 37, turned 270: 4 entities - 3221225674 3221225671 3221225673 3221225676
+entrance_01 (yielded) tile 61, 40, turned 180: 4 entities - 3221225670 3221225672 3221225675 3221225676
+entrance_01 (yielded) tile 64, 40, turned 90: 4 entities - 3221225674 3221225670 3221225675 3221225671
+entrance_01 (yielded) tile 67, 40, turned 180, mirrored: 4 entities - 3221225674 3221225672 3221225675 3221225676
+entrance_01 (yielded) tile 67, 52, turned 180: 4 entities - 3221225648 3221225649 3221225651 3221225653
+entrance_01 (yielded) tile 73, 52, as written: 4 entities - 3221225652 3221225649 3221225651 3221225653
+entrance_01 (yielded) tile 49, 61, turned 90, mirrored: 4 entities - 3221225634 3221225633 3221225636 3221225665
+entrance_01 (yielded) tile 52, 61, turned 90, mirrored: 4 entities - 3221225634 3221225665 3221225669 3221225635
+entrance_01 (yielded) tile 58, 61, turned 270: 4 entities - 3221225666 3221225665 3221225667 3221225669
+entrance_01 (yielded) tile 49, 64, turned 90: 4 entities - 3221225664 3221225633 3221225636 3221225635
+entrance_01 (yielded) tile 52, 64, turned 270, mirrored: 4 entities - 3221225664 3221225636 3221225665 3221225635
+entrance_01 (yielded) tile 28, 67, turned 90, mirrored: 4 entities - 3221225646 3221225643 3221225645 3221225647
+entrance_01 (yielded) tile 58, 67, turned 270, mirrored: 4 entities - 3221225668 3221225665 3221225667 3221225669
+entrance_01 (yielded) tile 25, 70, turned 180: 4 entities - 3221225644 3221225642 3221225645 3221225647
+entrance_01 (yielded) tile 28, 70, as written: 4 entities - 3221225641 3221225642 3221225646 3221225645
+entrance_01 (yielded) tile 28, 73, turned 90: 4 entities - 3221225641 3221225646 3221225643 3221225647
+noboss_01 (yielded) tile 64, 106, as written: 4 entities - 3221225616 3221225618 3221225615 3221225617

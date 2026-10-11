@@ -1,0 +1,180 @@
+43 monsters among 90 entities, read fresh inside the recording with every switch on, nearest the player first; distance and position in world units
+mods are the game's own ids off ObjectMagicProperties, named where its Mods table names them; buffs carry their clocks; targetable is the game's own byte
+a marked place within 100 of a monster is listed under it - an essence prison stands on its monster and carries the icon the monster does not
+
+### 146  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1148  at 0x55E983B2F80
+  position 12494.6 23255.4 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 154.6  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1160  at 0x55F0B03F100
+  position 12451.1 23505.4 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 168.1  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1150  at 0x55E594E8B00
+  position 12559.8 23331.5 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 181.7  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1156  at 0x55F0B031A00
+  position 12538 23472.8 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 218.6  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1146  at 0x55E65AA8980
+  position 12472.8 23157.6 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 220.1  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1164  at 0x55F0B03C180
+  position 12385.9 23581.5 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 263.6  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1153  at 0x55F0B031C80
+  position 12657.6 23375 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 263.6  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1152  at 0x55F0B037900
+  position 12657.6 23375 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 270.6  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1154  at 0x55E65AA4880
+  position 12635.9 23483.7 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 319.2  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1167  at 0x55F0B03D300
+  position 12364.1 23679.4 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 325.2  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1144  at 0x55F661B4200
+  position 12483.7 23048.9 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 372.2  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1151  at 0x55F0B032E00
+  position 12766.3 23375 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 372.8  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1157  at 0x55F0B03D800
+  position 12722.8 23538 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 415.6  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1172  at 0x55F0AE6E880
+  position 12385.9 23777.2 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 418.4  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1142  at 0x55F0B032680
+  position 12548.9 22972.8 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 455.7  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1162  at 0x55E594E4A00
+  position 12766.3 23625 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 460.7  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1149  at 0x55E983BC300
+  position 12853.3 23320.7 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 494.9  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1176  at 0x55F0AE6A000
+  position 12451.1 23853.3 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 504.7  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1140  at 0x55E67478900
+  position 12635.9 22918.5 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 526.3  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1166  at 0x55F0B03A880
+  position 12777.2 23722.8 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 537  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1147  at 0x55E65AA5500
+  position 12918.5 23244.6 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 546.6  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1178  at 0x55F0AE68980
+  position 12548.9 23885.9 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 546.6  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1180  at 0x55F0AE64600
+  position 12548.9 23885.9 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 562.1  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1170  at 0x55F0B036280
+  position 12733.7 23809.8 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 564.8  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1139  at 0x55F0B03B780
+  position 12744.6 22918.5 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 572.1  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1174  at 0x55F0AE60000
+  position 12646.7 23875 -453.1   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 580.7  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1145  at 0x55F661BF380
+  position 12929.4 23135.9 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 600.4  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1141  at 0x55E67471100
+  position 12842.4 22962 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 606.7  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1143  at 0x55F0B03F600
+  position 12907.6 23038 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 655.6  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1177  at 0x55F0AE6AC80
+  position 12712 22788 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 682.1  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1179  at 0x55F0AE61180
+  position 12809.8 22820.7 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 682.1  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1181  at 0x55F0AE6CA80
+  position 12809.8 22820.7 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 697  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1173  at 0x55F0AE6D480
+  position 12646.7 22712 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 753.6  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1175  at 0x55F0AE63700
+  position 12907.6 22809.8 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 782.3  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1169  at 0x55F0B037400
+  position 12625 22614.1 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 860.8  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1171  at 0x55F0B03CE00
+  position 12994.6 22744.6 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 882.2  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1165  at 0x55F0B03B280
+  position 12646.7 22516.3 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 953.9  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1168  at 0x55F0B035880
+  position 13038 22657.6 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 974.6  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1161  at 0x55F0B039980
+  position 12712 22440.2 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 1021.5  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1163  at 0x55E594E5E00
+  position 13027.2 22559.8 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 1036.2  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1158  at 0x55F0B03B500
+  position 12798.9 22407.6 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 1066.4  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1159  at 0x55F0B032180
+  position 12983.7 22472.8 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+### 1068.6  Unknown Firewall  (Metadata/Monsters/Anomalies/Firewall)  id 1155  at 0x55E65AA4600
+  position 12896.7 22418.5 -445.3   life 1/1 (100%)   targetable unread   hidden no   friendly yes   effect yes
+  mods: (no ObjectMagicProperties)
+  buffs: (not read)
+
+=== 1 marked places - every entity the game gives a map icon, nearest the player first
+distance	icon	present	id	address	x	y	z	path	name
+745.7	AtlasAnomalyKarui	yes	1195	0x55E30D14280	13135.9	23440.2	-676.7	Metadata/MiscellaneousObjects/Endgame/AnomalyObjectKarui	Karui Beacon

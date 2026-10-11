@@ -1,0 +1,38 @@
+capture  2026-10-11 08:06:08 local, PoEformance v0.1.179 · 5dc98b8
+area     Cenotes (MapCenotes), act 10, level 70, hash 0x56F52B41, state InGame
+light    Metadata/EnvironmentSettings/Maps/Cenotes.env
+screen   game client at 0, 0, 3440 x 1440
+player   world 12394.36 23361.62 -533.137, terrain height -445.313, level 96
+         grid cell 1140, 2149, tile 49, 93
+         the grid's height there -445.313, the tile's level -0
+tile     Metadata/Terrain/Maps/Cenotes/Tiles/CenotesArena01.tdt, laid 7, piece 4, 6
+camera   1.105 1.983 0.487 0.467 -1.105 1.983 0.487 0.467 0 -2.462 0.784 0.751 12115.32 -71844.93 -14997.29 -14165.82
+terrain  1725 x 2553 cells, 75 x 111 tiles
+
+=== rooms around the player
+(none laid within 3 tiles)
+
+=== what this capture holds
+  game.png  3440 x 1440, the game alone, the overlay hidden for 125 ms
+  overlay.png  3440 x 1440, the game with the overlay, as the key went down
+  entities.txt  72 entities, nearest first
+  loaded-files.txt  1204 files
+  environments.txt  the area's environment (Metadata/EnvironmentSettings/Maps/Cenotes.env) and those of 0 rooms
+  room-files.txt  34 room files the area may lay - the loaded list's and every room of the sets its files and the install's masters name
+  tile-identities.txt  52 tile files laid in the area, each as a room's slot asks about it - tab-separated, or why it did not read
+  slot-candidates.txt  34 rooms of the area's set against 105 tiles its tilesets list - 1 master, lists Metadata/Terrain/Maps/Cenotes/tiles.tst
+  tileset-lists.txt  1 tile list of 1 master, 105 tile lines - each list whole: an optional weight, the tile, then the words after it
+  rooms.txt  0 rooms within 3 tiles, their doodads' lights and the pieces attached to them, and the file of each room the player stands in
+  rooms-arranged.txt  not written: the rooms stand by their doodads - see rooms-placed.txt
+  doodads.txt  doodads: 5 entities stand where the rooms name a doodad, on 4 paths - sleeping map 10755 of 10755 walked, awake 203, 10958 with a path, read in 292 ms, 3 remembered from the bubble since
+  rooms-placed.txt  rooms: 0 placed by their doodads at 0 places, 34 with no place
+  room-pick.txt  not written: nothing there when the key went down
+  routes.txt  not written: nothing there when the key went down
+  scene-light.txt  not written: nothing there when the key went down
+  model-probe.txt  not written: nothing there when the key went down
+  dissector.txt  not written: nothing there when the key went down
+  atlas-log.txt  not written: nothing there when the key went down
+  memory.rec  1786 KB: the overlay's own reads for 90 reader ticks and one pass reading the world with every switch on, the loaded files, both entity maps with every named entity's model, every monster's mods, the raw bytes of the roots, one hop beyond them and the components around you from nothing - replay with --replay; memory.txt says what the pass read where
+  monsters.txt  written by the pass inside the recording - memory.txt says what it holds
+  every part of the catalogue was on
+  2026-10-11 08-06-08 Cenotes.zip  beside this folder: every file here, packed to send

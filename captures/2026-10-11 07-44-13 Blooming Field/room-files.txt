@@ -1,0 +1,2493 @@
+53 room files the area may lay - the loaded list's and every room of the sets its files and the install's masters name
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/BrambleThinwall/Cliff_Cv_Bramble_01.arm
+version 36
+4
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+"Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et"
+7 1
+1 1
+""
+0 1
+k 7 7 0 4 1 1 21 21 21 21 21 21 21 21 0 0 0 2 0 0 0 0 0 0
+0 0 0
+4 0 0
+1 0 0 0 0
+1 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 1 0 1 9 9 4 9 9 9 1 9 0 0 2 2 0 0 0 0 3 1 k 3 3 0 4 1 1 9 9 4 9 4 9 4 9 0 0 0 2 0 0 0 0 0 0 n n s s
+n n n n n k 1 1 0 4 0 4 3 3 1 3 3 3 1 3 0 0 0 0 0 0 0 0 0 0 k 1 1 0 0 0 4 3 3 3 3 3 3 1 3 0 0 0 0 0 0 0 0 0 0
+n n n n n s s
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 1 k 3 3 1 0 1 0 4 9 9 9 4 9 9 9 2 0 0 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/BrambleThinwall/Ledge_Cc_Bramble_01.arm
+version 36
+2
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+"Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et"
+7 1
+1 1
+""
+0 1
+k 7 7 1 2 0 1 21 21 21 21 21 21 21 21 0 0 0 0 0 1 1 1 0 0
+1 0 0 0 0
+2 1 0
+0 1 0
+1 0 0 1 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 1 0 1 0 1 9 9 9 4 9 9 9 0 0 0 0 0 1 1 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 3 n
+n k 3 3 0 1 0 1 9 9 4 9 9 9 1 9 0 0 0 0 0 0 1 1 0 1 k 3 3 1 2 0 1 4 9 4 9 9 9 4 9 0 0 0 0 0 1 1 1 0 0 n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0
+n n n n n k 1 1 0 2 0 2 3 3 1 3 3 3 1 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 2 3 3 3 3 3 3 1 3 0 0 0 0 1 1 1 1 0 0
+n n n n n k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0 k 1 1 0 0 0 0 3 3 3 3 3 3 3 3 0 0 0 0 1 1 1 1 0 0
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_Cc_01.arm
+version 36
+3
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+7 1
+1 1
+""
+0 1
+k 7 7 1 0 0 1 21 21 21 21 21 21 21 21 0 2 2 2 0 0 0 0 0 0
+1 0 0 0 0
+0 0 0
+0 0 0
+1 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 1 0 1 0 7 9 9 9 4 9 9 9 0 2 2 0 0 0 0 0 3 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 3 n
+n k 3 3 0 1 0 1 9 9 1 9 9 9 7 9 0 0 2 2 0 0 0 0 3 1 k 3 3 1 0 0 1 4 9 9 9 9 9 7 9 0 2 2 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_Cc_02.arm
+version 36
+3
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+7 1
+1 1
+""
+0 1
+k 7 7 1 0 0 1 21 21 21 21 21 21 21 21 0 2 2 2 0 0 0 0 0 0
+1 0 0 0 0
+0 0 0
+0 0 0
+1 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 1 0 1 0 1 9 9 9 1 9 9 9 0 2 2 0 0 0 0 0 3 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 3 n
+n k 3 3 0 1 0 1 9 9 7 9 9 9 1 9 0 0 2 2 0 0 0 0 3 1 k 3 3 1 0 0 1 7 9 9 9 9 9 1 9 0 2 2 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_Cv_01.arm
+version 36
+3
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+7 1
+1 1
+""
+0 1
+k 7 7 0 0 1 1 21 21 21 21 21 21 21 21 0 0 0 2 0 0 0 0 0 0
+0 0 0
+0 0 0
+1 0 0 0 0
+1 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 0 1 1 9 9 9 9 7 9 7 9 0 0 0 2 0 0 0 0 3 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 1 1 0 0 1 9 7 9 9 9 9 9 2 0 2 2 0 0 0 0 3 1 k 3 3 0 0 1 1 9 9 9 9 7 9 1 9 0 0 0 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_Cv_02.arm
+version 36
+3
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+7 1
+1 1
+""
+0 1
+k 7 7 0 0 1 1 21 21 21 21 21 21 21 21 0 0 0 2 0 0 0 0 0 0
+0 0 0
+0 0 0
+1 0 0 0 0
+1 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 1 0 1 9 9 4 9 9 9 1 9 0 0 2 2 0 0 0 0 3 1 k 3 3 0 0 1 1 9 9 9 9 1 9 4 9 0 0 0 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 1 k 3 3 1 0 1 0 7 9 9 9 1 9 9 9 2 0 0 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_Cv_Ledge_01.arm
+version 36
+5
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+"Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+7 1
+1 1
+""
+0 1
+k 7 7 5 5 1 1 21 21 21 21 21 21 21 21 0 0 0 2 1 0 1 1 0 0
+5 0 0 1 1
+5 0 0 0 0
+1 1 0 0 0
+1 1 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 2 n n k 3 3 5 5 4 0 4 9 4 9 4 9 9 9 0 0 0 0 1 0 1 1 0 2 k 3 3 0 0 5 5 9 9 9 9 1 9 4 9 0 0 0 0 0 0 0 1 0 3 n
+n k 3 3 0 1 0 1 9 9 4 9 9 9 7 9 0 0 2 2 1 1 1 1 3 1 k 3 3 4 0 1 1 4 9 9 9 4 9 4 9 0 0 0 2 1 1 1 1 0 0 n n k 3 3 5 5 0 0 7 9 4 9 9 9 9 9 0 0 0 0 1 0 1 1 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 1 1 1 1 0 1 k 3 3 1 0 1 0 4 9 9 9 1 9 9 9 2 0 0 2 1 1 1 1 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_Cv_Ledge_02.arm
+version 36
+6
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+"Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+7 1
+1 1
+""
+0 1
+k 7 7 5 5 1 1 21 21 21 21 21 21 21 21 0 0 0 2 1 0 1 1 0 0
+5 0 0 1 1
+5 0 0 0 0
+1 1 0 0 0
+1 1 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 2 n n k 3 3 5 6 0 0 4 9 4 9 9 9 9 9 0 0 0 0 1 0 1 1 0 2 k 3 3 0 0 5 6 9 9 9 9 4 9 4 9 0 0 0 0 0 0 0 1 0 3 n
+n k 3 3 0 1 0 1 9 9 4 9 9 9 1 9 0 0 2 2 1 1 1 1 3 1 k 3 3 0 4 1 1 9 9 4 9 4 9 4 9 0 0 0 2 1 1 1 1 0 0 n n k 3 3 5 5 0 4 4 9 4 9 9 9 4 9 0 0 0 0 1 0 1 1 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 1 1 1 1 0 1 k 3 3 1 0 1 0 4 9 9 9 1 9 9 9 2 0 0 2 1 1 1 1 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_St_01.arm
+version 36
+4
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+"Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et"
+7 1
+1 1
+""
+0 1
+k 7 7 0 1 0 1 21 21 21 21 21 21 21 21 0 0 2 2 0 0 0 0 0 0
+0 0 0
+1 0 0 0 0
+0 0 0
+1 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n s k 1 1 0 0 4 0 3 3 3 3 1 3 3 3 0 0 0 0 0 0 0 0 0 0 s n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 s k 1 1 4 0 4 0 1 3 3 3 1 3 3 3 0 0 0 0 0 0 0 0 0 0 s k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 1 0 1 9 9 4 9 9 9 1 9 0 0 2 2 0 0 0 0 3 1 k 3 3 4 1 0 1 4 9 4 9 9 9 4 9 0 0 2 2 0 0 0 0 0 0 n n k 3 3 0 1 0 1 9 9 4 9 9 9 4 9 0 0 2 2 0 0 0 0 3 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_St_02.arm
+version 36
+3
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+7 1
+1 1
+""
+0 1
+k 7 7 0 1 0 1 21 21 21 21 21 21 21 21 0 0 2 2 0 0 0 0 0 0
+0 0 0
+1 0 0 0 0
+0 0 0
+1 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 0 1 1 9 9 9 9 1 9 1 9 0 0 0 2 0 0 0 0 3 1 k 3 3 0 1 1 0 9 9 7 9 1 9 9 9 0 0 2 0 0 0 0 0 3 0 n n k 3 3 0 1 0 1 9 9 4 9 9 9 1 9 0 0 2 2 0 0 0 0 3 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 1 1 0 0 7 9 7 9 9 9 9 9 2 0 2 2 0 0 0 0 3 1 k 3 3 1 0 0 1 7 9 9 9 9 9 1 9 0 2 2 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n
+n n n n n n n
+43 126 0 0.30821 0 0 0.153496 0.988149 0 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_cv_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+85 126 0 -0.798668 0 0 -0.388805 0.92132 0 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_end_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+57 147 0 -0.27752 0 0 -0.138315 0.990388 0 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_03.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/CliffBramble_St_03.arm
+version 36
+5
+"Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+"door"
+7 1
+1 1
+""
+0 1
+k 7 7 0 2 0 2 21 21 21 21 21 21 21 21 0 0 3 3 0 0 0 0 0 0
+0 0 0
+2 0 0 0 0
+0 0 0
+2 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+s s s s s n n
+s k 1 1 0 1 0 0 3 3 1 3 3 3 3 3 0 0 0 0 0 0 0 0 0 0 k 2 2 0 0 1 1 6 6 6 6 1 6 4 6 0 0 0 0 0 0 0 0 0 0 n s k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 0 2 2 9 9 9 9 4 9 1 9 0 0 0 3 0 0 0 0 4 1 n n s k 3 3 0 2 2 0 9 9 1 9 1 9 9 9 0 0 3 0 0 0 0 0 4 0 n
+n n s k 1 2 1 0 1 0 1 3 6 6 1 3 6 6 0 0 0 0 0 0 0 0 5 0 s n n
+n n s n s n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 3 0 3 3 0 0 0 0 4 1 k 3 3 1 2 0 2 4 9 4 9 9 9 4 9 0 0 3 3 0 0 0 0 0 0 n n k 3 3 2 0 0 2 7 9 9 9 9 9 4 9 0 3 3 3 0 0 0 0 4 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_Cc_01.arm
+version 36
+3
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+7 1
+1 1
+""
+0 1
+k 7 7 1 0 0 1 21 21 21 21 21 21 21 21 0 2 2 2 0 0 0 0 0 0
+1 0 0 0 0
+0 0 0
+0 0 0
+1 0 0 1 1
+-1
+26 61 -1.35403 ""
+-1
+56 19 -1.18423 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 1 0 1 0 7 9 9 9 7 9 9 9 0 2 2 0 0 0 0 0 3 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 3 n
+n k 3 3 0 1 0 1 9 9 4 9 9 9 1 9 0 0 2 2 0 0 0 0 3 1 k 3 3 1 0 0 1 1 9 9 9 9 9 4 9 0 2 2 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_Cc_02.arm
+version 36
+3
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+7 1
+1 1
+""
+0 1
+k 7 7 1 0 0 1 21 21 21 21 21 21 21 21 0 2 2 2 0 0 0 0 0 0
+1 0 0 0 0
+0 0 0
+0 0 0
+1 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 1 0 1 0 7 9 9 9 1 9 9 9 0 2 2 0 0 0 0 0 3 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 3 n
+n k 3 3 0 1 0 1 9 9 7 9 9 9 7 9 0 0 2 2 0 0 0 0 3 1 k 3 3 1 0 0 1 7 9 9 9 9 9 1 9 0 2 2 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_Cv_01.arm
+version 36
+3
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+7 1
+1 1
+""
+0 1
+k 7 7 0 0 1 1 21 21 21 21 21 21 21 21 0 0 0 2 0 0 0 0 0 0
+0 0 0
+0 0 0
+1 0 0 0 0
+1 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 0 1 1 9 9 9 9 4 9 1 9 0 0 0 2 0 0 0 0 3 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 1 1 0 0 4 9 7 9 9 9 9 9 2 0 2 2 0 0 0 0 3 1 k 3 3 0 0 1 1 9 9 9 9 7 9 1 9 0 0 0 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_Cv_02.arm
+version 36
+3
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+7 1
+1 1
+""
+0 1
+k 7 7 0 0 1 1 21 21 21 21 21 21 21 21 0 0 0 2 0 0 0 0 0 0
+0 0 0
+0 0 0
+1 0 0 0 0
+1 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 1 0 1 9 9 7 9 9 9 7 9 0 0 2 2 0 0 0 0 3 1 k 3 3 0 0 1 1 9 9 9 9 7 9 1 9 0 0 0 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 1 k 3 3 1 0 1 0 1 9 9 9 1 9 9 9 2 0 0 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_Cv_Ledge_01.arm
+version 36
+4
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+7 1
+1 1
+""
+0 1
+k 7 7 4 4 1 1 21 21 21 21 21 21 21 21 0 0 0 2 1 0 1 1 0 0
+4 0 0 1 1
+4 0 0 0 0
+1 1 0 0 0
+1 1 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 2 n n k 3 3 4 4 0 0 4 9 1 9 9 9 9 9 0 0 0 0 1 0 1 1 0 2 k 3 3 0 0 4 4 9 9 9 9 1 9 7 9 0 0 0 0 0 0 0 1 0 3 n
+n k 3 3 0 1 0 1 9 9 7 9 9 9 7 9 0 0 2 2 1 1 1 1 3 1 k 3 3 0 0 1 1 9 9 9 9 7 9 1 9 0 0 0 2 1 1 1 1 3 0 n n k 3 3 4 4 0 0 7 9 4 9 9 9 9 9 0 0 0 0 1 0 1 1 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 1 1 1 1 0 1 k 3 3 1 0 1 0 1 9 9 9 1 9 9 9 2 0 0 2 1 1 1 1 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_Cv_Ledge_02.arm
+version 36
+5
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+7 1
+1 1
+""
+0 1
+k 7 7 4 4 1 1 21 21 21 21 21 21 21 21 0 0 0 2 1 0 1 1 0 0
+4 0 0 1 1
+4 0 0 0 0
+1 1 0 0 0
+1 1 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 2 n n k 3 3 4 5 0 0 4 9 4 9 9 9 9 9 0 0 0 0 1 0 1 1 0 2 k 3 3 0 0 4 5 9 9 9 9 4 9 4 9 0 0 0 0 0 0 0 1 0 3 n
+n k 3 3 0 1 0 1 9 9 1 9 9 9 7 9 0 0 2 2 1 1 1 1 3 1 k 3 3 0 0 1 1 9 9 9 9 1 9 7 9 0 0 0 2 1 1 1 1 3 0 n n k 3 3 4 4 0 0 4 9 4 9 9 9 9 9 0 0 0 0 1 0 1 1 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 1 1 1 1 0 1 k 3 3 1 0 1 0 7 9 9 9 1 9 9 9 2 0 0 2 1 1 1 1 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_St_01.arm
+version 36
+3
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+7 1
+1 1
+""
+0 1
+k 7 7 0 1 0 1 21 21 21 21 21 21 21 21 0 0 2 2 0 0 0 0 0 0
+0 0 0
+1 0 0 0 0
+0 0 0
+1 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 1 0 1 9 9 4 9 9 9 1 9 0 0 2 2 0 0 0 0 3 1 k 3 3 0 1 0 1 9 9 4 9 9 9 4 9 0 0 2 2 0 0 0 0 3 0 n n k 3 3 0 1 0 1 9 9 4 9 9 9 4 9 0 0 2 2 0 0 0 0 3 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_St_02.arm
+version 36
+3
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+7 1
+1 1
+""
+0 1
+k 7 7 0 1 0 1 21 21 21 21 21 21 21 21 0 0 2 2 0 0 0 0 0 0
+0 0 0
+1 0 0 0 0
+0 0 0
+1 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 0 1 1 9 9 9 9 4 9 1 9 0 0 0 2 0 0 0 0 3 1 k 3 3 0 1 1 0 9 9 1 9 1 9 9 9 0 0 2 0 0 0 0 0 3 0 n n k 3 3 0 1 0 1 9 9 4 9 9 9 7 9 0 0 2 2 0 0 0 0 3 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 1 1 0 0 4 9 7 9 9 9 9 9 2 0 2 2 0 0 0 0 3 1 k 3 3 1 0 0 1 7 9 9 9 9 9 1 9 0 2 2 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_St_03.arm
+version 36
+3
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+7 1
+1 1
+""
+0 1
+k 7 7 0 1 0 1 21 21 21 21 21 21 21 21 0 0 2 2 0 0 0 0 0 0
+0 0 0
+1 0 0 0 0
+0 0 0
+1 0 0 1 1
+-1
+116 104 -1.35403 ""
+-1
+39 104 -1.18423 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 0 1 1 9 9 9 9 4 9 1 9 0 0 0 2 0 0 0 0 3 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 3 3 0 1 1 0 9 9 1 9 1 9 9 9 0 0 2 0 0 0 0 0 3 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 1 1 0 0 4 9 1 9 9 9 9 9 2 0 2 2 0 0 0 0 3 1 k 3 3 0 1 0 1 9 9 1 9 9 9 7 9 0 0 2 2 0 0 0 0 3 0 n n k 3 3 1 0 0 1 7 9 9 9 9 9 7 9 0 2 2 2 0 0 0 0 3 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Cliff/Cliff_St_Ledge_01.arm
+version 36
+5
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+"Metadata/Terrain/Woods/Cliff/woodscliff_height.et"
+7 1
+1 1
+""
+0 1
+k 7 7 4 1 5 1 21 21 21 21 21 21 21 21 0 0 2 2 0 1 1 0 0 0
+4 0 0 0 0
+1 1 1 0 0
+5 0 0 1 1
+1 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 4 0 4 0 1 9 9 9 4 9 9 9 0 0 0 0 0 1 1 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 3 n
+n k 3 3 0 1 0 1 9 9 4 9 9 9 4 9 0 0 2 2 0 0 0 0 3 1 k 3 3 4 1 5 1 4 9 7 9 4 9 4 9 0 0 2 2 0 1 1 0 0 0 n n k 3 3 0 1 0 1 9 9 7 9 9 9 1 9 0 0 2 2 1 1 1 1 3 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 1 k 3 3 5 0 5 0 4 9 9 9 4 9 9 9 2 2 2 2 0 1 1 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 1 1 1 1 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Crowbell_Full_1.arm
+version 36
+9
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"bramble"
+"Metadata/Terrain/Woods/Cliff/woodscliff_height.et"
+"arena"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+"CairnBrecon"
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+"GrassHole"
+7 1
+3 7
+"map_boss"
+1 0
+k 19 43 0 0 2 2 57 57 129 129 57 57 129 129 1 1 1 0 0 0 0 0 0 0
+0 0 0
+0 0 1
+0 0 1
+0 0 1
+0 0 1
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+2 0 0 1 1
+0 0 0
+0 0 0
+0 0 0
+2 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+296 251 2.87979 "mapboss"
+-1
+-1
+-1
+282 632 3.1416 "Metadata/MiscellaneousObjects/BossTargetMarkerSerialized"
+269 556 4.7124 "Metadata/MiscellaneousObjects/BossTargetMarkerSerialized2"
+282 644 3.05433 "Metadata/MiscellaneousObjects/TargetMarker2"
+329 327 6.19592 "Metadata/MiscellaneousObjects/TargetMarker1"
+-1
+320 509 3.14159 "telepad1"
+283 629 0 "telepad2"
+248 791 3.57793 "telepad3"
+254 661 2.3562 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 4 4 0 9 9 4 9 4 9 9 9 1 1 1 1 0 0 1 0 0 2 n n k 3 3 0 4 0 4 9 9 4 9 9 9 4 9 1 1 1 1 0 0 1 1 0 2 n n k 3 3 0 4 0 4 9 9 4 9 9 9 4 9 1 1 1 1 0 0 1 1 0 2 n n k 3 3 0 4 0 4 9 9 4 9 9 9 4 9 1 1 1 1 0 0 1 1 0 2 k 3 3 0 0 4 4 9 9 9 9 4 9 4 9 1 1 1 1 0 0 0 1 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 1 1 1 1 0 1 1 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 1 1 1 1 1 0 0 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 1 1 1 1 0 1 1 0 0 0 n n k 3 3 0 2 2 0 9 9 7 9 1 9 9 9 1 1 0 1 1 1 1 1 3 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 1 9 1 1 0 0 1 1 1 1 3 0 n n k 3 3 0 0 2 2 9 9 9 9 7 9 4 9 1 1 1 0 1 1 1 1 3 0 n n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 1 1 1 1 1 0 0 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 1 1 1 1 0 1 1 0 0 0 n n k 3 3 2 0 2 0 7 9 9 9 7 9 9 9 1 0 0 1 1 1 1 1 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 7 0 n n k 3 3 2 0 2 0 1 9 9 9 1 9 9 9 0 1 1 0 1 1 1 1 3 0 n n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 1 1 1 1 1 0 0 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 4 4 0 0 4 9 4 9 9 9 9 9 1 1 1 1 0 1 0 0 0 0 n n k 3 3 2 6 2 4 1 9 4 9 4 9 4 9 1 0 0 1 1 1 0 0 0 0 n n k 3 3 0 0 8 6 9 9 9 9 4 9 4 9 0 0 0 0 1 1 1 0 0 0 n n k 3 3 2 0 2 0 7 9 9 9 1 9 9 9 0 1 1 0 1 1 1 1 3 0 n n k 3 3 4 0 4 0 4 9 9 9 4 9 9 9 1 1 1 1 1 0 0 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 3 0 n n k 3 3 8 6 0 0 4 9 4 9 9 9 9 9 0 0 0 0 0 1 0 0 0 0 n n k 3 3 2 4 2 6 7 9 4 9 1 9 4 9 0 1 1 0 1 1 0 0 0 0 n n k 3 3 4 0 0 4 4 9 9 9 9 9 4 9 1 1 1 1 1 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 7 9 9 9 9 9 1 0 1 1 0 0 0 0 3 0 n n k 3 3 0 0 2 2 9 9 9 9 7 9 1 9 0 0 0 1 0 0 0 0 3 0 n n k 3 3 2 0 2 0 7 9 9 9 1 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 3 1 k 3 3 0 0 2 2 9 9 9 9 7 9 4 9 1 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 2 2 0 9 9 7 9 1 9 9 9 1 1 0 1 0 0 0 0 3 0 n n k 3 3 2 0 0 2 1 9 9 9 9 9 1 9 1 0 0 0 0 0 0 0 3 0 n n k 3 3 2 0 2 0 7 9 9 9 1 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 2 0 2 0 1 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 2 0 7 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 9 0 n n k 3 3 2 0 2 0 7 9 9 9 1 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 1 9 9 9 9 9 0 1 0 0 0 0 0 0 3 0 n n k 3 3 0 2 0 2 9 9 1 9 9 9 7 9 1 1 0 0 0 0 0 0 3 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 7 9 1 0 0 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 9 0 n n k 3 3 2 0 2 0 7 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 9 12 0 0 2 2 27 27 36 36 4 27 13 36 0 0 0 1 0 0 0 0 5 0 n n n n n n n n k 3 3 2 0 2 0 4 9 9 9 1 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n n n n n n n n n n k 3 3 2 0 2 0 7 9 9 9 7 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 0 2 2 0 9 9 4 9 1 9 9 9 0 0 1 0 0 0 0 0 3 0 n n n n n n n n n n n k 3 3 2 0 2 0 1 9 9 9 1 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 2 0 2 0 7 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 3 0 n n n n n n n n n n n k 3 3 2 0 2 0 7 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 1 9 9 9 9 9 1 0 1 1 0 0 0 0 3 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 7 9 0 1 1 1 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+305 610 0 2.03365 0 0 0.850442 0.526069 0 0 0 1 "Metadata/Terrain/Doodads/Woods/DryForestFallenTrees/Debris_rb0gufa_7.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+347 521 0 -2.81599 0 0 0.986777 -0.162084 1 0 0 1 "Metadata/Terrain/Doodads/Woods/DryForestFallenTrees/WoodBranch_rioqm_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+344 510 0 -2.76343 0 0 0.982177 -0.187958 0 0 0 1 "Metadata/Terrain/Doodads/Woods/DryForestFallenTrees/WoodBranch_rioqm_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+315 495 0 0 0 -0.658198 0 0.752845 0 0 1 -10.8696 1 "Metadata/Terrain/Woods/Features_Cairns/danglebell_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+263 557 1 2867.93 6064.77 -1.5708 0 -0 -0.707107 0.707107 0 0 1 0 1 "Metadata/Terrain/Woods/Features_Cairns/einharswayframe.ao" "Metadata/Terrain/Gallows/Act1/1_11/Objects/BellCrowBell" 0
+319 484 0 2.07644e-07 0 0 1.03822e-07 1 0 0 0 1 "Metadata/Effects/Environment/area_transition/generic_cylinder_noLight.ao" "Metadata/MiscellaneousObjects/AreaTransition_Animate" 1 transition="teleport1disabled-Arena"
+282 655 0 -3.14159 0 0 1 0 0 0 0 1 "Metadata/Effects/Environment/area_transition/generic_cylinder_noLight.ao" "Metadata/MiscellaneousObjects/AreaTransition_Animate" 1 transition="teleport2disabled-Arena"
+282 612 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/marker2.ao" "Metadata/Terrain/Gallows/Act1/1_11/Objects/MiddleArenaTrigger" 0
+256 647 0 0.0633396 0 0 0.0316645 0.999499 0 0 0 1 "Metadata/Terrain/Doodads/Tools/marker5.ao" "Metadata/Terrain/Gallows/Act1/1_11/Objects/EinharTeleport_MiddleArena" 0
+244 634 0 0.945362 0 0 0.455275 0.890351 0 0 1 60 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_01.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+343 493 0 -1.5708 0 0 -0.707107 0.707107 0 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+357 492 0 -1.6256 0 0 -0.726215 0.687468 1 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+303 498 0 -2.3562 0 0 0.92388 -0.382682 0 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+262 637 0 -1.44371 0 0 -0.660777 0.750582 1 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary12.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+244 630 0 2.09439 0 0 0.866025 0.500001 0 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+307 642 0 -1.5708 0 0 -0.707107 0.707107 1 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+333 641 0 -1.66434 0 0 -0.739394 0.673273 0 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary09.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+290 218 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/invisible_marker.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+212 837 0 -0.631649 0 -0 -0.3106 0.950541 0 0 0 1 "Metadata/Terrain/Doodads/Woods/DryForestFallenTrees/Debris_rb0gufa_4.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+211 861 0 0.435061 0 0 0.215819 0.976433 0 0 0 1 "Metadata/Terrain/Doodads/Woods/DryForestFallenTrees/Debris_rb0gufa_7.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+167 757 0 1.95886 0.1412 -0.11104 0.821994 0.540424 0 0 1 -28.438 1 "Metadata/Terrain/Doodads/Leagues/Bestiary/AnimalBed_v01_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+257 752 0 0.211816 0 0 0.10571 0.994397 0 0 0 1 "Metadata/Effects/Environment/area_transition/generic_cylinder_noLight.ao" "Metadata/MiscellaneousObjects/AreaTransition_Animate" 1 transition="teleport3disabled-Arena"
+231 836 0 0.000345266 0 0 0.000172633 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/marker2.ao" "Metadata/Terrain/Gallows/Act1/1_11/Objects/FinalArenaTrigger" 0
+176 766 0 1.51335 0.13909 -0.0402839 0.685511 0.713517 1 0 1 -18.438 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+195 770 0 2.2658 0.0804043 -0.0579849 0.902957 0.418141 1 0 1 20 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+351 638 0 1.26094 0 0 0.589525 0.80775 1 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+240 639 0 -1.21008 -0.000752492 -0.00029901 -0.568794 0.82248 0 0 1 15 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_Quad_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+242 632 0 0.610836 0 0 0.300692 0.953721 0 0 0 0.55 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_3_2_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+221 631 0 -1.07044 -0.000752492 -0.00029901 -0.510029 0.860157 0 0 1 5 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+332 641 0 -3.02506 0.00261812 -0.000913491 0.998299 -0.0582356 1 0 1 5 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_end_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+351 493 0 -2.24249 0.00208594 -0.00182698 0.900637 -0.434563 1 0 1 5 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_Quad_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+295 504 0 -2.24249 0.00208594 -0.00182698 0.900637 -0.434563 1 0 1 5 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_01.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+280 226 0 -0.334456 0.137163 0.146318 -0.143521 0.969113 0 0 1 -218.75 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_02.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+284 218 0 -0 0 0 0 1 0 0 1 -180.625 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_Quad_01.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+297 224 0 -0 0 0 0 1 0 0 1 -144.688 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_03.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+299 208 0 -0.693509 0 0 -0.339847 0.940481 0 0 1 -125 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+282 212 0 -0.530582 0 0 -0.26219 0.965016 0 0 1 -147.188 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_end_03.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+261 638 0 0.152479 0 0 0.0761658 0.997095 0 0 0 0.45 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_2_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+301 645 0 0.111318 0 0 0.0556301 0.998451 0 0 0 0.45 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_2_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+331 643 0 -0.0784747 0 0 -0.0392273 0.99923 0 0 0 0.45 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_4_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+346 490 0 0.00545917 0 0 0.00272958 0.999996 0 0 0 0.45 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_4_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+296 493 0 0.00545917 0 0 0.00272958 0.999996 0 0 0 0.45 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_3_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+248 651 1 2697.9 7082.54 2.57097 0 0 0.959574 0.281457 0 0 1 5 1 "Metadata/Terrain/Doodads/Checkpoints/unique/EzomyteCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame_Boss" 0
+346 618 0 -0.775721 0 0 -0.378209 0.92572 0 0 0 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/MiscellaneousObjects/Endgame/AnomalyObjectMarker" 0
+254 248 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+285 257 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+304 287 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+298 307 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+287 325 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+276 348 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+277 373 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+288 396 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+306 411 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+319 428 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+322 452 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+320 478 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+317 514 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+310 542 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+300 571 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+290 599 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+324 239 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+312 265 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+300 269 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+275 664 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+264 695 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+258 726 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+254 756 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+249 797 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+245 824 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+244 848 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+250 828 0 -2.19957 0 0 0.891109 -0.453789 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarkerMain" 0
+251 850 0 -1.91072 0 0 -0.816521 0.577316 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+220 816 0 -2.98107 0.0012037 -9.68201e-05 0.99678 -0.0801763 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+197 832 1 2152.13 9046.17 2.46148 0 0 0.942736 0.33354 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+206 850 0 -0.7339 0 0 -0.35877 0.933426 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+241 838 1 2622.47 9114.08 0.0449178 0 0 0.022457 0.999748 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Construct_01.ao" "Metadata/MiscellaneousObjects/BossLeaguePrecursorBeacon" 0
+342 711 1 3721.57 7734.02 2.13043 0 0 0.874894 0.484315 0 0 1 -15.938 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_02.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+342 689 1 3721.78 7492.35 0.833352 0 0 0.404723 0.914439 0 0 1 -40.938 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_02.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+310 704 1 3375.71 7656.19 -0.214887 0 0 -0.107237 0.994233 0 0 1 67.812 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_Quad_01.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+330 698 1 3588.18 7594.39 -2.17872 0.200145 0.119285 0.873198 -0.428063 1 0 1 -82.188 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_02.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+340 681 0 -2.44974 0 0 0.940761 -0.339069 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary09.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+321 698 0 -2.09486 0 0 0.866142 -0.499798 0 0 1 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+307 719 1 3340.86 7818.25 3.00948 0 0 0.997819 0.0660098 0 0 1 4.062 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_tri_01.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+330 736 1 3589.27 8004.23 -0.213771 0 0 -0.106682 0.994293 0 0 1 4.062 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_02.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+332 773 1 3612.73 8406.04 -1.66635 0 0 -0.740069 0.672531 0 0 1 -5.938 1.1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_end_03.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+337 807 1 3669.76 8780.2 -1.59655 0 0 -0.716153 0.697943 1 0 1 -5.938 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_end_03.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+309 799 1 3363.54 8694 -1.59655 0 0 -0.716153 0.697943 1 0 1 29.062 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_Quad_01.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+322 941 1 3507.26 10228.9 0.0669125 0 0 0.03345 0.99944 0 0 1 14.062 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_end_03.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+331 897 1 3601.11 9759.6 -3.08038 0 0 0.999532 -0.0306019 1 0 1 -15.938 1.15 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_02.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+354 881 1 3848.97 9579.62 -3.08038 0 0 0.999532 -0.0306019 1 0 1 -15.938 1.15 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_01.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+319 865 1 3473.01 9407.35 1.63174 0 0 0.728321 0.685236 1 0 1 -15.938 1.15 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_end_03.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+325 832 1 3542.23 9050.96 0.149946 0 0 0.0749029 0.997191 0 0 1 -15.938 1.15 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_cv_01.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+349 734 1 3798.18 7980.55 -1.37199 0 0 -0.633445 0.773788 0 0 1 4.062 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_01.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+332 828 0 -1.5708 0 0 -0.707107 0.707107 0 0 0 2.75 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_4_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+324 682 0 -3.11163 0 0 0.999888 -0.0149831 0 0 0 2.4 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_Tri_1_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+322 498 0 3.1322 0 0 0.999989 0.00469614 0 0 0 1 "Metadata/Terrain/Woods/Features_Cairns/einhartrapgate2.ao" "Metadata/Terrain/Gallows/Act1/1_11/Objects/EinharTrapGate2" 0
+281 635 0 0.133723 0 0 0.0668118 0.997766 0 0 0 1 "Metadata/Terrain/Woods/Features_Cairns/einhartrapgate1.ao" "Metadata/Terrain/Gallows/Act1/1_11/Objects/EinharTrapGate1" 0
+281 644 1 3060.04 7007.75 0.148022 0 0 0.0739434 0.997262 0 0 0 1 "Metadata/Effects/Environment/act1/tutorial/twilight_strand/force_wall/force_wall.ao" "Metadata/MiscellaneousObjects/BossForceFieldDoor" 0
+-1
+44 45 "next"
+45 62 "next"
+46 47 "next"
+47 48 "next"
+48 49 "next"
+49 50 "next"
+50 51 "next"
+51 52 "next"
+52 53 "next"
+53 54 "next"
+54 55 "next"
+55 56 "next"
+56 57 "next"
+57 58 "next"
+58 59 "next"
+60 61 "next"
+61 46 "next"
+62 46 "next"
+63 64 "next"
+64 65 "next"
+65 66 "next"
+66 67 "next"
+67 68 "next"
+68 69 "next"
+-1
+-1
+0
+"door1_open" 249 615 306 682 "" "" 0
+"door2_open" 295 448 343 522 "" "" 0
+"hide_teleports" 219 163 375 280 "Metadata/MiscellaneousObjects/SectorDisableInstantTeleports" "" 0
+"crowbell_zone" 179 810 263 871 "" "" 0
+"hide_teleports_off" 165 774 274 884 "Metadata/MiscellaneousObjects/SectorDisableInstantTeleports3" "" 0
+"hide_teleports" 219 280 375 408 "Metadata/MiscellaneousObjects/SectorDisableInstantTeleports" "" 0
+"hide_teleports" 219 408 375 493 "Metadata/MiscellaneousObjects/SectorDisableInstantTeleports" "" 0
+"hide_teleports" 218 493 375 640 "Metadata/MiscellaneousObjects/SectorDisableInstantTeleports2" "" 0
+"einhar_zone" 305 317 351 340 "" "" 0
+"no_critters" 154 769 281 893 "" "" 0
+"no_critters" 215 157 381 641 "" "" 0
+"no_movement_skills" 271 488 377 492 "" "" 0
+"no_movement_skills" 263 642 358 646 "" "" 0
+"no_movement_skills" 263 637 267 646 "" "" 0
+"no_movement_skills" 253 637 267 641 "" "" 0
+"no_movement_skills" 253 633 257 641 "" "" 0
+"no_movement_skills" 218 633 257 637 "" "" 0
+"no_movement_skills" 218 598 222 637 "" "" 0
+"boss_sector" 234 161 360 275 "" "" 0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Crowbell_Full_3.arm
+version 36
+10
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"bramble"
+"Metadata/Terrain/wildcard.et"
+"arena"
+"Metadata/Terrain/Woods/Cliff/woodscliff_height.et"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+"CairnBrecon"
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+"GrassHole"
+7 1
+3 7
+"crowbell_v3"
+1 0
+k 19 43 0 0 2 2 57 57 129 129 57 57 129 129 1 1 1 0 0 0 0 0 0 0
+0 0 0
+0 0 1
+0 0 1
+0 0 1
+0 0 1
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+2 0 0 1 1
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+2 0 0 0 1
+0 0 0
+0 0 0
+296 182 2.87979 "mapboss"
+-1
+-1
+-1
+282 563 3.1416 "Metadata/MiscellaneousObjects/BossTargetMarkerSerialized"
+282 575 3.05433 "Metadata/MiscellaneousObjects/TargetMarker2"
+329 258 6.19592 "Metadata/MiscellaneousObjects/TargetMarker1"
+268 490 4.7124 "Metadata/MiscellaneousObjects/BossTargetMarkerSerialized2"
+-1
+179 791 3.57792 "telepad3"
+320 440 3.14159 "telepad1"
+283 560 0 "telepad2"
+254 592 2.3562 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 6 6 0 9 9 4 9 4 9 9 9 1 1 1 1 0 0 1 0 0 2 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 1 1 1 1 0 0 1 1 0 2 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 1 1 1 1 0 0 1 1 0 2 n n k 3 3 0 6 0 6 9 9 4 9 9 9 4 9 1 1 1 1 0 0 1 1 0 2 k 3 3 0 0 6 6 9 9 9 9 4 9 4 9 1 1 1 1 0 0 0 1 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 1 1 1 1 0 1 1 0 0 0 n n k 3 3 0 2 2 0 9 9 7 9 1 9 9 9 1 1 0 1 1 1 1 1 3 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 1 9 1 1 0 0 1 1 1 1 3 0 n n k 3 3 0 0 2 2 9 9 9 9 7 9 4 9 1 1 1 0 1 1 1 1 3 0 n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 1 1 1 1 1 0 0 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 1 1 1 1 0 1 1 0 0 0 n n k 3 3 2 0 2 0 7 9 9 9 7 9 9 9 1 0 0 1 1 1 1 1 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 8 0 n n k 3 3 2 0 2 0 1 9 9 9 1 9 9 9 0 1 1 0 1 1 1 1 3 0 n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 1 1 1 1 1 0 0 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 6 6 0 0 4 9 4 9 9 9 9 9 1 1 1 1 0 1 0 0 0 0 n n k 3 3 2 7 2 6 1 9 4 9 4 9 4 9 1 0 0 1 1 1 0 0 0 0 n n k 3 3 0 0 9 7 9 9 9 9 4 9 4 9 0 0 0 0 1 1 1 0 0 0 n n k 3 3 2 0 2 0 7 9 9 9 1 9 9 9 0 1 1 0 1 1 1 1 3 0 n n k 3 3 6 0 6 0 4 9 9 9 4 9 9 9 1 1 1 1 1 0 0 1 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 3 0 n n k 3 3 9 7 0 0 4 9 4 9 9 9 9 9 0 0 0 0 0 1 0 0 0 0 n n k 3 3 2 6 2 7 7 9 4 9 1 9 4 9 0 1 1 0 1 1 0 0 0 0 n n k 3 3 6 0 0 6 4 9 9 9 9 9 4 9 1 1 1 1 1 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 3 1 k 3 3 0 0 2 2 9 9 9 9 7 9 4 9 1 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 7 9 9 9 9 9 1 0 1 1 0 0 0 0 3 0 n n k 3 3 0 0 2 2 9 9 9 9 7 9 1 9 0 0 0 1 0 0 0 0 3 0 n n k 3 3 2 0 2 0 7 9 9 9 1 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 2 2 0 0 1 9 4 9 9 9 9 9 0 1 0 0 0 0 0 0 3 0 n n k 3 3 0 0 2 2 9 9 9 9 7 9 4 9 1 1 1 0 0 0 0 0 3 0 n n k 3 3 0 2 2 0 9 9 7 9 1 9 9 9 1 1 0 1 0 0 0 0 3 0 n n k 3 3 2 0 0 2 1 9 9 9 9 9 1 9 1 0 0 0 0 0 0 0 3 0 n n k 3 3 2 0 2 0 7 9 9 9 1 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 3 3 2 0 2 0 1 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 2 0 2 0 7 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 10 0 n n k 3 3 2 0 2 0 7 9 9 9 1 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 2 0 2 0 4 9 9 9 1 9 9 9 1 0 0 1 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 10 0 n n k 3 3 2 0 2 0 7 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 0 1 0 0 0 0 0 0 3 0 n n k 3 3 2 0 0 2 7 9 9 9 9 9 4 9 1 0 0 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 3 3 2 0 2 0 4 9 9 9 1 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 9 12 4 0 0 0 19 27 36 36 27 27 36 36 0 0 0 0 0 0 0 0 5 0 n n n n n n n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 10 0 n n k 3 3 2 0 2 0 7 9 9 9 1 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 n n n n n n n n n k 3 3 0 2 2 0 9 9 4 9 1 9 9 9 0 0 1 0 0 0 0 0 3 0 n n k 3 3 2 0 0 2 7 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 n n n n n n n n n k 3 3 2 0 2 0 7 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 n n n n n n n n n k 3 3 2 2 0 0 4 9 7 9 9 9 9 9 0 1 0 0 0 0 0 0 3 0 n n k 3 3 0 0 2 2 9 9 9 9 7 9 1 9 1 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 3 3 2 0 2 0 1 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+143 837 0 -0.631649 0 -0 -0.3106 0.950541 0 0 0 1 "Metadata/Terrain/Doodads/Woods/DryForestFallenTrees/Debris_rb0gufa_4.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+142 861 0 0.435061 0 0 0.215819 0.976433 0 0 0 1 "Metadata/Terrain/Doodads/Woods/DryForestFallenTrees/Debris_rb0gufa_7.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+98 757 0 1.95886 0.141201 -0.111039 0.821995 0.540423 0 0 1 -28.438 1 "Metadata/Terrain/Doodads/Leagues/Bestiary/AnimalBed_v01_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+187 752 0 0.211816 0 0 0.10571 0.994397 0 0 0 1 "Metadata/Effects/Environment/area_transition/generic_cylinder_noLight.ao" "Metadata/MiscellaneousObjects/AreaTransition_Animate" 1 transition="teleport3disabled-Arena"
+162 836 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/marker2.ao" "Metadata/Terrain/Gallows/Act1/1_11/Objects/FinalArenaTrigger" 0
+107 766 0 1.51337 0.139089 -0.0402851 0.685517 0.713511 1 0 1 -18.438 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary10.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+126 770 0 2.2658 0.0804046 -0.0579848 0.902956 0.418143 1 0 1 20 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+305 541 0 2.03364 0 0 0.85044 0.526072 0 0 0 1 "Metadata/Terrain/Doodads/Woods/DryForestFallenTrees/Debris_rb0gufa_7.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+347 452 0 -2.816 0 0 0.986778 -0.162079 1 0 0 1 "Metadata/Terrain/Doodads/Woods/DryForestFallenTrees/WoodBranch_rioqm_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+344 441 0 -2.76343 0 0 0.982177 -0.187958 0 0 0 1 "Metadata/Terrain/Doodads/Woods/DryForestFallenTrees/WoodBranch_rioqm_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+315 426 0 0 0 -0.6582 0 0.752843 0 0 1 -10.87 1 "Metadata/Terrain/Woods/Features_Cairns/danglebell_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+319 415 0 2.0764e-07 0 0 1.0382e-07 1 0 0 0 1 "Metadata/Effects/Environment/area_transition/generic_cylinder_noLight.ao" "Metadata/MiscellaneousObjects/AreaTransition_Animate" 1 transition="teleport1disabled-Arena"
+282 586 0 -3.14159 0 0 1 0 0 0 0 1 "Metadata/Effects/Environment/area_transition/generic_cylinder_noLight.ao" "Metadata/MiscellaneousObjects/AreaTransition_Animate" 1 transition="teleport2disabled-Arena"
+282 543 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/marker2.ao" "Metadata/Terrain/Gallows/Act1/1_11/Objects/MiddleArenaTrigger" 0
+256 578 0 0.0633406 0 0 0.031665 0.999499 0 0 0 1 "Metadata/Terrain/Doodads/Tools/marker5.ao" "Metadata/Terrain/Gallows/Act1/1_11/Objects/EinharTeleport_MiddleArena" 0
+244 565 0 0.945373 0 0 0.45528 0.890348 0 0 1 60 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_01.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+343 424 0 -1.57081 0 0 -0.70711 0.707104 0 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+357 423 0 -1.62561 0 0 -0.72622 0.687462 1 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+303 429 0 -2.3562 0 0 0.923881 -0.382681 0 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary04.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+262 568 0 -1.44372 0 0 -0.66078 0.75058 1 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary12.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+244 561 0 2.09438 0 0 0.866022 0.500006 0 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary06.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+307 573 0 -1.57081 0 0 -0.70711 0.707104 1 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+333 572 0 -1.66433 0 0 -0.73939 0.673277 0 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary09.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+290 149 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/invisible_marker.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+351 569 0 1.26093 0 0 0.589519 0.807755 1 0 0 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bestiary08.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+233 576 0 -1.21007 -0.000752488 -0.00029901 -0.56879 0.822482 0 0 1 15 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_Quad_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+242 563 0 0.610832 0 0 0.30069 0.953722 0 0 0 0.55 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_3_2_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+221 562 0 -1.07044 -0.000752493 -0.00029901 -0.510031 0.860156 0 0 1 5 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+332 572 0 -3.02506 0.0026181 -0.000913489 0.998299 -0.0582358 1 0 1 5 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_end_02.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+351 424 0 -2.2425 0.0020859 -0.001827 0.900639 -0.434559 1 0 1 5 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_Quad_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+295 435 0 -2.2425 0.0020859 -0.001827 0.900639 -0.434559 1 0 1 5 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_01.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+280 157 0 -0.334454 0.13716 0.14632 -0.14352 0.969113 0 0 1 -218.75 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_02.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+284 149 0 -0 0 0 0 1 0 0 1 -180.62 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_Quad_01.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+297 155 0 -0 0 0 0 1 0 0 1 -144.69 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_03.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+299 139 0 -0.693515 0 0 -0.33985 0.94048 0 0 1 -125 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_st_01.ao" "Metadata/MiscellaneousObjects/Doodad" 0
+282 143 0 -0.530584 0 0 -0.262191 0.965016 0 0 1 -147.19 1 "Metadata/Terrain/Doodads/Woods/HuntingGrounds/Bramble/Bramble_end_03.ao" "Metadata/MiscellaneousObjects/DoodadNoBlocking" 0
+261 569 0 0.15248 0 0 0.0761664 0.997095 0 0 0 0.45 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_2_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+301 576 0 0.111317 0 0 0.0556299 0.998451 0 0 0 0.45 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_2_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+331 574 0 -0.0784741 0 0 -0.039227 0.99923 0 0 0 0.45 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_4_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+345 421 0 0.00545923 0 0 0.00272961 0.999996 0 0 0 0.45 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_4_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+296 424 0 0.00545923 0 0 0.00272961 0.999996 0 0 0 0.45 "Metadata/Terrain/Doodads/Tools/Blocker_Walk_3_1_01.ao" "Metadata/MiscellaneousObjects/DoodadInvisible" 0
+248 582 1 2697.94 6332.5 2.57096 0 0 0.959572 0.281462 0 0 1 5 1 "Metadata/Terrain/Doodads/Checkpoints/unique/EzomyteCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame_Boss" 0
+262 491 1 2857.07 5347.39 -1.57081 0 -0 -0.70711 0.707104 0 0 1 0 1 "Metadata/Terrain/Woods/Features_Cairns/einharswayframe.ao" "Metadata/Terrain/Gallows/Act1/1_11/Objects/BellCrowBell" 0
+343 548 0 -0.926125 0 0 -0.44669 0.894689 0 0 0 1 "Metadata/Terrain/Doodads/Tools/marker1.ao" "Metadata/MiscellaneousObjects/Endgame/AnomalyObjectMarker" 0
+253 179 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+282 189 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+303 218 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+297 238 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+286 256 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+275 279 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+276 304 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+287 327 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+305 342 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+318 359 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+321 383 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+319 409 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+316 445 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+309 473 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+299 502 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+289 530 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+323 170 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+311 196 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+299 200 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath1" 0
+278 598 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+267 629 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+252 658 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+230 674 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+208 685 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+193 707 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+188 734 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+186 758 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+183 788 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+168 808 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+149 819 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+130 836 0 -0 0 0 0 1 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Flag_01.ao" "Metadata/MiscellaneousObjects/PathMarkers/CrowbellPath2" 0
+180 817 0 -2.19957 0 0 0.891109 -0.453789 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarkerMain" 0
+183 840 0 -1.91071 0 0 -0.81652 0.577317 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+144 820 0 -2.98107 0.0012037 -9.682e-05 0.99678 -0.080176 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+125 838 1 1367.17 9109.14 2.46149 0 0 0.942737 0.333536 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+165 858 0 -0.733902 0 0 -0.358771 0.933426 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/BossLeagueContentMarker" 0
+281 566 0 0.133724 0 0 0.0668123 0.997766 0 0 0 1 "Metadata/Terrain/Woods/Features_Cairns/einhartrapgate1.ao" "Metadata/Terrain/Gallows/Act1/1_11/Objects/EinharTrapGate1" 0
+322 429 0 3.1322 0 0 0.999989 0.00469609 0 0 0 1 "Metadata/Terrain/Woods/Features_Cairns/einhartrapgate2.ao" "Metadata/Terrain/Gallows/Act1/1_11/Objects/EinharTrapGate2" 0
+281 575 1 3060 6257.72 0.148021 0 0 0.0739428 0.997262 0 0 0 1 "Metadata/Effects/Environment/act1/tutorial/twilight_strand/force_wall/force_wall.ao" "Metadata/MiscellaneousObjects/BossForceFieldDoor" 0
+-1
+44 45 "next"
+45 62 "next"
+46 47 "next"
+47 48 "next"
+48 49 "next"
+49 50 "next"
+50 51 "next"
+51 52 "next"
+52 53 "next"
+53 54 "next"
+54 55 "next"
+55 56 "next"
+56 57 "next"
+57 58 "next"
+58 59 "next"
+60 61 "next"
+61 46 "next"
+62 46 "next"
+63 64 "next"
+64 65 "next"
+65 66 "next"
+66 67 "next"
+67 68 "next"
+68 69 "next"
+69 70 "next"
+70 71 "next"
+71 72 "next"
+72 73 "next"
+73 74 "next"
+-1
+-1
+0
+"crowbell_zone" 108 810 192 871 "" "" 0
+"hide_teleports_off" 94 777 217 883 "Metadata/MiscellaneousObjects/SectorDisableInstantTeleports3" "" 0
+"no_critters" 87 774 225 888 "" "" 0
+"door1_open" 249 546 306 613 "" "" 0
+"door2_open" 295 379 343 453 "" "" 0
+"hide_teleports" 219 94 375 211 "Metadata/MiscellaneousObjects/SectorDisableInstantTeleports" "" 0
+"hide_teleports" 219 211 375 339 "Metadata/MiscellaneousObjects/SectorDisableInstantTeleports" "" 0
+"hide_teleports" 219 339 375 424 "Metadata/MiscellaneousObjects/SectorDisableInstantTeleports" "" 0
+"hide_teleports" 218 424 375 571 "Metadata/MiscellaneousObjects/SectorDisableInstantTeleports2" "" 0
+"einhar_zone" 305 248 351 271 "" "" 0
+"no_critters" 215 88 381 572 "" "" 0
+"no_movement_skills" 271 419 377 423 "" "" 0
+"no_movement_skills" 263 573 358 577 "" "" 0
+"no_movement_skills" 263 568 267 577 "" "" 0
+"no_movement_skills" 253 568 267 572 "" "" 0
+"no_movement_skills" 253 564 257 572 "" "" 0
+"no_movement_skills" 218 564 257 568 "" "" 0
+"no_movement_skills" 218 529 222 568 "" "" 0
+"boss_sector" 233 92 359 206 "" "" 0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Entrance_Graveyard_1.arm
+version 36
+4
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"bramble"
+"GrassHole"
+7 1
+2 2
+"entrance"
+1 0
+k 13 13 2 2 0 0 39 39 39 39 39 39 39 39 1 0 1 1 0 0 0 0 0 0
+2 0 0 1 1
+0 0 0
+2 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+102 127 0 "killzone=8"
+-1
+-1
+-1
+-1
+85 147 0.680397 "default"
+74 105 3.40339 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 3 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 2 2 0 9 9 1 9 7 9 9 9 1 1 0 1 0 0 0 0 3 1 k 3 3 2 0 0 2 4 9 9 9 9 9 7 9 1 0 0 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 4 0 n n k 3 3 0 2 2 0 9 9 4 9 4 9 9 9 0 0 1 0 0 0 0 0 3 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 1 1 0 0 0 0 3 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 0 2 0 1 9 9 9 4 9 9 9 1 0 0 1 0 0 0 0 3 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 4 0 n n k 3 3 0 2 2 0 9 9 4 9 7 9 9 9 0 0 1 0 0 0 0 0 3 0 n n k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 2 2 0 0 4 9 4 9 9 9 9 9 1 0 1 1 0 0 0 0 3 1 k 3 3 0 2 0 2 9 9 1 9 9 9 4 9 0 0 1 1 0 0 0 0 3 0 n n k 3 3 2 0 0 2 1 9 9 9 9 9 7 9 0 1 1 1 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+74 160 1 811.675 1747.83 0.529962 0 0 0.261891 0.965097 1 0 0 1 "Metadata/Effects/Spells/portal/portal2.ao" "Metadata/MiscellaneousObjects/MapReturnPortal" 0
+76 89 1 835.11 976.129 -2.618 0 0 0.965926 -0.258818 0 0 0 1 "Metadata/Terrain/Doodads/Checkpoints/EzomyteCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+130 106 1 1415.28 1158.36 -2.3562 0 0 0.92388 -0.382683 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+113 88 1 1235.04 958.789 -2.3562 0 0 0.92388 -0.382683 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+146 84 1 1595.17 921.346 -2.3562 0 0 0.92388 -0.382683 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Entrance_Graveyard_2.arm
+version 36
+5
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"bramble"
+"GrassHole"
+"Metadata/Terrain/Beach/nograss.gt"
+7 1
+2 2
+"entrance"
+1 0
+k 13 13 0 1 0 1 39 39 39 39 39 39 39 39 0 0 2 2 0 0 0 0 0 0
+0 0 0
+0 0 0
+1 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+1 0 0 1 0
+126 127 0 "killzone=8"
+-1
+-1
+-1
+-1
+119 155 0 "default"
+115 109 1.30899 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 1 0 1 9 9 4 9 9 9 4 9 0 0 2 2 0 0 0 0 3 1 k 3 3 0 0 1 1 9 9 9 9 4 9 4 9 0 0 0 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 4 0 n n k 3 3 0 1 1 0 9 9 4 9 4 9 9 9 0 0 2 0 0 0 0 0 3 0 n n k 3 3 0 1 0 1 9 9 4 9 9 9 4 9 0 0 2 2 0 0 0 0 3 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 1 k 3 3 1 0 1 0 4 9 9 9 7 9 9 9 2 0 0 2 0 0 0 0 3 0 n n k 3 3 0 1 1 0 9 9 7 9 1 9 9 9 0 0 2 0 0 0 0 0 3 0 n n k 3 3 1 0 0 1 4 9 9 9 9 9 1 9 0 2 2 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 1 k 3 3 1 1 0 0 1 9 7 9 9 9 9 9 2 0 2 2 0 0 0 0 3 0 n n k 3 3 1 0 0 1 7 9 9 9 9 9 1 9 0 2 2 2 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 2 2 2 2 0 0 0 0 0 0 n
+n n n n n n n n n n n n n
+121 172 0 -0 0 0 0 1 1 0 0 1 "Metadata/Effects/Spells/portal/portal2.ao" "Metadata/MiscellaneousObjects/MapReturnPortal" 0
+100 115 1 1090.06 1256.16 1.57079 0 0 0.707105 0.707109 0 0 1 5 1 "Metadata/Terrain/Doodads/Checkpoints/EzomyteCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+151 89 1 1649.35 977.074 -2.8798 0 0 0.991445 -0.130524 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+122 89 1 1331.86 974.56 -2.8798 0 0 0.991445 -0.130524 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+147 118 1 1598.78 1283.75 -2.8798 0 0 0.991445 -0.130524 0 0 0 1 "Metadata/Terrain/Doodads/Tools/Marker_Pin_Condition_01.ao" "Metadata/MiscellaneousObjects/EntranceLeagueContentMarker" 0
+-1
+-1
+-1
+0
+-1
+0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 5 0 0 0 0 0 0 0 0 0 0 5 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/bramble_trees_01.arm
+version 36
+1
+"Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et"
+1 0
+5 5
+""
+0 1
+k 5 5 0 0 0 0 15 15 15 15 15 15 15 15 0 0 0 0 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+s s s s s
+s k 1 1 0 1 0 0 3 3 1 3 3 3 3 3 0 0 0 0 0 0 0 0 0 0 k 2 2 0 0 1 1 6 6 6 6 1 6 4 6 0 0 0 0 0 0 0 0 0 0 n s
+s s n n s
+s s s k 1 1 1 0 0 0 1 3 3 3 3 3 3 3 0 0 0 0 0 0 0 0 0 0 s
+s s s s s
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/Fill_01.arm
+version 35
+0
+7 1
+1 1
+""
+0 1
+k 7 7 0 0 0 0 21 21 21 21 21 21 21 21 0 0 0 0 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/Fill_OuterLedge_Cc_01.arm
+version 35
+2
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"Metadata/Terrain/Woods/Cliff/woodscliff_height.et"
+7 1
+1 1
+""
+0 1
+k 7 7 2 0 0 2 21 21 21 21 21 21 21 21 1 1 1 1 0 1 1 1 0 0
+2 0 0 0 0
+0 1 0
+0 1 0
+2 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 1 1 1 0 1 1 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 3 n
+n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 0 1 1 0 1 k 3 3 2 0 0 2 4 9 9 9 9 9 4 9 1 1 1 1 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/Fill_OuterLedge_Cv_01.arm
+version 35
+2
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"Metadata/Terrain/Woods/Cliff/woodscliff_height.et"
+7 1
+1 1
+""
+0 1
+k 7 7 0 0 2 2 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 1 0 0
+0 0 0
+0 0 0
+2 0 0 0 0
+2 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 0 1 1 0 1 k 3 3 0 0 2 2 9 9 9 9 4 9 4 9 1 1 1 1 0 0 0 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 1 1 1 1 1 0 0 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/Fill_OuterLedge_End_01.arm
+version 36
+2
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"Metadata/Terrain/Woods/Cliff/woodscliff_height.et"
+7 1
+1 1
+"end"
+1 1
+k 7 7 0 2 0 2 21 21 21 21 21 21 7 21 1 1 1 1 0 0 1 1 0 0
+0 0 0
+2 0 0 0 0
+0 1 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 0 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 0 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 0 1 1 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/Fill_OuterLedge_St_01.arm
+version 35
+2
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"Metadata/Terrain/Woods/Cliff/woodscliff_height.et"
+7 1
+1 1
+""
+0 1
+k 7 7 0 2 0 2 21 21 21 21 21 21 21 21 1 1 1 1 0 0 1 1 0 0
+0 0 0
+2 0 0 0 0
+0 1 0
+2 0 0 1 1
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 0 1 1 0 1 k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 0 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 1 1 0 0 1 1 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 1 1 1 1 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/Fill_Outer_01.arm
+version 35
+1
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+7 1
+1 1
+""
+0 1
+k 7 7 0 0 0 0 21 21 21 21 21 21 21 21 1 1 1 1 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Fill/stones_4.arm
+version 36
+1
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+6 0
+1 1
+""
+0 1
+k 6 6 0 0 0 0 18 18 18 18 18 18 18 18 0 0 0 0 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 3 3 0 1 1 0 9 9 7 9 4 9 9 9 0 0 0 0 0 0 1 0 0 0 n n k 3 3 0 0 1 1 9 9 9 9 1 9 1 9 0 0 0 0 0 0 0 1 0 0 n n
+n n n n n n
+n n n n n n
+k 3 3 1 1 0 0 4 9 4 9 9 9 9 9 0 0 0 0 0 1 0 0 0 0 n n k 3 3 1 0 0 1 7 9 9 9 9 9 4 9 0 0 0 0 1 0 0 0 0 0 n n
+n n n n n n
+n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/ForcedRare_1.arm
+version 36
+4
+"Metadata/Terrain/Woods/Cliff/woods_cliff.gt"
+"Metadata/Terrain/Woods/Cliff/woods_cliff.et"
+"bramble"
+"forcedblank"
+7 1
+3 7
+"no_boss"
+1 1
+k 19 43 0 0 2 2 57 57 129 129 57 57 129 129 1 1 1 0 0 0 0 0 0 0
+0 0 0
+0 0 1
+0 0 1
+0 0 1
+0 0 1
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+2 0 0 1 1
+0 0 0
+0 0 0
+0 0 0
+2 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+94 704 4.71239 "rare"
+-1
+-1
+-1
+-1
+93 657 3.927 "checkpoint"
+-1
+-1
+""
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 1 1 0 0 0 0 0 0 3 1 k 3 3 0 0 2 2 9 9 9 9 7 9 4 9 1 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 2 0 2 0 1 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 2 2 0 0 4 9 1 9 9 9 9 9 0 1 0 0 0 0 0 0 3 0 n n k 3 3 0 0 2 2 9 9 9 9 7 9 7 9 1 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 f 4 f 4 f 4 k 3 3 2 0 2 0 1 9 9 9 7 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n f 4 f 4 f 4 n n n n n n n n n n n n n n
+n n f 4 f 4 f 4 n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 3 3 2 0 2 0 1 9 9 9 7 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 0 2 2 0 9 9 4 9 1 9 9 9 0 0 1 0 0 0 0 0 3 0 n n k 3 3 2 0 0 2 1 9 9 9 9 9 4 9 0 1 1 1 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 2 0 2 0 7 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+n n n n n n n n n n n n n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 1 1 0 0 0 0 0 3 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 1 1 1 1 0 0 0 0 0 0 n
+n n n n n n n n n n n n n n n n n n n
+107 648 1 1172.21 7045.19 -2.14143 0 0 0.877544 -0.479496 0 0 1 5 1 "Metadata/Terrain/Doodads/Checkpoints/EzomyteCheckpoint.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/door_Ledge_Cc_01.arm
+version 36
+2
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+7 1
+1 1
+"door_cc"
+1 1
+k 7 7 2 0 0 2 21 21 21 21 21 21 21 21 0 0 0 0 0 1 1 1 0 0
+2 0 0 0 0
+0 1 0
+0 1 0
+2 0 0 1 0
+-1
+-1
+-1
+-1
+95 94 4.71239 "checkpoint"
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 0 0 0 0 1 1 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 3 n
+n k 3 3 0 1 0 2 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 1 k 3 3 2 0 0 1 4 9 9 9 9 9 4 9 0 0 0 0 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+97 72 1 1057.98 791.135 3.14159 0 0 1 2.33203e-06 0 0 1 -117.188 1 "Metadata/Terrain/Doodads/Checkpoints/EzomyteCheckpointBaseless.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/door_Ledge_Cv_01.arm
+version 36
+2
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+7 1
+1 1
+"door_cv"
+1 1
+k 7 7 0 0 2 2 21 21 21 21 21 21 21 21 0 0 0 0 0 0 0 1 0 0
+0 0 0
+0 0 0
+2 0 0 0 0
+2 0 0 1 0
+-1
+-1
+-1
+-1
+48 101 4.76837e-07 "checkpoint"
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 1 0 2 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 1 k 3 3 0 0 2 1 9 9 9 9 4 9 4 9 0 0 0 0 0 0 0 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 1 k 3 3 2 0 2 0 4 9 9 9 1 9 9 9 0 0 0 0 1 0 0 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+70 103 1 763.859 1125.64 -1.5708 0 0 -0.707108 0.707106 0 0 1 -117.19 1 "Metadata/Terrain/Doodads/Checkpoints/EzomyteCheckpointBaseless.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/door_Ledge_St_01.arm
+version 36
+2
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+7 1
+1 1
+"door_st"
+1 1
+k 7 7 0 2 0 2 21 21 21 21 21 21 21 21 0 0 0 0 0 0 1 1 0 0
+0 0 0
+2 0 0 0 0
+0 1 0
+2 0 0 1 0
+-1
+-1
+-1
+-1
+83 89 4.76837e-07 "checkpoint"
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 1 0 2 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 1 k 3 3 0 2 0 1 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 0 n n k 3 3 0 2 0 2 9 9 1 9 9 9 4 9 0 0 0 0 0 0 1 1 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+106 91 1 1153.29 992.207 -1.5708 0 0 -0.707108 0.707106 0 0 1 -92.19 1 "Metadata/Terrain/Doodads/Checkpoints/EzomyteCheckpointBaseless.ao" "Metadata/MiscellaneousObjects/Checkpoints/Checkpoint_Endgame" 0
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_Cc_01.arm
+version 36
+2
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+7 1
+1 1
+""
+0 1
+k 7 7 2 0 0 2 21 21 21 21 21 21 21 21 0 0 0 0 0 1 1 1 0 0
+2 0 0 0 0
+0 1 0
+0 1 0
+2 0 0 1 0
+-1
+92 53 -1.35403 ""
+-1
+58 12 -1.18423 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 0 0 0 0 1 1 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 3 n
+n k 3 3 0 1 0 2 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 1 k 3 3 2 0 0 1 4 9 9 9 9 9 4 9 0 0 0 0 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_Cc_02.arm
+version 36
+2
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+7 1
+1 1
+""
+0 1
+k 7 7 2 0 0 2 21 21 21 21 21 21 21 21 0 0 0 0 0 1 1 1 0 0
+2 0 0 0 0
+0 1 0
+0 1 0
+2 0 0 1 0
+-1
+109 47 -1.35403 ""
+-1
+42 62 -1.18423 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 2 0 1 0 4 9 9 9 4 9 9 9 0 0 0 0 0 1 1 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 3 n
+n k 3 3 0 1 0 2 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 1 k 3 3 1 0 0 1 4 9 9 9 9 9 4 9 0 0 0 0 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_Cc_03.arm
+version 36
+2
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+7 1
+1 1
+""
+0 1
+k 7 7 2 0 0 2 21 21 21 21 21 21 21 21 0 0 0 0 0 1 1 1 0 0
+2 0 0 0 0
+0 1 0
+0 1 0
+2 0 0 1 0
+-1
+53 93 -1.35403 ""
+-1
+57 27 -1.18423 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 2 0 1 0 4 9 9 9 4 9 9 9 0 0 0 0 0 1 1 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 3 n
+n k 3 3 0 1 0 2 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 1 k 3 3 1 0 0 1 4 9 9 9 9 9 4 9 0 0 0 0 0 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_Cv_01.arm
+version 36
+2
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+7 1
+1 1
+""
+0 1
+k 7 7 0 0 2 2 21 21 21 21 21 21 21 21 0 0 0 0 0 0 0 1 0 0
+0 0 0
+0 0 0
+2 0 0 0 0
+2 0 0 1 0
+-1
+98 105 -1.35403 ""
+-1
+26 112 -1.18423 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 1 0 2 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 1 k 3 3 0 0 2 1 9 9 9 9 4 9 4 9 0 0 0 0 0 0 0 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 0 0 0 1 0 0 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_Cv_02.arm
+version 36
+2
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+7 1
+1 1
+""
+0 1
+k 7 7 0 0 2 2 21 21 21 21 21 21 21 21 0 0 0 0 0 0 0 1 0 0
+0 0 0
+0 0 0
+2 0 0 0 0
+2 0 0 1 0
+-1
+96 118 -1.35403 ""
+-1
+63 118 -1.18423 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 1 0 2 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 1 k 3 3 0 0 2 1 9 9 9 9 4 9 4 9 0 0 0 0 0 0 0 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 1 k 3 3 2 0 2 0 4 9 9 9 1 9 9 9 0 0 0 0 1 0 0 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_Cv_03.arm
+version 36
+2
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+7 1
+1 1
+""
+0 1
+k 7 7 0 0 1 1 21 21 21 21 21 21 21 21 0 0 0 0 0 0 0 1 0 0
+0 0 0
+0 0 0
+1 0 0 0 0
+1 0 0 1 0
+-1
+91 140 -1.35403 ""
+-1
+42 133 -1.18423 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 1 0 1 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 1 k 3 3 0 0 2 1 9 9 9 9 4 9 4 9 0 0 0 0 0 0 0 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 1 k 3 3 2 0 1 0 4 9 9 9 4 9 9 9 0 0 0 0 1 0 0 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_Cv_04.arm
+version 36
+2
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+7 1
+1 1
+""
+0 1
+k 7 7 0 0 2 2 21 21 21 21 21 21 21 21 0 0 0 0 0 0 0 1 0 0
+0 0 0
+0 0 0
+2 0 0 0 0
+2 0 0 1 0
+-1
+102 112 -1.35403 ""
+-1
+37 63 -1.18423 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 1 0 2 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 1 k 3 3 0 0 2 1 9 9 9 9 4 9 4 9 0 0 0 0 0 0 0 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 1 k 3 3 2 0 2 0 4 9 9 9 4 9 9 9 0 0 0 0 1 0 0 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_St_01.arm
+version 36
+2
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+7 1
+1 1
+""
+0 1
+k 7 7 0 2 0 2 21 21 21 21 21 21 21 21 0 0 0 0 0 0 1 1 0 0
+0 0 0
+2 0 0 0 0
+0 1 0
+2 0 0 1 0
+-1
+139 109 -1.35403 ""
+-1
+128 59 -1.18423 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 1 0 2 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 1 k 3 3 0 2 0 1 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 0 n n k 3 3 0 2 0 2 9 9 7 9 9 9 4 9 0 0 0 0 0 0 1 1 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_St_02.arm
+version 36
+2
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+7 1
+1 1
+""
+0 1
+k 7 7 0 2 0 2 21 21 21 21 21 21 21 21 0 0 0 0 0 0 1 1 0 0
+0 0 0
+2 0 0 0 0
+0 1 0
+2 0 0 1 0
+-1
+118 92 3.28194 ""
+-1
+108 60 0.20026 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 1 0 2 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 1 k 3 3 0 1 0 1 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 0 n n k 3 3 0 2 0 1 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Ledge/Ledge_St_03.arm
+version 36
+2
+"Metadata/Terrain/Woods/Slope/woods_slope.et"
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+7 1
+1 1
+""
+0 1
+k 7 7 0 2 0 2 21 21 21 21 21 21 21 21 0 0 0 0 0 0 1 1 0 0
+0 0 0
+2 0 0 0 0
+0 1 0
+2 0 0 1 0
+-1
+82 84 3.16772 ""
+-1
+83 51 0.282326 ""
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 1 0 2 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 1 k 3 3 0 2 0 1 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 0 n n k 3 3 0 2 0 2 9 9 4 9 9 9 4 9 0 0 0 0 0 0 1 1 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/Mission_1.arm
+version 36
+1
+"missiontile"
+7 1
+1 1
+"mission"
+1 1
+k 7 7 0 0 0 0 21 21 21 21 21 21 21 21 0 0 0 0 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 2 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 3 n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 1 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+n n n n n n n
+n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 1 k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n n k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 n
+n n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/OverlayBramble/thinwall_overlay_5.arm
+version 36
+1
+"Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et"
+1 0
+6 5
+""
+0 1
+k 6 5 1 0 0 0 1 18 15 15 18 18 15 15 0 0 0 0 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 4 4 1 1 0 0 1 12 10 12 12 12 12 12 0 0 0 0 0 0 0 0 0 0 n n n s s
+n n n n s s
+n n n n s s
+n n n n k 1 1 0 0 0 1 3 3 3 3 3 3 1 3 0 0 0 0 0 0 0 0 0 0 s
+s s s s s s
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/OverlayBramble/thinwall_overlay_6.arm
+version 36
+2
+"Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et"
+"door"
+1 0
+6 6
+""
+0 1
+k 6 6 1 0 0 0 4 18 18 18 18 18 18 18 0 0 0 0 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+s k 1 2 1 0 1 0 1 3 6 6 1 3 6 6 0 0 0 0 0 0 0 0 2 0 s s s s
+s n s s s s
+s k 3 3 1 1 0 1 1 9 7 9 9 9 1 9 0 0 0 0 0 0 0 0 0 0 n n s s
+s n n n s s
+k 1 1 0 1 0 0 3 3 1 3 3 3 3 3 0 0 0 0 0 0 0 0 0 0 n n n k 1 1 0 0 0 1 3 3 3 3 3 3 1 3 0 0 0 0 0 0 0 0 0 0 s
+s s s s s s
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/OverlayBramble/thinwall_overlay_7.arm
+version 36
+2
+"Metadata/Terrain/Woods/HuntingGrounds/BrambleThinwall/bramble_thinwall.et"
+"door"
+1 0
+6 5
+""
+0 1
+k 6 5 1 0 0 0 7 18 15 15 18 18 15 15 0 0 0 0 0 0 0 0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+s s k 1 2 1 0 1 0 1 3 6 6 1 3 6 6 0 0 0 0 0 0 0 0 2 0 s s s
+s s n s s s
+k 1 1 0 1 0 0 3 3 1 3 3 3 3 3 0 0 0 0 0 0 0 0 0 0 k 3 2 1 1 0 1 4 9 4 6 9 9 4 6 0 0 0 0 0 0 0 0 0 0 n n s s
+s n n n k 1 1 0 0 0 1 3 3 3 3 3 3 1 3 0 0 0 0 0 0 0 0 0 0 s
+s s s s s s
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/OverlayLedge/tile_overlay_02.arm
+version 36
+1
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+3 0
+2 2
+""
+0 1
+k 6 6 1 1 0 0 4 18 13 18 18 18 18 18 0 0 0 0 1 0 1 1 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 1 0
+0 1 0
+0 1 0
+0 1 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 3 3 1 1 0 0 4 9 1 9 9 9 9 9 0 0 0 0 1 0 1 1 0 0 n n k 3 3 0 0 1 1 9 9 9 9 4 9 7 9 0 0 0 0 0 0 0 1 0 0 n n
+n n n n n n
+n n n n n n
+k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n n k 3 3 1 1 0 0 4 9 4 9 9 9 9 9 0 0 0 0 1 0 1 1 0 0 n n
+n n n n n n
+n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
+##### Metadata/Terrain/Maps/BloomingField/Rooms/OverlayLedge/tile_overlay_03.arm
+version 36
+1
+"Metadata/Terrain/Woods/Ledge/woods_ledge.et"
+3 0
+2 2
+""
+0 1
+k 6 6 1 1 0 0 4 18 13 18 18 18 18 18 0 0 0 0 1 0 1 1 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 1 0
+0 1 0
+0 1 0
+0 1 0
+-1
+-1
+-1
+-1
+-1
+-1
+""
+k 3 3 1 1 0 0 4 9 1 9 9 9 9 9 0 0 0 0 1 0 1 1 0 0 n n k 3 3 0 0 1 1 9 9 9 9 4 9 7 9 0 0 0 0 0 0 0 1 0 0 n n
+n n n n n n
+n n n n n n
+k 3 3 0 0 0 0 9 9 9 9 9 9 9 9 0 0 0 0 1 1 1 1 0 0 n n k 3 3 1 1 0 0 4 9 4 9 9 9 9 9 0 0 0 0 1 0 1 1 0 0 n n
+n n n n n n
+n n n n n n
+-1
+-1
+-1
+0
+-1
+0
+
