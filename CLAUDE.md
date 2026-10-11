@@ -202,8 +202,9 @@ carries the tile lists whole, weights and the words after each tile included. A 
 optional and what the generator takes for a missing one is in its code, not a file;
 `weight-replay.txt` estimates it from the game's own choices wherever written and unwritten weights
 answer one slot, over any number of captures at once (`POEF_CAPTURES=<folder>:<folder>`, the
-platform's path separator between). A tagged tile such as `forced_blank` is laid by a rule, in big
-slots it could never be drawn for, and is left out of the draw. Two captures of one area forty
+platform's path separator between). Whether a tagged tile such as `forced_blank` is drawn for a slot
+not asking its tag is open - Stronghold lays it in most empty one-by-one slots, Steppe also in big
+slots no draw by size could reach - so the replay prints both readings. Two captures of one area forty
 minutes apart are how it was learned that the power-line pieces and checkpoints come and go
 with play while the plain props never move; hold a finder change against a capture before
 asking for a screenshot. The reason they come and go is the network bubble: a scripted

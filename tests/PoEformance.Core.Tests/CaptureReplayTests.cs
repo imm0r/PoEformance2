@@ -902,16 +902,27 @@ public class CaptureReplayTests
     /// from the tiles that answer it, each in proportion to its weight. The candidates are SlotWants' rule
     /// (an unnamed type as any), which may be wider than the generator's, so the set-equal rule is
     /// printed beside it - two candidate sets, two estimates; where they part, the rule matters more than
-    /// the data. A tagged tile stands only for a slot asking its tag: forced_blank is laid by a rule, in
-    /// slots it could not be drawn for. A slot only informs where both kinds answer; one whose laid tile
-    /// is not among its candidates is counted out (a wrong place, a forced tile, Steppe's Blank fills of
-    /// big slots) and said so. Each laid cell counts once, however many places claim it.
+    /// the data. WHETHER A TAGGED TILE IS DRAWN for a slot that does not ask its tag is open too, so both
+    /// readings are printed: Stronghold lays the tagged forced_blank in 40 of the 51 empty one by one
+    /// slots the build gives it, as if drawn, while Steppe lays it, and the untagged Blank, in three by
+    /// three slots no draw by size could reach - and its empty one by one slots, where Blank (300) and
+    /// forced_blank meet, are what moves the estimate most. A slot only informs where both kinds answer;
+    /// one whose laid tile is not among its candidates is counted out (a wrong place, a big slot filled
+    /// with one by one tiles or the other way round) and said so. Each laid cell counts once, however many
+    /// places claim it.
     /// </remarks>
     public static string WeightReplay(IReadOnlyList<string> folders)
     {
         var said = new StringBuilder();
-        var loose = new List<(IReadOnlyList<int> Written, int Unwritten, int Laid)>();
-        var strict = new List<(IReadOnlyList<int> Written, int Unwritten, int Laid)>();
+        // FOUR READINGS: SlotWants' rule or the sets equal, each with tagged tiles in every slot's draw or
+        // only in a slot asking their tag - see the remarks.
+        string[] readings = ["SlotWants' rule, tagged tiles drawn", "SlotWants' rule, tagged tiles only for their tag", "the sets equal, tagged tiles drawn", "the sets equal, tagged tiles only for their tag"];
+        var samplesOf = new List<(IReadOnlyList<int> Written, int Unwritten, int Laid)>[readings.Length];
+        for (var reading = 0; reading < readings.Length; reading++)
+        {
+            samplesOf[reading] = [];
+        }
+
         var lines = new StringBuilder();
         int outOfCandidates = 0, oneKind = 0, notFirstPiece = 0;
         foreach (string folder in folders)
@@ -960,13 +971,12 @@ public class CaptureReplayTests
                             }
 
                             string laidPath = laid.PathAt(x, y);
-                            // A TAGGED TILE IS NOT DRAWN FOR A SLOT THAT DOES NOT ASK ITS TAG: Steppe lays the one by one
-                            // forced_blank (tag forcedblank) in three by three slots, where no draw by size could put it,
-                            // so it is laid by a rule and would only stand in the draw as an unwritten weight it never had.
                             Ask ask = AskOf(layout, slot);
-                            bool Drawn(int at2) => pool[at2].Identity.Tag.Length == 0 || ask.Tag.Length > 0;
-                            Sample(loose, at2 => Drawn(at2) && Alike(ask, pool[at2].Identity), "alike");
-                            Sample(strict, at2 => Drawn(at2) && Strictly(ask, pool[at2].Identity), "sets equal");
+                            bool ForItsTag(int at2) => pool[at2].Identity.Tag.Length == 0 || ask.Tag.Length > 0;
+                            Sample(samplesOf[0], at2 => Alike(ask, pool[at2].Identity), readings[0]);
+                            Sample(samplesOf[1], at2 => ForItsTag(at2) && Alike(ask, pool[at2].Identity), readings[1]);
+                            Sample(samplesOf[2], at2 => Strictly(ask, pool[at2].Identity), readings[2]);
+                            Sample(samplesOf[3], at2 => ForItsTag(at2) && Strictly(ask, pool[at2].Identity), readings[3]);
 
                             void Sample(List<(IReadOnlyList<int> Written, int Unwritten, int Laid)> samples, Func<int, bool> answers, string rule)
                             {
@@ -994,13 +1004,13 @@ public class CaptureReplayTests
 
                                 if (chosen == int.MinValue)
                                 {
-                                    outOfCandidates += rule == "alike" ? 1 : 0;
+                                    outOfCandidates += rule == readings[0] ? 1 : 0;
                                     return;
                                 }
 
                                 if (weights.Count == 0 || unwritten == 0)
                                 {
-                                    oneKind += rule == "alike" ? 1 : 0;
+                                    oneKind += rule == readings[0] ? 1 : 0;
                                     return;
                                 }
 
@@ -1016,10 +1026,12 @@ public class CaptureReplayTests
 
         said.AppendLine();
         said.AppendLine(CultureInfo.InvariantCulture,
-            $"samples: {loose.Count} slots by SlotWants' rule, {strict.Count} by the sets equal; counted out: {outOfCandidates} whose laid tile is no candidate, {oneKind} whose candidates are all written or all unwritten, {notFirstPiece} with no first piece on the slot's corner");
+            $"samples: {string.Join(", ", readings.Select((reading, at) => $"{samplesOf[at].Count} by {reading}"))}; counted out by the first reading: {outOfCandidates} whose laid tile is no candidate, {oneKind} whose candidates are all written or all unwritten; {notFirstPiece} with no first piece on the slot's corner");
         said.AppendLine("model: a slot's tile drawn in proportion to its weight, an unwritten one weighing d - the log-likelihood of the game's choices across d, its best d, and the range within 1.92 of the best (about 95%)");
-        Estimate(said, "SlotWants' rule", loose);
-        Estimate(said, "the sets equal", strict);
+        for (var reading = 0; reading < readings.Length; reading++)
+        {
+            Estimate(said, readings[reading], samplesOf[reading]);
+        }
         said.AppendLine();
         said.AppendLine("each sample, both halves - the laid tile and what it was drawn from:");
         said.Append(lines);
